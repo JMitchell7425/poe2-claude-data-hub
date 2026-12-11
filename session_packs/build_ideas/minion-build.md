@@ -1,6 +1,6 @@
 # Build Idea Pack — Minion Build
 
-- Generated UTC: `2026-12-10T00:53:07+00:00`
+- Generated UTC: `2026-12-11T03:23:32+00:00`
 - Idea slug: `minion-build`
 - Purpose: Engineer a minion-focused build for safe clear, boss damage, and low mechanical strain.
 - Keywords: `minion, summon, skeleton, zombie, spirit, persistent, aura, command, revive, ally, damage, life, resistance, energy shield, curse, support, boss, clear, witch, infernalist, blood mage`
@@ -170,10 +170,10 @@
 - `id`: 15358
 - `n`: Minion Life and Minion Revive Speed
 - `t`: small
-- `sd`: ["[Minion|Minions] have 10% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"]
+- `sd`: ["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"]
 
 ```json
-{"id":"15358","n":"Minion Life and Minion Revive Speed","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"],"out":["10320","44255"]}
+{"id":"15358","n":"Minion Life and Minion Revive Speed","t":"small","sd":["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"],"out":["10320","44255"]}
 ```
 
 ### 14. Minion Life and Physical Damage Reduction
@@ -365,7 +365,7 @@
 - `sd`: ["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"]
 
 ```json
-{"id":"54437","n":"Attack Damage on Low Life","t":"small","sd":["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"],"out":["16111","2397","8493"]}
+{"id":"54437","n":"Attack Damage on Low Life","t":"small","sd":["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"],"out":["16111","2397"]}
 ```
 
 ### 30. Attack Damage while no remaining Life Flasks
@@ -500,28 +500,28 @@
 {"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
 ```
 
-### 41. Critical Damage vs Full Life
+### 41. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `70`
-- `id`: 52630
-- `n`: Critical Damage vs Full Life
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"52630","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"],"out":["61800","28371"]}
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
 ```
 
-### 42. Critical Damage vs Full Life
+### 42. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `70`
-- `id`: 61800
-- `n`: Critical Damage vs Full Life
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"61800","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]}
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
 ```
 
 ### 43. Curse Effect on you and Life Regeneration Rate
@@ -533,130 +533,34 @@
 - `sd`: ["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"]
 
 ```json
-{"id":"6714","n":"Curse Effect on you and Life Regeneration Rate","t":"small","sd":["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"],"out":["41646"]}
+{"id":"6714","n":"Curse Effect on you and Life Regeneration Rate","t":"small","sd":["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"]}
 ```
 
 ### 44. Damage against Enemies on Low Life
 
 - Match score: `70`
-- `id`: 11410
+- `id`: 17924
 - `n`: Damage against Enemies on Low Life
 - `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
+- `sd`: ["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
 
 ```json
-{"id":"11410","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["21755"]}
+{"id":"17924","n":"Damage against Enemies on Low Life","t":"small","sd":["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["51867"]}
 ```
 
 ### 45. Damage against Enemies on Low Life
 
 - Match score: `70`
-- `id`: 17924
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"17924","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["51867"]}
-```
-
-### 46. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 19341
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"19341","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]}
-```
-
-### 47. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 22976
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"22976","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["42250"]}
-```
-
-### 48. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 36596
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"36596","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["45013","56118"]}
-```
-
-### 49. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 56118
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"56118","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["19341","22976"]}
-```
-
-### 50. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 61487
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"61487","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["36596","19341","11410"]}
-```
-
-### 51. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 63732
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"63732","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["8440"]}
-```
-
-### 52. Damage against Enemies on Low Life
-
-- Match score: `70`
 - `id`: 64995
 - `n`: Damage against Enemies on Low Life
 - `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
+- `sd`: ["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
 
 ```json
-{"id":"64995","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17924"]}
+{"id":"64995","n":"Damage against Enemies on Low Life","t":"small","sd":["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17924","48670"]}
 ```
 
-### 53. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 8440
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"8440","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["45013"]}
-```
-
-### 54. Damage and Minion Damage
+### 46. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 15580
@@ -668,7 +572,7 @@
 {"id":"15580","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["61977"]}
 ```
 
-### 55. Damage and Minion Damage
+### 47. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 61471
@@ -680,7 +584,7 @@
 {"id":"61471","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["49153"]}
 ```
 
-### 56. Damage and Minion Damage
+### 48. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 61977
@@ -692,31 +596,7 @@
 {"id":"61977","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["61471"]}
 ```
 
-### 57. Damage vs Full Life
-
-- Match score: `70`
-- `id`: 28371
-- `n`: Damage vs Full Life
-- `t`: small
-- `sd`: ["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"]
-
-```json
-{"id":"28371","n":"Damage vs Full Life","t":"small","sd":["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"],"out":["60560"]}
-```
-
-### 58. Damage vs Full Life
-
-- Match score: `70`
-- `id`: 60560
-- `n`: Damage vs Full Life
-- `t`: small
-- `sd`: ["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"]
-
-```json
-{"id":"60560","n":"Damage vs Full Life","t":"small","sd":["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"],"out":["29527"]}
-```
-
-### 59. Damage vs Low Life Enemies
+### 49. Damage vs Low Life Enemies
 
 - Match score: `70`
 - `id`: 40719
@@ -728,7 +608,7 @@
 {"id":"40719","n":"Damage vs Low Life Enemies","t":"small","sd":["35% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17646"]}
 ```
 
-### 60. Damage vs Low Life Enemies
+### 50. Damage vs Low Life Enemies
 
 - Match score: `70`
 - `id`: 43131
@@ -740,7 +620,7 @@
 {"id":"43131","n":"Damage vs Low Life Enemies","t":"small","sd":["35% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["61973"]}
 ```
 
-### 61. Elemental Damage and Energy Shield Delay
+### 51. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 13359
@@ -752,7 +632,7 @@
 {"id":"13359","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["31943"]}
 ```
 
-### 62. Elemental Damage and Energy Shield Delay
+### 52. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 31943
@@ -764,7 +644,7 @@
 {"id":"31943","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["8382"]}
 ```
 
-### 63. Elemental Damage and Energy Shield Delay
+### 53. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 61863
@@ -776,7 +656,7 @@
 {"id":"61863","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["42045"]}
 ```
 
-### 64. Elemental Damage and Energy Shield Delay
+### 54. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 8382
@@ -788,7 +668,7 @@
 {"id":"8382","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["61863"]}
 ```
 
-### 65. Energy Shield and Armour applies to Elemental Damage Hits
+### 55. Energy Shield and Armour applies to Elemental Damage Hits
 
 - Match score: `70`
 - `id`: 14328
@@ -800,7 +680,7 @@
 {"id":"14328","n":"Energy Shield and Armour applies to Elemental Damage Hits","t":"small","sd":["12% increased maximum [EnergyShield|Energy Shield]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["18959"]}
 ```
 
-### 66. Energy Shield and Armour applies to Elemental Damage Hits
+### 56. Energy Shield and Armour applies to Elemental Damage Hits
 
 - Match score: `70`
 - `id`: 1878
@@ -812,7 +692,7 @@
 {"id":"1878","n":"Energy Shield and Armour applies to Elemental Damage Hits","t":"small","sd":["12% increased maximum [EnergyShield|Energy Shield]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["14328"]}
 ```
 
-### 67. Energy Shield Delay and Armour Applies to Elemental Damage
+### 57. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `70`
 - `id`: 23039
@@ -824,7 +704,7 @@
 {"id":"23039","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64770"]}
 ```
 
-### 68. Energy Shield Delay and Armour Applies to Elemental Damage
+### 58. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `70`
 - `id`: 7554
@@ -836,7 +716,7 @@
 {"id":"7554","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23039"]}
 ```
 
-### 69. Life Costs and Chaos Damage
+### 59. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 24993
@@ -848,7 +728,7 @@
 {"id":"24993","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["54297"]}
 ```
 
-### 70. Life Costs and Chaos Damage
+### 60. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 25678
@@ -860,7 +740,7 @@
 {"id":"25678","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["49258"]}
 ```
 
-### 71. Life Costs and Chaos Damage
+### 61. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 43721
@@ -872,7 +752,7 @@
 {"id":"43721","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["24993"]}
 ```
 
-### 72. Life Costs and Chaos Damage
+### 62. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 49258
@@ -884,7 +764,7 @@
 {"id":"49258","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["49769"]}
 ```
 
-### 73. Life Costs and Chaos Damage
+### 63. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 54297
@@ -896,7 +776,7 @@
 {"id":"54297","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["25678"]}
 ```
 
-### 74. Life Costs and Chaos Damage
+### 64. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 9554
@@ -908,7 +788,7 @@
 {"id":"9554","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["8723"]}
 ```
 
-### 75. Life Leech and Companion Damage
+### 65. Life Leech and Companion Damage
 
 - Match score: `70`
 - `id`: 18519
@@ -920,19 +800,7 @@
 {"id":"18519","n":"Life Leech and Companion Damage","t":"small","sd":["8% increased amount of Life [LifeLeech|Leeched]","[Companion|Companions] deal 12% increased Damage"],"out":["30910"]}
 ```
 
-### 76. Life Leech and Physical Damage
-
-- Match score: `70`
-- `id`: 9583
-- `n`: Life Leech and Physical Damage
-- `t`: small
-- `sd`: ["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"]
-
-```json
-{"id":"9583","n":"Life Leech and Physical Damage","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
-```
-
-### 77. Life Regeneration and Damage
+### 66. Life Regeneration and Damage
 
 - Match score: `70`
 - `id`: 30704
@@ -944,7 +812,7 @@
 {"id":"30704","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["22045"]}
 ```
 
-### 78. Life Regeneration and Damage
+### 67. Life Regeneration and Damage
 
 - Match score: `70`
 - `id`: 63209
@@ -956,7 +824,7 @@
 {"id":"63209","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["30704","22045","17655","36602"]}
 ```
 
-### 79. Life Spell Damage
+### 68. Life Spell Damage
 
 - Match score: `70`
 - `id`: 39130
@@ -968,7 +836,7 @@
 {"id":"39130","n":"Life Spell Damage","t":"small","sd":["12% increased [Spell] Damage with [Spell|Spells] that cost Life"],"out":["14294"]}
 ```
 
-### 80. Life Spell Damage and Costs
+### 69. Life Spell Damage and Costs
 
 - Match score: `70`
 - `id`: 48530
@@ -980,7 +848,7 @@
 {"id":"48530","n":"Life Spell Damage and Costs","t":"small","sd":["6% increased [Spell] Damage with [Spell|Spells] that cost Life","8% of [Spell] Mana Cost [StatConversion|Converted] to Life Cost"],"out":["39130","4623"]}
 ```
 
-### 81. Lightning Damage and Resistance
+### 70. Lightning Damage and Resistance
 
 - Match score: `70`
 - `id`: 57069
@@ -992,7 +860,7 @@
 {"id":"57069","n":"Lightning Damage and Resistance","t":"small","sd":["5% increased [Lightning] Damage","+3% to [Resistances|Lightning Resistance]"],"out":["52257"]}
 ```
 
-### 82. Lightning Damage and Resistance
+### 71. Lightning Damage and Resistance
 
 - Match score: `70`
 - `id`: 65290
@@ -1004,7 +872,7 @@
 {"id":"65290","n":"Lightning Damage and Resistance","t":"small","sd":["5% increased [Lightning] Damage","+3% to [Resistances|Lightning Resistance]"],"out":["57069"]}
 ```
 
-### 83. Minion Cold Resistance
+### 72. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 3332
@@ -1016,7 +884,7 @@
 {"id":"3332","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]","[Minion|Minions] have +3% to [MaximumResistances|Maximum Cold Resistances]"]}
 ```
 
-### 84. Minion Cold Resistance
+### 73. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 47284
@@ -1028,7 +896,7 @@
 {"id":"47284","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]"],"out":["3332"]}
 ```
 
-### 85. Minion Cold Resistance
+### 74. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 61768
@@ -1040,7 +908,43 @@
 {"id":"61768","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]","[Minion|Minions] have +3% to [MaximumResistances|Maximum Cold Resistances]"]}
 ```
 
-### 86. Minion Critical Damage
+### 75. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 15809
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"15809","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["31175","26945"]}
+```
+
+### 76. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 18160
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"18160","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["26945"]}
+```
+
+### 77. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 26945
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"26945","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 78. Minion Critical Damage
 
 - Match score: `70`
 - `id`: 34199
@@ -1052,7 +956,7 @@
 {"id":"34199","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 87. Minion Critical Damage
+### 79. Minion Critical Damage
 
 - Match score: `70`
 - `id`: 43557
@@ -1064,7 +968,7 @@
 {"id":"43557","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 88. Minion Damage
+### 80. Minion Damage
 
 - Match score: `70`
 - `id`: 1447
@@ -1076,7 +980,7 @@
 {"id":"1447","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["22393"]}
 ```
 
-### 89. Minion Damage
+### 81. Minion Damage
 
 - Match score: `70`
 - `id`: 17501
@@ -1088,7 +992,7 @@
 {"id":"17501","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"]}
 ```
 
-### 90. Minion Damage
+### 82. Minion Damage
 
 - Match score: `70`
 - `id`: 22221
@@ -1100,7 +1004,7 @@
 {"id":"22221","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["57079"]}
 ```
 
-### 91. Minion Damage
+### 83. Minion Damage
 
 - Match score: `70`
 - `id`: 22393
@@ -1112,7 +1016,7 @@
 {"id":"22393","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["28458"]}
 ```
 
-### 92. Minion Damage
+### 84. Minion Damage
 
 - Match score: `70`
 - `id`: 22783
@@ -1124,7 +1028,19 @@
 {"id":"22783","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["18160","17501"]}
 ```
 
-### 93. Minion Damage
+### 85. Minion Damage
+
+- Match score: `70`
+- `id`: 23880
+- `n`: Minion Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] deal 15% increased Damage"]
+
+```json
+{"id":"23880","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["13174"]}
+```
+
+### 86. Minion Damage
 
 - Match score: `70`
 - `id`: 28458
@@ -1136,7 +1052,7 @@
 {"id":"28458","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["38972"]}
 ```
 
-### 94. Minion Damage
+### 87. Minion Damage
 
 - Match score: `70`
 - `id`: 29985
@@ -1148,7 +1064,7 @@
 {"id":"29985","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["61113"]}
 ```
 
-### 95. Minion Damage
+### 88. Minion Damage
 
 - Match score: `70`
 - `id`: 33612
@@ -1160,7 +1076,7 @@
 {"id":"33612","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["8983"]}
 ```
 
-### 96. Minion Damage
+### 89. Minion Damage
 
 - Match score: `70`
 - `id`: 3443
@@ -1172,7 +1088,7 @@
 {"id":"3443","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["14548","63545","55180"]}
 ```
 
-### 97. Minion Damage
+### 90. Minion Damage
 
 - Match score: `70`
 - `id`: 36025
@@ -1184,7 +1100,7 @@
 {"id":"36025","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["44309"]}
 ```
 
-### 98. Minion Damage
+### 91. Minion Damage
 
 - Match score: `70`
 - `id`: 37594
@@ -1196,7 +1112,7 @@
 {"id":"37594","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["8983"]}
 ```
 
-### 99. Minion Damage
+### 92. Minion Damage
 
 - Match score: `70`
 - `id`: 40200
@@ -1208,7 +1124,7 @@
 {"id":"40200","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["33612","61842"]}
 ```
 
-### 100. Minion Damage
+### 93. Minion Damage
 
 - Match score: `70`
 - `id`: 43385
@@ -1220,7 +1136,7 @@
 {"id":"43385","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["64139"]}
 ```
 
-### 101. Minion Damage
+### 94. Minion Damage
 
 - Match score: `70`
 - `id`: 44951
@@ -1232,7 +1148,7 @@
 {"id":"44951","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["5777"]}
 ```
 
-### 102. Minion Damage
+### 95. Minion Damage
 
 - Match score: `70`
 - `id`: 47155
@@ -1244,7 +1160,19 @@
 {"id":"47155","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["35896","63545","17394"]}
 ```
 
-### 103. Minion Damage
+### 96. Minion Damage
+
+- Match score: `70`
+- `id`: 47442
+- `n`: Minion Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] deal 15% increased Damage"]
+
+```json
+{"id":"47442","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["65518"]}
+```
+
+### 97. Minion Damage
 
 - Match score: `70`
 - `id`: 50720
@@ -1256,7 +1184,7 @@
 {"id":"50720","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["43557","11376","34199","30523"]}
 ```
 
-### 104. Minion Damage
+### 98. Minion Damage
 
 - Match score: `70`
 - `id`: 54036
@@ -1265,10 +1193,10 @@
 - `sd`: ["[Minion|Minions] deal 10% increased Damage"]
 
 ```json
-{"id":"54036","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["30720","15809","17501","18485"]}
+{"id":"54036","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["30720","15809","17501"]}
 ```
 
-### 105. Minion Damage
+### 99. Minion Damage
 
 - Match score: `70`
 - `id`: 58651
@@ -1280,7 +1208,7 @@
 {"id":"58651","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["49357","50558"]}
 ```
 
-### 106. Minion Damage
+### 100. Minion Damage
 
 - Match score: `70`
 - `id`: 61113
@@ -1292,7 +1220,7 @@
 {"id":"61113","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["53910"]}
 ```
 
-### 107. Minion Damage
+### 101. Minion Damage
 
 - Match score: `70`
 - `id`: 61842
@@ -1304,7 +1232,7 @@
 {"id":"61842","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["33240","14712"]}
 ```
 
-### 108. Minion Damage
+### 102. Minion Damage
 
 - Match score: `70`
 - `id`: 63545
@@ -1316,7 +1244,7 @@
 {"id":"63545","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"]}
 ```
 
-### 109. Minion Damage
+### 103. Minion Damage
 
 - Match score: `70`
 - `id`: 64653
@@ -1328,7 +1256,7 @@
 {"id":"64653","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 16% increased Damage"],"out":["47420"]}
 ```
 
-### 110. Minion Damage
+### 104. Minion Damage
 
 - Match score: `70`
 - `id`: 762
@@ -1340,7 +1268,7 @@
 {"id":"762","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 20% increased Damage"],"out":["1988"]}
 ```
 
-### 111. Minion Damage
+### 105. Minion Damage
 
 - Match score: `70`
 - `id`: 8737
@@ -1352,7 +1280,7 @@
 {"id":"8737","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["41511","25927","6077","56284"]}
 ```
 
-### 112. Minion Damage
+### 106. Minion Damage
 
 - Match score: `70`
 - `id`: 8983
@@ -1364,7 +1292,7 @@
 {"id":"8983","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"]}
 ```
 
-### 113. Minion Damage
+### 107. Minion Damage
 
 - Match score: `70`
 - `id`: 9065
@@ -1376,7 +1304,7 @@
 {"id":"9065","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["752"]}
 ```
 
-### 114. Minion Damage
+### 108. Minion Damage
 
 - Match score: `70`
 - `id`: 95
@@ -1388,7 +1316,7 @@
 {"id":"95","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["8737"]}
 ```
 
-### 115. Minion Damage and Duration
+### 109. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 11048
@@ -1400,7 +1328,7 @@
 {"id":"11048","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 8% increased Damage","8% increased Minion Duration"]}
 ```
 
-### 116. Minion Damage and Duration
+### 110. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 752
@@ -1412,7 +1340,7 @@
 {"id":"752","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","6% increased Minion Duration"],"out":["47420"]}
 ```
 
-### 117. Minion Fire Resistance
+### 111. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 15194
@@ -1424,7 +1352,7 @@
 {"id":"15194","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +20% to Fire [Resistances|Resistance]"],"out":["25303"]}
 ```
 
-### 118. Minion Fire Resistance
+### 112. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 25303
@@ -1436,7 +1364,7 @@
 {"id":"25303","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +3% to [MaximumResistances|Maximum Fire Resistances]","[Minion|Minions] have +20% to Fire [Resistances|Resistance]"]}
 ```
 
-### 119. Minion Fire Resistance
+### 113. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 33225
@@ -1448,16 +1376,88 @@
 {"id":"33225","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +3% to [MaximumResistances|Maximum Fire Resistances]","[Minion|Minions] have +20% to Fire [Resistances|Resistance]"]}
 ```
 
-### 120. Minion Life
+### 114. Minion Life
 
 - Match score: `70`
-- `id`: 10320
+- `id`: 1218
 - `n`: Minion Life
 - `t`: small
 - `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
 
 ```json
-{"id":"10320","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["14548"]}
+{"id":"1218","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["14945"]}
+```
+
+### 115. Minion Life
+
+- Match score: `70`
+- `id`: 14712
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 12% increased maximum Life"]
+
+```json
+{"id":"14712","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 12% increased maximum Life"],"out":["3866"]}
+```
+
+### 116. Minion Life
+
+- Match score: `70`
+- `id`: 17378
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"17378","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["40894"]}
+```
+
+### 117. Minion Life
+
+- Match score: `70`
+- `id`: 21606
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"21606","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["2606","29148"]}
+```
+
+### 118. Minion Life
+
+- Match score: `70`
+- `id`: 2606
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"2606","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["47284","20388","15194","3414"]}
+```
+
+### 119. Minion Life
+
+- Match score: `70`
+- `id`: 28573
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"28573","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"]}
+```
+
+### 120. Minion Life
+
+- Match score: `70`
+- `id`: 30554
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"30554","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["29611"]}
 ```
 
 ## Passive full compact
@@ -1615,10 +1615,10 @@
 - `id`: 15358
 - `n`: Minion Life and Minion Revive Speed
 - `t`: small
-- `sd`: ["[Minion|Minions] have 10% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"]
+- `sd`: ["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"]
 
 ```json
-{"id":"15358","n":"Minion Life and Minion Revive Speed","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"],"out":["10320","44255"]}
+{"id":"15358","n":"Minion Life and Minion Revive Speed","t":"small","sd":["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] [Reviving|Revive] 8% faster"],"out":["10320","44255"]}
 ```
 
 ### 14. Minion Life and Physical Damage Reduction
@@ -1810,7 +1810,7 @@
 - `sd`: ["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"]
 
 ```json
-{"id":"54437","n":"Attack Damage on Low Life","t":"small","sd":["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"],"out":["16111","2397","8493"]}
+{"id":"54437","n":"Attack Damage on Low Life","t":"small","sd":["20% increased [Attack|Attack] Damage while on [LowLife|Low Life]"],"out":["16111","2397"]}
 ```
 
 ### 30. Attack Damage while no remaining Life Flasks
@@ -1945,28 +1945,28 @@
 {"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
 ```
 
-### 41. Critical Damage vs Full Life
+### 41. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `70`
-- `id`: 52630
-- `n`: Critical Damage vs Full Life
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"52630","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"],"out":["61800","28371"]}
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
 ```
 
-### 42. Critical Damage vs Full Life
+### 42. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `70`
-- `id`: 61800
-- `n`: Critical Damage vs Full Life
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"61800","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]}
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
 ```
 
 ### 43. Curse Effect on you and Life Regeneration Rate
@@ -1978,130 +1978,34 @@
 - `sd`: ["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"]
 
 ```json
-{"id":"6714","n":"Curse Effect on you and Life Regeneration Rate","t":"small","sd":["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"],"out":["41646"]}
+{"id":"6714","n":"Curse Effect on you and Life Regeneration Rate","t":"small","sd":["5% increased Life Regeneration rate","5% reduced [BuffEffect|effect] of [Curse|Curses] on you"]}
 ```
 
 ### 44. Damage against Enemies on Low Life
 
 - Match score: `70`
-- `id`: 11410
+- `id`: 17924
 - `n`: Damage against Enemies on Low Life
 - `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
+- `sd`: ["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
 
 ```json
-{"id":"11410","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["21755"]}
+{"id":"17924","n":"Damage against Enemies on Low Life","t":"small","sd":["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["51867"]}
 ```
 
 ### 45. Damage against Enemies on Low Life
 
 - Match score: `70`
-- `id`: 17924
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"17924","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["51867"]}
-```
-
-### 46. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 19341
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"19341","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]}
-```
-
-### 47. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 22976
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"22976","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["42250"]}
-```
-
-### 48. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 36596
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"36596","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["45013","56118"]}
-```
-
-### 49. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 56118
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"56118","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["19341","22976"]}
-```
-
-### 50. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 61487
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"61487","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["36596","19341","11410"]}
-```
-
-### 51. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 63732
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"63732","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["8440"]}
-```
-
-### 52. Damage against Enemies on Low Life
-
-- Match score: `70`
 - `id`: 64995
 - `n`: Damage against Enemies on Low Life
 - `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
+- `sd`: ["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
 
 ```json
-{"id":"64995","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17924"]}
+{"id":"64995","n":"Damage against Enemies on Low Life","t":"small","sd":["24% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17924","48670"]}
 ```
 
-### 53. Damage against Enemies on Low Life
-
-- Match score: `70`
-- `id`: 8440
-- `n`: Damage against Enemies on Low Life
-- `t`: small
-- `sd`: ["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"]
-
-```json
-{"id":"8440","n":"Damage against Enemies on Low Life","t":"small","sd":["30% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["45013"]}
-```
-
-### 54. Damage and Minion Damage
+### 46. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 15580
@@ -2113,7 +2017,7 @@
 {"id":"15580","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["61977"]}
 ```
 
-### 55. Damage and Minion Damage
+### 47. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 61471
@@ -2125,7 +2029,7 @@
 {"id":"61471","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["49153"]}
 ```
 
-### 56. Damage and Minion Damage
+### 48. Damage and Minion Damage
 
 - Match score: `70`
 - `id`: 61977
@@ -2137,31 +2041,7 @@
 {"id":"61977","n":"Damage and Minion Damage","t":"small","sd":["15% increased Damage","[Minion|Minions] deal 15% increased Damage"],"out":["61471"]}
 ```
 
-### 57. Damage vs Full Life
-
-- Match score: `70`
-- `id`: 28371
-- `n`: Damage vs Full Life
-- `t`: small
-- `sd`: ["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"]
-
-```json
-{"id":"28371","n":"Damage vs Full Life","t":"small","sd":["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"],"out":["60560"]}
-```
-
-### 58. Damage vs Full Life
-
-- Match score: `70`
-- `id`: 60560
-- `n`: Damage vs Full Life
-- `t`: small
-- `sd`: ["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"]
-
-```json
-{"id":"60560","n":"Damage vs Full Life","t":"small","sd":["20% increased Damage with [Hit|Hits] against Enemies that are on Full Life"],"out":["29527"]}
-```
-
-### 59. Damage vs Low Life Enemies
+### 49. Damage vs Low Life Enemies
 
 - Match score: `70`
 - `id`: 40719
@@ -2173,7 +2053,7 @@
 {"id":"40719","n":"Damage vs Low Life Enemies","t":"small","sd":["35% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["17646"]}
 ```
 
-### 60. Damage vs Low Life Enemies
+### 50. Damage vs Low Life Enemies
 
 - Match score: `70`
 - `id`: 43131
@@ -2185,7 +2065,7 @@
 {"id":"43131","n":"Damage vs Low Life Enemies","t":"small","sd":["35% increased Damage with [Hit|Hits] against Enemies that are on [LowLife|Low Life]"],"out":["61973"]}
 ```
 
-### 61. Elemental Damage and Energy Shield Delay
+### 51. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 13359
@@ -2197,7 +2077,7 @@
 {"id":"13359","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["31943"]}
 ```
 
-### 62. Elemental Damage and Energy Shield Delay
+### 52. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 31943
@@ -2209,7 +2089,7 @@
 {"id":"31943","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["8382"]}
 ```
 
-### 63. Elemental Damage and Energy Shield Delay
+### 53. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 61863
@@ -2221,7 +2101,7 @@
 {"id":"61863","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["42045"]}
 ```
 
-### 64. Elemental Damage and Energy Shield Delay
+### 54. Elemental Damage and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 8382
@@ -2233,7 +2113,7 @@
 {"id":"8382","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["61863"]}
 ```
 
-### 65. Energy Shield and Armour applies to Elemental Damage Hits
+### 55. Energy Shield and Armour applies to Elemental Damage Hits
 
 - Match score: `70`
 - `id`: 14328
@@ -2245,7 +2125,7 @@
 {"id":"14328","n":"Energy Shield and Armour applies to Elemental Damage Hits","t":"small","sd":["12% increased maximum [EnergyShield|Energy Shield]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["18959"]}
 ```
 
-### 66. Energy Shield and Armour applies to Elemental Damage Hits
+### 56. Energy Shield and Armour applies to Elemental Damage Hits
 
 - Match score: `70`
 - `id`: 1878
@@ -2257,7 +2137,7 @@
 {"id":"1878","n":"Energy Shield and Armour applies to Elemental Damage Hits","t":"small","sd":["12% increased maximum [EnergyShield|Energy Shield]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["14328"]}
 ```
 
-### 67. Energy Shield Delay and Armour Applies to Elemental Damage
+### 57. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `70`
 - `id`: 23039
@@ -2269,7 +2149,7 @@
 {"id":"23039","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64770"]}
 ```
 
-### 68. Energy Shield Delay and Armour Applies to Elemental Damage
+### 58. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `70`
 - `id`: 7554
@@ -2281,7 +2161,7 @@
 {"id":"7554","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23039"]}
 ```
 
-### 69. Life Costs and Chaos Damage
+### 59. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 24993
@@ -2293,7 +2173,7 @@
 {"id":"24993","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["54297"]}
 ```
 
-### 70. Life Costs and Chaos Damage
+### 60. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 25678
@@ -2305,7 +2185,7 @@
 {"id":"25678","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["49258"]}
 ```
 
-### 71. Life Costs and Chaos Damage
+### 61. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 43721
@@ -2317,7 +2197,7 @@
 {"id":"43721","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["24993"]}
 ```
 
-### 72. Life Costs and Chaos Damage
+### 62. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 49258
@@ -2329,7 +2209,7 @@
 {"id":"49258","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["49769"]}
 ```
 
-### 73. Life Costs and Chaos Damage
+### 63. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 54297
@@ -2341,7 +2221,7 @@
 {"id":"54297","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["25678"]}
 ```
 
-### 74. Life Costs and Chaos Damage
+### 64. Life Costs and Chaos Damage
 
 - Match score: `70`
 - `id`: 9554
@@ -2353,7 +2233,7 @@
 {"id":"9554","n":"Life Costs and Chaos Damage","t":"small","sd":["21% increased [Chaos] Damage","11% increased Life Cost of Skills","3% of Skill Mana Costs [StatConversion|Converted] to Life Costs"],"out":["8723"]}
 ```
 
-### 75. Life Leech and Companion Damage
+### 65. Life Leech and Companion Damage
 
 - Match score: `70`
 - `id`: 18519
@@ -2365,19 +2245,7 @@
 {"id":"18519","n":"Life Leech and Companion Damage","t":"small","sd":["8% increased amount of Life [LifeLeech|Leeched]","[Companion|Companions] deal 12% increased Damage"],"out":["30910"]}
 ```
 
-### 76. Life Leech and Physical Damage
-
-- Match score: `70`
-- `id`: 9583
-- `n`: Life Leech and Physical Damage
-- `t`: small
-- `sd`: ["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"]
-
-```json
-{"id":"9583","n":"Life Leech and Physical Damage","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
-```
-
-### 77. Life Regeneration and Damage
+### 66. Life Regeneration and Damage
 
 - Match score: `70`
 - `id`: 30704
@@ -2389,7 +2257,7 @@
 {"id":"30704","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["22045"]}
 ```
 
-### 78. Life Regeneration and Damage
+### 67. Life Regeneration and Damage
 
 - Match score: `70`
 - `id`: 63209
@@ -2401,7 +2269,7 @@
 {"id":"63209","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["30704","22045","17655","36602"]}
 ```
 
-### 79. Life Spell Damage
+### 68. Life Spell Damage
 
 - Match score: `70`
 - `id`: 39130
@@ -2413,7 +2281,7 @@
 {"id":"39130","n":"Life Spell Damage","t":"small","sd":["12% increased [Spell] Damage with [Spell|Spells] that cost Life"],"out":["14294"]}
 ```
 
-### 80. Life Spell Damage and Costs
+### 69. Life Spell Damage and Costs
 
 - Match score: `70`
 - `id`: 48530
@@ -2425,7 +2293,7 @@
 {"id":"48530","n":"Life Spell Damage and Costs","t":"small","sd":["6% increased [Spell] Damage with [Spell|Spells] that cost Life","8% of [Spell] Mana Cost [StatConversion|Converted] to Life Cost"],"out":["39130","4623"]}
 ```
 
-### 81. Lightning Damage and Resistance
+### 70. Lightning Damage and Resistance
 
 - Match score: `70`
 - `id`: 57069
@@ -2437,7 +2305,7 @@
 {"id":"57069","n":"Lightning Damage and Resistance","t":"small","sd":["5% increased [Lightning] Damage","+3% to [Resistances|Lightning Resistance]"],"out":["52257"]}
 ```
 
-### 82. Lightning Damage and Resistance
+### 71. Lightning Damage and Resistance
 
 - Match score: `70`
 - `id`: 65290
@@ -2449,7 +2317,7 @@
 {"id":"65290","n":"Lightning Damage and Resistance","t":"small","sd":["5% increased [Lightning] Damage","+3% to [Resistances|Lightning Resistance]"],"out":["57069"]}
 ```
 
-### 83. Minion Cold Resistance
+### 72. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 3332
@@ -2461,7 +2329,7 @@
 {"id":"3332","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]","[Minion|Minions] have +3% to [MaximumResistances|Maximum Cold Resistances]"]}
 ```
 
-### 84. Minion Cold Resistance
+### 73. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 47284
@@ -2473,7 +2341,7 @@
 {"id":"47284","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]"],"out":["3332"]}
 ```
 
-### 85. Minion Cold Resistance
+### 74. Minion Cold Resistance
 
 - Match score: `70`
 - `id`: 61768
@@ -2485,7 +2353,43 @@
 {"id":"61768","n":"Minion Cold Resistance","t":"small","sd":["[Minion|Minions] have +20% to Cold [Resistances|Resistance]","[Minion|Minions] have +3% to [MaximumResistances|Maximum Cold Resistances]"]}
 ```
 
-### 86. Minion Critical Damage
+### 75. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 15809
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"15809","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["31175","26945"]}
+```
+
+### 76. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 18160
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"18160","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["26945"]}
+```
+
+### 77. Minion Critical Damage
+
+- Match score: `70`
+- `id`: 26945
+- `n`: Minion Critical Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"26945","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 78. Minion Critical Damage
 
 - Match score: `70`
 - `id`: 34199
@@ -2497,7 +2401,7 @@
 {"id":"34199","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 87. Minion Critical Damage
+### 79. Minion Critical Damage
 
 - Match score: `70`
 - `id`: 43557
@@ -2509,7 +2413,7 @@
 {"id":"43557","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 88. Minion Damage
+### 80. Minion Damage
 
 - Match score: `70`
 - `id`: 1447
@@ -2521,7 +2425,7 @@
 {"id":"1447","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["22393"]}
 ```
 
-### 89. Minion Damage
+### 81. Minion Damage
 
 - Match score: `70`
 - `id`: 17501
@@ -2533,7 +2437,7 @@
 {"id":"17501","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"]}
 ```
 
-### 90. Minion Damage
+### 82. Minion Damage
 
 - Match score: `70`
 - `id`: 22221
@@ -2545,7 +2449,7 @@
 {"id":"22221","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["57079"]}
 ```
 
-### 91. Minion Damage
+### 83. Minion Damage
 
 - Match score: `70`
 - `id`: 22393
@@ -2557,7 +2461,7 @@
 {"id":"22393","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["28458"]}
 ```
 
-### 92. Minion Damage
+### 84. Minion Damage
 
 - Match score: `70`
 - `id`: 22783
@@ -2569,7 +2473,19 @@
 {"id":"22783","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["18160","17501"]}
 ```
 
-### 93. Minion Damage
+### 85. Minion Damage
+
+- Match score: `70`
+- `id`: 23880
+- `n`: Minion Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] deal 15% increased Damage"]
+
+```json
+{"id":"23880","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["13174"]}
+```
+
+### 86. Minion Damage
 
 - Match score: `70`
 - `id`: 28458
@@ -2581,7 +2497,7 @@
 {"id":"28458","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["38972"]}
 ```
 
-### 94. Minion Damage
+### 87. Minion Damage
 
 - Match score: `70`
 - `id`: 29985
@@ -2593,7 +2509,7 @@
 {"id":"29985","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["61113"]}
 ```
 
-### 95. Minion Damage
+### 88. Minion Damage
 
 - Match score: `70`
 - `id`: 33612
@@ -2605,7 +2521,7 @@
 {"id":"33612","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["8983"]}
 ```
 
-### 96. Minion Damage
+### 89. Minion Damage
 
 - Match score: `70`
 - `id`: 3443
@@ -2617,7 +2533,7 @@
 {"id":"3443","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["14548","63545","55180"]}
 ```
 
-### 97. Minion Damage
+### 90. Minion Damage
 
 - Match score: `70`
 - `id`: 36025
@@ -2629,7 +2545,7 @@
 {"id":"36025","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["44309"]}
 ```
 
-### 98. Minion Damage
+### 91. Minion Damage
 
 - Match score: `70`
 - `id`: 37594
@@ -2641,7 +2557,7 @@
 {"id":"37594","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["8983"]}
 ```
 
-### 99. Minion Damage
+### 92. Minion Damage
 
 - Match score: `70`
 - `id`: 40200
@@ -2653,7 +2569,7 @@
 {"id":"40200","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["33612","61842"]}
 ```
 
-### 100. Minion Damage
+### 93. Minion Damage
 
 - Match score: `70`
 - `id`: 43385
@@ -2665,7 +2581,7 @@
 {"id":"43385","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["64139"]}
 ```
 
-### 101. Minion Damage
+### 94. Minion Damage
 
 - Match score: `70`
 - `id`: 44951
@@ -2677,7 +2593,7 @@
 {"id":"44951","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["5777"]}
 ```
 
-### 102. Minion Damage
+### 95. Minion Damage
 
 - Match score: `70`
 - `id`: 47155
@@ -2689,7 +2605,19 @@
 {"id":"47155","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["35896","63545","17394"]}
 ```
 
-### 103. Minion Damage
+### 96. Minion Damage
+
+- Match score: `70`
+- `id`: 47442
+- `n`: Minion Damage
+- `t`: small
+- `sd`: ["[Minion|Minions] deal 15% increased Damage"]
+
+```json
+{"id":"47442","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["65518"]}
+```
+
+### 97. Minion Damage
 
 - Match score: `70`
 - `id`: 50720
@@ -2701,7 +2629,7 @@
 {"id":"50720","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["43557","11376","34199","30523"]}
 ```
 
-### 104. Minion Damage
+### 98. Minion Damage
 
 - Match score: `70`
 - `id`: 54036
@@ -2710,10 +2638,10 @@
 - `sd`: ["[Minion|Minions] deal 10% increased Damage"]
 
 ```json
-{"id":"54036","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["30720","15809","17501","18485"]}
+{"id":"54036","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["30720","15809","17501"]}
 ```
 
-### 105. Minion Damage
+### 99. Minion Damage
 
 - Match score: `70`
 - `id`: 58651
@@ -2725,7 +2653,7 @@
 {"id":"58651","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["49357","50558"]}
 ```
 
-### 106. Minion Damage
+### 100. Minion Damage
 
 - Match score: `70`
 - `id`: 61113
@@ -2737,7 +2665,7 @@
 {"id":"61113","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 15% increased Damage"],"out":["53910"]}
 ```
 
-### 107. Minion Damage
+### 101. Minion Damage
 
 - Match score: `70`
 - `id`: 61842
@@ -2749,7 +2677,7 @@
 {"id":"61842","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"],"out":["33240","14712"]}
 ```
 
-### 108. Minion Damage
+### 102. Minion Damage
 
 - Match score: `70`
 - `id`: 63545
@@ -2761,7 +2689,7 @@
 {"id":"63545","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"]}
 ```
 
-### 109. Minion Damage
+### 103. Minion Damage
 
 - Match score: `70`
 - `id`: 64653
@@ -2773,7 +2701,7 @@
 {"id":"64653","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 16% increased Damage"],"out":["47420"]}
 ```
 
-### 110. Minion Damage
+### 104. Minion Damage
 
 - Match score: `70`
 - `id`: 762
@@ -2785,7 +2713,7 @@
 {"id":"762","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 20% increased Damage"],"out":["1988"]}
 ```
 
-### 111. Minion Damage
+### 105. Minion Damage
 
 - Match score: `70`
 - `id`: 8737
@@ -2797,7 +2725,7 @@
 {"id":"8737","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["41511","25927","6077","56284"]}
 ```
 
-### 112. Minion Damage
+### 106. Minion Damage
 
 - Match score: `70`
 - `id`: 8983
@@ -2809,7 +2737,7 @@
 {"id":"8983","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 12% increased Damage"]}
 ```
 
-### 113. Minion Damage
+### 107. Minion Damage
 
 - Match score: `70`
 - `id`: 9065
@@ -2821,7 +2749,7 @@
 {"id":"9065","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["752"]}
 ```
 
-### 114. Minion Damage
+### 108. Minion Damage
 
 - Match score: `70`
 - `id`: 95
@@ -2833,7 +2761,7 @@
 {"id":"95","n":"Minion Damage","t":"small","sd":["[Minion|Minions] deal 10% increased Damage"],"out":["8737"]}
 ```
 
-### 115. Minion Damage and Duration
+### 109. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 11048
@@ -2845,7 +2773,7 @@
 {"id":"11048","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 8% increased Damage","8% increased Minion Duration"]}
 ```
 
-### 116. Minion Damage and Duration
+### 110. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 752
@@ -2857,7 +2785,7 @@
 {"id":"752","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","6% increased Minion Duration"],"out":["47420"]}
 ```
 
-### 117. Minion Fire Resistance
+### 111. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 15194
@@ -2869,7 +2797,7 @@
 {"id":"15194","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +20% to Fire [Resistances|Resistance]"],"out":["25303"]}
 ```
 
-### 118. Minion Fire Resistance
+### 112. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 25303
@@ -2881,7 +2809,7 @@
 {"id":"25303","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +3% to [MaximumResistances|Maximum Fire Resistances]","[Minion|Minions] have +20% to Fire [Resistances|Resistance]"]}
 ```
 
-### 119. Minion Fire Resistance
+### 113. Minion Fire Resistance
 
 - Match score: `70`
 - `id`: 33225
@@ -2893,16 +2821,88 @@
 {"id":"33225","n":"Minion Fire Resistance","t":"small","sd":["[Minion|Minions] have +3% to [MaximumResistances|Maximum Fire Resistances]","[Minion|Minions] have +20% to Fire [Resistances|Resistance]"]}
 ```
 
-### 120. Minion Life
+### 114. Minion Life
 
 - Match score: `70`
-- `id`: 10320
+- `id`: 1218
 - `n`: Minion Life
 - `t`: small
 - `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
 
 ```json
-{"id":"10320","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["14548"]}
+{"id":"1218","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["14945"]}
+```
+
+### 115. Minion Life
+
+- Match score: `70`
+- `id`: 14712
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 12% increased maximum Life"]
+
+```json
+{"id":"14712","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 12% increased maximum Life"],"out":["3866"]}
+```
+
+### 116. Minion Life
+
+- Match score: `70`
+- `id`: 17378
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"17378","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["40894"]}
+```
+
+### 117. Minion Life
+
+- Match score: `70`
+- `id`: 21606
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"21606","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["2606","29148"]}
+```
+
+### 118. Minion Life
+
+- Match score: `70`
+- `id`: 2606
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"2606","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["47284","20388","15194","3414"]}
+```
+
+### 119. Minion Life
+
+- Match score: `70`
+- `id`: 28573
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"28573","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"]}
+```
+
+### 120. Minion Life
+
+- Match score: `70`
+- `id`: 30554
+- `n`: Minion Life
+- `t`: small
+- `sd`: ["[Minion|Minions] have 10% increased maximum Life"]
+
+```json
+{"id":"30554","n":"Minion Life","t":"small","sd":["[Minion|Minions] have 10% increased maximum Life"],"out":["29611"]}
 ```
 
 ## Passive edges

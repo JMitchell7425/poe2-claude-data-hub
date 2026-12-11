@@ -1,6 +1,6 @@
 # Build Idea Pack — Fire Ignite Build
 
-- Generated UTC: `2026-12-10T00:53:11+00:00`
+- Generated UTC: `2026-12-11T03:23:36+00:00`
 - Idea slug: `fire-ignite-build`
 - Purpose: Engineer a fire/ignite build with strong map clear and boss damage-over-time scaling.
 - Keywords: `fire, ignite, burn, burning, flammability, exposure, penetration, ailment, elemental, damage over time, dot, area, aoe, spell, attack, projectile, spirit, support, resistance, infernalist, sorceress`
@@ -290,10 +290,10 @@
 - `id`: 22873
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"22873","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"],"out":["7777","64318"]}
+{"id":"22873","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["7777","64318"]}
 ```
 
 ### 24. Elemental Penetration
@@ -302,10 +302,10 @@
 - `id`: 296
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 3% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 3% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"296","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 3% of Enemy Elemental Resistances"],"out":["30959","8145","12992"]}
+{"id":"296","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 3% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["30959","8145","12992"]}
 ```
 
 ### 25. Elemental Penetration
@@ -314,10 +314,10 @@
 - `id`: 61063
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"61063","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"]}
+{"id":"61063","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]}
 ```
 
 ### 26. Elemental Penetration
@@ -326,10 +326,10 @@
 - `id`: 64318
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"64318","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"],"out":["61063"]}
+{"id":"64318","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["61063"]}
 ```
 
 ### 27. Fire Penetration
@@ -347,6 +347,30 @@
 ### 28. Fire Penetration
 
 - Match score: `80`
+- `id`: 12887
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"12887","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["14044","45712"]}
+```
+
+### 29. Fire Penetration
+
+- Match score: `80`
+- `id`: 14044
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"14044","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["40709"]}
+```
+
+### 30. Fire Penetration
+
+- Match score: `80`
 - `id`: 23331
 - `n`: Fire Penetration
 - `t`: small
@@ -356,7 +380,7 @@
 {"id":"23331","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["2344"]}
 ```
 
-### 29. Fire Penetration
+### 31. Fire Penetration
 
 - Match score: `80`
 - `id`: 28101
@@ -365,10 +389,10 @@
 - `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
 
 ```json
-{"id":"28101","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["57571","43867"]}
+{"id":"28101","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["57571","43867","18923"]}
 ```
 
-### 30. Fire Penetration
+### 32. Fire Penetration
 
 - Match score: `80`
 - `id`: 31746
@@ -380,19 +404,7 @@
 {"id":"31746","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["32845","41012"]}
 ```
 
-### 31. Fire Penetration
-
-- Match score: `80`
-- `id`: 36325
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"36325","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["54148"]}
-```
-
-### 32. Fire Penetration
+### 33. Fire Penetration
 
 - Match score: `80`
 - `id`: 39228
@@ -404,7 +416,7 @@
 {"id":"39228","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
 ```
 
-### 33. Fire Penetration
+### 34. Fire Penetration
 
 - Match score: `80`
 - `id`: 39594
@@ -416,7 +428,19 @@
 {"id":"39594","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["51248","53294"]}
 ```
 
-### 34. Fire Penetration
+### 35. Fire Penetration
+
+- Match score: `80`
+- `id`: 40709
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"40709","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19391"]}
+```
+
+### 36. Fire Penetration
 
 - Match score: `80`
 - `id`: 41573
@@ -428,7 +452,7 @@
 {"id":"41573","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
 ```
 
-### 35. Fire Penetration
+### 37. Fire Penetration
 
 - Match score: `80`
 - `id`: 42127
@@ -440,7 +464,7 @@
 {"id":"42127","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
 ```
 
-### 36. Fire Penetration
+### 38. Fire Penetration
 
 - Match score: `80`
 - `id`: 43867
@@ -452,7 +476,7 @@
 {"id":"43867","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["10423"]}
 ```
 
-### 37. Fire Penetration
+### 39. Fire Penetration
 
 - Match score: `80`
 - `id`: 47753
@@ -464,7 +488,7 @@
 {"id":"47753","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["51868"]}
 ```
 
-### 38. Fire Penetration
+### 40. Fire Penetration
 
 - Match score: `80`
 - `id`: 62603
@@ -476,7 +500,7 @@
 {"id":"62603","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
 ```
 
-### 39. Fire Penetration
+### 41. Fire Penetration
 
 - Match score: `80`
 - `id`: 8145
@@ -488,7 +512,7 @@
 {"id":"8145","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["23331"]}
 ```
 
-### 40. Fire Penetration and Stun Buildup
+### 42. Fire Penetration and Stun Buildup
 
 - Match score: `80`
 - `id`: 13893
@@ -500,7 +524,7 @@
 {"id":"13893","n":"Fire Penetration and Stun Buildup","t":"small","sd":["10% increased [Stun] Buildup","Damage [Penetration|Penetrates] 5% [Resistances|Fire Resistance]"],"out":["42390"]}
 ```
 
-### 41. Shapeshifted Elemental Penetration
+### 43. Shapeshifted Elemental Penetration
 
 - Match score: `80`
 - `id`: 65189
@@ -512,7 +536,7 @@
 {"id":"65189","n":"Shapeshifted Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]"],"out":["17260"]}
 ```
 
-### 42. Burn Away
+### 44. Burn Away
 
 - Match score: `75`
 - `id`: 53294
@@ -524,7 +548,7 @@
 {"id":"53294","n":"Burn Away","t":"notable","sd":["15% increased [Fire] Damage","10% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]","Damage [Penetration|Penetrates] 10% [Resistances|Fire Resistance]"],"out":["33397"]}
 ```
 
-### 43. Ailment Chance and Elemental Damage
+### 45. Ailment Chance and Elemental Damage
 
 - Match score: `70`
 - `id`: 28859
@@ -536,7 +560,7 @@
 {"id":"28859","n":"Ailment Chance and Elemental Damage","t":"small","sd":["10% increased [ElementalDamage|Elemental Damage]","6% increased chance to inflict [Ailments]"],"out":["45382"]}
 ```
 
-### 44. Ailment Chance and Elemental Damage
+### 46. Ailment Chance and Elemental Damage
 
 - Match score: `70`
 - `id`: 45382
@@ -548,7 +572,7 @@
 {"id":"45382","n":"Ailment Chance and Elemental Damage","t":"small","sd":["10% increased [ElementalDamage|Elemental Damage]","6% increased chance to inflict [Ailments]"],"out":["53265"]}
 ```
 
-### 45. Attack and Spell Damage
+### 47. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 29098
@@ -560,7 +584,7 @@
 {"id":"29098","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["43588","10727"]}
 ```
 
-### 46. Attack and Spell Damage
+### 48. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 32549
@@ -572,7 +596,7 @@
 {"id":"32549","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["29098","32474"]}
 ```
 
-### 47. Attack and Spell Damage
+### 49. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 43588
@@ -584,7 +608,7 @@
 {"id":"43588","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["61835","39131"]}
 ```
 
-### 48. Attack and Spell Damage
+### 50. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 44902
@@ -596,7 +620,7 @@
 {"id":"44902","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["511"]}
 ```
 
-### 49. Attack and Spell Damage
+### 51. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 511
@@ -608,7 +632,7 @@
 {"id":"511","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["49734"]}
 ```
 
-### 50. Attack and Spell Damage
+### 52. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61429
@@ -620,7 +644,7 @@
 {"id":"61429","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["44902"]}
 ```
 
-### 51. Attack and Spell Damage
+### 53. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61835
@@ -632,7 +656,7 @@
 {"id":"61835","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["32549","56237"]}
 ```
 
-### 52. Attack Area
+### 54. Attack Area
 
 - Match score: `70`
 - `id`: 10474
@@ -644,7 +668,7 @@
 {"id":"10474","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["64443","53785"]}
 ```
 
-### 53. Attack Area
+### 55. Attack Area
 
 - Match score: `70`
 - `id`: 11252
@@ -656,7 +680,7 @@
 {"id":"11252","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["39911"]}
 ```
 
-### 54. Attack Area
+### 56. Attack Area
 
 - Match score: `70`
 - `id`: 17584
@@ -668,19 +692,7 @@
 {"id":"17584","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 55. Attack Area
-
-- Match score: `70`
-- `id`: 20989
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"20989","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["42984","30141"]}
-```
-
-### 56. Attack Area
+### 57. Attack Area
 
 - Match score: `70`
 - `id`: 21142
@@ -690,18 +702,6 @@
 
 ```json
 {"id":"21142","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["55829"]}
-```
-
-### 57. Attack Area
-
-- Match score: `70`
-- `id`: 21184
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"21184","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["20251"]}
 ```
 
 ### 58. Attack Area
@@ -827,18 +827,6 @@
 ### 68. Attack Area
 
 - Match score: `70`
-- `id`: 42984
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"42984","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["21184"]}
-```
-
-### 69. Attack Area
-
-- Match score: `70`
 - `id`: 4577
 - `n`: Attack Area
 - `t`: small
@@ -848,7 +836,7 @@
 {"id":"4577","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999"]}
 ```
 
-### 70. Attack Area
+### 69. Attack Area
 
 - Match score: `70`
 - `id`: 46674
@@ -860,7 +848,7 @@
 {"id":"46674","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["35921","64807"]}
 ```
 
-### 71. Attack Area
+### 70. Attack Area
 
 - Match score: `70`
 - `id`: 53089
@@ -872,7 +860,7 @@
 {"id":"53089","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9918","10474"]}
 ```
 
-### 72. Attack Area
+### 71. Attack Area
 
 - Match score: `70`
 - `id`: 53785
@@ -884,7 +872,7 @@
 {"id":"53785","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1170","23307"]}
 ```
 
-### 73. Attack Area
+### 72. Attack Area
 
 - Match score: `70`
 - `id`: 55829
@@ -896,7 +884,7 @@
 {"id":"55829","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1420"]}
 ```
 
-### 74. Attack Area
+### 73. Attack Area
 
 - Match score: `70`
 - `id`: 64489
@@ -908,7 +896,7 @@
 {"id":"64489","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["6952","25162"]}
 ```
 
-### 75. Attack Area
+### 74. Attack Area
 
 - Match score: `70`
 - `id`: 6952
@@ -920,7 +908,7 @@
 {"id":"6952","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 76. Attack Area
+### 75. Attack Area
 
 - Match score: `70`
 - `id`: 9352
@@ -932,7 +920,7 @@
 {"id":"9352","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32071"]}
 ```
 
-### 77. Attack Area
+### 76. Attack Area
 
 - Match score: `70`
 - `id`: 9737
@@ -944,7 +932,7 @@
 {"id":"9737","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36522","24813","59480","15590"]}
 ```
 
-### 78. Attack Area and Combo
+### 77. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -956,7 +944,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 79. Attack Area and Combo
+### 78. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -968,7 +956,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 80. Attack Area and Combo
+### 79. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -980,7 +968,7 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 81. Attack Area Damage
+### 80. Attack Area Damage
 
 - Match score: `70`
 - `id`: 37250
@@ -992,7 +980,7 @@
 {"id":"37250","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1420"]}
 ```
 
-### 82. Attack Area Damage
+### 81. Attack Area Damage
 
 - Match score: `70`
 - `id`: 47009
@@ -1004,7 +992,7 @@
 {"id":"47009","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37250"]}
 ```
 
-### 83. Attack Area Damage and Area
+### 82. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 19674
@@ -1016,7 +1004,7 @@
 {"id":"19674","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["41493"]}
 ```
 
-### 84. Attack Area Damage and Area
+### 83. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 41493
@@ -1028,7 +1016,7 @@
 {"id":"41493","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["50253"]}
 ```
 
-### 85. Attack Area Damage and Area
+### 84. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 52574
@@ -1040,7 +1028,7 @@
 {"id":"52574","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["55478"]}
 ```
 
-### 86. Attack Area Damage and Area
+### 85. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 55478
@@ -1052,7 +1040,7 @@
 {"id":"55478","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["48006","16168"]}
 ```
 
-### 87. Attack Area Damage and Area
+### 86. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 5920
@@ -1064,7 +1052,7 @@
 {"id":"5920","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["52574","51921"]}
 ```
 
-### 88. Attack Area Damage and Area
+### 87. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 64807
@@ -1076,7 +1064,7 @@
 {"id":"64807","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["59945"]}
 ```
 
-### 89. Attack Area Damage and Area
+### 88. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 7054
@@ -1088,7 +1076,40 @@
 {"id":"7054","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["21142","47009","17088"]}
 ```
 
-### 90. Attack Damage and Presence Area
+### 89. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 32877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"32877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 90. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 33904
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"33904","n":"Attack Area Mastery","t":"small"}
+```
+
+### 91. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 50877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"50877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 92. Attack Damage and Presence Area
 
 - Match score: `70`
 - `id`: 24801
@@ -1100,7 +1121,7 @@
 {"id":"24801","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["40736"]}
 ```
 
-### 91. Attack Damage and Presence Area
+### 93. Attack Damage and Presence Area
 
 - Match score: `70`
 - `id`: 31545
@@ -1109,10 +1130,10 @@
 - `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
 
 ```json
-{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["8171","3446"]}
+{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["45162"]}
 ```
 
-### 92. Attack Elemental Damage
+### 94. Attack Elemental Damage
 
 - Match score: `70`
 - `id`: 12471
@@ -1124,7 +1145,7 @@
 {"id":"12471","n":"Attack Elemental Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["19942"]}
 ```
 
-### 93. Attack Elemental Damage
+### 95. Attack Elemental Damage
 
 - Match score: `70`
 - `id`: 19942
@@ -1136,7 +1157,7 @@
 {"id":"19942","n":"Attack Elemental Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["1144"]}
 ```
 
-### 94. Damage against Burning Enemies
+### 96. Damage against Burning Enemies
 
 - Match score: `70`
 - `id`: 51369
@@ -1148,7 +1169,7 @@
 {"id":"51369","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"],"out":["56061","45503"]}
 ```
 
-### 95. Damage against Burning Enemies
+### 97. Damage against Burning Enemies
 
 - Match score: `70`
 - `id`: 56061
@@ -1160,7 +1181,7 @@
 {"id":"56061","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"]}
 ```
 
-### 96. Elemental Attack Damage
+### 98. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 21495
@@ -1172,7 +1193,7 @@
 {"id":"21495","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 97. Elemental Attack Damage
+### 99. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 28061
@@ -1184,7 +1205,7 @@
 {"id":"28061","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["35878"]}
 ```
 
-### 98. Elemental Attack Damage
+### 100. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 30905
@@ -1196,7 +1217,7 @@
 {"id":"30905","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","34201"]}
 ```
 
-### 99. Elemental Attack Damage
+### 101. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 35878
@@ -1208,7 +1229,7 @@
 {"id":"35878","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["50884"]}
 ```
 
-### 100. Elemental Attack Damage
+### 102. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 42794
@@ -1220,7 +1241,7 @@
 {"id":"42794","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["31433"]}
 ```
 
-### 101. Elemental Attack Damage
+### 103. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 51336
@@ -1232,7 +1253,7 @@
 {"id":"51336","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["56818","53965"]}
 ```
 
-### 102. Elemental Attack Damage
+### 104. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 56818
@@ -1244,7 +1265,7 @@
 {"id":"56818","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["43423","62510"]}
 ```
 
-### 103. Elemental Attack Damage
+### 105. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 62510
@@ -1256,7 +1277,7 @@
 {"id":"62510","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","17118"]}
 ```
 
-### 104. Elemental Attack Damage
+### 106. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 64140
@@ -1268,7 +1289,7 @@
 {"id":"64140","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["51336","30905"]}
 ```
 
-### 105. Elemental Attack Damage
+### 107. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 8697
@@ -1280,7 +1301,7 @@
 {"id":"8697","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 106. Elemental Damage and Flammability Magnitude
+### 108. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 33729
@@ -1292,7 +1313,7 @@
 {"id":"33729","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["45712"]}
 ```
 
-### 107. Elemental Damage and Flammability Magnitude
+### 109. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 44204
@@ -1304,7 +1325,7 @@
 {"id":"44204","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["33729"]}
 ```
 
-### 108. Elemental Damage and Flammability Magnitude
+### 110. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 45712
@@ -1316,7 +1337,7 @@
 {"id":"45712","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["65009"]}
 ```
 
-### 109. Elemental Resistances
+### 111. Elemental Resistances
 
 - Match score: `70`
 - `id`: 46654
@@ -1328,7 +1349,7 @@
 {"id":"46654","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["61983"]}
 ```
 
-### 110. Elemental Resistances
+### 112. Elemental Resistances
 
 - Match score: `70`
 - `id`: 61722
@@ -1340,7 +1361,7 @@
 {"id":"61722","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["58646"]}
 ```
 
-### 111. Faster Ignites and Flammability Magnitude
+### 113. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 13610
@@ -1352,7 +1373,7 @@
 {"id":"13610","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["41447"]}
 ```
 
-### 112. Faster Ignites and Flammability Magnitude
+### 114. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 59661
@@ -1364,7 +1385,7 @@
 {"id":"59661","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["12245"]}
 ```
 
-### 113. Fire Damage and Area
+### 115. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 45899
@@ -1376,7 +1397,7 @@
 {"id":"45899","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["968"]}
 ```
 
-### 114. Fire Damage and Area
+### 116. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 968
@@ -1388,7 +1409,7 @@
 {"id":"968","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["6752"]}
 ```
 
-### 115. Fire Damage and Attack Damage
+### 117. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 25990
@@ -1400,7 +1421,7 @@
 {"id":"25990","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["43461"]}
 ```
 
-### 116. Fire Damage and Attack Damage
+### 118. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 43461
@@ -1409,10 +1430,10 @@
 - `sd`: ["8% increased [Fire] Damage","8% increased [Attack] Damage"]
 
 ```json
-{"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["51299"]}
+{"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"]}
 ```
 
-### 117. Fire Resistance
+### 119. Fire Resistance
 
 - Match score: `70`
 - `id`: 14960
@@ -1424,7 +1445,7 @@
 {"id":"14960","n":"Fire Resistance","t":"small","sd":["+8% to [Resistances|Fire Resistance]"],"out":["57959"]}
 ```
 
-### 118. Fire Resistance
+### 120. Fire Resistance
 
 - Match score: `70`
 - `id`: 34818
@@ -1434,30 +1455,6 @@
 
 ```json
 {"id":"34818","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["43250"]}
-```
-
-### 119. Fire Resistance
-
-- Match score: `70`
-- `id`: 54982
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"54982","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["34818"]}
-```
-
-### 120. Fire Resistance
-
-- Match score: `70`
-- `id`: 62518
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"62518","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["41414"]}
 ```
 
 ## Passive full compact
@@ -1735,10 +1732,10 @@
 - `id`: 22873
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"22873","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"],"out":["7777","64318"]}
+{"id":"22873","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["7777","64318"]}
 ```
 
 ### 24. Elemental Penetration
@@ -1747,10 +1744,10 @@
 - `id`: 296
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 3% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 3% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"296","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 3% of Enemy Elemental Resistances"],"out":["30959","8145","12992"]}
+{"id":"296","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 3% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["30959","8145","12992"]}
 ```
 
 ### 25. Elemental Penetration
@@ -1759,10 +1756,10 @@
 - `id`: 61063
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"61063","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"]}
+{"id":"61063","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]}
 ```
 
 ### 26. Elemental Penetration
@@ -1771,10 +1768,10 @@
 - `id`: 64318
 - `n`: Elemental Penetration
 - `t`: small
-- `sd`: ["Damage Penetrates 4% of Enemy Elemental Resistances"]
+- `sd`: ["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"]
 
 ```json
-{"id":"64318","n":"Elemental Penetration","t":"small","sd":["Damage Penetrates 4% of Enemy Elemental Resistances"],"out":["61063"]}
+{"id":"64318","n":"Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 4% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]"],"out":["61063"]}
 ```
 
 ### 27. Fire Penetration
@@ -1792,6 +1789,30 @@
 ### 28. Fire Penetration
 
 - Match score: `80`
+- `id`: 12887
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"12887","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["14044","45712"]}
+```
+
+### 29. Fire Penetration
+
+- Match score: `80`
+- `id`: 14044
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"14044","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["40709"]}
+```
+
+### 30. Fire Penetration
+
+- Match score: `80`
 - `id`: 23331
 - `n`: Fire Penetration
 - `t`: small
@@ -1801,7 +1822,7 @@
 {"id":"23331","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["2344"]}
 ```
 
-### 29. Fire Penetration
+### 31. Fire Penetration
 
 - Match score: `80`
 - `id`: 28101
@@ -1810,10 +1831,10 @@
 - `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
 
 ```json
-{"id":"28101","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["57571","43867"]}
+{"id":"28101","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["57571","43867","18923"]}
 ```
 
-### 30. Fire Penetration
+### 32. Fire Penetration
 
 - Match score: `80`
 - `id`: 31746
@@ -1825,19 +1846,7 @@
 {"id":"31746","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["32845","41012"]}
 ```
 
-### 31. Fire Penetration
-
-- Match score: `80`
-- `id`: 36325
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"36325","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["54148"]}
-```
-
-### 32. Fire Penetration
+### 33. Fire Penetration
 
 - Match score: `80`
 - `id`: 39228
@@ -1849,7 +1858,7 @@
 {"id":"39228","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
 ```
 
-### 33. Fire Penetration
+### 34. Fire Penetration
 
 - Match score: `80`
 - `id`: 39594
@@ -1861,7 +1870,19 @@
 {"id":"39594","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["51248","53294"]}
 ```
 
-### 34. Fire Penetration
+### 35. Fire Penetration
+
+- Match score: `80`
+- `id`: 40709
+- `n`: Fire Penetration
+- `t`: small
+- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"40709","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19391"]}
+```
+
+### 36. Fire Penetration
 
 - Match score: `80`
 - `id`: 41573
@@ -1873,7 +1894,7 @@
 {"id":"41573","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
 ```
 
-### 35. Fire Penetration
+### 37. Fire Penetration
 
 - Match score: `80`
 - `id`: 42127
@@ -1885,7 +1906,7 @@
 {"id":"42127","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
 ```
 
-### 36. Fire Penetration
+### 38. Fire Penetration
 
 - Match score: `80`
 - `id`: 43867
@@ -1897,7 +1918,7 @@
 {"id":"43867","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["10423"]}
 ```
 
-### 37. Fire Penetration
+### 39. Fire Penetration
 
 - Match score: `80`
 - `id`: 47753
@@ -1909,7 +1930,7 @@
 {"id":"47753","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["51868"]}
 ```
 
-### 38. Fire Penetration
+### 40. Fire Penetration
 
 - Match score: `80`
 - `id`: 62603
@@ -1921,7 +1942,7 @@
 {"id":"62603","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
 ```
 
-### 39. Fire Penetration
+### 41. Fire Penetration
 
 - Match score: `80`
 - `id`: 8145
@@ -1933,7 +1954,7 @@
 {"id":"8145","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["23331"]}
 ```
 
-### 40. Fire Penetration and Stun Buildup
+### 42. Fire Penetration and Stun Buildup
 
 - Match score: `80`
 - `id`: 13893
@@ -1945,7 +1966,7 @@
 {"id":"13893","n":"Fire Penetration and Stun Buildup","t":"small","sd":["10% increased [Stun] Buildup","Damage [Penetration|Penetrates] 5% [Resistances|Fire Resistance]"],"out":["42390"]}
 ```
 
-### 41. Shapeshifted Elemental Penetration
+### 43. Shapeshifted Elemental Penetration
 
 - Match score: `80`
 - `id`: 65189
@@ -1957,7 +1978,7 @@
 {"id":"65189","n":"Shapeshifted Elemental Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]"],"out":["17260"]}
 ```
 
-### 42. Burn Away
+### 44. Burn Away
 
 - Match score: `75`
 - `id`: 53294
@@ -1969,7 +1990,7 @@
 {"id":"53294","n":"Burn Away","t":"notable","sd":["15% increased [Fire] Damage","10% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]","Damage [Penetration|Penetrates] 10% [Resistances|Fire Resistance]"],"out":["33397"]}
 ```
 
-### 43. Ailment Chance and Elemental Damage
+### 45. Ailment Chance and Elemental Damage
 
 - Match score: `70`
 - `id`: 28859
@@ -1981,7 +2002,7 @@
 {"id":"28859","n":"Ailment Chance and Elemental Damage","t":"small","sd":["10% increased [ElementalDamage|Elemental Damage]","6% increased chance to inflict [Ailments]"],"out":["45382"]}
 ```
 
-### 44. Ailment Chance and Elemental Damage
+### 46. Ailment Chance and Elemental Damage
 
 - Match score: `70`
 - `id`: 45382
@@ -1993,7 +2014,7 @@
 {"id":"45382","n":"Ailment Chance and Elemental Damage","t":"small","sd":["10% increased [ElementalDamage|Elemental Damage]","6% increased chance to inflict [Ailments]"],"out":["53265"]}
 ```
 
-### 45. Attack and Spell Damage
+### 47. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 29098
@@ -2005,7 +2026,7 @@
 {"id":"29098","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["43588","10727"]}
 ```
 
-### 46. Attack and Spell Damage
+### 48. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 32549
@@ -2017,7 +2038,7 @@
 {"id":"32549","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["29098","32474"]}
 ```
 
-### 47. Attack and Spell Damage
+### 49. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 43588
@@ -2029,7 +2050,7 @@
 {"id":"43588","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["61835","39131"]}
 ```
 
-### 48. Attack and Spell Damage
+### 50. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 44902
@@ -2041,7 +2062,7 @@
 {"id":"44902","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["511"]}
 ```
 
-### 49. Attack and Spell Damage
+### 51. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 511
@@ -2053,7 +2074,7 @@
 {"id":"511","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["49734"]}
 ```
 
-### 50. Attack and Spell Damage
+### 52. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61429
@@ -2065,7 +2086,7 @@
 {"id":"61429","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["44902"]}
 ```
 
-### 51. Attack and Spell Damage
+### 53. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61835
@@ -2077,7 +2098,7 @@
 {"id":"61835","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["32549","56237"]}
 ```
 
-### 52. Attack Area
+### 54. Attack Area
 
 - Match score: `70`
 - `id`: 10474
@@ -2089,7 +2110,7 @@
 {"id":"10474","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["64443","53785"]}
 ```
 
-### 53. Attack Area
+### 55. Attack Area
 
 - Match score: `70`
 - `id`: 11252
@@ -2101,7 +2122,7 @@
 {"id":"11252","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["39911"]}
 ```
 
-### 54. Attack Area
+### 56. Attack Area
 
 - Match score: `70`
 - `id`: 17584
@@ -2113,19 +2134,7 @@
 {"id":"17584","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 55. Attack Area
-
-- Match score: `70`
-- `id`: 20989
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"20989","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["42984","30141"]}
-```
-
-### 56. Attack Area
+### 57. Attack Area
 
 - Match score: `70`
 - `id`: 21142
@@ -2135,18 +2144,6 @@
 
 ```json
 {"id":"21142","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["55829"]}
-```
-
-### 57. Attack Area
-
-- Match score: `70`
-- `id`: 21184
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"21184","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["20251"]}
 ```
 
 ### 58. Attack Area
@@ -2272,18 +2269,6 @@
 ### 68. Attack Area
 
 - Match score: `70`
-- `id`: 42984
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"42984","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["21184"]}
-```
-
-### 69. Attack Area
-
-- Match score: `70`
 - `id`: 4577
 - `n`: Attack Area
 - `t`: small
@@ -2293,7 +2278,7 @@
 {"id":"4577","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999"]}
 ```
 
-### 70. Attack Area
+### 69. Attack Area
 
 - Match score: `70`
 - `id`: 46674
@@ -2305,7 +2290,7 @@
 {"id":"46674","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["35921","64807"]}
 ```
 
-### 71. Attack Area
+### 70. Attack Area
 
 - Match score: `70`
 - `id`: 53089
@@ -2317,7 +2302,7 @@
 {"id":"53089","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9918","10474"]}
 ```
 
-### 72. Attack Area
+### 71. Attack Area
 
 - Match score: `70`
 - `id`: 53785
@@ -2329,7 +2314,7 @@
 {"id":"53785","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1170","23307"]}
 ```
 
-### 73. Attack Area
+### 72. Attack Area
 
 - Match score: `70`
 - `id`: 55829
@@ -2341,7 +2326,7 @@
 {"id":"55829","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1420"]}
 ```
 
-### 74. Attack Area
+### 73. Attack Area
 
 - Match score: `70`
 - `id`: 64489
@@ -2353,7 +2338,7 @@
 {"id":"64489","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["6952","25162"]}
 ```
 
-### 75. Attack Area
+### 74. Attack Area
 
 - Match score: `70`
 - `id`: 6952
@@ -2365,7 +2350,7 @@
 {"id":"6952","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 76. Attack Area
+### 75. Attack Area
 
 - Match score: `70`
 - `id`: 9352
@@ -2377,7 +2362,7 @@
 {"id":"9352","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32071"]}
 ```
 
-### 77. Attack Area
+### 76. Attack Area
 
 - Match score: `70`
 - `id`: 9737
@@ -2389,7 +2374,7 @@
 {"id":"9737","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36522","24813","59480","15590"]}
 ```
 
-### 78. Attack Area and Combo
+### 77. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -2401,7 +2386,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 79. Attack Area and Combo
+### 78. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -2413,7 +2398,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 80. Attack Area and Combo
+### 79. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -2425,7 +2410,7 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 81. Attack Area Damage
+### 80. Attack Area Damage
 
 - Match score: `70`
 - `id`: 37250
@@ -2437,7 +2422,7 @@
 {"id":"37250","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1420"]}
 ```
 
-### 82. Attack Area Damage
+### 81. Attack Area Damage
 
 - Match score: `70`
 - `id`: 47009
@@ -2449,7 +2434,7 @@
 {"id":"47009","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37250"]}
 ```
 
-### 83. Attack Area Damage and Area
+### 82. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 19674
@@ -2461,7 +2446,7 @@
 {"id":"19674","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["41493"]}
 ```
 
-### 84. Attack Area Damage and Area
+### 83. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 41493
@@ -2473,7 +2458,7 @@
 {"id":"41493","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["50253"]}
 ```
 
-### 85. Attack Area Damage and Area
+### 84. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 52574
@@ -2485,7 +2470,7 @@
 {"id":"52574","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["55478"]}
 ```
 
-### 86. Attack Area Damage and Area
+### 85. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 55478
@@ -2497,7 +2482,7 @@
 {"id":"55478","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["48006","16168"]}
 ```
 
-### 87. Attack Area Damage and Area
+### 86. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 5920
@@ -2509,7 +2494,7 @@
 {"id":"5920","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["52574","51921"]}
 ```
 
-### 88. Attack Area Damage and Area
+### 87. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 64807
@@ -2521,7 +2506,7 @@
 {"id":"64807","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["59945"]}
 ```
 
-### 89. Attack Area Damage and Area
+### 88. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 7054
@@ -2533,7 +2518,40 @@
 {"id":"7054","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["21142","47009","17088"]}
 ```
 
-### 90. Attack Damage and Presence Area
+### 89. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 32877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"32877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 90. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 33904
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"33904","n":"Attack Area Mastery","t":"small"}
+```
+
+### 91. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 50877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"50877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 92. Attack Damage and Presence Area
 
 - Match score: `70`
 - `id`: 24801
@@ -2545,7 +2563,7 @@
 {"id":"24801","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["40736"]}
 ```
 
-### 91. Attack Damage and Presence Area
+### 93. Attack Damage and Presence Area
 
 - Match score: `70`
 - `id`: 31545
@@ -2554,10 +2572,10 @@
 - `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
 
 ```json
-{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["8171","3446"]}
+{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["45162"]}
 ```
 
-### 92. Attack Elemental Damage
+### 94. Attack Elemental Damage
 
 - Match score: `70`
 - `id`: 12471
@@ -2569,7 +2587,7 @@
 {"id":"12471","n":"Attack Elemental Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["19942"]}
 ```
 
-### 93. Attack Elemental Damage
+### 95. Attack Elemental Damage
 
 - Match score: `70`
 - `id`: 19942
@@ -2581,7 +2599,7 @@
 {"id":"19942","n":"Attack Elemental Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["1144"]}
 ```
 
-### 94. Damage against Burning Enemies
+### 96. Damage against Burning Enemies
 
 - Match score: `70`
 - `id`: 51369
@@ -2593,7 +2611,7 @@
 {"id":"51369","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"],"out":["56061","45503"]}
 ```
 
-### 95. Damage against Burning Enemies
+### 97. Damage against Burning Enemies
 
 - Match score: `70`
 - `id`: 56061
@@ -2605,7 +2623,7 @@
 {"id":"56061","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"]}
 ```
 
-### 96. Elemental Attack Damage
+### 98. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 21495
@@ -2617,7 +2635,7 @@
 {"id":"21495","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 97. Elemental Attack Damage
+### 99. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 28061
@@ -2629,7 +2647,7 @@
 {"id":"28061","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["35878"]}
 ```
 
-### 98. Elemental Attack Damage
+### 100. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 30905
@@ -2641,7 +2659,7 @@
 {"id":"30905","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","34201"]}
 ```
 
-### 99. Elemental Attack Damage
+### 101. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 35878
@@ -2653,7 +2671,7 @@
 {"id":"35878","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["50884"]}
 ```
 
-### 100. Elemental Attack Damage
+### 102. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 42794
@@ -2665,7 +2683,7 @@
 {"id":"42794","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["31433"]}
 ```
 
-### 101. Elemental Attack Damage
+### 103. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 51336
@@ -2677,7 +2695,7 @@
 {"id":"51336","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["56818","53965"]}
 ```
 
-### 102. Elemental Attack Damage
+### 104. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 56818
@@ -2689,7 +2707,7 @@
 {"id":"56818","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["43423","62510"]}
 ```
 
-### 103. Elemental Attack Damage
+### 105. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 62510
@@ -2701,7 +2719,7 @@
 {"id":"62510","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","17118"]}
 ```
 
-### 104. Elemental Attack Damage
+### 106. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 64140
@@ -2713,7 +2731,7 @@
 {"id":"64140","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["51336","30905"]}
 ```
 
-### 105. Elemental Attack Damage
+### 107. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 8697
@@ -2725,7 +2743,7 @@
 {"id":"8697","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 106. Elemental Damage and Flammability Magnitude
+### 108. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 33729
@@ -2737,7 +2755,7 @@
 {"id":"33729","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["45712"]}
 ```
 
-### 107. Elemental Damage and Flammability Magnitude
+### 109. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 44204
@@ -2749,7 +2767,7 @@
 {"id":"44204","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["33729"]}
 ```
 
-### 108. Elemental Damage and Flammability Magnitude
+### 110. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 45712
@@ -2761,7 +2779,7 @@
 {"id":"45712","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["65009"]}
 ```
 
-### 109. Elemental Resistances
+### 111. Elemental Resistances
 
 - Match score: `70`
 - `id`: 46654
@@ -2773,7 +2791,7 @@
 {"id":"46654","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["61983"]}
 ```
 
-### 110. Elemental Resistances
+### 112. Elemental Resistances
 
 - Match score: `70`
 - `id`: 61722
@@ -2785,7 +2803,7 @@
 {"id":"61722","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["58646"]}
 ```
 
-### 111. Faster Ignites and Flammability Magnitude
+### 113. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 13610
@@ -2797,7 +2815,7 @@
 {"id":"13610","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["41447"]}
 ```
 
-### 112. Faster Ignites and Flammability Magnitude
+### 114. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 59661
@@ -2809,7 +2827,7 @@
 {"id":"59661","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["12245"]}
 ```
 
-### 113. Fire Damage and Area
+### 115. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 45899
@@ -2821,7 +2839,7 @@
 {"id":"45899","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["968"]}
 ```
 
-### 114. Fire Damage and Area
+### 116. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 968
@@ -2833,7 +2851,7 @@
 {"id":"968","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["6752"]}
 ```
 
-### 115. Fire Damage and Attack Damage
+### 117. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 25990
@@ -2845,7 +2863,7 @@
 {"id":"25990","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["43461"]}
 ```
 
-### 116. Fire Damage and Attack Damage
+### 118. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 43461
@@ -2854,10 +2872,10 @@
 - `sd`: ["8% increased [Fire] Damage","8% increased [Attack] Damage"]
 
 ```json
-{"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["51299"]}
+{"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"]}
 ```
 
-### 117. Fire Resistance
+### 119. Fire Resistance
 
 - Match score: `70`
 - `id`: 14960
@@ -2869,7 +2887,7 @@
 {"id":"14960","n":"Fire Resistance","t":"small","sd":["+8% to [Resistances|Fire Resistance]"],"out":["57959"]}
 ```
 
-### 118. Fire Resistance
+### 120. Fire Resistance
 
 - Match score: `70`
 - `id`: 34818
@@ -2879,30 +2897,6 @@
 
 ```json
 {"id":"34818","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["43250"]}
-```
-
-### 119. Fire Resistance
-
-- Match score: `70`
-- `id`: 54982
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"54982","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["34818"]}
-```
-
-### 120. Fire Resistance
-
-- Match score: `70`
-- `id`: 62518
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"62518","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["41414"]}
 ```
 
 ## Passive edges

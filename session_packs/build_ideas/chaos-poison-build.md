@@ -1,6 +1,6 @@
 # Build Idea Pack — Chaos Poison Build
 
-- Generated UTC: `2026-12-10T00:53:13+00:00`
+- Generated UTC: `2026-12-11T03:23:38+00:00`
 - Idea slug: `chaos-poison-build`
 - Purpose: Engineer a chaos/poison build with strong damage-over-time scaling and boss reliability.
 - Keywords: `chaos, poison, poisoned, wither, damage over time, dot, ailment, duration, projectile, attack, spell, critical, crit, area, clear, boss, resistance, pathfinder, ranger, witch, blood mage`
@@ -20,199 +20,43 @@
 - Source: `build_knowledge/compact/passive_tree_key_nodes.json`
 - Matches included: `120`
 
-### 1. Spell Critical Chance and Critical Ailment Effect
-
-- Match score: `140`
-- `id`: 57178
-- `n`: Spell Critical Chance and Critical Ailment Effect
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]"]
-
-```json
-{"id":"57178","n":"Spell Critical Chance and Critical Ailment Effect","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["21245","5284"]}
-```
-
-### 2. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 38703
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"38703","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["8249"]}
-```
-
-### 3. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 63525
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"63525","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["53094"]}
-```
-
-### 4. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 8249
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"8249","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["63525","16816"]}
-```
-
-### 5. Archon Duration and Critical Damage
+### 1. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 6. Archon Duration and Critical Damage
+### 2. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 7. Archon Duration and Critical Damage
+### 3. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 8. Attack and Cast Speed on Critical
-
-- Match score: `105`
-- `id`: 20236
-- `n`: Attack and Cast Speed on Critical
-- `t`: small
-- `sd`: ["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
-
-```json
-{"id":"20236","n":"Attack and Cast Speed on Critical","t":"small","sd":["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["4346"]}
-```
-
-### 9. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 21070
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"21070","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["57388"]}
-```
-
-### 10. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 23259
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"23259","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["22864"]}
-```
-
-### 11. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 33946
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"33946","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["34074","57227"]}
-```
-
-### 12. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 34074
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"34074","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["23259"]}
-```
-
-### 13. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 35048
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"35048","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["43650"]}
-```
-
-### 14. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 54983
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"54983","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["39369"]}
-```
-
-### 15. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 57227
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"57227","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["23259"]}
-```
-
-### 16. Attack Critical Damage
-
-- Match score: `105`
-- `id`: 19802
-- `n`: Attack Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
-
-```json
-{"id":"19802","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64399"]}
-```
-
-### 17. Attack Critical Damage
+### 4. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 26176
@@ -224,19 +68,43 @@
 {"id":"26176","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["43650"]}
 ```
 
-### 18. Attack Critical Damage
+### 5. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 2936
+- `id`: 32562
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"2936","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["13407"]}
+{"id":"32562","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["28722","3436","19802"]}
 ```
 
-### 19. Attack Critical Damage
+### 6. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 3436
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"3436","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["54254"]}
+```
+
+### 7. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 40097
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"40097","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64321"]}
+```
+
+### 8. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 53386
@@ -248,91 +116,67 @@
 {"id":"53386","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["57388"]}
 ```
 
-### 20. Attack Critical Damage
+### 9. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 64399
+- `id`: 54254
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"64399","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["2511"]}
+{"id":"54254","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["40097"]}
 ```
 
-### 21. Projectile Critical Chance
+### 10. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 61347
-- `n`: Projectile Critical Chance
+- `id`: 16861
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"61347","n":"Projectile Critical Chance","t":"small","sd":["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"],"out":["64488"]}
+{"id":"16861","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["27303"]}
 ```
 
-### 22. Projectile Critical Chance
+### 11. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 64488
-- `n`: Projectile Critical Chance
+- `id`: 23259
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"64488","n":"Projectile Critical Chance","t":"small","sd":["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"],"out":["7201"]}
+{"id":"23259","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["22864"]}
 ```
 
-### 23. Spell Critical Chance
+### 12. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 12778
-- `n`: Spell Critical Chance
+- `id`: 26969
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"12778","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]}
+{"id":"26969","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["16861"]}
 ```
 
-### 24. Spell Critical Chance
+### 13. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 21245
-- `n`: Spell Critical Chance
+- `id`: 34074
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"21245","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]}
+{"id":"34074","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["23259"]}
 ```
 
-### 25. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 22290
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"22290","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["48821","36302"]}
-```
-
-### 26. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 25618
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"25618","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["38578"]}
-```
-
-### 27. Spell Critical Chance
+### 14. Spell Critical Chance
 
 - Match score: `105`
 - `id`: 30117
@@ -341,106 +185,10 @@
 - `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
 
 ```json
-{"id":"30117","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["26383","8415"]}
+{"id":"30117","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["26383"]}
 ```
 
-### 28. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 32404
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"32404","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["15618","5501","22290"]}
-```
-
-### 29. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 3472
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"3472","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["56640"]}
-```
-
-### 30. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 46088
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"46088","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["13823"]}
-```
-
-### 31. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 48551
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"48551","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["52703"]}
-```
-
-### 32. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 48805
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"48805","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["7782","26563"]}
-```
-
-### 33. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 55947
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"55947","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["46088"]}
-```
-
-### 34. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 61179
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"61179","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["21245"]}
-```
-
-### 35. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 65413
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"65413","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["12882"]}
-```
-
-### 36. Spell Critical Damage
+### 15. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 1143
@@ -452,7 +200,7 @@
 {"id":"1143","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["58170","50084"]}
 ```
 
-### 37. Spell Critical Damage
+### 16. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 15618
@@ -464,7 +212,31 @@
 {"id":"15618","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["57710"]}
 ```
 
-### 38. Spell Critical Damage
+### 17. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 21245
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"21245","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
+```
+
+### 18. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 25618
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"25618","n":"Spell Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["38578"]}
+```
+
+### 19. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 26682
@@ -476,7 +248,7 @@
 {"id":"26682","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["3472","56640"]}
 ```
 
-### 39. Spell Critical Damage
+### 20. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 2672
@@ -488,19 +260,7 @@
 {"id":"2672","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["45569"]}
 ```
 
-### 40. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 32054
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"32054","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["62153"]}
-```
-
-### 41. Spell Critical Damage
+### 21. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 45569
@@ -512,7 +272,7 @@
 {"id":"45569","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55596"]}
 ```
 
-### 42. Spell Critical Damage
+### 22. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 48821
@@ -524,7 +284,19 @@
 {"id":"48821","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["15618"]}
 ```
 
-### 43. Spell Critical Damage
+### 23. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 52973
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"52973","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["12851","57555"]}
+```
+
+### 24. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 56640
@@ -536,7 +308,31 @@
 {"id":"56640","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["10398"]}
 ```
 
-### 44. Spell Critical Damage
+### 25. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 57178
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"57178","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["21245","5284"]}
+```
+
+### 26. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 57555
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"57555","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["37608"]}
+```
+
+### 27. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 61067
@@ -548,103 +344,79 @@
 {"id":"61067","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
 ```
 
-### 45. Spell Critical Damage
+### 28. Spell Critical Damage
 
 - Match score: `105`
-- `id`: 62153
+- `id`: 61179
 - `n`: Spell Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
 
 ```json
-{"id":"62153","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55947"]}
+{"id":"61179","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["21245"]}
 ```
 
-### 46. Accuracy and Critical Chance
+### 29. Spell Critical Damage
 
-- Match score: `80`
-- `id`: 22208
-- `n`: Accuracy and Critical Chance
+- Match score: `105`
+- `id`: 65413
+- `n`: Spell Critical Damage
 - `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
 
 ```json
-{"id":"22208","n":"Accuracy and Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"],"out":["15207"]}
+{"id":"65413","n":"Spell Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["12882"]}
 ```
 
-### 47. Accuracy and Critical Chance
+### 30. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 59503
-- `n`: Accuracy and Critical Chance
+- Match score: `105`
+- `id`: 22290
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"59503","n":"Accuracy and Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"],"out":["22208"]}
+{"id":"22290","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["48821","36302"]}
 ```
 
-### 48. Arcane Surge on Critical Hit
+### 31. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 2244
-- `n`: Arcane Surge on Critical Hit
+- Match score: `105`
+- `id`: 32404
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
+{"id":"32404","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["15618","5501","22290"]}
 ```
 
-### 49. Arcane Surge on Critical Hit
+### 32. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 54067
-- `n`: Arcane Surge on Critical Hit
+- Match score: `105`
+- `id`: 3472
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
+{"id":"3472","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["56640"]}
 ```
 
-### 50. Bleeding Chance on Critical
-
-- Match score: `80`
-- `id`: 39570
-- `n`: Bleeding Chance on Critical
-- `t`: small
-- `sd`: ["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"]
-
-```json
-{"id":"39570","n":"Bleeding Chance on Critical","t":"small","sd":["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"],"out":["49394"]}
-```
-
-### 51. Bleeding Chance on Critical
-
-- Match score: `80`
-- `id`: 56330
-- `n`: Bleeding Chance on Critical
-- `t`: small
-- `sd`: ["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"]
-
-```json
-{"id":"56330","n":"Bleeding Chance on Critical","t":"small","sd":["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"],"out":["39570"]}
-```
-
-### 52. Critical Overload
+### 33. Critical Overload
 
 - Match score: `80`
 - `id`: 5501
 - `n`: Critical Overload
 - `t`: notable
-- `sd`: ["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]","20% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"5501","n":"Critical Overload","t":"notable","sd":["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["48821"]}
+{"id":"5501","n":"Critical Overload","t":"notable","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]","20% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["48821"]}
 ```
 
-### 53. Critical Strike
+### 34. Critical Strike
 
 - Match score: `80`
 - `id`: 9294
@@ -656,7 +428,7 @@
 {"id":"9294","n":"Critical Strike","t":"notable","sd":["Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to 25% of excess chance to [Hit] with [Attack|Attacks]"],"out":["528"]}
 ```
 
-### 54. Invocation Critical Damage
+### 35. Invocation Critical Damage
 
 - Match score: `80`
 - `id`: 16024
@@ -668,19 +440,7 @@
 {"id":"16024","n":"Invocation Critical Damage","t":"small","sd":["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["29288"]}
 ```
 
-### 55. Invocation Critical Hits
-
-- Match score: `80`
-- `id`: 18167
-- `n`: Invocation Critical Hits
-- `t`: small
-- `sd`: ["[Invoke|Invocated] [Spell|Spells] have 12% increased [Critical|Critical Hit Chance]"]
-
-```json
-{"id":"18167","n":"Invocation Critical Hits","t":"small","sd":["[Invoke|Invocated] [Spell|Spells] have 12% increased [Critical|Critical Hit Chance]"],"out":["49150"]}
-```
-
-### 56. Totem Cast and Attack Speed and Elemental Resistance
+### 36. Totem Cast and Attack Speed and Elemental Resistance
 
 - Match score: `80`
 - `id`: 63170
@@ -692,7 +452,7 @@
 {"id":"63170","n":"Totem Cast and Attack Speed and Elemental Resistance","t":"small","sd":["[Totem|Totems] gain +1% to all [MaximumResistances|Maximum Elemental Resistances]","[Spell|Spells] Cast by [Totem|Totems] have 2% increased Cast Speed","[Attack|Attacks] used by Totems have 2% increased [Attack] Speed"],"out":["6999"]}
 ```
 
-### 57. Additional Spell Projectiles
+### 37. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 22682
@@ -704,7 +464,7 @@
 {"id":"22682","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 58. Additional Spell Projectiles
+### 38. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 25827
@@ -716,7 +476,7 @@
 {"id":"25827","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["55241"]}
 ```
 
-### 59. Additional Spell Projectiles
+### 39. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 27662
@@ -728,7 +488,7 @@
 {"id":"27662","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 60. Additional Spell Projectiles
+### 40. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 44201
@@ -740,7 +500,7 @@
 {"id":"44201","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 61. Additional Spell Projectiles
+### 41. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 51565
@@ -752,7 +512,7 @@
 {"id":"51565","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["2335","22682"]}
 ```
 
-### 62. Additional Spell Projectiles
+### 42. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 55241
@@ -764,7 +524,7 @@
 {"id":"55241","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["38614"]}
 ```
 
-### 63. Additional Spell Projectiles
+### 43. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 65310
@@ -776,7 +536,7 @@
 {"id":"65310","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["22682"]}
 ```
 
-### 64. Ailment Chance and Duration
+### 44. Ailment Chance and Duration
 
 - Match score: `70`
 - `id`: 33838
@@ -788,7 +548,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 65. Ailment Chance and Duration
+### 45. Ailment Chance and Duration
 
 - Match score: `70`
 - `id`: 64747
@@ -800,19 +560,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 66. Ailment Duration
+### 46. Ailment Duration
 
 - Match score: `70`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 67. Ailment Effect and Duration
+### 47. Ailment Effect and Duration
 
 - Match score: `70`
 - `id`: 1773
@@ -824,7 +584,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 68. Ailment Effect and Duration
+### 48. Ailment Effect and Duration
 
 - Match score: `70`
 - `id`: 40918
@@ -836,7 +596,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 69. Ailment Threshold and Companion Resistance
+### 49. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 10041
@@ -848,7 +608,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 70. Ailment Threshold and Companion Resistance
+### 50. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 23961
@@ -860,7 +620,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 71. Ailment Threshold and Companion Resistance
+### 51. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 63246
@@ -872,7 +632,55 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 72. Attack and Spell Damage
+### 52. Ambush Critical Damage
+
+- Match score: `70`
+- `id`: 52630
+- `n`: Ambush Critical Damage
+- `t`: small
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"52630","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61800","28371"]}
+```
+
+### 53. Ambush Critical Damage
+
+- Match score: `70`
+- `id`: 61800
+- `n`: Ambush Critical Damage
+- `t`: small
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"61800","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 54. Arcane Surge on Critical Hit
+
+- Match score: `70`
+- `id`: 2244
+- `n`: Arcane Surge on Critical Hit
+- `t`: small
+- `sd`: ["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+
+```json
+{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
+```
+
+### 55. Arcane Surge on Critical Hit
+
+- Match score: `70`
+- `id`: 54067
+- `n`: Arcane Surge on Critical Hit
+- `t`: small
+- `sd`: ["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+
+```json
+{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
+```
+
+### 56. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 29098
@@ -884,7 +692,7 @@
 {"id":"29098","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["43588","10727"]}
 ```
 
-### 73. Attack and Spell Damage
+### 57. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 32549
@@ -896,7 +704,7 @@
 {"id":"32549","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["29098","32474"]}
 ```
 
-### 74. Attack and Spell Damage
+### 58. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 43588
@@ -908,7 +716,7 @@
 {"id":"43588","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["61835","39131"]}
 ```
 
-### 75. Attack and Spell Damage
+### 59. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 44902
@@ -920,7 +728,7 @@
 {"id":"44902","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["511"]}
 ```
 
-### 76. Attack and Spell Damage
+### 60. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 511
@@ -932,7 +740,7 @@
 {"id":"511","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["49734"]}
 ```
 
-### 77. Attack and Spell Damage
+### 61. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61429
@@ -944,7 +752,7 @@
 {"id":"61429","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["44902"]}
 ```
 
-### 78. Attack and Spell Damage
+### 62. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61835
@@ -956,7 +764,7 @@
 {"id":"61835","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["32549","56237"]}
 ```
 
-### 79. Attack Area
+### 63. Attack Area
 
 - Match score: `70`
 - `id`: 10474
@@ -968,7 +776,7 @@
 {"id":"10474","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["64443","53785"]}
 ```
 
-### 80. Attack Area
+### 64. Attack Area
 
 - Match score: `70`
 - `id`: 11252
@@ -980,7 +788,7 @@
 {"id":"11252","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["39911"]}
 ```
 
-### 81. Attack Area
+### 65. Attack Area
 
 - Match score: `70`
 - `id`: 17584
@@ -992,19 +800,7 @@
 {"id":"17584","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 82. Attack Area
-
-- Match score: `70`
-- `id`: 20989
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"20989","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["42984","30141"]}
-```
-
-### 83. Attack Area
+### 66. Attack Area
 
 - Match score: `70`
 - `id`: 21142
@@ -1016,19 +812,7 @@
 {"id":"21142","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["55829"]}
 ```
 
-### 84. Attack Area
-
-- Match score: `70`
-- `id`: 21184
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"21184","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["20251"]}
-```
-
-### 85. Attack Area
+### 67. Attack Area
 
 - Match score: `70`
 - `id`: 24813
@@ -1040,7 +824,7 @@
 {"id":"24813","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["20397"]}
 ```
 
-### 86. Attack Area
+### 68. Attack Area
 
 - Match score: `70`
 - `id`: 25070
@@ -1052,7 +836,7 @@
 {"id":"25070","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32903","11252","57821"]}
 ```
 
-### 87. Attack Area
+### 69. Attack Area
 
 - Match score: `70`
 - `id`: 25162
@@ -1064,7 +848,7 @@
 {"id":"25162","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["59785"]}
 ```
 
-### 88. Attack Area
+### 70. Attack Area
 
 - Match score: `70`
 - `id`: 28446
@@ -1076,7 +860,7 @@
 {"id":"28446","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["12430","50084"]}
 ```
 
-### 89. Attack Area
+### 71. Attack Area
 
 - Match score: `70`
 - `id`: 31295
@@ -1088,7 +872,7 @@
 {"id":"31295","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9352"]}
 ```
 
-### 90. Attack Area
+### 72. Attack Area
 
 - Match score: `70`
 - `id`: 31991
@@ -1100,7 +884,7 @@
 {"id":"31991","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36070"]}
 ```
 
-### 91. Attack Area
+### 73. Attack Area
 
 - Match score: `70`
 - `id`: 32903
@@ -1112,7 +896,7 @@
 {"id":"32903","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["25361"]}
 ```
 
-### 92. Attack Area
+### 74. Attack Area
 
 - Match score: `70`
 - `id`: 35921
@@ -1124,7 +908,7 @@
 {"id":"35921","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["5642"]}
 ```
 
-### 93. Attack Area
+### 75. Attack Area
 
 - Match score: `70`
 - `id`: 36070
@@ -1136,7 +920,7 @@
 {"id":"36070","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["14045"]}
 ```
 
-### 94. Attack Area
+### 76. Attack Area
 
 - Match score: `70`
 - `id`: 36522
@@ -1148,19 +932,7 @@
 {"id":"36522","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999","54099"]}
 ```
 
-### 95. Attack Area
-
-- Match score: `70`
-- `id`: 42984
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"42984","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["21184"]}
-```
-
-### 96. Attack Area
+### 77. Attack Area
 
 - Match score: `70`
 - `id`: 4577
@@ -1172,7 +944,7 @@
 {"id":"4577","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999"]}
 ```
 
-### 97. Attack Area
+### 78. Attack Area
 
 - Match score: `70`
 - `id`: 46674
@@ -1184,7 +956,7 @@
 {"id":"46674","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["35921","64807"]}
 ```
 
-### 98. Attack Area
+### 79. Attack Area
 
 - Match score: `70`
 - `id`: 53089
@@ -1196,7 +968,7 @@
 {"id":"53089","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9918","10474"]}
 ```
 
-### 99. Attack Area
+### 80. Attack Area
 
 - Match score: `70`
 - `id`: 53785
@@ -1208,7 +980,7 @@
 {"id":"53785","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1170","23307"]}
 ```
 
-### 100. Attack Area
+### 81. Attack Area
 
 - Match score: `70`
 - `id`: 55829
@@ -1220,7 +992,7 @@
 {"id":"55829","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1420"]}
 ```
 
-### 101. Attack Area
+### 82. Attack Area
 
 - Match score: `70`
 - `id`: 64489
@@ -1232,7 +1004,7 @@
 {"id":"64489","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["6952","25162"]}
 ```
 
-### 102. Attack Area
+### 83. Attack Area
 
 - Match score: `70`
 - `id`: 6952
@@ -1244,7 +1016,7 @@
 {"id":"6952","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 103. Attack Area
+### 84. Attack Area
 
 - Match score: `70`
 - `id`: 9352
@@ -1256,7 +1028,7 @@
 {"id":"9352","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32071"]}
 ```
 
-### 104. Attack Area
+### 85. Attack Area
 
 - Match score: `70`
 - `id`: 9737
@@ -1268,7 +1040,7 @@
 {"id":"9737","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36522","24813","59480","15590"]}
 ```
 
-### 105. Attack Area and Combo
+### 86. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -1280,7 +1052,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 106. Attack Area and Combo
+### 87. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -1292,7 +1064,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 107. Attack Area and Combo
+### 88. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -1304,7 +1076,7 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 108. Attack Area and Flammability Magnitude
+### 89. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 31626
@@ -1316,7 +1088,7 @@
 {"id":"31626","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"],"out":["50516"]}
 ```
 
-### 109. Attack Area and Flammability Magnitude
+### 90. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 41447
@@ -1328,7 +1100,7 @@
 {"id":"41447","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 110. Attack Area and Flammability Magnitude
+### 91. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 50516
@@ -1340,7 +1112,7 @@
 {"id":"50516","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"],"out":["2814"]}
 ```
 
-### 111. Attack Area Damage
+### 92. Attack Area Damage
 
 - Match score: `70`
 - `id`: 37250
@@ -1352,7 +1124,7 @@
 {"id":"37250","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1420"]}
 ```
 
-### 112. Attack Area Damage
+### 93. Attack Area Damage
 
 - Match score: `70`
 - `id`: 47009
@@ -1364,7 +1136,7 @@
 {"id":"47009","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37250"]}
 ```
 
-### 113. Attack Area Damage and Area
+### 94. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 19674
@@ -1376,7 +1148,7 @@
 {"id":"19674","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["41493"]}
 ```
 
-### 114. Attack Area Damage and Area
+### 95. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 41493
@@ -1388,7 +1160,7 @@
 {"id":"41493","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["50253"]}
 ```
 
-### 115. Attack Area Damage and Area
+### 96. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 52574
@@ -1400,7 +1172,7 @@
 {"id":"52574","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["55478"]}
 ```
 
-### 116. Attack Area Damage and Area
+### 97. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 55478
@@ -1412,7 +1184,7 @@
 {"id":"55478","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["48006","16168"]}
 ```
 
-### 117. Attack Area Damage and Area
+### 98. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 5920
@@ -1424,7 +1196,7 @@
 {"id":"5920","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["52574","51921"]}
 ```
 
-### 118. Attack Area Damage and Area
+### 99. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 64807
@@ -1436,7 +1208,7 @@
 {"id":"64807","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["59945"]}
 ```
 
-### 119. Attack Area Damage and Area
+### 100. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 7054
@@ -1448,16 +1220,241 @@
 {"id":"7054","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["21142","47009","17088"]}
 ```
 
-### 120. Attack Damage and Companion Damage as Chaos
+### 101. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 32877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"32877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 102. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 33904
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"33904","n":"Attack Area Mastery","t":"small"}
+```
+
+### 103. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 50877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"50877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 104. Attack Damage and Companion Damage as Chaos
 
 - Match score: `70`
 - `id`: 28414
 - `n`: Attack Damage and Companion Damage as Chaos
 - `t`: small
-- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as extra [Chaos|Chaos] Damage"]
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
 
 ```json
-{"id":"28414","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as extra [Chaos|Chaos] Damage"],"out":["47853"]}
+{"id":"28414","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["47853"]}
+```
+
+### 105. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 43064
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"43064","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["47853"]}
+```
+
+### 106. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 62096
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"62096","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["28414"]}
+```
+
+### 107. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 63192
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"63192","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["62096","48116"]}
+```
+
+### 108. Attack Damage and Presence Area
+
+- Match score: `70`
+- `id`: 24801
+- `n`: Attack Damage and Presence Area
+- `t`: small
+- `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
+
+```json
+{"id":"24801","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["40736"]}
+```
+
+### 109. Attack Damage and Presence Area
+
+- Match score: `70`
+- `id`: 31545
+- `n`: Attack Damage and Presence Area
+- `t`: small
+- `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
+
+```json
+{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["45162"]}
+```
+
+### 110. Attack Damage and Skill Duration
+
+- Match score: `70`
+- `id`: 25170
+- `n`: Attack Damage and Skill Duration
+- `t`: small
+- `sd`: ["8% increased [Attack] Damage","8% increased Skill Effect Duration"]
+
+```json
+{"id":"25170","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["30820"]}
+```
+
+### 111. Attack Damage and Skill Duration
+
+- Match score: `70`
+- `id`: 30820
+- `n`: Attack Damage and Skill Duration
+- `t`: small
+- `sd`: ["8% increased [Attack] Damage","8% increased Skill Effect Duration"]
+
+```json
+{"id":"30820","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["26786"]}
+```
+
+### 112. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 45100
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"45100","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["56928"]}
+```
+
+### 113. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 56928
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"56928","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["62350"]}
+```
+
+### 114. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 62350
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"62350","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]}
+```
+
+### 115. Ballista Critical Damage
+
+- Match score: `70`
+- `id`: 56897
+- `n`: Ballista Critical Damage
+- `t`: small
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 116. Ballista Critical Damage
+
+- Match score: `70`
+- `id`: 63828
+- `n`: Ballista Critical Damage
+- `t`: small
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"63828","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 117. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 10011
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"10011","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]}
+```
+
+### 118. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 24570
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"24570","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"],"out":["28441"]}
+```
+
+### 119. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 47235
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"47235","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"],"out":["24570"]}
+```
+
+### 120. Bow Critical Damage
+
+- Match score: `70`
+- `id`: 25586
+- `n`: Bow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+
+```json
+{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
 ```
 
 ## Passive full compact
@@ -1465,199 +1462,43 @@
 - Source: `build_knowledge/compact/passive_tree_full_compact.json`
 - Matches included: `120`
 
-### 1. Spell Critical Chance and Critical Ailment Effect
-
-- Match score: `140`
-- `id`: 57178
-- `n`: Spell Critical Chance and Critical Ailment Effect
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]"]
-
-```json
-{"id":"57178","n":"Spell Critical Chance and Critical Ailment Effect","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["21245","5284"]}
-```
-
-### 2. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 38703
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"38703","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["8249"]}
-```
-
-### 3. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 63525
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"63525","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["53094"]}
-```
-
-### 4. Accuracy and Attack Critical Chance
-
-- Match score: `105`
-- `id`: 8249
-- `n`: Accuracy and Attack Critical Chance
-- `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"]
-
-```json
-{"id":"8249","n":"Accuracy and Attack Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","6% increased [Accuracy] Rating"],"out":["63525","16816"]}
-```
-
-### 5. Archon Duration and Critical Damage
+### 1. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 6. Archon Duration and Critical Damage
+### 2. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 7. Archon Duration and Critical Damage
+### 3. Archon Duration and Critical Damage
 
 - Match score: `105`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 8. Attack and Cast Speed on Critical
-
-- Match score: `105`
-- `id`: 20236
-- `n`: Attack and Cast Speed on Critical
-- `t`: small
-- `sd`: ["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
-
-```json
-{"id":"20236","n":"Attack and Cast Speed on Critical","t":"small","sd":["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["4346"]}
-```
-
-### 9. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 21070
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"21070","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["57388"]}
-```
-
-### 10. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 23259
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"23259","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["22864"]}
-```
-
-### 11. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 33946
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"33946","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["34074","57227"]}
-```
-
-### 12. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 34074
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"34074","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["23259"]}
-```
-
-### 13. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 35048
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"35048","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["43650"]}
-```
-
-### 14. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 54983
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"54983","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["39369"]}
-```
-
-### 15. Attack Critical Chance
-
-- Match score: `105`
-- `id`: 57227
-- `n`: Attack Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"]
-
-```json
-{"id":"57227","n":"Attack Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"],"out":["23259"]}
-```
-
-### 16. Attack Critical Damage
-
-- Match score: `105`
-- `id`: 19802
-- `n`: Attack Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
-
-```json
-{"id":"19802","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64399"]}
-```
-
-### 17. Attack Critical Damage
+### 4. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 26176
@@ -1669,19 +1510,43 @@
 {"id":"26176","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["43650"]}
 ```
 
-### 18. Attack Critical Damage
+### 5. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 2936
+- `id`: 32562
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"2936","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["13407"]}
+{"id":"32562","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["28722","3436","19802"]}
 ```
 
-### 19. Attack Critical Damage
+### 6. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 3436
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"3436","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["54254"]}
+```
+
+### 7. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 40097
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"40097","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64321"]}
+```
+
+### 8. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 53386
@@ -1693,91 +1558,67 @@
 {"id":"53386","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["57388"]}
 ```
 
-### 20. Attack Critical Damage
+### 9. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 64399
+- `id`: 54254
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"64399","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["2511"]}
+{"id":"54254","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["40097"]}
 ```
 
-### 21. Projectile Critical Chance
+### 10. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 61347
-- `n`: Projectile Critical Chance
+- `id`: 16861
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"61347","n":"Projectile Critical Chance","t":"small","sd":["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"],"out":["64488"]}
+{"id":"16861","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["27303"]}
 ```
 
-### 22. Projectile Critical Chance
+### 11. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 64488
-- `n`: Projectile Critical Chance
+- `id`: 23259
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"64488","n":"Projectile Critical Chance","t":"small","sd":["[Projectile|Projectiles] have 12% increased [Critical] Hit Chance against Enemies further than 6m"],"out":["7201"]}
+{"id":"23259","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["22864"]}
 ```
 
-### 23. Spell Critical Chance
+### 12. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 12778
-- `n`: Spell Critical Chance
+- `id`: 26969
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"12778","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]}
+{"id":"26969","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["16861"]}
 ```
 
-### 24. Spell Critical Chance
+### 13. Non-Damaging Ailment Effect with Critical Hits
 
 - Match score: `105`
-- `id`: 21245
-- `n`: Spell Critical Chance
+- `id`: 34074
+- `n`: Non-Damaging Ailment Effect with Critical Hits
 - `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"21245","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]}
+{"id":"34074","n":"Non-Damaging Ailment Effect with Critical Hits","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [NonDamagingAilments|Non-Damaging Ailments] you inflict with [Critical|Critical Hits]"],"out":["23259"]}
 ```
 
-### 25. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 22290
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"22290","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["48821","36302"]}
-```
-
-### 26. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 25618
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"25618","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["38578"]}
-```
-
-### 27. Spell Critical Chance
+### 14. Spell Critical Chance
 
 - Match score: `105`
 - `id`: 30117
@@ -1786,106 +1627,10 @@
 - `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
 
 ```json
-{"id":"30117","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["26383","8415"]}
+{"id":"30117","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["26383"]}
 ```
 
-### 28. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 32404
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"32404","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["15618","5501","22290"]}
-```
-
-### 29. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 3472
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"3472","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["56640"]}
-```
-
-### 30. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 46088
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"46088","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["13823"]}
-```
-
-### 31. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 48551
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"48551","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["52703"]}
-```
-
-### 32. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 48805
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"48805","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["7782","26563"]}
-```
-
-### 33. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 55947
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"55947","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["46088"]}
-```
-
-### 34. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 61179
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"61179","n":"Spell Critical Chance","t":"small","sd":["10% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["21245"]}
-```
-
-### 35. Spell Critical Chance
-
-- Match score: `105`
-- `id`: 65413
-- `n`: Spell Critical Chance
-- `t`: small
-- `sd`: ["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"]
-
-```json
-{"id":"65413","n":"Spell Critical Chance","t":"small","sd":["12% increased [Critical|Critical Hit Chance] for [Spell|Spells]"],"out":["12882"]}
-```
-
-### 36. Spell Critical Damage
+### 15. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 1143
@@ -1897,7 +1642,7 @@
 {"id":"1143","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["58170","50084"]}
 ```
 
-### 37. Spell Critical Damage
+### 16. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 15618
@@ -1909,7 +1654,31 @@
 {"id":"15618","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["57710"]}
 ```
 
-### 38. Spell Critical Damage
+### 17. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 21245
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"21245","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
+```
+
+### 18. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 25618
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"25618","n":"Spell Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["38578"]}
+```
+
+### 19. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 26682
@@ -1921,7 +1690,7 @@
 {"id":"26682","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["3472","56640"]}
 ```
 
-### 39. Spell Critical Damage
+### 20. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 2672
@@ -1933,19 +1702,7 @@
 {"id":"2672","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["45569"]}
 ```
 
-### 40. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 32054
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"32054","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["62153"]}
-```
-
-### 41. Spell Critical Damage
+### 21. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 45569
@@ -1957,7 +1714,7 @@
 {"id":"45569","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55596"]}
 ```
 
-### 42. Spell Critical Damage
+### 22. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 48821
@@ -1969,7 +1726,19 @@
 {"id":"48821","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["15618"]}
 ```
 
-### 43. Spell Critical Damage
+### 23. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 52973
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"52973","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["12851","57555"]}
+```
+
+### 24. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 56640
@@ -1981,7 +1750,31 @@
 {"id":"56640","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["10398"]}
 ```
 
-### 44. Spell Critical Damage
+### 25. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 57178
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"57178","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["21245","5284"]}
+```
+
+### 26. Spell Critical Damage
+
+- Match score: `105`
+- `id`: 57555
+- `n`: Spell Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+
+```json
+{"id":"57555","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["37608"]}
+```
+
+### 27. Spell Critical Damage
 
 - Match score: `105`
 - `id`: 61067
@@ -1993,103 +1786,79 @@
 {"id":"61067","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
 ```
 
-### 45. Spell Critical Damage
+### 28. Spell Critical Damage
 
 - Match score: `105`
-- `id`: 62153
+- `id`: 61179
 - `n`: Spell Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
 
 ```json
-{"id":"62153","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55947"]}
+{"id":"61179","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["21245"]}
 ```
 
-### 46. Accuracy and Critical Chance
+### 29. Spell Critical Damage
 
-- Match score: `80`
-- `id`: 22208
-- `n`: Accuracy and Critical Chance
+- Match score: `105`
+- `id`: 65413
+- `n`: Spell Critical Damage
 - `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
 
 ```json
-{"id":"22208","n":"Accuracy and Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"],"out":["15207"]}
+{"id":"65413","n":"Spell Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["12882"]}
 ```
 
-### 47. Accuracy and Critical Chance
+### 30. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 59503
-- `n`: Accuracy and Critical Chance
+- Match score: `105`
+- `id`: 22290
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"59503","n":"Accuracy and Critical Chance","t":"small","sd":["8% increased [Critical|Critical Hit Chance] for [Attack|Attacks]","8% increased [Accuracy] Rating"],"out":["22208"]}
+{"id":"22290","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["48821","36302"]}
 ```
 
-### 48. Arcane Surge on Critical Hit
+### 31. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 2244
-- `n`: Arcane Surge on Critical Hit
+- Match score: `105`
+- `id`: 32404
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
+{"id":"32404","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["15618","5501","22290"]}
 ```
 
-### 49. Arcane Surge on Critical Hit
+### 32. Spell Damage if Critically Hit recently
 
-- Match score: `80`
-- `id`: 54067
-- `n`: Arcane Surge on Critical Hit
+- Match score: `105`
+- `id`: 3472
+- `n`: Spell Damage if Critically Hit recently
 - `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+- `sd`: ["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
+{"id":"3472","n":"Spell Damage if Critically Hit recently","t":"small","sd":["15% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["56640"]}
 ```
 
-### 50. Bleeding Chance on Critical
-
-- Match score: `80`
-- `id`: 39570
-- `n`: Bleeding Chance on Critical
-- `t`: small
-- `sd`: ["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"]
-
-```json
-{"id":"39570","n":"Bleeding Chance on Critical","t":"small","sd":["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"],"out":["49394"]}
-```
-
-### 51. Bleeding Chance on Critical
-
-- Match score: `80`
-- `id`: 56330
-- `n`: Bleeding Chance on Critical
-- `t`: small
-- `sd`: ["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"]
-
-```json
-{"id":"56330","n":"Bleeding Chance on Critical","t":"small","sd":["10% chance to inflict Bleeding on [Critical|Critical Hit] with [Attack|Attacks]"],"out":["39570"]}
-```
-
-### 52. Critical Overload
+### 33. Critical Overload
 
 - Match score: `80`
 - `id`: 5501
 - `n`: Critical Overload
 - `t`: notable
-- `sd`: ["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]","20% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
 
 ```json
-{"id":"5501","n":"Critical Overload","t":"notable","sd":["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["48821"]}
+{"id":"5501","n":"Critical Overload","t":"notable","sd":["20% increased [CriticalDamageBonus|Critical Spell Damage Bonus]","20% increased [Spell|Spell] Damage if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["48821"]}
 ```
 
-### 53. Critical Strike
+### 34. Critical Strike
 
 - Match score: `80`
 - `id`: 9294
@@ -2101,7 +1870,7 @@
 {"id":"9294","n":"Critical Strike","t":"notable","sd":["Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to 25% of excess chance to [Hit] with [Attack|Attacks]"],"out":["528"]}
 ```
 
-### 54. Invocation Critical Damage
+### 35. Invocation Critical Damage
 
 - Match score: `80`
 - `id`: 16024
@@ -2113,19 +1882,7 @@
 {"id":"16024","n":"Invocation Critical Damage","t":"small","sd":["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["29288"]}
 ```
 
-### 55. Invocation Critical Hits
-
-- Match score: `80`
-- `id`: 18167
-- `n`: Invocation Critical Hits
-- `t`: small
-- `sd`: ["[Invoke|Invocated] [Spell|Spells] have 12% increased [Critical|Critical Hit Chance]"]
-
-```json
-{"id":"18167","n":"Invocation Critical Hits","t":"small","sd":["[Invoke|Invocated] [Spell|Spells] have 12% increased [Critical|Critical Hit Chance]"],"out":["49150"]}
-```
-
-### 56. Totem Cast and Attack Speed and Elemental Resistance
+### 36. Totem Cast and Attack Speed and Elemental Resistance
 
 - Match score: `80`
 - `id`: 63170
@@ -2137,7 +1894,7 @@
 {"id":"63170","n":"Totem Cast and Attack Speed and Elemental Resistance","t":"small","sd":["[Totem|Totems] gain +1% to all [MaximumResistances|Maximum Elemental Resistances]","[Spell|Spells] Cast by [Totem|Totems] have 2% increased Cast Speed","[Attack|Attacks] used by Totems have 2% increased [Attack] Speed"],"out":["6999"]}
 ```
 
-### 57. Additional Spell Projectiles
+### 37. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 22682
@@ -2149,7 +1906,7 @@
 {"id":"22682","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 58. Additional Spell Projectiles
+### 38. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 25827
@@ -2161,7 +1918,7 @@
 {"id":"25827","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["55241"]}
 ```
 
-### 59. Additional Spell Projectiles
+### 39. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 27662
@@ -2173,7 +1930,7 @@
 {"id":"27662","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 60. Additional Spell Projectiles
+### 40. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 44201
@@ -2185,7 +1942,7 @@
 {"id":"44201","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 61. Additional Spell Projectiles
+### 41. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 51565
@@ -2197,7 +1954,7 @@
 {"id":"51565","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["2335","22682"]}
 ```
 
-### 62. Additional Spell Projectiles
+### 42. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 55241
@@ -2209,7 +1966,7 @@
 {"id":"55241","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["38614"]}
 ```
 
-### 63. Additional Spell Projectiles
+### 43. Additional Spell Projectiles
 
 - Match score: `70`
 - `id`: 65310
@@ -2221,7 +1978,7 @@
 {"id":"65310","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["22682"]}
 ```
 
-### 64. Ailment Chance and Duration
+### 44. Ailment Chance and Duration
 
 - Match score: `70`
 - `id`: 33838
@@ -2233,7 +1990,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 65. Ailment Chance and Duration
+### 45. Ailment Chance and Duration
 
 - Match score: `70`
 - `id`: 64747
@@ -2245,19 +2002,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 66. Ailment Duration
+### 46. Ailment Duration
 
 - Match score: `70`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 67. Ailment Effect and Duration
+### 47. Ailment Effect and Duration
 
 - Match score: `70`
 - `id`: 1773
@@ -2269,7 +2026,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 68. Ailment Effect and Duration
+### 48. Ailment Effect and Duration
 
 - Match score: `70`
 - `id`: 40918
@@ -2281,7 +2038,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 69. Ailment Threshold and Companion Resistance
+### 49. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 10041
@@ -2293,7 +2050,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 70. Ailment Threshold and Companion Resistance
+### 50. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 23961
@@ -2305,7 +2062,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 71. Ailment Threshold and Companion Resistance
+### 51. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 63246
@@ -2317,7 +2074,55 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 72. Attack and Spell Damage
+### 52. Ambush Critical Damage
+
+- Match score: `70`
+- `id`: 52630
+- `n`: Ambush Critical Damage
+- `t`: small
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"52630","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61800","28371"]}
+```
+
+### 53. Ambush Critical Damage
+
+- Match score: `70`
+- `id`: 61800
+- `n`: Ambush Critical Damage
+- `t`: small
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"61800","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 54. Arcane Surge on Critical Hit
+
+- Match score: `70`
+- `id`: 2244
+- `n`: Arcane Surge on Critical Hit
+- `t`: small
+- `sd`: ["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+
+```json
+{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
+```
+
+### 55. Arcane Surge on Critical Hit
+
+- Match score: `70`
+- `id`: 54067
+- `n`: Arcane Surge on Critical Hit
+- `t`: small
+- `sd`: ["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"]
+
+```json
+{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurge|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
+```
+
+### 56. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 29098
@@ -2329,7 +2134,7 @@
 {"id":"29098","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["43588","10727"]}
 ```
 
-### 73. Attack and Spell Damage
+### 57. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 32549
@@ -2341,7 +2146,7 @@
 {"id":"32549","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["29098","32474"]}
 ```
 
-### 74. Attack and Spell Damage
+### 58. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 43588
@@ -2353,7 +2158,7 @@
 {"id":"43588","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["61835","39131"]}
 ```
 
-### 75. Attack and Spell Damage
+### 59. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 44902
@@ -2365,7 +2170,7 @@
 {"id":"44902","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["511"]}
 ```
 
-### 76. Attack and Spell Damage
+### 60. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 511
@@ -2377,7 +2182,7 @@
 {"id":"511","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["49734"]}
 ```
 
-### 77. Attack and Spell Damage
+### 61. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61429
@@ -2389,7 +2194,7 @@
 {"id":"61429","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["44902"]}
 ```
 
-### 78. Attack and Spell Damage
+### 62. Attack and Spell Damage
 
 - Match score: `70`
 - `id`: 61835
@@ -2401,7 +2206,7 @@
 {"id":"61835","n":"Attack and Spell Damage","t":"small","sd":["8% increased [Spell] Damage","8% increased [Attack] Damage"],"out":["32549","56237"]}
 ```
 
-### 79. Attack Area
+### 63. Attack Area
 
 - Match score: `70`
 - `id`: 10474
@@ -2413,7 +2218,7 @@
 {"id":"10474","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["64443","53785"]}
 ```
 
-### 80. Attack Area
+### 64. Attack Area
 
 - Match score: `70`
 - `id`: 11252
@@ -2425,7 +2230,7 @@
 {"id":"11252","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["39911"]}
 ```
 
-### 81. Attack Area
+### 65. Attack Area
 
 - Match score: `70`
 - `id`: 17584
@@ -2437,19 +2242,7 @@
 {"id":"17584","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 82. Attack Area
-
-- Match score: `70`
-- `id`: 20989
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"20989","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["42984","30141"]}
-```
-
-### 83. Attack Area
+### 66. Attack Area
 
 - Match score: `70`
 - `id`: 21142
@@ -2461,19 +2254,7 @@
 {"id":"21142","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["55829"]}
 ```
 
-### 84. Attack Area
-
-- Match score: `70`
-- `id`: 21184
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"21184","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["20251"]}
-```
-
-### 85. Attack Area
+### 67. Attack Area
 
 - Match score: `70`
 - `id`: 24813
@@ -2485,7 +2266,7 @@
 {"id":"24813","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["20397"]}
 ```
 
-### 86. Attack Area
+### 68. Attack Area
 
 - Match score: `70`
 - `id`: 25070
@@ -2497,7 +2278,7 @@
 {"id":"25070","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32903","11252","57821"]}
 ```
 
-### 87. Attack Area
+### 69. Attack Area
 
 - Match score: `70`
 - `id`: 25162
@@ -2509,7 +2290,7 @@
 {"id":"25162","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["59785"]}
 ```
 
-### 88. Attack Area
+### 70. Attack Area
 
 - Match score: `70`
 - `id`: 28446
@@ -2521,7 +2302,7 @@
 {"id":"28446","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["12430","50084"]}
 ```
 
-### 89. Attack Area
+### 71. Attack Area
 
 - Match score: `70`
 - `id`: 31295
@@ -2533,7 +2314,7 @@
 {"id":"31295","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9352"]}
 ```
 
-### 90. Attack Area
+### 72. Attack Area
 
 - Match score: `70`
 - `id`: 31991
@@ -2545,7 +2326,7 @@
 {"id":"31991","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36070"]}
 ```
 
-### 91. Attack Area
+### 73. Attack Area
 
 - Match score: `70`
 - `id`: 32903
@@ -2557,7 +2338,7 @@
 {"id":"32903","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["25361"]}
 ```
 
-### 92. Attack Area
+### 74. Attack Area
 
 - Match score: `70`
 - `id`: 35921
@@ -2569,7 +2350,7 @@
 {"id":"35921","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["5642"]}
 ```
 
-### 93. Attack Area
+### 75. Attack Area
 
 - Match score: `70`
 - `id`: 36070
@@ -2581,7 +2362,7 @@
 {"id":"36070","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["14045"]}
 ```
 
-### 94. Attack Area
+### 76. Attack Area
 
 - Match score: `70`
 - `id`: 36522
@@ -2593,19 +2374,7 @@
 {"id":"36522","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999","54099"]}
 ```
 
-### 95. Attack Area
-
-- Match score: `70`
-- `id`: 42984
-- `n`: Attack Area
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"42984","n":"Attack Area","t":"small","sd":["6% increased Area of Effect"],"out":["21184"]}
-```
-
-### 96. Attack Area
+### 77. Attack Area
 
 - Match score: `70`
 - `id`: 4577
@@ -2617,7 +2386,7 @@
 {"id":"4577","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["3999"]}
 ```
 
-### 97. Attack Area
+### 78. Attack Area
 
 - Match score: `70`
 - `id`: 46674
@@ -2629,7 +2398,7 @@
 {"id":"46674","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["35921","64807"]}
 ```
 
-### 98. Attack Area
+### 79. Attack Area
 
 - Match score: `70`
 - `id`: 53089
@@ -2641,7 +2410,7 @@
 {"id":"53089","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["9918","10474"]}
 ```
 
-### 99. Attack Area
+### 80. Attack Area
 
 - Match score: `70`
 - `id`: 53785
@@ -2653,7 +2422,7 @@
 {"id":"53785","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1170","23307"]}
 ```
 
-### 100. Attack Area
+### 81. Attack Area
 
 - Match score: `70`
 - `id`: 55829
@@ -2665,7 +2434,7 @@
 {"id":"55829","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["1420"]}
 ```
 
-### 101. Attack Area
+### 82. Attack Area
 
 - Match score: `70`
 - `id`: 64489
@@ -2677,7 +2446,7 @@
 {"id":"64489","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["6952","25162"]}
 ```
 
-### 102. Attack Area
+### 83. Attack Area
 
 - Match score: `70`
 - `id`: 6952
@@ -2689,7 +2458,7 @@
 {"id":"6952","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 103. Attack Area
+### 84. Attack Area
 
 - Match score: `70`
 - `id`: 9352
@@ -2701,7 +2470,7 @@
 {"id":"9352","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["32071"]}
 ```
 
-### 104. Attack Area
+### 85. Attack Area
 
 - Match score: `70`
 - `id`: 9737
@@ -2713,7 +2482,7 @@
 {"id":"9737","n":"Attack Area","t":"small","sd":["6% increased Area of Effect for [Attack|Attacks]"],"out":["36522","24813","59480","15590"]}
 ```
 
-### 105. Attack Area and Combo
+### 86. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -2725,7 +2494,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 106. Attack Area and Combo
+### 87. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -2737,7 +2506,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 107. Attack Area and Combo
+### 88. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -2749,7 +2518,7 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 108. Attack Area and Flammability Magnitude
+### 89. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 31626
@@ -2761,7 +2530,7 @@
 {"id":"31626","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"],"out":["50516"]}
 ```
 
-### 109. Attack Area and Flammability Magnitude
+### 90. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 41447
@@ -2773,7 +2542,7 @@
 {"id":"41447","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"]}
 ```
 
-### 110. Attack Area and Flammability Magnitude
+### 91. Attack Area and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 50516
@@ -2785,7 +2554,7 @@
 {"id":"50516","n":"Attack Area and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","4% increased Area of Effect for [Attack|Attacks]"],"out":["2814"]}
 ```
 
-### 111. Attack Area Damage
+### 92. Attack Area Damage
 
 - Match score: `70`
 - `id`: 37250
@@ -2797,7 +2566,7 @@
 {"id":"37250","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1420"]}
 ```
 
-### 112. Attack Area Damage
+### 93. Attack Area Damage
 
 - Match score: `70`
 - `id`: 47009
@@ -2809,7 +2578,7 @@
 {"id":"47009","n":"Attack Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37250"]}
 ```
 
-### 113. Attack Area Damage and Area
+### 94. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 19674
@@ -2821,7 +2590,7 @@
 {"id":"19674","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["41493"]}
 ```
 
-### 114. Attack Area Damage and Area
+### 95. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 41493
@@ -2833,7 +2602,7 @@
 {"id":"41493","n":"Attack Area Damage and Area","t":"small","sd":["8% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["50253"]}
 ```
 
-### 115. Attack Area Damage and Area
+### 96. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 52574
@@ -2845,7 +2614,7 @@
 {"id":"52574","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["55478"]}
 ```
 
-### 116. Attack Area Damage and Area
+### 97. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 55478
@@ -2857,7 +2626,7 @@
 {"id":"55478","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["48006","16168"]}
 ```
 
-### 117. Attack Area Damage and Area
+### 98. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 5920
@@ -2869,7 +2638,7 @@
 {"id":"5920","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["52574","51921"]}
 ```
 
-### 118. Attack Area Damage and Area
+### 99. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 64807
@@ -2881,7 +2650,7 @@
 {"id":"64807","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["59945"]}
 ```
 
-### 119. Attack Area Damage and Area
+### 100. Attack Area Damage and Area
 
 - Match score: `70`
 - `id`: 7054
@@ -2893,16 +2662,241 @@
 {"id":"7054","n":"Attack Area Damage and Area","t":"small","sd":["6% increased [Attack] Area Damage","4% increased Area of Effect for [Attack|Attacks]"],"out":["21142","47009","17088"]}
 ```
 
-### 120. Attack Damage and Companion Damage as Chaos
+### 101. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 32877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"32877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 102. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 33904
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"33904","n":"Attack Area Mastery","t":"small"}
+```
+
+### 103. Attack Area Mastery
+
+- Match score: `70`
+- `id`: 50877
+- `n`: Attack Area Mastery
+- `t`: small
+
+```json
+{"id":"50877","n":"Attack Area Mastery","t":"small"}
+```
+
+### 104. Attack Damage and Companion Damage as Chaos
 
 - Match score: `70`
 - `id`: 28414
 - `n`: Attack Damage and Companion Damage as Chaos
 - `t`: small
-- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as extra [Chaos|Chaos] Damage"]
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
 
 ```json
-{"id":"28414","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as extra [Chaos|Chaos] Damage"],"out":["47853"]}
+{"id":"28414","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["47853"]}
+```
+
+### 105. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 43064
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"43064","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["47853"]}
+```
+
+### 106. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 62096
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"62096","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["28414"]}
+```
+
+### 107. Attack Damage and Companion Damage as Chaos
+
+- Match score: `70`
+- `id`: 63192
+- `n`: Attack Damage and Companion Damage as Chaos
+- `t`: small
+- `sd`: ["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"]
+
+```json
+{"id":"63192","n":"Attack Damage and Companion Damage as Chaos","t":"small","sd":["6% increased [Attack] Damage","[Companion|Companions] gain 4% Damage as Extra [Chaos|Chaos] Damage"],"out":["62096","48116"]}
+```
+
+### 108. Attack Damage and Presence Area
+
+- Match score: `70`
+- `id`: 24801
+- `n`: Attack Damage and Presence Area
+- `t`: small
+- `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
+
+```json
+{"id":"24801","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["40736"]}
+```
+
+### 109. Attack Damage and Presence Area
+
+- Match score: `70`
+- `id`: 31545
+- `n`: Attack Damage and Presence Area
+- `t`: small
+- `sd`: ["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"]
+
+```json
+{"id":"31545","n":"Attack Damage and Presence Area","t":"small","sd":["10% increased [Presence|Presence] Area of Effect","6% increased [Attack] Damage"],"out":["45162"]}
+```
+
+### 110. Attack Damage and Skill Duration
+
+- Match score: `70`
+- `id`: 25170
+- `n`: Attack Damage and Skill Duration
+- `t`: small
+- `sd`: ["8% increased [Attack] Damage","8% increased Skill Effect Duration"]
+
+```json
+{"id":"25170","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["30820"]}
+```
+
+### 111. Attack Damage and Skill Duration
+
+- Match score: `70`
+- `id`: 30820
+- `n`: Attack Damage and Skill Duration
+- `t`: small
+- `sd`: ["8% increased [Attack] Damage","8% increased Skill Effect Duration"]
+
+```json
+{"id":"30820","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["26786"]}
+```
+
+### 112. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 45100
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"45100","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["56928"]}
+```
+
+### 113. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 56928
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"56928","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["62350"]}
+```
+
+### 114. Attack Speed and Flask Duration
+
+- Match score: `70`
+- `id`: 62350
+- `n`: Attack Speed and Flask Duration
+- `t`: small
+- `sd`: ["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]
+
+```json
+{"id":"62350","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]}
+```
+
+### 115. Ballista Critical Damage
+
+- Match score: `70`
+- `id`: 56897
+- `n`: Ballista Critical Damage
+- `t`: small
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 116. Ballista Critical Damage
+
+- Match score: `70`
+- `id`: 63828
+- `n`: Ballista Critical Damage
+- `t`: small
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"63828","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 117. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 10011
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"10011","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]}
+```
+
+### 118. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 24570
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"24570","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"],"out":["28441"]}
+```
+
+### 119. Blinded Enemies Critical Chance
+
+- Match score: `70`
+- `id`: 47235
+- `n`: Blinded Enemies Critical Chance
+- `t`: small
+- `sd`: ["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"]
+
+```json
+{"id":"47235","n":"Blinded Enemies Critical Chance","t":"small","sd":["Enemies [Blind|Blinded] by you have 15% reduced [Critical|Critical Hit] Chance"],"out":["24570"]}
+```
+
+### 120. Bow Critical Damage
+
+- Match score: `70`
+- `id`: 25586
+- `n`: Bow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+
+```json
+{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
 ```
 
 ## Passive edges

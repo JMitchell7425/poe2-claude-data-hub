@@ -1,6 +1,6 @@
 # Build Idea Pack — Lazy Controller-Friendly Build
 
-- Generated UTC: `2026-12-10T00:53:06+00:00`
+- Generated UTC: `2026-12-11T03:23:31+00:00`
 - Idea slug: `lazy-controller-build`
 - Purpose: Find low-button, low-aim, PS5-friendly builds with high clear reliability and safe bossing.
 - Keywords: `controller, ps5, persistent, aura, herald, minion, totem, trigger, auto, duration, area, aoe, nearby, radius, nova, chain, projectile, slam, strike, movement, cooldown, spirit, reservation, defense, recovery, map, boss`
@@ -20,7 +20,31 @@
 - Source: `build_knowledge/compact/passive_tree_key_nodes.json`
 - Matches included: `120`
 
-### 1. Minion Damage and Command Skill Cooldown
+### 1. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `105`
+- `id`: 29474
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"29474","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["55114"]}
+```
+
+### 2. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `105`
+- `id`: 31471
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"31471","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["51844","37890","46656","30808"]}
+```
+
+### 3. Minion Damage and Command Skill Cooldown
 
 - Match score: `80`
 - `id`: 43979
@@ -32,7 +56,31 @@
 {"id":"43979","n":"Minion Damage and Command Skill Cooldown","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["50837","26926"]}
 ```
 
-### 2. Chaining Projectiles
+### 4. Area with Totem
+
+- Match score: `70`
+- `id`: 35270
+- `n`: Area with Totem
+- `t`: small
+- `sd`: ["8% increased Area of Effect while you have a Totem"]
+
+```json
+{"id":"35270","n":"Area with Totem","t":"small","sd":["8% increased Area of Effect while you have a Totem"],"out":["54503"]}
+```
+
+### 5. Area with Totem
+
+- Match score: `70`
+- `id`: 48294
+- `n`: Area with Totem
+- `t`: small
+- `sd`: ["8% increased Area of Effect while you have a Totem"]
+
+```json
+{"id":"48294","n":"Area with Totem","t":"small","sd":["8% increased Area of Effect while you have a Totem"],"out":["35270","51718"]}
+```
+
+### 6. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 33037
@@ -44,7 +92,7 @@
 {"id":"33037","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"],"out":["47683"]}
 ```
 
-### 3. Chaining Projectiles
+### 7. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 45331
@@ -56,7 +104,7 @@
 {"id":"45331","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"],"out":["23221","60323"]}
 ```
 
-### 4. Chaining Projectiles
+### 8. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 47683
@@ -68,19 +116,7 @@
 {"id":"47683","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"]}
 ```
 
-### 5. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 11066
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"11066","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663"]}
-```
-
-### 6. Cooldown Recovery Rate
+### 9. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 12451
@@ -92,7 +128,7 @@
 {"id":"12451","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["24922"]}
 ```
 
-### 7. Cooldown Recovery Rate
+### 10. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 14572
@@ -104,7 +140,7 @@
 {"id":"14572","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["49657","11037"]}
 ```
 
-### 8. Cooldown Recovery Rate
+### 11. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 1579
@@ -116,7 +152,7 @@
 {"id":"1579","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["3605"]}
 ```
 
-### 9. Cooldown Recovery Rate
+### 12. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 17796
@@ -128,19 +164,7 @@
 {"id":"17796","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["12412"]}
 ```
 
-### 10. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 22533
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"22533","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663","21274"]}
-```
-
-### 11. Cooldown Recovery Rate
+### 13. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 25172
@@ -152,19 +176,7 @@
 {"id":"25172","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["3704"]}
 ```
 
-### 12. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 26663
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"26663","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["44765"]}
-```
-
-### 13. Cooldown Recovery Rate
+### 14. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 27405
@@ -176,7 +188,7 @@
 {"id":"27405","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["30781"]}
 ```
 
-### 14. Cooldown Recovery Rate
+### 15. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 32559
@@ -188,7 +200,7 @@
 {"id":"32559","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["46535"]}
 ```
 
-### 15. Cooldown Recovery Rate
+### 16. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 32856
@@ -200,7 +212,7 @@
 {"id":"32856","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["58747","3605"]}
 ```
 
-### 16. Cooldown Recovery Rate
+### 17. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 33751
@@ -212,7 +224,19 @@
 {"id":"33751","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["12451"]}
 ```
 
-### 17. Cooldown Recovery Rate
+### 18. Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 36668
+- `n`: Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["8% increased [CooldownRecovery|Cooldown Recovery Rate]"]
+
+```json
+{"id":"36668","n":"Cooldown Recovery Rate","t":"small","sd":["8% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["58418"]}
+```
+
+### 19. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 51737
@@ -224,7 +248,7 @@
 {"id":"51737","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["8272"]}
 ```
 
-### 18. Cooldown Recovery Rate
+### 20. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 57039
@@ -236,7 +260,19 @@
 {"id":"57039","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["44605"]}
 ```
 
-### 19. Cooldown Recovery Rate
+### 21. Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 63484
+- `n`: Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate]"]
+
+```json
+{"id":"63484","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["18158"]}
+```
+
+### 22. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 63772
@@ -248,7 +284,7 @@
 {"id":"63772","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["37888"]}
 ```
 
-### 20. Grenade Cooldown Recovery Rate
+### 23. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 17026
@@ -260,7 +296,7 @@
 {"id":"17026","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["23373"]}
 ```
 
-### 21. Grenade Cooldown Recovery Rate
+### 24. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 21077
@@ -272,7 +308,7 @@
 {"id":"21077","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["354"]}
 ```
 
-### 22. Grenade Cooldown Recovery Rate
+### 25. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 354
@@ -284,7 +320,7 @@
 {"id":"354","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["48429"]}
 ```
 
-### 23. Grenade Cooldown Recovery Rate
+### 26. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 48429
@@ -296,7 +332,7 @@
 {"id":"48429","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["58714","36169"]}
 ```
 
-### 24. Herald Reservation
+### 27. Herald Reservation
 
 - Match score: `70`
 - `id`: 178
@@ -308,7 +344,7 @@
 {"id":"178","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 25. Herald Reservation
+### 28. Herald Reservation
 
 - Match score: `70`
 - `id`: 22188
@@ -317,10 +353,10 @@
 - `sd`: ["6% increased [Reservation] [Efficiency] of [Herald] Skills"]
 
 ```json
-{"id":"22188","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["38763","21274"]}
+{"id":"22188","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["38763","38814"]}
 ```
 
-### 26. Herald Reservation
+### 29. Herald Reservation
 
 - Match score: `70`
 - `id`: 31898
@@ -332,7 +368,7 @@
 {"id":"31898","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["3921"]}
 ```
 
-### 27. Herald Reservation
+### 30. Herald Reservation
 
 - Match score: `70`
 - `id`: 35284
@@ -341,10 +377,10 @@
 - `sd`: ["6% increased [Reservation] [Efficiency] of [Herald] Skills"]
 
 ```json
-{"id":"35284","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["31898","64471"]}
+{"id":"35284","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["31898","30808"]}
 ```
 
-### 28. Herald Reservation
+### 31. Herald Reservation
 
 - Match score: `70`
 - `id`: 38763
@@ -356,7 +392,7 @@
 {"id":"38763","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["27859"]}
 ```
 
-### 29. Herald Reservation
+### 32. Herald Reservation
 
 - Match score: `70`
 - `id`: 60480
@@ -368,7 +404,7 @@
 {"id":"60480","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 30. Herald Reservation
+### 33. Herald Reservation
 
 - Match score: `70`
 - `id`: 8157
@@ -380,7 +416,7 @@
 {"id":"8157","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 31. Minion Area
+### 34. Minion Area
 
 - Match score: `70`
 - `id`: 45343
@@ -389,10 +425,10 @@
 - `sd`: ["[Minion|Minions] have 8% increased Area of Effect"]
 
 ```json
-{"id":"45343","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["50483","14505"]}
+{"id":"45343","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["50483"]}
 ```
 
-### 32. Minion Area
+### 35. Minion Area
 
 - Match score: `70`
 - `id`: 50483
@@ -404,7 +440,7 @@
 {"id":"50483","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["61842"]}
 ```
 
-### 33. Minion Area
+### 36. Minion Area
 
 - Match score: `70`
 - `id`: 57021
@@ -413,10 +449,10 @@
 - `sd`: ["[Minion|Minions] have 8% increased Area of Effect"]
 
 ```json
-{"id":"57021","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["8957","45343","14505"]}
+{"id":"57021","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["8957","45343"]}
 ```
 
-### 34. Minion Damage and Duration
+### 37. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 11048
@@ -428,7 +464,7 @@
 {"id":"11048","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 8% increased Damage","8% increased Minion Duration"]}
 ```
 
-### 35. Minion Damage and Duration
+### 38. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 752
@@ -440,7 +476,7 @@
 {"id":"752","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","6% increased Minion Duration"],"out":["47420"]}
 ```
 
-### 36. Minion Duration
+### 39. Minion Duration
 
 - Match score: `70`
 - `id`: 19966
@@ -452,7 +488,7 @@
 {"id":"19966","n":"Minion Duration","t":"small","sd":["25% increased Minion Duration"],"out":["829"]}
 ```
 
-### 37. Minion Duration
+### 40. Minion Duration
 
 - Match score: `70`
 - `id`: 52676
@@ -464,7 +500,7 @@
 {"id":"52676","n":"Minion Duration","t":"small","sd":["16% increased Minion Duration"]}
 ```
 
-### 38. Minion Duration
+### 41. Minion Duration
 
 - Match score: `70`
 - `id`: 53444
@@ -476,7 +512,7 @@
 {"id":"53444","n":"Minion Duration","t":"small","sd":["12% increased Minion Duration"],"out":["752"]}
 ```
 
-### 39. Minion Duration
+### 42. Minion Duration
 
 - Match score: `70`
 - `id`: 829
@@ -488,7 +524,7 @@
 {"id":"829","n":"Minion Duration","t":"small","sd":["25% increased Minion Duration"],"out":["36025"]}
 ```
 
-### 40. Slam Area of Effect
+### 43. Slam Area of Effect
 
 - Match score: `70`
 - `id`: 35453
@@ -500,7 +536,7 @@
 {"id":"35453","n":"Slam Area of Effect","t":"small","sd":["[Slam] Skills have 8% increased Area of Effect"],"out":["42275"]}
 ```
 
-### 41. Slam Area of Effect
+### 44. Slam Area of Effect
 
 - Match score: `70`
 - `id`: 38014
@@ -512,7 +548,43 @@
 {"id":"38014","n":"Slam Area of Effect","t":"small","sd":["[Slam] Skills have 8% increased Area of Effect"],"out":["3762"]}
 ```
 
-### 42. Totem Area of Effect
+### 45. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 46171
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"46171","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["61421"]}
+```
+
+### 46. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 49107
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"49107","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["54562"]}
+```
+
+### 47. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 54562
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"54562","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["2745"]}
+```
+
+### 48. Totem Area of Effect
 
 - Match score: `70`
 - `id`: 59908
@@ -524,19 +596,115 @@
 {"id":"59908","n":"Totem Area of Effect","t":"small","sd":["10% increased Area of Effect for Skills used by Totems"],"out":["36197"]}
 ```
 
-### 43. Artillery Strike
+### 49. Totem Duration
+
+- Match score: `70`
+- `id`: 31112
+- `n`: Totem Duration
+- `t`: small
+- `sd`: ["10% increased [Totem] Duration"]
+
+```json
+{"id":"31112","n":"Totem Duration","t":"small","sd":["10% increased [Totem] Duration"]}
+```
+
+### 50. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 20380
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"20380","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["30643","49652"]}
+```
+
+### 51. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 27834
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"27834","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["63659","34449"]}
+```
+
+### 52. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 30643
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"30643","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["53287"]}
+```
+
+### 53. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 33964
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"33964","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["64295"]}
+```
+
+### 54. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 34449
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"34449","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["37688"]}
+```
+
+### 55. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 51844
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"51844","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["47994"]}
+```
+
+### 56. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 64295
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"64295","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]}
+```
+
+### 57. Artillery Strike
 
 - Match score: `55`
 - `id`: 58817
 - `n`: Artillery Strike
 - `t`: notable
-- `sd`: ["[Attack] Skills have +1 to maximum number of Summoned [Ballista] [Totem|Totems]","15% increased Area of Effect while you have a Totem"]
+- `sd`: ["+1 to [Ballista] [Totem|Totem] Limit","15% increased Area of Effect while you have a Totem"]
 
 ```json
-{"id":"58817","n":"Artillery Strike","t":"notable","sd":["[Attack] Skills have +1 to maximum number of Summoned [Ballista] [Totem|Totems]","15% increased Area of Effect while you have a Totem"]}
+{"id":"58817","n":"Artillery Strike","t":"notable","sd":["+1 to [Ballista] [Totem|Totem] Limit","15% increased Area of Effect while you have a Totem"]}
 ```
 
-### 44. Command Skill Cooldown
+### 58. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 22133
@@ -548,7 +716,7 @@
 {"id":"22133","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["39857"]}
 ```
 
-### 45. Command Skill Cooldown
+### 59. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 35645
@@ -560,7 +728,7 @@
 {"id":"35645","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]}
 ```
 
-### 46. Command Skill Cooldown
+### 60. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 6077
@@ -572,7 +740,7 @@
 {"id":"6077","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["35645"]}
 ```
 
-### 47. Command Skill Cooldown
+### 61. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 761
@@ -584,7 +752,19 @@
 {"id":"761","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["22133"]}
 ```
 
-### 48. Minion Damage and Command Speed
+### 62. Lightning Strikes
+
+- Match score: `55`
+- `id`: 5252
+- `n`: Lightning Strikes
+- `t`: notable
+- `sd`: ["Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within the its radius"]
+
+```json
+{"id":"5252","n":"Lightning Strikes","t":"notable","sd":["Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within the its radius"],"out":["635"]}
+```
+
+### 63. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 14598
@@ -596,7 +776,7 @@
 {"id":"14598","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["4345"]}
 ```
 
-### 49. Minion Damage and Command Speed
+### 64. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 4345
@@ -608,7 +788,7 @@
 {"id":"4345","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["45885"]}
 ```
 
-### 50. Minion Damage and Command Speed
+### 65. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 50837
@@ -620,19 +800,19 @@
 {"id":"50837","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["14598"]}
 ```
 
-### 51. Spirit Bond
+### 66. Catalytic Trigger
 
-- Match score: `55`
-- `id`: 51105
-- `n`: Spirit Bond
+- Match score: `45`
+- `id`: 29726
+- `n`: Catalytic Trigger
 - `t`: notable
-- `sd`: ["30% increased [Totem] Life","30% increased [Totem] Duration"]
+- `sd`: ["10% chance per [Ailments|Ailment] on Enemies you kill to gain a Cooldown use of your [Trap|Traps]"]
 
 ```json
-{"id":"51105","n":"Spirit Bond","t":"notable","sd":["30% increased [Totem] Life","30% increased [Totem] Duration"],"out":["48979","21127"]}
+{"id":"29726","n":"Catalytic Trigger","t":"notable","sd":["10% chance per [Ailments|Ailment] on Enemies you kill to gain a Cooldown use of your [Trap|Traps]"],"out":["35304"]}
 ```
 
-### 52. Cross Strike
+### 67. Cross Strike
 
 - Match score: `45`
 - `id`: 45488
@@ -644,19 +824,19 @@
 {"id":"45488","n":"Cross Strike","t":"notable","sd":["20% increased Accuracy Rating while [DualWield|Dual Wielding]","3% increased Movement Speed while [DualWield|Dual Wielding]"],"out":["4377"]}
 ```
 
-### 53. Dominion
+### 68. Dominion
 
 - Match score: `45`
 - `id`: 26214
 - `n`: Dominion
 - `t`: notable
-- `sd`: ["50% reduced effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]
+- `sd`: ["66% less effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]
 
 ```json
-{"id":"26214","n":"Dominion","t":"notable","sd":["50% reduced effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]}
+{"id":"26214","n":"Dominion","t":"notable","sd":["66% less effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]}
 ```
 
-### 54. Preservation
+### 69. Preservation
 
 - Match score: `45`
 - `id`: 32951
@@ -668,7 +848,31 @@
 {"id":"32951","n":"Preservation","t":"notable","sd":["25% increased Skill Effect Duration"],"out":["39280","41522"]}
 ```
 
-### 55. Warcry Cooldown
+### 70. Ready to Strike
+
+- Match score: `45`
+- `id`: 52308
+- `n`: Ready to Strike
+- `t`: notable
+- `sd`: ["25% reduced Movement Speed Penalty while [ReadyStance|Readied]"]
+
+```json
+{"id":"52308","n":"Ready to Strike","t":"notable","sd":["25% reduced Movement Speed Penalty while [ReadyStance|Readied]"]}
+```
+
+### 71. Strike True
+
+- Match score: `45`
+- `id`: 19183
+- `n`: Strike True
+- `t`: notable
+- `sd`: ["10% increased Area of Effect for [Attack|Attacks]","25% increased [BuffMagnitude|Magnitude] of [Bleeding] you inflict if you have consumed Bleeding [Recently]"]
+
+```json
+{"id":"19183","n":"Strike True","t":"notable","sd":["10% increased Area of Effect for [Attack|Attacks]","25% increased [BuffMagnitude|Magnitude] of [Bleeding] you inflict if you have consumed Bleeding [Recently]"],"out":["544","21397"]}
+```
+
+### 72. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 4015
@@ -677,10 +881,10 @@
 - `sd`: ["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]
 
 ```json
-{"id":"4015","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["47429","59466"]}
+{"id":"4015","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["59466","8600"]}
 ```
 
-### 56. Warcry Cooldown
+### 73. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 47429
@@ -689,10 +893,10 @@
 - `sd`: ["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]
 
 ```json
-{"id":"47429","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]}
+{"id":"47429","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["8600"]}
 ```
 
-### 57. Warcry Cooldown
+### 74. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 63979
@@ -704,7 +908,7 @@
 {"id":"63979","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["9750"]}
 ```
 
-### 58. Warcry Cooldown
+### 75. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 9750
@@ -716,7 +920,7 @@
 {"id":"9750","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["1169"]}
 ```
 
-### 59. Warcry Cooldown and Speed
+### 76. Warcry Cooldown and Speed
 
 - Match score: `45`
 - `id`: 17999
@@ -728,7 +932,7 @@
 {"id":"17999","n":"Warcry Cooldown and Speed","t":"small","sd":["8% increased [Warcry|Warcry] Speed","6% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["51561","42026","63979"]}
 ```
 
-### 60. Warcry Cooldown Speed
+### 77. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 38130
@@ -740,7 +944,7 @@
 {"id":"38130","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]}
 ```
 
-### 61. Warcry Cooldown Speed
+### 78. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 53194
@@ -752,7 +956,7 @@
 {"id":"53194","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["38130"]}
 ```
 
-### 62. Warcry Cooldown Speed
+### 79. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 62200
@@ -764,7 +968,7 @@
 {"id":"62200","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["8460","29762"]}
 ```
 
-### 63. Warcry Cooldown Speed
+### 80. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 9528
@@ -776,7 +980,19 @@
 {"id":"9528","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["62200"]}
 ```
 
-### 64. Growing Swarm
+### 81. Avalanche
+
+- Match score: `40`
+- `id`: 26959
+- `n`: Avalanche
+- `t`: notable
+- `sd`: ["Tempests destroyed by [Projectile|Projectiles] [Trigger] Icy Slam under enemies within their radius"]
+
+```json
+{"id":"26959","n":"Avalanche","t":"notable","sd":["Tempests destroyed by [Projectile|Projectiles] [Trigger] Icy Slam under enemies within their radius"],"out":["635"]}
+```
+
+### 82. Growing Swarm
 
 - Match score: `40`
 - `id`: 14945
@@ -788,7 +1004,19 @@
 {"id":"14945","n":"Growing Swarm","t":"notable","sd":["[Minion|Minions] have 20% increased Area of Effect","Minions have 20% increased Cooldown Recovery Rate"],"out":["34552","1447"]}
 ```
 
-### 65. Additional Spell Projectiles
+### 83. Weapon Mastery: Pinpoint
+
+- Match score: `40`
+- `id`: 49122
+- `n`: Weapon Mastery: Pinpoint
+- `t`: notable
+- `sd`: ["20% more [Ignite] duration","20% increased [CooldownRecovery|Cooldown Recovery Rate]","20% less Movement Speed Penalty from using Skills while moving"]
+
+```json
+{"id":"49122","n":"Weapon Mastery: Pinpoint","t":"notable","sd":["20% more [Ignite] duration","20% increased [CooldownRecovery|Cooldown Recovery Rate]","20% less Movement Speed Penalty from using Skills while moving"]}
+```
+
+### 84. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 22682
@@ -800,7 +1028,7 @@
 {"id":"22682","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 66. Additional Spell Projectiles
+### 85. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 25827
@@ -812,7 +1040,7 @@
 {"id":"25827","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["55241"]}
 ```
 
-### 67. Additional Spell Projectiles
+### 86. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 27662
@@ -824,7 +1052,7 @@
 {"id":"27662","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 68. Additional Spell Projectiles
+### 87. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 44201
@@ -836,7 +1064,7 @@
 {"id":"44201","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 69. Additional Spell Projectiles
+### 88. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 51565
@@ -848,7 +1076,7 @@
 {"id":"51565","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["2335","22682"]}
 ```
 
-### 70. Additional Spell Projectiles
+### 89. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 55241
@@ -860,7 +1088,7 @@
 {"id":"55241","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["38614"]}
 ```
 
-### 71. Additional Spell Projectiles
+### 90. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 65310
@@ -872,7 +1100,7 @@
 {"id":"65310","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["22682"]}
 ```
 
-### 72. Ailment Chance and Duration
+### 91. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 33838
@@ -884,7 +1112,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 73. Ailment Chance and Duration
+### 92. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 64747
@@ -896,19 +1124,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 74. Ailment Duration
+### 93. Ailment Duration
 
 - Match score: `35`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 75. Ailment Effect and Duration
+### 94. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 1773
@@ -920,7 +1148,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 76. Ailment Effect and Duration
+### 95. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 40918
@@ -932,7 +1160,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 77. Ancestral Boosted Area and Damage
+### 96. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 18207
@@ -944,7 +1172,7 @@
 {"id":"18207","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["53261"]}
 ```
 
-### 78. Ancestral Boosted Area and Damage
+### 97. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 30780
@@ -956,7 +1184,7 @@
 {"id":"30780","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["17112","5410"]}
 ```
 
-### 79. Ancestral Boosted Area and Damage
+### 98. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 53261
@@ -968,7 +1196,7 @@
 {"id":"53261","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["30780"]}
 ```
 
-### 80. Archon Duration
+### 99. Archon Duration
 
 - Match score: `35`
 - `id`: 32309
@@ -980,7 +1208,7 @@
 {"id":"32309","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["59070"]}
 ```
 
-### 81. Archon Duration
+### 100. Archon Duration
 
 - Match score: `35`
 - `id`: 40929
@@ -992,7 +1220,7 @@
 {"id":"40929","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["43633"]}
 ```
 
-### 82. Archon Duration
+### 101. Archon Duration
 
 - Match score: `35`
 - `id`: 56844
@@ -1004,7 +1232,7 @@
 {"id":"56844","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["40929"]}
 ```
 
-### 83. Archon Duration
+### 102. Archon Duration
 
 - Match score: `35`
 - `id`: 5695
@@ -1016,43 +1244,43 @@
 {"id":"5695","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["32309","50104"]}
 ```
 
-### 84. Archon Duration and Critical Damage
+### 103. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 85. Archon Duration and Critical Damage
+### 104. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 86. Archon Duration and Critical Damage
+### 105. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 87. Archon Effect and Duration
+### 106. Archon Effect and Duration
 
 - Match score: `35`
 - `id`: 40313
@@ -1064,7 +1292,7 @@
 {"id":"40313","n":"Archon Effect and Duration","t":"small","sd":["8% increased [Archon] Buff duration","5% increased effect of [Archon] [Buff|Buffs] on you"],"out":["58363","56844","3251"]}
 ```
 
-### 88. Area and Presence
+### 107. Area and Presence
 
 - Match score: `35`
 - `id`: 23364
@@ -1076,7 +1304,7 @@
 {"id":"23364","n":"Area and Presence","t":"small","sd":["9% increased [Presence|Presence] Area of Effect","3% increased Area of Effect"],"out":["33781","48614"]}
 ```
 
-### 89. Area and Presence
+### 108. Area and Presence
 
 - Match score: `35`
 - `id`: 33781
@@ -1088,7 +1316,7 @@
 {"id":"33781","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["65493"]}
 ```
 
-### 90. Area and Presence
+### 109. Area and Presence
 
 - Match score: `35`
 - `id`: 48614
@@ -1100,7 +1328,7 @@
 {"id":"48614","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["9018"]}
 ```
 
-### 91. Area and Presence
+### 110. Area and Presence
 
 - Match score: `35`
 - `id`: 65493
@@ -1112,7 +1340,7 @@
 {"id":"65493","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["43854"]}
 ```
 
-### 92. Area and Presence
+### 111. Area and Presence
 
 - Match score: `35`
 - `id`: 9018
@@ -1124,7 +1352,7 @@
 {"id":"9018","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["35918"]}
 ```
 
-### 93. Area Damage
+### 112. Area Damage
 
 - Match score: `35`
 - `id`: 1170
@@ -1136,7 +1364,7 @@
 {"id":"1170","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["58295"]}
 ```
 
-### 94. Area Damage
+### 113. Area Damage
 
 - Match score: `35`
 - `id`: 19277
@@ -1148,7 +1376,7 @@
 {"id":"19277","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["44783"]}
 ```
 
-### 95. Area Damage
+### 114. Area Damage
 
 - Match score: `35`
 - `id`: 20645
@@ -1160,7 +1388,7 @@
 {"id":"20645","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64284"]}
 ```
 
-### 96. Area Damage
+### 115. Area Damage
 
 - Match score: `35`
 - `id`: 36737
@@ -1172,7 +1400,19 @@
 {"id":"36737","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["7542"]}
 ```
 
-### 97. Area Damage
+### 116. Area Damage
+
+- Match score: `35`
+- `id`: 3980
+- `n`: Area Damage
+- `t`: small
+- `sd`: ["10% increased [Attack] Area Damage"]
+
+```json
+{"id":"3980","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1466"]}
+```
+
+### 117. Area Damage
 
 - Match score: `35`
 - `id`: 3999
@@ -1184,7 +1424,7 @@
 {"id":"3999","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37665","57863"]}
 ```
 
-### 98. Area Damage
+### 118. Area Damage
 
 - Match score: `35`
 - `id`: 41126
@@ -1196,7 +1436,7 @@
 {"id":"41126","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1170","9918"]}
 ```
 
-### 99. Area Damage
+### 119. Area Damage
 
 - Match score: `35`
 - `id`: 44783
@@ -1208,7 +1448,7 @@
 {"id":"44783","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["22949"]}
 ```
 
-### 100. Area Damage
+### 120. Area Damage
 
 - Match score: `35`
 - `id`: 53443
@@ -1218,246 +1458,6 @@
 
 ```json
 {"id":"53443","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["5710","59767"]}
-```
-
-### 101. Area Damage
-
-- Match score: `35`
-- `id`: 57405
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"57405","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64807"]}
-```
-
-### 102. Area Damage
-
-- Match score: `35`
-- `id`: 59480
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"59480","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["3999"]}
-```
-
-### 103. Area Damage
-
-- Match score: `35`
-- `id`: 61362
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased Area Damage"]
-
-```json
-{"id":"61362","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["36737"]}
-```
-
-### 104. Area Damage
-
-- Match score: `35`
-- `id`: 9918
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"9918","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["16626"]}
-```
-
-### 105. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 37665
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"37665","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["35739"]}
-```
-
-### 106. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 42410
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"42410","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["9737"]}
-```
-
-### 107. Area Damage and Companion Area of Effect
-
-- Match score: `35`
-- `id`: 12893
-- `n`: Area Damage and Companion Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"]
-
-```json
-{"id":"12893","n":"Area Damage and Companion Area of Effect","t":"small","sd":["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"],"out":["65167"]}
-```
-
-### 108. Area Damage and Companion Area of Effect
-
-- Match score: `35`
-- `id`: 65167
-- `n`: Area Damage and Companion Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"]
-
-```json
-{"id":"65167","n":"Area Damage and Companion Area of Effect","t":"small","sd":["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"],"out":["712"]}
-```
-
-### 109. Area of Effect
-
-- Match score: `35`
-- `id`: 17517
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["5% increased Area of Effect"]
-
-```json
-{"id":"17517","n":"Area of Effect","t":"small","sd":["5% increased Area of Effect"],"out":["13233","17655"]}
-```
-
-### 110. Area of Effect
-
-- Match score: `35`
-- `id`: 19873
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["5% increased Area of Effect"]
-
-```json
-{"id":"19873","n":"Area of Effect","t":"small","sd":["5% increased Area of Effect"],"out":["13233","17655"]}
-```
-
-### 111. Area of Effect
-
-- Match score: `35`
-- `id`: 20830
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"20830","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["37078"]}
-```
-
-### 112. Area of Effect
-
-- Match score: `35`
-- `id`: 28516
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"28516","n":"Area of Effect","t":"small","sd":["6% increased Area of Effect"],"out":["7542"]}
-```
-
-### 113. Area of Effect
-
-- Match score: `35`
-- `id`: 32599
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"32599","n":"Area of Effect","t":"small","sd":["6% increased Area of Effect"],"out":["28516"]}
-```
-
-### 114. Area of Effect
-
-- Match score: `35`
-- `id`: 34081
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"34081","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["19370"]}
-```
-
-### 115. Area of Effect
-
-- Match score: `35`
-- `id`: 50219
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"50219","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["42035"]}
-```
-
-### 116. Area of Effect
-
-- Match score: `35`
-- `id`: 56783
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"56783","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"]}
-```
-
-### 117. Area of Effect
-
-- Match score: `35`
-- `id`: 57449
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"57449","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["17356","19370"]}
-```
-
-### 118. Area of Effect and Damage
-
-- Match score: `35`
-- `id`: 15913
-- `n`: Area of Effect and Damage
-- `t`: small
-- `sd`: ["4% increased Area of Effect","5% increased Area Damage"]
-
-```json
-{"id":"15913","n":"Area of Effect and Damage","t":"small","sd":["4% increased Area of Effect","5% increased Area Damage"],"out":["32599","61362","49734"]}
-```
-
-### 119. Armour Break Duration
-
-- Match score: `35`
-- `id`: 61796
-- `n`: Armour Break Duration
-- `t`: small
-- `sd`: ["20% increased [ArmourBreak|Armour Break] Duration"]
-
-```json
-{"id":"61796","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["8260"]}
-```
-
-### 120. Armour Break Duration
-
-- Match score: `35`
-- `id`: 8260
-- `n`: Armour Break Duration
-- `t`: small
-- `sd`: ["20% increased [ArmourBreak|Armour Break] Duration"]
-
-```json
-{"id":"8260","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["21453"]}
 ```
 
 ## Passive full compact
@@ -1465,7 +1465,31 @@
 - Source: `build_knowledge/compact/passive_tree_full_compact.json`
 - Matches included: `120`
 
-### 1. Minion Damage and Command Skill Cooldown
+### 1. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `105`
+- `id`: 29474
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"29474","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["55114"]}
+```
+
+### 2. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `105`
+- `id`: 31471
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"31471","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["51844","37890","46656","30808"]}
+```
+
+### 3. Minion Damage and Command Skill Cooldown
 
 - Match score: `80`
 - `id`: 43979
@@ -1477,7 +1501,31 @@
 {"id":"43979","n":"Minion Damage and Command Skill Cooldown","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["50837","26926"]}
 ```
 
-### 2. Chaining Projectiles
+### 4. Area with Totem
+
+- Match score: `70`
+- `id`: 35270
+- `n`: Area with Totem
+- `t`: small
+- `sd`: ["8% increased Area of Effect while you have a Totem"]
+
+```json
+{"id":"35270","n":"Area with Totem","t":"small","sd":["8% increased Area of Effect while you have a Totem"],"out":["54503"]}
+```
+
+### 5. Area with Totem
+
+- Match score: `70`
+- `id`: 48294
+- `n`: Area with Totem
+- `t`: small
+- `sd`: ["8% increased Area of Effect while you have a Totem"]
+
+```json
+{"id":"48294","n":"Area with Totem","t":"small","sd":["8% increased Area of Effect while you have a Totem"],"out":["35270","51718"]}
+```
+
+### 6. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 33037
@@ -1489,7 +1537,7 @@
 {"id":"33037","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"],"out":["47683"]}
 ```
 
-### 3. Chaining Projectiles
+### 7. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 45331
@@ -1501,7 +1549,7 @@
 {"id":"45331","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"],"out":["23221","60323"]}
 ```
 
-### 4. Chaining Projectiles
+### 8. Chaining Projectiles
 
 - Match score: `70`
 - `id`: 47683
@@ -1513,19 +1561,7 @@
 {"id":"47683","n":"Chaining Projectiles","t":"small","sd":["[Projectile|Projectiles] have 5% chance to [Chain] an additional time from terrain"]}
 ```
 
-### 5. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 11066
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"11066","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663"]}
-```
-
-### 6. Cooldown Recovery Rate
+### 9. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 12451
@@ -1537,7 +1573,7 @@
 {"id":"12451","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["24922"]}
 ```
 
-### 7. Cooldown Recovery Rate
+### 10. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 14572
@@ -1549,7 +1585,7 @@
 {"id":"14572","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["49657","11037"]}
 ```
 
-### 8. Cooldown Recovery Rate
+### 11. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 1579
@@ -1561,7 +1597,7 @@
 {"id":"1579","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["3605"]}
 ```
 
-### 9. Cooldown Recovery Rate
+### 12. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 17796
@@ -1573,19 +1609,7 @@
 {"id":"17796","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["12412"]}
 ```
 
-### 10. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 22533
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"22533","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663","21274"]}
-```
-
-### 11. Cooldown Recovery Rate
+### 13. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 25172
@@ -1597,19 +1621,7 @@
 {"id":"25172","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["3704"]}
 ```
 
-### 12. Cooldown Recovery Rate
-
-- Match score: `70`
-- `id`: 26663
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"26663","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["44765"]}
-```
-
-### 13. Cooldown Recovery Rate
+### 14. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 27405
@@ -1621,7 +1633,7 @@
 {"id":"27405","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["30781"]}
 ```
 
-### 14. Cooldown Recovery Rate
+### 15. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 32559
@@ -1633,7 +1645,7 @@
 {"id":"32559","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["46535"]}
 ```
 
-### 15. Cooldown Recovery Rate
+### 16. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 32856
@@ -1645,7 +1657,7 @@
 {"id":"32856","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["58747","3605"]}
 ```
 
-### 16. Cooldown Recovery Rate
+### 17. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 33751
@@ -1657,7 +1669,19 @@
 {"id":"33751","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["12451"]}
 ```
 
-### 17. Cooldown Recovery Rate
+### 18. Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 36668
+- `n`: Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["8% increased [CooldownRecovery|Cooldown Recovery Rate]"]
+
+```json
+{"id":"36668","n":"Cooldown Recovery Rate","t":"small","sd":["8% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["58418"]}
+```
+
+### 19. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 51737
@@ -1669,7 +1693,7 @@
 {"id":"51737","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["8272"]}
 ```
 
-### 18. Cooldown Recovery Rate
+### 20. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 57039
@@ -1681,7 +1705,19 @@
 {"id":"57039","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["44605"]}
 ```
 
-### 19. Cooldown Recovery Rate
+### 21. Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 63484
+- `n`: Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate]"]
+
+```json
+{"id":"63484","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["18158"]}
+```
+
+### 22. Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 63772
@@ -1693,7 +1729,7 @@
 {"id":"63772","n":"Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["37888"]}
 ```
 
-### 20. Grenade Cooldown Recovery Rate
+### 23. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 17026
@@ -1705,7 +1741,7 @@
 {"id":"17026","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["23373"]}
 ```
 
-### 21. Grenade Cooldown Recovery Rate
+### 24. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 21077
@@ -1717,7 +1753,7 @@
 {"id":"21077","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["354"]}
 ```
 
-### 22. Grenade Cooldown Recovery Rate
+### 25. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 354
@@ -1729,7 +1765,7 @@
 {"id":"354","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["48429"]}
 ```
 
-### 23. Grenade Cooldown Recovery Rate
+### 26. Grenade Cooldown Recovery Rate
 
 - Match score: `70`
 - `id`: 48429
@@ -1741,7 +1777,7 @@
 {"id":"48429","n":"Grenade Cooldown Recovery Rate","t":"small","sd":["15% increased Cooldown Recovery Rate for [Grenade] Skills"],"out":["58714","36169"]}
 ```
 
-### 24. Herald Reservation
+### 27. Herald Reservation
 
 - Match score: `70`
 - `id`: 178
@@ -1753,7 +1789,7 @@
 {"id":"178","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 25. Herald Reservation
+### 28. Herald Reservation
 
 - Match score: `70`
 - `id`: 22188
@@ -1762,10 +1798,10 @@
 - `sd`: ["6% increased [Reservation] [Efficiency] of [Herald] Skills"]
 
 ```json
-{"id":"22188","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["38763","21274"]}
+{"id":"22188","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["38763","38814"]}
 ```
 
-### 26. Herald Reservation
+### 29. Herald Reservation
 
 - Match score: `70`
 - `id`: 31898
@@ -1777,7 +1813,7 @@
 {"id":"31898","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["3921"]}
 ```
 
-### 27. Herald Reservation
+### 30. Herald Reservation
 
 - Match score: `70`
 - `id`: 35284
@@ -1786,10 +1822,10 @@
 - `sd`: ["6% increased [Reservation] [Efficiency] of [Herald] Skills"]
 
 ```json
-{"id":"35284","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["31898","64471"]}
+{"id":"35284","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["31898","30808"]}
 ```
 
-### 28. Herald Reservation
+### 31. Herald Reservation
 
 - Match score: `70`
 - `id`: 38763
@@ -1801,7 +1837,7 @@
 {"id":"38763","n":"Herald Reservation","t":"small","sd":["6% increased [Reservation] [Efficiency] of [Herald] Skills"],"out":["27859"]}
 ```
 
-### 29. Herald Reservation
+### 32. Herald Reservation
 
 - Match score: `70`
 - `id`: 60480
@@ -1813,7 +1849,7 @@
 {"id":"60480","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 30. Herald Reservation
+### 33. Herald Reservation
 
 - Match score: `70`
 - `id`: 8157
@@ -1825,7 +1861,7 @@
 {"id":"8157","n":"Herald Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Herald] Skills"]}
 ```
 
-### 31. Minion Area
+### 34. Minion Area
 
 - Match score: `70`
 - `id`: 45343
@@ -1834,10 +1870,10 @@
 - `sd`: ["[Minion|Minions] have 8% increased Area of Effect"]
 
 ```json
-{"id":"45343","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["50483","14505"]}
+{"id":"45343","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["50483"]}
 ```
 
-### 32. Minion Area
+### 35. Minion Area
 
 - Match score: `70`
 - `id`: 50483
@@ -1849,7 +1885,7 @@
 {"id":"50483","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["61842"]}
 ```
 
-### 33. Minion Area
+### 36. Minion Area
 
 - Match score: `70`
 - `id`: 57021
@@ -1858,10 +1894,10 @@
 - `sd`: ["[Minion|Minions] have 8% increased Area of Effect"]
 
 ```json
-{"id":"57021","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["8957","45343","14505"]}
+{"id":"57021","n":"Minion Area","t":"small","sd":["[Minion|Minions] have 8% increased Area of Effect"],"out":["8957","45343"]}
 ```
 
-### 34. Minion Damage and Duration
+### 37. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 11048
@@ -1873,7 +1909,7 @@
 {"id":"11048","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 8% increased Damage","8% increased Minion Duration"]}
 ```
 
-### 35. Minion Damage and Duration
+### 38. Minion Damage and Duration
 
 - Match score: `70`
 - `id`: 752
@@ -1885,7 +1921,7 @@
 {"id":"752","n":"Minion Damage and Duration","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","6% increased Minion Duration"],"out":["47420"]}
 ```
 
-### 36. Minion Duration
+### 39. Minion Duration
 
 - Match score: `70`
 - `id`: 19966
@@ -1897,7 +1933,7 @@
 {"id":"19966","n":"Minion Duration","t":"small","sd":["25% increased Minion Duration"],"out":["829"]}
 ```
 
-### 37. Minion Duration
+### 40. Minion Duration
 
 - Match score: `70`
 - `id`: 52676
@@ -1909,7 +1945,7 @@
 {"id":"52676","n":"Minion Duration","t":"small","sd":["16% increased Minion Duration"]}
 ```
 
-### 38. Minion Duration
+### 41. Minion Duration
 
 - Match score: `70`
 - `id`: 53444
@@ -1921,7 +1957,7 @@
 {"id":"53444","n":"Minion Duration","t":"small","sd":["12% increased Minion Duration"],"out":["752"]}
 ```
 
-### 39. Minion Duration
+### 42. Minion Duration
 
 - Match score: `70`
 - `id`: 829
@@ -1933,7 +1969,7 @@
 {"id":"829","n":"Minion Duration","t":"small","sd":["25% increased Minion Duration"],"out":["36025"]}
 ```
 
-### 40. Slam Area of Effect
+### 43. Slam Area of Effect
 
 - Match score: `70`
 - `id`: 35453
@@ -1945,7 +1981,7 @@
 {"id":"35453","n":"Slam Area of Effect","t":"small","sd":["[Slam] Skills have 8% increased Area of Effect"],"out":["42275"]}
 ```
 
-### 41. Slam Area of Effect
+### 44. Slam Area of Effect
 
 - Match score: `70`
 - `id`: 38014
@@ -1957,7 +1993,43 @@
 {"id":"38014","n":"Slam Area of Effect","t":"small","sd":["[Slam] Skills have 8% increased Area of Effect"],"out":["3762"]}
 ```
 
-### 42. Totem Area of Effect
+### 45. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 46171
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"46171","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["61421"]}
+```
+
+### 46. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 49107
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"49107","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["54562"]}
+```
+
+### 47. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 54562
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"54562","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["2745"]}
+```
+
+### 48. Totem Area of Effect
 
 - Match score: `70`
 - `id`: 59908
@@ -1969,19 +2041,115 @@
 {"id":"59908","n":"Totem Area of Effect","t":"small","sd":["10% increased Area of Effect for Skills used by Totems"],"out":["36197"]}
 ```
 
-### 43. Artillery Strike
+### 49. Totem Duration
+
+- Match score: `70`
+- `id`: 31112
+- `n`: Totem Duration
+- `t`: small
+- `sd`: ["10% increased [Totem] Duration"]
+
+```json
+{"id":"31112","n":"Totem Duration","t":"small","sd":["10% increased [Totem] Duration"]}
+```
+
+### 50. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 20380
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"20380","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["30643","49652"]}
+```
+
+### 51. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 27834
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"27834","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["63659","34449"]}
+```
+
+### 52. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 30643
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"30643","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["53287"]}
+```
+
+### 53. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 33964
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"33964","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["64295"]}
+```
+
+### 54. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 34449
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"34449","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["37688"]}
+```
+
+### 55. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 51844
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"51844","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"],"out":["47994"]}
+```
+
+### 56. Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 64295
+- `n`: Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]
+
+```json
+{"id":"64295","n":"Trap Cooldown Recovery Rate","t":"small","sd":["10% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]"]}
+```
+
+### 57. Artillery Strike
 
 - Match score: `55`
 - `id`: 58817
 - `n`: Artillery Strike
 - `t`: notable
-- `sd`: ["[Attack] Skills have +1 to maximum number of Summoned [Ballista] [Totem|Totems]","15% increased Area of Effect while you have a Totem"]
+- `sd`: ["+1 to [Ballista] [Totem|Totem] Limit","15% increased Area of Effect while you have a Totem"]
 
 ```json
-{"id":"58817","n":"Artillery Strike","t":"notable","sd":["[Attack] Skills have +1 to maximum number of Summoned [Ballista] [Totem|Totems]","15% increased Area of Effect while you have a Totem"]}
+{"id":"58817","n":"Artillery Strike","t":"notable","sd":["+1 to [Ballista] [Totem|Totem] Limit","15% increased Area of Effect while you have a Totem"]}
 ```
 
-### 44. Command Skill Cooldown
+### 58. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 22133
@@ -1993,7 +2161,7 @@
 {"id":"22133","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["39857"]}
 ```
 
-### 45. Command Skill Cooldown
+### 59. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 35645
@@ -2005,7 +2173,7 @@
 {"id":"35645","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]}
 ```
 
-### 46. Command Skill Cooldown
+### 60. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 6077
@@ -2017,7 +2185,7 @@
 {"id":"6077","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["35645"]}
 ```
 
-### 47. Command Skill Cooldown
+### 61. Command Skill Cooldown
 
 - Match score: `55`
 - `id`: 761
@@ -2029,7 +2197,19 @@
 {"id":"761","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["22133"]}
 ```
 
-### 48. Minion Damage and Command Speed
+### 62. Lightning Strikes
+
+- Match score: `55`
+- `id`: 5252
+- `n`: Lightning Strikes
+- `t`: notable
+- `sd`: ["Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within the its radius"]
+
+```json
+{"id":"5252","n":"Lightning Strikes","t":"notable","sd":["Conduit of the Stormy Seas also [Trigger|Triggers] Brinerot Arc when you use a [Strike] within the its radius"],"out":["635"]}
+```
+
+### 63. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 14598
@@ -2041,7 +2221,7 @@
 {"id":"14598","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["4345"]}
 ```
 
-### 49. Minion Damage and Command Speed
+### 64. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 4345
@@ -2053,7 +2233,7 @@
 {"id":"4345","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["45885"]}
 ```
 
-### 50. Minion Damage and Command Speed
+### 65. Minion Damage and Command Speed
 
 - Match score: `55`
 - `id`: 50837
@@ -2065,19 +2245,19 @@
 {"id":"50837","n":"Minion Damage and Command Speed","t":"small","sd":["[Minion|Minions] deal 6% increased Damage","[Minion|Minions] have 8% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["14598"]}
 ```
 
-### 51. Spirit Bond
+### 66. Catalytic Trigger
 
-- Match score: `55`
-- `id`: 51105
-- `n`: Spirit Bond
+- Match score: `45`
+- `id`: 29726
+- `n`: Catalytic Trigger
 - `t`: notable
-- `sd`: ["30% increased [Totem] Life","30% increased [Totem] Duration"]
+- `sd`: ["10% chance per [Ailments|Ailment] on Enemies you kill to gain a Cooldown use of your [Trap|Traps]"]
 
 ```json
-{"id":"51105","n":"Spirit Bond","t":"notable","sd":["30% increased [Totem] Life","30% increased [Totem] Duration"],"out":["48979","21127"]}
+{"id":"29726","n":"Catalytic Trigger","t":"notable","sd":["10% chance per [Ailments|Ailment] on Enemies you kill to gain a Cooldown use of your [Trap|Traps]"],"out":["35304"]}
 ```
 
-### 52. Cross Strike
+### 67. Cross Strike
 
 - Match score: `45`
 - `id`: 45488
@@ -2089,19 +2269,19 @@
 {"id":"45488","n":"Cross Strike","t":"notable","sd":["20% increased Accuracy Rating while [DualWield|Dual Wielding]","3% increased Movement Speed while [DualWield|Dual Wielding]"],"out":["4377"]}
 ```
 
-### 53. Dominion
+### 68. Dominion
 
 - Match score: `45`
 - `id`: 26214
 - `n`: Dominion
 - `t`: notable
-- `sd`: ["50% reduced effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]
+- `sd`: ["66% less effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]
 
 ```json
-{"id":"26214","n":"Dominion","t":"notable","sd":["50% reduced effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]}
+{"id":"26214","n":"Dominion","t":"notable","sd":["66% less effect of [Archon] [Buff|Buffs] on you","[Archon] Buffs have no recovery period after you lose one"]}
 ```
 
-### 54. Preservation
+### 69. Preservation
 
 - Match score: `45`
 - `id`: 32951
@@ -2113,7 +2293,31 @@
 {"id":"32951","n":"Preservation","t":"notable","sd":["25% increased Skill Effect Duration"],"out":["39280","41522"]}
 ```
 
-### 55. Warcry Cooldown
+### 70. Ready to Strike
+
+- Match score: `45`
+- `id`: 52308
+- `n`: Ready to Strike
+- `t`: notable
+- `sd`: ["25% reduced Movement Speed Penalty while [ReadyStance|Readied]"]
+
+```json
+{"id":"52308","n":"Ready to Strike","t":"notable","sd":["25% reduced Movement Speed Penalty while [ReadyStance|Readied]"]}
+```
+
+### 71. Strike True
+
+- Match score: `45`
+- `id`: 19183
+- `n`: Strike True
+- `t`: notable
+- `sd`: ["10% increased Area of Effect for [Attack|Attacks]","25% increased [BuffMagnitude|Magnitude] of [Bleeding] you inflict if you have consumed Bleeding [Recently]"]
+
+```json
+{"id":"19183","n":"Strike True","t":"notable","sd":["10% increased Area of Effect for [Attack|Attacks]","25% increased [BuffMagnitude|Magnitude] of [Bleeding] you inflict if you have consumed Bleeding [Recently]"],"out":["544","21397"]}
+```
+
+### 72. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 4015
@@ -2122,10 +2326,10 @@
 - `sd`: ["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]
 
 ```json
-{"id":"4015","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["47429","59466"]}
+{"id":"4015","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["59466","8600"]}
 ```
 
-### 56. Warcry Cooldown
+### 73. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 47429
@@ -2134,10 +2338,10 @@
 - `sd`: ["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]
 
 ```json
-{"id":"47429","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]}
+{"id":"47429","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["8600"]}
 ```
 
-### 57. Warcry Cooldown
+### 74. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 63979
@@ -2149,7 +2353,7 @@
 {"id":"63979","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["9750"]}
 ```
 
-### 58. Warcry Cooldown
+### 75. Warcry Cooldown
 
 - Match score: `45`
 - `id`: 9750
@@ -2161,7 +2365,7 @@
 {"id":"9750","n":"Warcry Cooldown","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["1169"]}
 ```
 
-### 59. Warcry Cooldown and Speed
+### 76. Warcry Cooldown and Speed
 
 - Match score: `45`
 - `id`: 17999
@@ -2173,7 +2377,7 @@
 {"id":"17999","n":"Warcry Cooldown and Speed","t":"small","sd":["8% increased [Warcry|Warcry] Speed","6% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["51561","42026","63979"]}
 ```
 
-### 60. Warcry Cooldown Speed
+### 77. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 38130
@@ -2185,7 +2389,7 @@
 {"id":"38130","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"]}
 ```
 
-### 61. Warcry Cooldown Speed
+### 78. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 53194
@@ -2197,7 +2401,7 @@
 {"id":"53194","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["38130"]}
 ```
 
-### 62. Warcry Cooldown Speed
+### 79. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 62200
@@ -2209,7 +2413,7 @@
 {"id":"62200","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["8460","29762"]}
 ```
 
-### 63. Warcry Cooldown Speed
+### 80. Warcry Cooldown Speed
 
 - Match score: `45`
 - `id`: 9528
@@ -2221,7 +2425,19 @@
 {"id":"9528","n":"Warcry Cooldown Speed","t":"small","sd":["10% increased [Warcry|Warcry] Cooldown Recovery Rate"],"out":["62200"]}
 ```
 
-### 64. Growing Swarm
+### 81. Avalanche
+
+- Match score: `40`
+- `id`: 26959
+- `n`: Avalanche
+- `t`: notable
+- `sd`: ["Tempests destroyed by [Projectile|Projectiles] [Trigger] Icy Slam under enemies within their radius"]
+
+```json
+{"id":"26959","n":"Avalanche","t":"notable","sd":["Tempests destroyed by [Projectile|Projectiles] [Trigger] Icy Slam under enemies within their radius"],"out":["635"]}
+```
+
+### 82. Growing Swarm
 
 - Match score: `40`
 - `id`: 14945
@@ -2233,7 +2449,19 @@
 {"id":"14945","n":"Growing Swarm","t":"notable","sd":["[Minion|Minions] have 20% increased Area of Effect","Minions have 20% increased Cooldown Recovery Rate"],"out":["34552","1447"]}
 ```
 
-### 65. Additional Spell Projectiles
+### 83. Weapon Mastery: Pinpoint
+
+- Match score: `40`
+- `id`: 49122
+- `n`: Weapon Mastery: Pinpoint
+- `t`: notable
+- `sd`: ["20% more [Ignite] duration","20% increased [CooldownRecovery|Cooldown Recovery Rate]","20% less Movement Speed Penalty from using Skills while moving"]
+
+```json
+{"id":"49122","n":"Weapon Mastery: Pinpoint","t":"notable","sd":["20% more [Ignite] duration","20% increased [CooldownRecovery|Cooldown Recovery Rate]","20% less Movement Speed Penalty from using Skills while moving"]}
+```
+
+### 84. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 22682
@@ -2245,7 +2473,7 @@
 {"id":"22682","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 66. Additional Spell Projectiles
+### 85. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 25827
@@ -2257,7 +2485,7 @@
 {"id":"25827","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["55241"]}
 ```
 
-### 67. Additional Spell Projectiles
+### 86. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 27662
@@ -2269,7 +2497,7 @@
 {"id":"27662","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 68. Additional Spell Projectiles
+### 87. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 44201
@@ -2281,7 +2509,7 @@
 {"id":"44201","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"]}
 ```
 
-### 69. Additional Spell Projectiles
+### 88. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 51565
@@ -2293,7 +2521,7 @@
 {"id":"51565","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["2335","22682"]}
 ```
 
-### 70. Additional Spell Projectiles
+### 89. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 55241
@@ -2305,7 +2533,7 @@
 {"id":"55241","n":"Additional Spell Projectiles","t":"small","sd":["4% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["38614"]}
 ```
 
-### 71. Additional Spell Projectiles
+### 90. Additional Spell Projectiles
 
 - Match score: `35`
 - `id`: 65310
@@ -2317,7 +2545,7 @@
 {"id":"65310","n":"Additional Spell Projectiles","t":"small","sd":["6% chance for [Spell] Skills to fire 2 additional [Projectile|Projectiles]"],"out":["22682"]}
 ```
 
-### 72. Ailment Chance and Duration
+### 91. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 33838
@@ -2329,7 +2557,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 73. Ailment Chance and Duration
+### 92. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 64747
@@ -2341,19 +2569,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 74. Ailment Duration
+### 93. Ailment Duration
 
 - Match score: `35`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 75. Ailment Effect and Duration
+### 94. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 1773
@@ -2365,7 +2593,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 76. Ailment Effect and Duration
+### 95. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 40918
@@ -2377,7 +2605,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 77. Ancestral Boosted Area and Damage
+### 96. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 18207
@@ -2389,7 +2617,7 @@
 {"id":"18207","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["53261"]}
 ```
 
-### 78. Ancestral Boosted Area and Damage
+### 97. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 30780
@@ -2401,7 +2629,7 @@
 {"id":"30780","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["17112","5410"]}
 ```
 
-### 79. Ancestral Boosted Area and Damage
+### 98. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 53261
@@ -2413,7 +2641,7 @@
 {"id":"53261","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["30780"]}
 ```
 
-### 80. Archon Duration
+### 99. Archon Duration
 
 - Match score: `35`
 - `id`: 32309
@@ -2425,7 +2653,7 @@
 {"id":"32309","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["59070"]}
 ```
 
-### 81. Archon Duration
+### 100. Archon Duration
 
 - Match score: `35`
 - `id`: 40929
@@ -2437,7 +2665,7 @@
 {"id":"40929","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["43633"]}
 ```
 
-### 82. Archon Duration
+### 101. Archon Duration
 
 - Match score: `35`
 - `id`: 56844
@@ -2449,7 +2677,7 @@
 {"id":"56844","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["40929"]}
 ```
 
-### 83. Archon Duration
+### 102. Archon Duration
 
 - Match score: `35`
 - `id`: 5695
@@ -2461,43 +2689,43 @@
 {"id":"5695","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["32309","50104"]}
 ```
 
-### 84. Archon Duration and Critical Damage
+### 103. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 85. Archon Duration and Critical Damage
+### 104. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 86. Archon Duration and Critical Damage
+### 105. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 87. Archon Effect and Duration
+### 106. Archon Effect and Duration
 
 - Match score: `35`
 - `id`: 40313
@@ -2509,7 +2737,7 @@
 {"id":"40313","n":"Archon Effect and Duration","t":"small","sd":["8% increased [Archon] Buff duration","5% increased effect of [Archon] [Buff|Buffs] on you"],"out":["58363","56844","3251"]}
 ```
 
-### 88. Area and Presence
+### 107. Area and Presence
 
 - Match score: `35`
 - `id`: 23364
@@ -2521,7 +2749,7 @@
 {"id":"23364","n":"Area and Presence","t":"small","sd":["9% increased [Presence|Presence] Area of Effect","3% increased Area of Effect"],"out":["33781","48614"]}
 ```
 
-### 89. Area and Presence
+### 108. Area and Presence
 
 - Match score: `35`
 - `id`: 33781
@@ -2533,7 +2761,7 @@
 {"id":"33781","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["65493"]}
 ```
 
-### 90. Area and Presence
+### 109. Area and Presence
 
 - Match score: `35`
 - `id`: 48614
@@ -2545,7 +2773,7 @@
 {"id":"48614","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["9018"]}
 ```
 
-### 91. Area and Presence
+### 110. Area and Presence
 
 - Match score: `35`
 - `id`: 65493
@@ -2557,7 +2785,7 @@
 {"id":"65493","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["43854"]}
 ```
 
-### 92. Area and Presence
+### 111. Area and Presence
 
 - Match score: `35`
 - `id`: 9018
@@ -2569,7 +2797,7 @@
 {"id":"9018","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["35918"]}
 ```
 
-### 93. Area Damage
+### 112. Area Damage
 
 - Match score: `35`
 - `id`: 1170
@@ -2581,7 +2809,7 @@
 {"id":"1170","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["58295"]}
 ```
 
-### 94. Area Damage
+### 113. Area Damage
 
 - Match score: `35`
 - `id`: 19277
@@ -2593,7 +2821,7 @@
 {"id":"19277","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["44783"]}
 ```
 
-### 95. Area Damage
+### 114. Area Damage
 
 - Match score: `35`
 - `id`: 20645
@@ -2605,7 +2833,7 @@
 {"id":"20645","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64284"]}
 ```
 
-### 96. Area Damage
+### 115. Area Damage
 
 - Match score: `35`
 - `id`: 36737
@@ -2617,7 +2845,19 @@
 {"id":"36737","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["7542"]}
 ```
 
-### 97. Area Damage
+### 116. Area Damage
+
+- Match score: `35`
+- `id`: 3980
+- `n`: Area Damage
+- `t`: small
+- `sd`: ["10% increased [Attack] Area Damage"]
+
+```json
+{"id":"3980","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1466"]}
+```
+
+### 117. Area Damage
 
 - Match score: `35`
 - `id`: 3999
@@ -2629,7 +2869,7 @@
 {"id":"3999","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37665","57863"]}
 ```
 
-### 98. Area Damage
+### 118. Area Damage
 
 - Match score: `35`
 - `id`: 41126
@@ -2641,7 +2881,7 @@
 {"id":"41126","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1170","9918"]}
 ```
 
-### 99. Area Damage
+### 119. Area Damage
 
 - Match score: `35`
 - `id`: 44783
@@ -2653,7 +2893,7 @@
 {"id":"44783","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["22949"]}
 ```
 
-### 100. Area Damage
+### 120. Area Damage
 
 - Match score: `35`
 - `id`: 53443
@@ -2663,246 +2903,6 @@
 
 ```json
 {"id":"53443","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["5710","59767"]}
-```
-
-### 101. Area Damage
-
-- Match score: `35`
-- `id`: 57405
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"57405","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64807"]}
-```
-
-### 102. Area Damage
-
-- Match score: `35`
-- `id`: 59480
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"59480","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["3999"]}
-```
-
-### 103. Area Damage
-
-- Match score: `35`
-- `id`: 61362
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased Area Damage"]
-
-```json
-{"id":"61362","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["36737"]}
-```
-
-### 104. Area Damage
-
-- Match score: `35`
-- `id`: 9918
-- `n`: Area Damage
-- `t`: small
-- `sd`: ["10% increased [Attack] Area Damage"]
-
-```json
-{"id":"9918","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["16626"]}
-```
-
-### 105. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 37665
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"37665","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["35739"]}
-```
-
-### 106. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 42410
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"42410","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["9737"]}
-```
-
-### 107. Area Damage and Companion Area of Effect
-
-- Match score: `35`
-- `id`: 12893
-- `n`: Area Damage and Companion Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"]
-
-```json
-{"id":"12893","n":"Area Damage and Companion Area of Effect","t":"small","sd":["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"],"out":["65167"]}
-```
-
-### 108. Area Damage and Companion Area of Effect
-
-- Match score: `35`
-- `id`: 65167
-- `n`: Area Damage and Companion Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"]
-
-```json
-{"id":"65167","n":"Area Damage and Companion Area of Effect","t":"small","sd":["6% increased Area Damage","[Companion|Companions] have 10% increased Area of Effect"],"out":["712"]}
-```
-
-### 109. Area of Effect
-
-- Match score: `35`
-- `id`: 17517
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["5% increased Area of Effect"]
-
-```json
-{"id":"17517","n":"Area of Effect","t":"small","sd":["5% increased Area of Effect"],"out":["13233","17655"]}
-```
-
-### 110. Area of Effect
-
-- Match score: `35`
-- `id`: 19873
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["5% increased Area of Effect"]
-
-```json
-{"id":"19873","n":"Area of Effect","t":"small","sd":["5% increased Area of Effect"],"out":["13233","17655"]}
-```
-
-### 111. Area of Effect
-
-- Match score: `35`
-- `id`: 20830
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"20830","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["37078"]}
-```
-
-### 112. Area of Effect
-
-- Match score: `35`
-- `id`: 28516
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"28516","n":"Area of Effect","t":"small","sd":["6% increased Area of Effect"],"out":["7542"]}
-```
-
-### 113. Area of Effect
-
-- Match score: `35`
-- `id`: 32599
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["6% increased Area of Effect"]
-
-```json
-{"id":"32599","n":"Area of Effect","t":"small","sd":["6% increased Area of Effect"],"out":["28516"]}
-```
-
-### 114. Area of Effect
-
-- Match score: `35`
-- `id`: 34081
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"34081","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["19370"]}
-```
-
-### 115. Area of Effect
-
-- Match score: `35`
-- `id`: 50219
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"50219","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["42035"]}
-```
-
-### 116. Area of Effect
-
-- Match score: `35`
-- `id`: 56783
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"56783","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"]}
-```
-
-### 117. Area of Effect
-
-- Match score: `35`
-- `id`: 57449
-- `n`: Area of Effect
-- `t`: small
-- `sd`: ["8% increased Area of Effect"]
-
-```json
-{"id":"57449","n":"Area of Effect","t":"small","sd":["8% increased Area of Effect"],"out":["17356","19370"]}
-```
-
-### 118. Area of Effect and Damage
-
-- Match score: `35`
-- `id`: 15913
-- `n`: Area of Effect and Damage
-- `t`: small
-- `sd`: ["4% increased Area of Effect","5% increased Area Damage"]
-
-```json
-{"id":"15913","n":"Area of Effect and Damage","t":"small","sd":["4% increased Area of Effect","5% increased Area Damage"],"out":["32599","61362","49734"]}
-```
-
-### 119. Armour Break Duration
-
-- Match score: `35`
-- `id`: 61796
-- `n`: Armour Break Duration
-- `t`: small
-- `sd`: ["20% increased [ArmourBreak|Armour Break] Duration"]
-
-```json
-{"id":"61796","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["8260"]}
-```
-
-### 120. Armour Break Duration
-
-- Match score: `35`
-- `id`: 8260
-- `n`: Armour Break Duration
-- `t`: small
-- `sd`: ["20% increased [ArmourBreak|Armour Break] Duration"]
-
-```json
-{"id":"8260","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["21453"]}
 ```
 
 ## Passive edges

@@ -1,6 +1,6 @@
 # Build Idea Pack — Support / Party Build
 
-- Generated UTC: `2026-12-10T00:53:16+00:00`
+- Generated UTC: `2026-12-11T03:23:41+00:00`
 - Idea slug: `support-party-build`
 - Purpose: Engineer party support builds focused on curses, auras, control, debuffs, and ally amplification.
 - Keywords: `support, party, ally, aura, curse, blasphemy, temporal chains, enfeeble, exposure, shock, freeze, resistance, spirit, reservation, duration, cooldown, chronomancer, witch, sorceress, debuff, control`
@@ -98,10 +98,10 @@
 - `id`: 13701
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"13701","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["17871","59538"]}
+{"id":"13701","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["17871","59538"]}
 ```
 
 ### 8. Freeze and Chill Resistance
@@ -110,10 +110,10 @@
 - `id`: 17871
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"17871","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["32672"]}
+{"id":"17871","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["32672"]}
 ```
 
 ### 9. Freeze and Chill Resistance
@@ -122,10 +122,10 @@
 - `id`: 32672
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"32672","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["4031","9928"]}
+{"id":"32672","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["4031","9928"]}
 ```
 
 ### 10. Freeze Buildup and Skill Effect Duration
@@ -152,7 +152,31 @@
 {"id":"22927","n":"Parried Debuff Magnitude and Duration","t":"small","sd":["6% increased [ParriedDebuff|Parried Debuff] [BuffMagnitude|Magnitude]","8% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["20582"]}
 ```
 
-### 12. Shock Duration
+### 12. Parry Debuff Duration
+
+- Match score: `70`
+- `id`: 29558
+- `n`: Parry Debuff Duration
+- `t`: small
+- `sd`: ["10% increased [ParriedDebuff|Parried Debuff] Duration"]
+
+```json
+{"id":"29558","n":"Parry Debuff Duration","t":"small","sd":["10% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["20827","63526"]}
+```
+
+### 13. Parry Debuff Duration
+
+- Match score: `70`
+- `id`: 31869
+- `n`: Parry Debuff Duration
+- `t`: small
+- `sd`: ["10% increased [ParriedDebuff|Parried Debuff] Duration"]
+
+```json
+{"id":"31869","n":"Parry Debuff Duration","t":"small","sd":["10% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["48635"]}
+```
+
+### 14. Shock Duration
 
 - Match score: `70`
 - `id`: 14724
@@ -164,7 +188,7 @@
 {"id":"14724","n":"Shock Duration","t":"small","sd":["20% increased [Shock] Duration"],"out":["62185"]}
 ```
 
-### 13. Shock Duration
+### 15. Shock Duration
 
 - Match score: `70`
 - `id`: 37813
@@ -176,7 +200,43 @@
 {"id":"37813","n":"Shock Duration","t":"small","sd":["20% increased [Shock] Duration"],"out":["14724","50701"]}
 ```
 
-### 14. Brain Freeze
+### 16. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 46171
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"46171","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["61421"]}
+```
+
+### 17. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 49107
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"49107","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["54562"]}
+```
+
+### 18. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 54562
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"54562","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["2745"]}
+```
+
+### 19. Brain Freeze
 
 - Match score: `45`
 - `id`: 24721
@@ -188,7 +248,7 @@
 {"id":"24721","n":"Brain Freeze","t":"notable","sd":["20% increased [Cold] Damage","Enemies [Freeze|Frozen] by you have -8% to Cold Resistance"]}
 ```
 
-### 15. Crystalline Resistance
+### 20. Crystalline Resistance
 
 - Match score: `45`
 - `id`: 32151
@@ -200,19 +260,19 @@
 {"id":"32151","n":"Crystalline Resistance","t":"notable","sd":["+1% to all [MaximumResistances|Maximum Elemental Resistances] if you have at\nleast 5 Red, Green and Blue [SupportGem|Support Gems] Socketed"]}
 ```
 
-### 16. Decrepifying Curse
+### 21. Decrepifying Curse
 
 - Match score: `45`
 - `id`: 5594
 - `n`: Decrepifying Curse
 - `t`: notable
-- `sd`: ["20% increased duration of [Ailments] you inflict against [Curse|Cursed] Enemies"]
+- `sd`: ["20% increased duration of [Ailments] you inflict against [Curse|Cursed] enemies"]
 
 ```json
-{"id":"5594","n":"Decrepifying Curse","t":"notable","sd":["20% increased duration of [Ailments] you inflict against [Curse|Cursed] Enemies"],"out":["50107","8785"]}
+{"id":"5594","n":"Decrepifying Curse","t":"notable","sd":["20% increased duration of [Ailments] you inflict against [Curse|Cursed] enemies"],"out":["50107","8785"]}
 ```
 
-### 17. Deep Freeze
+### 22. Deep Freeze
 
 - Match score: `45`
 - `id`: 16142
@@ -224,7 +284,7 @@
 {"id":"16142","n":"Deep Freeze","t":"notable","sd":["20% increased [Freeze|Freeze] Buildup","Enemies [Freeze|Frozen] by you have -8% to Cold Resistance"]}
 ```
 
-### 18. Elemental Ailment Duration
+### 23. Elemental Ailment Duration
 
 - Match score: `45`
 - `id`: 39752
@@ -236,7 +296,7 @@
 {"id":"39752","n":"Elemental Ailment Duration","t":"small","sd":["10% increased Duration of [Ignite], [Shock] and [Chill] on Enemies"],"out":["5936","38068"]}
 ```
 
-### 19. Elemental Ailment Duration
+### 24. Elemental Ailment Duration
 
 - Match score: `45`
 - `id`: 65248
@@ -248,31 +308,31 @@
 {"id":"65248","n":"Elemental Ailment Duration","t":"small","sd":["10% increased Duration of [Ignite], [Shock] and [Chill] on Enemies"]}
 ```
 
-### 20. Exposure Effect and Slow Effect
+### 25. Exposure Effect and Slow Effect
 
 - Match score: `45`
 - `id`: 17867
 - `n`: Exposure Effect and Slow Effect
 - `t`: small
-- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"]
+- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"]
 
 ```json
-{"id":"17867","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"],"out":["37092"]}
+{"id":"17867","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"],"out":["37092","54282"]}
 ```
 
-### 21. Exposure Effect and Slow Effect
+### 26. Exposure Effect and Slow Effect
 
 - Match score: `45`
 - `id`: 37092
 - `n`: Exposure Effect and Slow Effect
 - `t`: small
-- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"]
+- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"]
 
 ```json
-{"id":"37092","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"],"out":["55817"]}
+{"id":"37092","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"],"out":["55817"]}
 ```
 
-### 22. Parried Duration
+### 27. Parried Duration
 
 - Match score: `45`
 - `id`: 20582
@@ -284,7 +344,7 @@
 {"id":"20582","n":"Parried Duration","t":"small","sd":["15% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["55329"]}
 ```
 
-### 23. Parried Duration
+### 28. Parried Duration
 
 - Match score: `45`
 - `id`: 55329
@@ -296,7 +356,7 @@
 {"id":"55329","n":"Parried Duration","t":"small","sd":["15% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["42036"]}
 ```
 
-### 24. Perpetual Freeze
+### 29. Perpetual Freeze
 
 - Match score: `45`
 - `id`: 2863
@@ -308,7 +368,7 @@
 {"id":"2863","n":"Perpetual Freeze","t":"notable","sd":["20% increased [Freeze|Freeze] Buildup","15% increased [Chill] and [Freeze] Duration on Enemies","15% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]}
 ```
 
-### 25. Preservation
+### 30. Preservation
 
 - Match score: `45`
 - `id`: 32951
@@ -320,7 +380,19 @@
 {"id":"32951","n":"Preservation","t":"notable","sd":["25% increased Skill Effect Duration"],"out":["39280","41522"]}
 ```
 
-### 26. Slow Effect and Hinder Duration
+### 31. Reinforced Rallying
+
+- Match score: `45`
+- `id`: 56388
+- `n`: Reinforced Rallying
+- `t`: notable
+- `sd`: ["Banner Skills have 15% increased Aura [BuffMagnitude|Magnitudes]","Remove all Damaging Ailments on you when you place a [Banner]"]
+
+```json
+{"id":"56388","n":"Reinforced Rallying","t":"notable","sd":["Banner Skills have 15% increased Aura [BuffMagnitude|Magnitudes]","Remove all Damaging Ailments on you when you place a [Banner]"]}
+```
+
+### 32. Slow Effect and Hinder Duration
 
 - Match score: `45`
 - `id`: 44563
@@ -332,7 +404,7 @@
 {"id":"44563","n":"Slow Effect and Hinder Duration","t":"small","sd":["[Debuff|Debuffs] you inflict have 4% increased [SlowMagnitudeModifier|Slow Magnitude]","20% increased [Hinder] Duration"],"out":["59053"]}
 ```
 
-### 27. Slow Effect and Hinder Duration
+### 33. Slow Effect and Hinder Duration
 
 - Match score: `45`
 - `id`: 59053
@@ -344,19 +416,19 @@
 {"id":"59053","n":"Slow Effect and Hinder Duration","t":"small","sd":["[Debuff|Debuffs] you inflict have 4% increased [SlowMagnitudeModifier|Slow Magnitude]","20% increased [Hinder] Duration"],"out":["54805"]}
 ```
 
-### 28. Spirit Bond
+### 34. Spirit of the Wolf
 
 - Match score: `45`
-- `id`: 51105
-- `n`: Spirit Bond
+- `id`: 3348
+- `n`: Spirit of the Wolf
 - `t`: notable
-- `sd`: ["30% increased [Totem] Life","30% increased [Totem] Duration"]
+- `sd`: ["Damage [Penetration|Penetrates] 12% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","6% increased [SkillSpeed|Skill Speed] while [Shapeshift|Shapeshifted]"]
 
 ```json
-{"id":"51105","n":"Spirit Bond","t":"notable","sd":["30% increased [Totem] Life","30% increased [Totem] Duration"],"out":["48979","21127"]}
+{"id":"3348","n":"Spirit of the Wolf","t":"notable","sd":["Damage [Penetration|Penetrates] 12% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","6% increased [SkillSpeed|Skill Speed] while [Shapeshift|Shapeshifted]"],"out":["50767"]}
 ```
 
-### 29. Zone of Control
+### 35. Zone of Control
 
 - Match score: `45`
 - `id`: 50485
@@ -368,7 +440,55 @@
 {"id":"50485","n":"Zone of Control","t":"notable","sd":["20% increased Area of Effect of [Curse|Curses]","10% increased [Curse] [BuffMagnitude|Magnitudes]","Enemies you [Curse] are [Hinder|Hindered], with 15% reduced Movement Speed"],"out":["22959"]}
 ```
 
-### 30. Aftershocks
+### 36. Aftershock Chance
+
+- Match score: `35`
+- `id`: 15738
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"15738","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["52403"]}
+```
+
+### 37. Aftershock Chance
+
+- Match score: `35`
+- `id`: 40539
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"40539","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["56959","50444"]}
+```
+
+### 38. Aftershock Chance
+
+- Match score: `35`
+- `id`: 50444
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"50444","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["38345"]}
+```
+
+### 39. Aftershock Chance
+
+- Match score: `35`
+- `id`: 52403
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"52403","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["26278"]}
+```
+
+### 40. Aftershocks
 
 - Match score: `35`
 - `id`: 50253
@@ -380,7 +500,7 @@
 {"id":"50253","n":"Aftershocks","t":"notable","sd":["[Slam] Skills you use yourself have 30% increased [Aftershock] Area of Effect"]}
 ```
 
-### 31. Ailment Chance and Duration
+### 41. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 33838
@@ -392,7 +512,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 32. Ailment Chance and Duration
+### 42. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 64747
@@ -404,19 +524,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 33. Ailment Duration
+### 43. Ailment Duration
 
 - Match score: `35`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 34. Ailment Effect and Duration
+### 44. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 1773
@@ -428,7 +548,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 35. Ailment Effect and Duration
+### 45. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 40918
@@ -440,7 +560,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 36. Ailment Threshold and Companion Resistance
+### 46. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 10041
@@ -452,7 +572,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 37. Ailment Threshold and Companion Resistance
+### 47. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 23961
@@ -464,7 +584,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 38. Ailment Threshold and Companion Resistance
+### 48. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 63246
@@ -476,7 +596,7 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 39. Ally Attack and Cast Speed
+### 49. Ally Attack and Cast Speed
 
 - Match score: `35`
 - `id`: 13108
@@ -488,7 +608,7 @@
 {"id":"13108","n":"Ally Attack and Cast Speed","t":"small","sd":["3% reduced [SkillSpeed|Skill Speed]","[Allies|Allies] in your [Presence|Presence] have 6% increased [Attack|Attack] Speed","[Allies|Allies] in your [Presence|Presence] have 6% increased Cast Speed"]}
 ```
 
-### 40. Ally Attack and Cast Speed
+### 50. Ally Attack and Cast Speed
 
 - Match score: `35`
 - `id`: 49543
@@ -500,7 +620,7 @@
 {"id":"49543","n":"Ally Attack and Cast Speed","t":"small","sd":["3% reduced [SkillSpeed|Skill Speed]","[Allies|Allies] in your [Presence|Presence] have 6% increased [Attack|Attack] Speed","[Allies|Allies] in your [Presence|Presence] have 6% increased Cast Speed"],"out":["13108"]}
 ```
 
-### 41. Ally Attack Damage
+### 51. Ally Attack Damage
 
 - Match score: `35`
 - `id`: 45586
@@ -512,7 +632,7 @@
 {"id":"45586","n":"Ally Attack Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 16% increased Damage"],"out":["14761"]}
 ```
 
-### 42. Ally Damage
+### 52. Ally Damage
 
 - Match score: `35`
 - `id`: 48160
@@ -524,7 +644,7 @@
 {"id":"48160","n":"Ally Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 20% increased Damage","10% reduced Damage"],"out":["37778"]}
 ```
 
-### 43. Ally Damage
+### 53. Ally Damage
 
 - Match score: `35`
 - `id`: 63243
@@ -536,7 +656,7 @@
 {"id":"63243","n":"Ally Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 20% increased Damage","10% reduced Damage"],"out":["48160","49543"]}
 ```
 
-### 44. Archon Duration
+### 54. Archon Duration
 
 - Match score: `35`
 - `id`: 32309
@@ -548,7 +668,7 @@
 {"id":"32309","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["59070"]}
 ```
 
-### 45. Archon Duration
+### 55. Archon Duration
 
 - Match score: `35`
 - `id`: 40929
@@ -560,7 +680,7 @@
 {"id":"40929","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["43633"]}
 ```
 
-### 46. Archon Duration
+### 56. Archon Duration
 
 - Match score: `35`
 - `id`: 56844
@@ -572,7 +692,7 @@
 {"id":"56844","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["40929"]}
 ```
 
-### 47. Archon Duration
+### 57. Archon Duration
 
 - Match score: `35`
 - `id`: 5695
@@ -584,43 +704,43 @@
 {"id":"5695","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["32309","50104"]}
 ```
 
-### 48. Archon Duration and Critical Damage
+### 58. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 49. Archon Duration and Critical Damage
+### 59. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 50. Archon Duration and Critical Damage
+### 60. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 51. Archon Effect and Duration
+### 61. Archon Effect and Duration
 
 - Match score: `35`
 - `id`: 40313
@@ -632,7 +752,7 @@
 {"id":"40313","n":"Archon Effect and Duration","t":"small","sd":["8% increased [Archon] Buff duration","5% increased effect of [Archon] [Buff|Buffs] on you"],"out":["58363","56844","3251"]}
 ```
 
-### 52. Armour Break Duration
+### 62. Armour Break Duration
 
 - Match score: `35`
 - `id`: 61796
@@ -644,7 +764,7 @@
 {"id":"61796","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["8260"]}
 ```
 
-### 53. Armour Break Duration
+### 63. Armour Break Duration
 
 - Match score: `35`
 - `id`: 8260
@@ -656,7 +776,7 @@
 {"id":"8260","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["21453"]}
 ```
 
-### 54. Attack Cold Damage and Freeze Buildup
+### 64. Attack Cold Damage and Freeze Buildup
 
 - Match score: `35`
 - `id`: 10267
@@ -668,7 +788,7 @@
 {"id":"10267","n":"Attack Cold Damage and Freeze Buildup","t":"small","sd":["8% increased [Freeze|Freeze] Buildup","8% increased [Attack] Cold Damage"],"out":["8456"]}
 ```
 
-### 55. Attack Cold Damage and Freeze Buildup
+### 65. Attack Cold Damage and Freeze Buildup
 
 - Match score: `35`
 - `id`: 8456
@@ -680,7 +800,7 @@
 {"id":"8456","n":"Attack Cold Damage and Freeze Buildup","t":"small","sd":["8% increased [Freeze|Freeze] Buildup","8% increased [Attack] Cold Damage"],"out":["38329"]}
 ```
 
-### 56. Attack Damage and Skill Duration
+### 66. Attack Damage and Skill Duration
 
 - Match score: `35`
 - `id`: 25170
@@ -692,7 +812,7 @@
 {"id":"25170","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["30820"]}
 ```
 
-### 57. Attack Damage and Skill Duration
+### 67. Attack Damage and Skill Duration
 
 - Match score: `35`
 - `id`: 30820
@@ -704,7 +824,7 @@
 {"id":"30820","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["26786"]}
 ```
 
-### 58. Attack Damage with Ally
+### 68. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 10305
@@ -716,7 +836,7 @@
 {"id":"10305","n":"Attack Damage with Ally","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 8% increased Damage","8% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["45586","61490"]}
 ```
 
-### 59. Attack Damage with Ally
+### 69. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 35011
@@ -728,7 +848,7 @@
 {"id":"35011","n":"Attack Damage with Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["10305"]}
 ```
 
-### 60. Attack Damage with Ally
+### 70. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 45215
@@ -740,7 +860,7 @@
 {"id":"45215","n":"Attack Damage with Ally","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 8% increased Damage","8% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["53187"]}
 ```
 
-### 61. Attack Damage with nearby Ally
+### 71. Attack Damage with nearby Ally
 
 - Match score: `35`
 - `id`: 21871
@@ -752,7 +872,7 @@
 {"id":"21871","n":"Attack Damage with nearby Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["51847","37872","25213"]}
 ```
 
-### 62. Attack Damage with nearby Ally
+### 72. Attack Damage with nearby Ally
 
 - Match score: `35`
 - `id`: 25213
@@ -764,7 +884,7 @@
 {"id":"25213","n":"Attack Damage with nearby Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["19223"]}
 ```
 
-### 63. Attack Speed and Flask Duration
+### 73. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 45100
@@ -776,7 +896,7 @@
 {"id":"45100","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["56928"]}
 ```
 
-### 64. Attack Speed and Flask Duration
+### 74. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 56928
@@ -788,7 +908,7 @@
 {"id":"56928","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["62350"]}
 ```
 
-### 65. Attack Speed and Flask Duration
+### 75. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 62350
@@ -800,7 +920,7 @@
 {"id":"62350","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]}
 ```
 
-### 66. Aura Effect
+### 76. Aura Effect
 
 - Match score: `35`
 - `id`: 12462
@@ -812,7 +932,7 @@
 {"id":"12462","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["64299"]}
 ```
 
-### 67. Aura Effect
+### 77. Aura Effect
 
 - Match score: `35`
 - `id`: 17655
@@ -824,7 +944,7 @@
 {"id":"17655","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"]}
 ```
 
-### 68. Aura Effect
+### 78. Aura Effect
 
 - Match score: `35`
 - `id`: 45354
@@ -836,7 +956,7 @@
 {"id":"45354","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["64948","21568"]}
 ```
 
-### 69. Aura Effect
+### 79. Aura Effect
 
 - Match score: `35`
 - `id`: 48264
@@ -848,7 +968,7 @@
 {"id":"48264","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["12964"]}
 ```
 
-### 70. Aura Effect
+### 80. Aura Effect
 
 - Match score: `35`
 - `id`: 50558
@@ -860,7 +980,7 @@
 {"id":"50558","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["32194","12462"]}
 ```
 
-### 71. Aura Effect
+### 81. Aura Effect
 
 - Match score: `35`
 - `id`: 61836
@@ -872,7 +992,7 @@
 {"id":"61836","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["65243"]}
 ```
 
-### 72. Aura Effect
+### 82. Aura Effect
 
 - Match score: `35`
 - `id`: 64948
@@ -884,7 +1004,7 @@
 {"id":"64948","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["48264"]}
 ```
 
-### 73. Aura Magnitude
+### 83. Aura Magnitude
 
 - Match score: `35`
 - `id`: 12066
@@ -896,7 +1016,7 @@
 {"id":"12066","n":"Aura Magnitude","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["48734"]}
 ```
 
-### 74. Aura Magnitude
+### 84. Aura Magnitude
 
 - Match score: `35`
 - `id`: 34892
@@ -908,7 +1028,7 @@
 {"id":"34892","n":"Aura Magnitude","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["12066"]}
 ```
 
-### 75. Aura Mastery
+### 85. Aura Mastery
 
 - Match score: `35`
 - `id`: 12786
@@ -919,7 +1039,7 @@
 {"id":"12786","n":"Aura Mastery","t":"small","out":["5777","18465","64299"]}
 ```
 
-### 76. Aura Mastery
+### 86. Aura Mastery
 
 - Match score: `35`
 - `id`: 16114
@@ -930,7 +1050,7 @@
 {"id":"16114","n":"Aura Mastery","t":"small"}
 ```
 
-### 77. Aura Mastery
+### 87. Aura Mastery
 
 - Match score: `35`
 - `id`: 46421
@@ -941,7 +1061,7 @@
 {"id":"46421","n":"Aura Mastery","t":"small"}
 ```
 
-### 78. Aura Mastery
+### 88. Aura Mastery
 
 - Match score: `35`
 - `id`: 52038
@@ -952,7 +1072,7 @@
 {"id":"52038","n":"Aura Mastery","t":"small"}
 ```
 
-### 79. Aura Mastery
+### 89. Aura Mastery
 
 - Match score: `35`
 - `id`: 57775
@@ -963,7 +1083,7 @@
 {"id":"57775","n":"Aura Mastery","t":"small"}
 ```
 
-### 80. Banner Aura Effect
+### 90. Banner Aura Effect
 
 - Match score: `35`
 - `id`: 65439
@@ -975,7 +1095,7 @@
 {"id":"65439","n":"Banner Aura Effect","t":"small","sd":["Banner Skills have 12% increased Aura [BuffMagnitude|Magnitudes]"],"out":["12821"]}
 ```
 
-### 81. Banner Aura Effect
+### 91. Banner Aura Effect
 
 - Match score: `35`
 - `id`: 6623
@@ -987,7 +1107,7 @@
 {"id":"6623","n":"Banner Aura Effect","t":"small","sd":["Banner Skills have 12% increased Aura [BuffMagnitude|Magnitudes]"],"out":["12821"]}
 ```
 
-### 82. Banner Duration
+### 92. Banner Duration
 
 - Match score: `35`
 - `id`: 10835
@@ -999,7 +1119,7 @@
 {"id":"10835","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["48026","53367"]}
 ```
 
-### 83. Banner Duration
+### 93. Banner Duration
 
 - Match score: `35`
 - `id`: 11752
@@ -1011,7 +1131,7 @@
 {"id":"11752","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["62455","62258","57616"]}
 ```
 
-### 84. Banner Duration
+### 94. Banner Duration
 
 - Match score: `35`
 - `id`: 18801
@@ -1020,10 +1140,22 @@
 - `sd`: ["[Banner] Skills have 20% increased Duration"]
 
 ```json
-{"id":"18801","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["11752","63360"]}
+{"id":"18801","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["11752","63360","15182"]}
 ```
 
-### 85. Banner Duration
+### 95. Banner Duration
+
+- Match score: `35`
+- `id`: 3731
+- `n`: Banner Duration
+- `t`: small
+- `sd`: ["[Banner] Skills have 25% increased Duration"]
+
+```json
+{"id":"3731","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 25% increased Duration"],"out":["36189"]}
+```
+
+### 96. Banner Duration
 
 - Match score: `35`
 - `id`: 57616
@@ -1035,91 +1167,223 @@
 {"id":"57616","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["56388"]}
 ```
 
-### 86. Bleed Duration
+### 97. Bleed Duration
 
 - Match score: `35`
 - `id`: 48079
 - `n`: Bleed Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"]
+- `sd`: ["10% increased [Bleeding] Duration"]
 
 ```json
-{"id":"48079","n":"Bleed Duration","t":"small","sd":["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"],"out":["60014"]}
+{"id":"48079","n":"Bleed Duration","t":"small","sd":["10% increased [Bleeding] Duration"],"out":["60014"]}
 ```
 
-### 87. Bleed Duration
+### 98. Bleed Duration
 
 - Match score: `35`
 - `id`: 8248
 - `n`: Bleed Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"]
+- `sd`: ["10% increased [Bleeding] Duration"]
 
 ```json
-{"id":"8248","n":"Bleed Duration","t":"small","sd":["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"],"out":["48079"]}
+{"id":"8248","n":"Bleed Duration","t":"small","sd":["10% increased [Bleeding] Duration"],"out":["48079"]}
 ```
 
-### 88. Bleeding Duration
+### 99. Bleeding Duration
+
+- Match score: `35`
+- `id`: 10587
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"10587","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["43834","665"]}
+```
+
+### 100. Bleeding Duration
 
 - Match score: `35`
 - `id`: 13425
 - `n`: Bleeding Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration"]
+- `sd`: ["5% increased [Bleeding] Duration"]
 
 ```json
-{"id":"13425","n":"Bleeding Duration","t":"small","sd":["10% increased Bleeding Duration"],"out":["315"]}
+{"id":"13425","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["315"]}
 ```
 
-### 89. Bleeding Duration
+### 101. Bleeding Duration
+
+- Match score: `35`
+- `id`: 15899
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"15899","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["21627"]}
+```
+
+### 102. Bleeding Duration
+
+- Match score: `35`
+- `id`: 16210
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"16210","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"]}
+```
+
+### 103. Bleeding Duration
+
+- Match score: `35`
+- `id`: 19129
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"19129","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["55066","9290"]}
+```
+
+### 104. Bleeding Duration
+
+- Match score: `35`
+- `id`: 21627
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"21627","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["19796"]}
+```
+
+### 105. Bleeding Duration
+
+- Match score: `35`
+- `id`: 29941
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"29941","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["60829","28268"]}
+```
+
+### 106. Bleeding Duration
 
 - Match score: `35`
 - `id`: 315
 - `n`: Bleeding Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration"]
+- `sd`: ["5% increased [Bleeding] Duration"]
 
 ```json
-{"id":"315","n":"Bleeding Duration","t":"small","sd":["10% increased Bleeding Duration"],"out":["33216"]}
+{"id":"315","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["6655"]}
 ```
 
-### 90. Chaos Damage and Duration
+### 107. Bleeding Duration
+
+- Match score: `35`
+- `id`: 33065
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"33065","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["16210","64471"]}
+```
+
+### 108. Bleeding Duration
+
+- Match score: `35`
+- `id`: 43834
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"43834","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["16210","65523"]}
+```
+
+### 109. Bleeding Duration
+
+- Match score: `35`
+- `id`: 60829
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"60829","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["36630"]}
+```
+
+### 110. Bleeding Duration
+
+- Match score: `35`
+- `id`: 62194
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"62194","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["19129"]}
+```
+
+### 111. Bleeding Duration
+
+- Match score: `35`
+- `id`: 9857
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"9857","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["54990"]}
+```
+
+### 112. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 12419
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"12419","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["56063"]}
+{"id":"12419","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["56063"]}
 ```
 
-### 91. Chaos Damage and Duration
+### 113. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 18913
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"18913","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["12419"]}
+{"id":"18913","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["12419"]}
 ```
 
-### 92. Chaos Damage and Duration
+### 114. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 39987
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"39987","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["18913","47177"]}
+{"id":"39987","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["18913","47177"]}
 ```
 
-### 93. Chaos Damage and Resistance
+### 115. Chaos Damage and Resistance
 
 - Match score: `35`
 - `id`: 19359
@@ -1131,7 +1395,7 @@
 {"id":"19359","n":"Chaos Damage and Resistance","t":"small","sd":["5% increased [Chaos] Damage","+3% to [Resistances|Chaos Resistance]"],"out":["35095","52245"]}
 ```
 
-### 94. Chaos Damage and Resistance
+### 116. Chaos Damage and Resistance
 
 - Match score: `35`
 - `id`: 41886
@@ -1143,7 +1407,7 @@
 {"id":"41886","n":"Chaos Damage and Resistance","t":"small","sd":["5% increased [Chaos] Damage","+3% to [Resistances|Chaos Resistance]"],"out":["9663"]}
 ```
 
-### 95. Chaos Resistance
+### 117. Chaos Resistance
 
 - Match score: `35`
 - `id`: 24475
@@ -1155,7 +1419,7 @@
 {"id":"24475","n":"Chaos Resistance","t":"small","sd":["+7% to [Resistances|Chaos Resistance]"],"out":["59759"]}
 ```
 
-### 96. Chaos Resistance
+### 118. Chaos Resistance
 
 - Match score: `35`
 - `id`: 9663
@@ -1167,291 +1431,26 @@
 {"id":"9663","n":"Chaos Resistance","t":"small","sd":["+5% to [Resistances|Chaos Resistance]"],"out":["19359"]}
 ```
 
-### 97. Charge Duration
+### 119. Chaos Resistance Mastery
 
 - Match score: `35`
-- `id`: 19027
-- `n`: Charge Duration
+- `id`: 34366
+- `n`: Chaos Resistance Mastery
 - `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
 
 ```json
-{"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
+{"id":"34366","n":"Chaos Resistance Mastery","t":"small"}
 ```
 
-### 98. Charge Duration
+### 120. Chaos Resistance Mastery
 
 - Match score: `35`
-- `id`: 21156
-- `n`: Charge Duration
+- `id`: 54100
+- `n`: Chaos Resistance Mastery
 - `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
 
 ```json
-{"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
-```
-
-### 99. Charge Duration and Dexterity
-
-- Match score: `35`
-- `id`: 34623
-- `n`: Charge Duration and Dexterity
-- `t`: small
-- `sd`: ["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"]
-
-```json
-{"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
-```
-
-### 100. Charm Duration
-
-- Match score: `35`
-- `id`: 1631
-- `n`: Charm Duration
-- `t`: small
-- `sd`: ["10% increased [Charm] Effect Duration"]
-
-```json
-{"id":"1631","n":"Charm Duration","t":"small","sd":["10% increased [Charm] Effect Duration"],"out":["29049","14001"]}
-```
-
-### 101. Charm Duration
-
-- Match score: `35`
-- `id`: 29049
-- `n`: Charm Duration
-- `t`: small
-- `sd`: ["10% increased [Charm] Effect Duration"]
-
-```json
-{"id":"29049","n":"Charm Duration","t":"small","sd":["10% increased [Charm] Effect Duration"],"out":["56893"]}
-```
-
-### 102. Chill Duration
-
-- Match score: `35`
-- `id`: 13673
-- `n`: Chill Duration
-- `t`: small
-- `sd`: ["25% increased [Chill|Chill] Duration on Enemies"]
-
-```json
-{"id":"13673","n":"Chill Duration","t":"small","sd":["25% increased [Chill|Chill] Duration on Enemies"],"out":["61985"]}
-```
-
-### 103. Chill Duration
-
-- Match score: `35`
-- `id`: 29398
-- `n`: Chill Duration
-- `t`: small
-- `sd`: ["25% increased [Chill|Chill] Duration on Enemies"]
-
-```json
-{"id":"29398","n":"Chill Duration","t":"small","sd":["25% increased [Chill|Chill] Duration on Enemies"],"out":["18849"]}
-```
-
-### 104. Chill Magnitude and Duration
-
-- Match score: `35`
-- `id`: 14890
-- `n`: Chill Magnitude and Duration
-- `t`: small
-- `sd`: ["10% increased [Chill|Chill] Duration on Enemies","10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]
-
-```json
-{"id":"14890","n":"Chill Magnitude and Duration","t":"small","sd":["10% increased [Chill|Chill] Duration on Enemies","10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"],"out":["21080"]}
-```
-
-### 105. Chronomancer
-
-- Match score: `35`
-- `id`: 22147
-- `n`: Chronomancer
-- `t`: ascendancy_start
-
-```json
-{"id":"22147","n":"Chronomancer","t":"ascendancy_start","out":["18678","50219","1579","27990","43128","54194"]}
-```
-
-### 106. Cold Resistance
-
-- Match score: `35`
-- `id`: 35404
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"35404","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["43250"]}
-```
-
-### 107. Cold Resistance
-
-- Match score: `35`
-- `id`: 41414
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"41414","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["4547"]}
-```
-
-### 108. Cold Resistance
-
-- Match score: `35`
-- `id`: 8421
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"8421","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["35404"]}
-```
-
-### 109. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 22133
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"22133","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["39857"]}
-```
-
-### 110. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 35645
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"35645","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]}
-```
-
-### 111. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 6077
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"6077","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["35645"]}
-```
-
-### 112. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 761
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"761","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["22133"]}
-```
-
-### 113. Companion Reservation
-
-- Match score: `35`
-- `id`: 44699
-- `n`: Companion Reservation
-- `t`: small
-- `sd`: ["8% increased [Reservation] [Efficiency] of [Companion] Skills"]
-
-```json
-{"id":"44699","n":"Companion Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Companion] Skills"],"out":["16150"]}
-```
-
-### 114. Companion Reservation
-
-- Match score: `35`
-- `id`: 47443
-- `n`: Companion Reservation
-- `t`: small
-- `sd`: ["8% increased [Reservation] [Efficiency] of [Companion] Skills"]
-
-```json
-{"id":"47443","n":"Companion Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Companion] Skills"],"out":["31129"]}
-```
-
-### 115. Companion Resistance and Life
-
-- Match score: `35`
-- `id`: 50118
-- `n`: Companion Resistance and Life
-- `t`: small
-- `sd`: ["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"]
-
-```json
-{"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
-```
-
-### 116. Controlled Chaos
-
-- Match score: `35`
-- `id`: 30748
-- `n`: Controlled Chaos
-- `t`: notable
-- `sd`: ["Maximum [Volatility] is 30"]
-
-```json
-{"id":"30748","n":"Controlled Chaos","t":"notable","sd":["Maximum [Volatility] is 30"],"out":["21801"]}
-```
-
-### 117. Controlling Magic
-
-- Match score: `35`
-- `id`: 13823
-- `n`: Controlling Magic
-- `t`: notable
-- `sd`: ["25% increased [Critical|Critical Hit Chance] for [Spell|Spells]","[Hit|Hits] have 25% reduced [Critical|Critical Hit] Chance against you"]
-
-```json
-{"id":"13823","n":"Controlling Magic","t":"notable","sd":["25% increased [Critical|Critical Hit Chance] for [Spell|Spells]","[Hit|Hits] have 25% reduced [Critical|Critical Hit] Chance against you"],"out":["63861","32054"]}
-```
-
-### 118. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 11066
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"11066","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663"]}
-```
-
-### 119. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 12451
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"12451","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["24922"]}
-```
-
-### 120. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 14572
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"14572","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["49657","11037"]}
+{"id":"54100","n":"Chaos Resistance Mastery","t":"small"}
 ```
 
 ## Passive full compact
@@ -1537,10 +1536,10 @@
 - `id`: 13701
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"13701","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["17871","59538"]}
+{"id":"13701","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["17871","59538"]}
 ```
 
 ### 8. Freeze and Chill Resistance
@@ -1549,10 +1548,10 @@
 - `id`: 17871
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"17871","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["32672"]}
+{"id":"17871","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["32672"]}
 ```
 
 ### 9. Freeze and Chill Resistance
@@ -1561,10 +1560,10 @@
 - `id`: 32672
 - `n`: Freeze and Chill Resistance
 - `t`: small
-- `sd`: ["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"]
+- `sd`: ["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"]
 
 ```json
-{"id":"32672","n":"Freeze and Chill Resistance","t":"small","sd":["5% reduced Effect of [Chill|Chill] on you","10% increased [FreezeThreshold|Freeze Threshold]"],"out":["4031","9928"]}
+{"id":"32672","n":"Freeze and Chill Resistance","t":"small","sd":["10% increased [FreezeThreshold|Freeze Threshold]","5% reduced Effect of [Chill|Chill] on you"],"out":["4031","9928"]}
 ```
 
 ### 10. Freeze Buildup and Skill Effect Duration
@@ -1591,7 +1590,31 @@
 {"id":"22927","n":"Parried Debuff Magnitude and Duration","t":"small","sd":["6% increased [ParriedDebuff|Parried Debuff] [BuffMagnitude|Magnitude]","8% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["20582"]}
 ```
 
-### 12. Shock Duration
+### 12. Parry Debuff Duration
+
+- Match score: `70`
+- `id`: 29558
+- `n`: Parry Debuff Duration
+- `t`: small
+- `sd`: ["10% increased [ParriedDebuff|Parried Debuff] Duration"]
+
+```json
+{"id":"29558","n":"Parry Debuff Duration","t":"small","sd":["10% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["20827","63526"]}
+```
+
+### 13. Parry Debuff Duration
+
+- Match score: `70`
+- `id`: 31869
+- `n`: Parry Debuff Duration
+- `t`: small
+- `sd`: ["10% increased [ParriedDebuff|Parried Debuff] Duration"]
+
+```json
+{"id":"31869","n":"Parry Debuff Duration","t":"small","sd":["10% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["48635"]}
+```
+
+### 14. Shock Duration
 
 - Match score: `70`
 - `id`: 14724
@@ -1603,7 +1626,7 @@
 {"id":"14724","n":"Shock Duration","t":"small","sd":["20% increased [Shock] Duration"],"out":["62185"]}
 ```
 
-### 13. Shock Duration
+### 15. Shock Duration
 
 - Match score: `70`
 - `id`: 37813
@@ -1615,7 +1638,43 @@
 {"id":"37813","n":"Shock Duration","t":"small","sd":["20% increased [Shock] Duration"],"out":["14724","50701"]}
 ```
 
-### 14. Brain Freeze
+### 16. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 46171
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"46171","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["61421"]}
+```
+
+### 17. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 49107
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"49107","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["54562"]}
+```
+
+### 18. Spirit Reservation Efficiency
+
+- Match score: `70`
+- `id`: 54562
+- `n`: Spirit Reservation Efficiency
+- `t`: small
+- `sd`: ["2% increased [Spirit] [Reservation] [Efficiency] of Skills"]
+
+```json
+{"id":"54562","n":"Spirit Reservation Efficiency","t":"small","sd":["2% increased [Spirit] [Reservation] [Efficiency] of Skills"],"out":["2745"]}
+```
+
+### 19. Brain Freeze
 
 - Match score: `45`
 - `id`: 24721
@@ -1627,7 +1686,7 @@
 {"id":"24721","n":"Brain Freeze","t":"notable","sd":["20% increased [Cold] Damage","Enemies [Freeze|Frozen] by you have -8% to Cold Resistance"]}
 ```
 
-### 15. Crystalline Resistance
+### 20. Crystalline Resistance
 
 - Match score: `45`
 - `id`: 32151
@@ -1639,19 +1698,19 @@
 {"id":"32151","n":"Crystalline Resistance","t":"notable","sd":["+1% to all [MaximumResistances|Maximum Elemental Resistances] if you have at\nleast 5 Red, Green and Blue [SupportGem|Support Gems] Socketed"]}
 ```
 
-### 16. Decrepifying Curse
+### 21. Decrepifying Curse
 
 - Match score: `45`
 - `id`: 5594
 - `n`: Decrepifying Curse
 - `t`: notable
-- `sd`: ["20% increased duration of [Ailments] you inflict against [Curse|Cursed] Enemies"]
+- `sd`: ["20% increased duration of [Ailments] you inflict against [Curse|Cursed] enemies"]
 
 ```json
-{"id":"5594","n":"Decrepifying Curse","t":"notable","sd":["20% increased duration of [Ailments] you inflict against [Curse|Cursed] Enemies"],"out":["50107","8785"]}
+{"id":"5594","n":"Decrepifying Curse","t":"notable","sd":["20% increased duration of [Ailments] you inflict against [Curse|Cursed] enemies"],"out":["50107","8785"]}
 ```
 
-### 17. Deep Freeze
+### 22. Deep Freeze
 
 - Match score: `45`
 - `id`: 16142
@@ -1663,7 +1722,7 @@
 {"id":"16142","n":"Deep Freeze","t":"notable","sd":["20% increased [Freeze|Freeze] Buildup","Enemies [Freeze|Frozen] by you have -8% to Cold Resistance"]}
 ```
 
-### 18. Elemental Ailment Duration
+### 23. Elemental Ailment Duration
 
 - Match score: `45`
 - `id`: 39752
@@ -1675,7 +1734,7 @@
 {"id":"39752","n":"Elemental Ailment Duration","t":"small","sd":["10% increased Duration of [Ignite], [Shock] and [Chill] on Enemies"],"out":["5936","38068"]}
 ```
 
-### 19. Elemental Ailment Duration
+### 24. Elemental Ailment Duration
 
 - Match score: `45`
 - `id`: 65248
@@ -1687,31 +1746,31 @@
 {"id":"65248","n":"Elemental Ailment Duration","t":"small","sd":["10% increased Duration of [Ignite], [Shock] and [Chill] on Enemies"]}
 ```
 
-### 20. Exposure Effect and Slow Effect
+### 25. Exposure Effect and Slow Effect
 
 - Match score: `45`
 - `id`: 17867
 - `n`: Exposure Effect and Slow Effect
 - `t`: small
-- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"]
+- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"]
 
 ```json
-{"id":"17867","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"],"out":["37092"]}
+{"id":"17867","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"],"out":["37092","54282"]}
 ```
 
-### 21. Exposure Effect and Slow Effect
+### 26. Exposure Effect and Slow Effect
 
 - Match score: `45`
 - `id`: 37092
 - `n`: Exposure Effect and Slow Effect
 - `t`: small
-- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"]
+- `sd`: ["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"]
 
 ```json
-{"id":"37092","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","7% increased [Exposure] Effect"],"out":["55817"]}
+{"id":"37092","n":"Exposure Effect and Slow Effect","t":"small","sd":["[Debuff|Debuffs] you inflict have 7% increased [SlowMagnitudeModifier|Slow Magnitude]","10% increased [Exposure] Effect"],"out":["55817"]}
 ```
 
-### 22. Parried Duration
+### 27. Parried Duration
 
 - Match score: `45`
 - `id`: 20582
@@ -1723,7 +1782,7 @@
 {"id":"20582","n":"Parried Duration","t":"small","sd":["15% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["55329"]}
 ```
 
-### 23. Parried Duration
+### 28. Parried Duration
 
 - Match score: `45`
 - `id`: 55329
@@ -1735,7 +1794,7 @@
 {"id":"55329","n":"Parried Duration","t":"small","sd":["15% increased [ParriedDebuff|Parried Debuff] Duration"],"out":["42036"]}
 ```
 
-### 24. Perpetual Freeze
+### 29. Perpetual Freeze
 
 - Match score: `45`
 - `id`: 2863
@@ -1747,7 +1806,7 @@
 {"id":"2863","n":"Perpetual Freeze","t":"notable","sd":["20% increased [Freeze|Freeze] Buildup","15% increased [Chill] and [Freeze] Duration on Enemies","15% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]}
 ```
 
-### 25. Preservation
+### 30. Preservation
 
 - Match score: `45`
 - `id`: 32951
@@ -1759,7 +1818,19 @@
 {"id":"32951","n":"Preservation","t":"notable","sd":["25% increased Skill Effect Duration"],"out":["39280","41522"]}
 ```
 
-### 26. Slow Effect and Hinder Duration
+### 31. Reinforced Rallying
+
+- Match score: `45`
+- `id`: 56388
+- `n`: Reinforced Rallying
+- `t`: notable
+- `sd`: ["Banner Skills have 15% increased Aura [BuffMagnitude|Magnitudes]","Remove all Damaging Ailments on you when you place a [Banner]"]
+
+```json
+{"id":"56388","n":"Reinforced Rallying","t":"notable","sd":["Banner Skills have 15% increased Aura [BuffMagnitude|Magnitudes]","Remove all Damaging Ailments on you when you place a [Banner]"]}
+```
+
+### 32. Slow Effect and Hinder Duration
 
 - Match score: `45`
 - `id`: 44563
@@ -1771,7 +1842,7 @@
 {"id":"44563","n":"Slow Effect and Hinder Duration","t":"small","sd":["[Debuff|Debuffs] you inflict have 4% increased [SlowMagnitudeModifier|Slow Magnitude]","20% increased [Hinder] Duration"],"out":["59053"]}
 ```
 
-### 27. Slow Effect and Hinder Duration
+### 33. Slow Effect and Hinder Duration
 
 - Match score: `45`
 - `id`: 59053
@@ -1783,19 +1854,19 @@
 {"id":"59053","n":"Slow Effect and Hinder Duration","t":"small","sd":["[Debuff|Debuffs] you inflict have 4% increased [SlowMagnitudeModifier|Slow Magnitude]","20% increased [Hinder] Duration"],"out":["54805"]}
 ```
 
-### 28. Spirit Bond
+### 34. Spirit of the Wolf
 
 - Match score: `45`
-- `id`: 51105
-- `n`: Spirit Bond
+- `id`: 3348
+- `n`: Spirit of the Wolf
 - `t`: notable
-- `sd`: ["30% increased [Totem] Life","30% increased [Totem] Duration"]
+- `sd`: ["Damage [Penetration|Penetrates] 12% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","6% increased [SkillSpeed|Skill Speed] while [Shapeshift|Shapeshifted]"]
 
 ```json
-{"id":"51105","n":"Spirit Bond","t":"notable","sd":["30% increased [Totem] Life","30% increased [Totem] Duration"],"out":["48979","21127"]}
+{"id":"3348","n":"Spirit of the Wolf","t":"notable","sd":["Damage [Penetration|Penetrates] 12% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","6% increased [SkillSpeed|Skill Speed] while [Shapeshift|Shapeshifted]"],"out":["50767"]}
 ```
 
-### 29. Zone of Control
+### 35. Zone of Control
 
 - Match score: `45`
 - `id`: 50485
@@ -1807,7 +1878,55 @@
 {"id":"50485","n":"Zone of Control","t":"notable","sd":["20% increased Area of Effect of [Curse|Curses]","10% increased [Curse] [BuffMagnitude|Magnitudes]","Enemies you [Curse] are [Hinder|Hindered], with 15% reduced Movement Speed"],"out":["22959"]}
 ```
 
-### 30. Aftershocks
+### 36. Aftershock Chance
+
+- Match score: `35`
+- `id`: 15738
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"15738","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["52403"]}
+```
+
+### 37. Aftershock Chance
+
+- Match score: `35`
+- `id`: 40539
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"40539","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["56959","50444"]}
+```
+
+### 38. Aftershock Chance
+
+- Match score: `35`
+- `id`: 50444
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"50444","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["38345"]}
+```
+
+### 39. Aftershock Chance
+
+- Match score: `35`
+- `id`: 52403
+- `n`: Aftershock Chance
+- `t`: small
+- `sd`: ["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"]
+
+```json
+{"id":"52403","n":"Aftershock Chance","t":"small","sd":["5% [Surpassing] chance for [Slam] Skills you use yourself to cause an [Aftershock]"],"out":["26278"]}
+```
+
+### 40. Aftershocks
 
 - Match score: `35`
 - `id`: 50253
@@ -1819,7 +1938,7 @@
 {"id":"50253","n":"Aftershocks","t":"notable","sd":["[Slam] Skills you use yourself have 30% increased [Aftershock] Area of Effect"]}
 ```
 
-### 31. Ailment Chance and Duration
+### 41. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 33838
@@ -1831,7 +1950,7 @@
 {"id":"33838","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["46182"]}
 ```
 
-### 32. Ailment Chance and Duration
+### 42. Ailment Chance and Duration
 
 - Match score: `35`
 - `id`: 64747
@@ -1843,19 +1962,19 @@
 {"id":"64747","n":"Ailment Chance and Duration","t":"small","sd":["6% increased chance to inflict [Ailments]","6% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["33838"]}
 ```
 
-### 33. Ailment Duration
+### 43. Ailment Duration
 
 - Match score: `35`
 - `id`: 15839
 - `n`: Ailment Duration
 - `t`: small
-- `sd`: ["10% increased Duration of [Ailments|Ailments] on Beasts"]
+- `sd`: ["10% increased duration of [Ailments|Ailments] on Beasts"]
 
 ```json
-{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased Duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
+{"id":"15839","n":"Ailment Duration","t":"small","sd":["10% increased duration of [Ailments|Ailments] on Beasts"],"out":["60085"]}
 ```
 
-### 34. Ailment Effect and Duration
+### 44. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 1773
@@ -1867,7 +1986,7 @@
 {"id":"1773","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["51213"]}
 ```
 
-### 35. Ailment Effect and Duration
+### 45. Ailment Effect and Duration
 
 - Match score: `35`
 - `id`: 40918
@@ -1879,7 +1998,7 @@
 {"id":"40918","n":"Ailment Effect and Duration","t":"small","sd":["5% increased [BuffMagnitude|Magnitude] of [Ailments] you inflict","5% increased Duration of [DamagingAilments|Damaging Ailments] on Enemies"],"out":["1773"]}
 ```
 
-### 36. Ailment Threshold and Companion Resistance
+### 46. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 10041
@@ -1891,7 +2010,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 37. Ailment Threshold and Companion Resistance
+### 47. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 23961
@@ -1903,7 +2022,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 38. Ailment Threshold and Companion Resistance
+### 48. Ailment Threshold and Companion Resistance
 
 - Match score: `35`
 - `id`: 63246
@@ -1915,7 +2034,7 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 39. Ally Attack and Cast Speed
+### 49. Ally Attack and Cast Speed
 
 - Match score: `35`
 - `id`: 13108
@@ -1927,7 +2046,7 @@
 {"id":"13108","n":"Ally Attack and Cast Speed","t":"small","sd":["3% reduced [SkillSpeed|Skill Speed]","[Allies|Allies] in your [Presence|Presence] have 6% increased [Attack|Attack] Speed","[Allies|Allies] in your [Presence|Presence] have 6% increased Cast Speed"]}
 ```
 
-### 40. Ally Attack and Cast Speed
+### 50. Ally Attack and Cast Speed
 
 - Match score: `35`
 - `id`: 49543
@@ -1939,7 +2058,7 @@
 {"id":"49543","n":"Ally Attack and Cast Speed","t":"small","sd":["3% reduced [SkillSpeed|Skill Speed]","[Allies|Allies] in your [Presence|Presence] have 6% increased [Attack|Attack] Speed","[Allies|Allies] in your [Presence|Presence] have 6% increased Cast Speed"],"out":["13108"]}
 ```
 
-### 41. Ally Attack Damage
+### 51. Ally Attack Damage
 
 - Match score: `35`
 - `id`: 45586
@@ -1951,7 +2070,7 @@
 {"id":"45586","n":"Ally Attack Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 16% increased Damage"],"out":["14761"]}
 ```
 
-### 42. Ally Damage
+### 52. Ally Damage
 
 - Match score: `35`
 - `id`: 48160
@@ -1963,7 +2082,7 @@
 {"id":"48160","n":"Ally Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 20% increased Damage","10% reduced Damage"],"out":["37778"]}
 ```
 
-### 43. Ally Damage
+### 53. Ally Damage
 
 - Match score: `35`
 - `id`: 63243
@@ -1975,7 +2094,7 @@
 {"id":"63243","n":"Ally Damage","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 20% increased Damage","10% reduced Damage"],"out":["48160","49543"]}
 ```
 
-### 44. Archon Duration
+### 54. Archon Duration
 
 - Match score: `35`
 - `id`: 32309
@@ -1987,7 +2106,7 @@
 {"id":"32309","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["59070"]}
 ```
 
-### 45. Archon Duration
+### 55. Archon Duration
 
 - Match score: `35`
 - `id`: 40929
@@ -1999,7 +2118,7 @@
 {"id":"40929","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["43633"]}
 ```
 
-### 46. Archon Duration
+### 56. Archon Duration
 
 - Match score: `35`
 - `id`: 56844
@@ -2011,7 +2130,7 @@
 {"id":"56844","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["40929"]}
 ```
 
-### 47. Archon Duration
+### 57. Archon Duration
 
 - Match score: `35`
 - `id`: 5695
@@ -2023,43 +2142,43 @@
 {"id":"5695","n":"Archon Duration","t":"small","sd":["15% increased [Archon] Buff duration"],"out":["32309","50104"]}
 ```
 
-### 48. Archon Duration and Critical Damage
+### 58. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
-### 49. Archon Duration and Critical Damage
+### 59. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
-### 50. Archon Duration and Critical Damage
+### 60. Archon Duration and Critical Damage
 
 - Match score: `35`
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 51. Archon Effect and Duration
+### 61. Archon Effect and Duration
 
 - Match score: `35`
 - `id`: 40313
@@ -2071,7 +2190,7 @@
 {"id":"40313","n":"Archon Effect and Duration","t":"small","sd":["8% increased [Archon] Buff duration","5% increased effect of [Archon] [Buff|Buffs] on you"],"out":["58363","56844","3251"]}
 ```
 
-### 52. Armour Break Duration
+### 62. Armour Break Duration
 
 - Match score: `35`
 - `id`: 61796
@@ -2083,7 +2202,7 @@
 {"id":"61796","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["8260"]}
 ```
 
-### 53. Armour Break Duration
+### 63. Armour Break Duration
 
 - Match score: `35`
 - `id`: 8260
@@ -2095,7 +2214,7 @@
 {"id":"8260","n":"Armour Break Duration","t":"small","sd":["20% increased [ArmourBreak|Armour Break] Duration"],"out":["21453"]}
 ```
 
-### 54. Attack Cold Damage and Freeze Buildup
+### 64. Attack Cold Damage and Freeze Buildup
 
 - Match score: `35`
 - `id`: 10267
@@ -2107,7 +2226,7 @@
 {"id":"10267","n":"Attack Cold Damage and Freeze Buildup","t":"small","sd":["8% increased [Freeze|Freeze] Buildup","8% increased [Attack] Cold Damage"],"out":["8456"]}
 ```
 
-### 55. Attack Cold Damage and Freeze Buildup
+### 65. Attack Cold Damage and Freeze Buildup
 
 - Match score: `35`
 - `id`: 8456
@@ -2119,7 +2238,7 @@
 {"id":"8456","n":"Attack Cold Damage and Freeze Buildup","t":"small","sd":["8% increased [Freeze|Freeze] Buildup","8% increased [Attack] Cold Damage"],"out":["38329"]}
 ```
 
-### 56. Attack Damage and Skill Duration
+### 66. Attack Damage and Skill Duration
 
 - Match score: `35`
 - `id`: 25170
@@ -2131,7 +2250,7 @@
 {"id":"25170","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["30820"]}
 ```
 
-### 57. Attack Damage and Skill Duration
+### 67. Attack Damage and Skill Duration
 
 - Match score: `35`
 - `id`: 30820
@@ -2143,7 +2262,7 @@
 {"id":"30820","n":"Attack Damage and Skill Duration","t":"small","sd":["8% increased [Attack] Damage","8% increased Skill Effect Duration"],"out":["26786"]}
 ```
 
-### 58. Attack Damage with Ally
+### 68. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 10305
@@ -2155,7 +2274,7 @@
 {"id":"10305","n":"Attack Damage with Ally","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 8% increased Damage","8% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["45586","61490"]}
 ```
 
-### 59. Attack Damage with Ally
+### 69. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 35011
@@ -2167,7 +2286,7 @@
 {"id":"35011","n":"Attack Damage with Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["10305"]}
 ```
 
-### 60. Attack Damage with Ally
+### 70. Attack Damage with Ally
 
 - Match score: `35`
 - `id`: 45215
@@ -2179,7 +2298,7 @@
 {"id":"45215","n":"Attack Damage with Ally","t":"small","sd":["[Allies|Allies] in your [Presence|Presence] deal 8% increased Damage","8% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["53187"]}
 ```
 
-### 61. Attack Damage with nearby Ally
+### 71. Attack Damage with nearby Ally
 
 - Match score: `35`
 - `id`: 21871
@@ -2191,7 +2310,7 @@
 {"id":"21871","n":"Attack Damage with nearby Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["51847","37872","25213"]}
 ```
 
-### 62. Attack Damage with nearby Ally
+### 72. Attack Damage with nearby Ally
 
 - Match score: `35`
 - `id`: 25213
@@ -2203,7 +2322,7 @@
 {"id":"25213","n":"Attack Damage with nearby Ally","t":"small","sd":["16% increased [Attack|Attack] Damage while you have an [Allies|Ally] in your [Presence|Presence]"],"out":["19223"]}
 ```
 
-### 63. Attack Speed and Flask Duration
+### 73. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 45100
@@ -2215,7 +2334,7 @@
 {"id":"45100","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["56928"]}
 ```
 
-### 64. Attack Speed and Flask Duration
+### 74. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 56928
@@ -2227,7 +2346,7 @@
 {"id":"56928","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"],"out":["62350"]}
 ```
 
-### 65. Attack Speed and Flask Duration
+### 75. Attack Speed and Flask Duration
 
 - Match score: `35`
 - `id`: 62350
@@ -2239,7 +2358,7 @@
 {"id":"62350","n":"Attack Speed and Flask Duration","t":"small","sd":["5% increased [Flask|Flask] Effect Duration","2% increased [Attack] Speed"]}
 ```
 
-### 66. Aura Effect
+### 76. Aura Effect
 
 - Match score: `35`
 - `id`: 12462
@@ -2251,7 +2370,7 @@
 {"id":"12462","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["64299"]}
 ```
 
-### 67. Aura Effect
+### 77. Aura Effect
 
 - Match score: `35`
 - `id`: 17655
@@ -2263,7 +2382,7 @@
 {"id":"17655","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"]}
 ```
 
-### 68. Aura Effect
+### 78. Aura Effect
 
 - Match score: `35`
 - `id`: 45354
@@ -2275,7 +2394,7 @@
 {"id":"45354","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["64948","21568"]}
 ```
 
-### 69. Aura Effect
+### 79. Aura Effect
 
 - Match score: `35`
 - `id`: 48264
@@ -2287,7 +2406,7 @@
 {"id":"48264","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["12964"]}
 ```
 
-### 70. Aura Effect
+### 80. Aura Effect
 
 - Match score: `35`
 - `id`: 50558
@@ -2299,7 +2418,7 @@
 {"id":"50558","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["32194","12462"]}
 ```
 
-### 71. Aura Effect
+### 81. Aura Effect
 
 - Match score: `35`
 - `id`: 61836
@@ -2311,7 +2430,7 @@
 {"id":"61836","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["65243"]}
 ```
 
-### 72. Aura Effect
+### 82. Aura Effect
 
 - Match score: `35`
 - `id`: 64948
@@ -2323,7 +2442,7 @@
 {"id":"64948","n":"Aura Effect","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["48264"]}
 ```
 
-### 73. Aura Magnitude
+### 83. Aura Magnitude
 
 - Match score: `35`
 - `id`: 12066
@@ -2335,7 +2454,7 @@
 {"id":"12066","n":"Aura Magnitude","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["48734"]}
 ```
 
-### 74. Aura Magnitude
+### 84. Aura Magnitude
 
 - Match score: `35`
 - `id`: 34892
@@ -2347,7 +2466,7 @@
 {"id":"34892","n":"Aura Magnitude","t":"small","sd":["[Aura] Skills have 5% increased [BuffMagnitude|Magnitudes]"],"out":["12066"]}
 ```
 
-### 75. Aura Mastery
+### 85. Aura Mastery
 
 - Match score: `35`
 - `id`: 12786
@@ -2358,7 +2477,7 @@
 {"id":"12786","n":"Aura Mastery","t":"small","out":["5777","18465","64299"]}
 ```
 
-### 76. Aura Mastery
+### 86. Aura Mastery
 
 - Match score: `35`
 - `id`: 16114
@@ -2369,7 +2488,7 @@
 {"id":"16114","n":"Aura Mastery","t":"small"}
 ```
 
-### 77. Aura Mastery
+### 87. Aura Mastery
 
 - Match score: `35`
 - `id`: 46421
@@ -2380,7 +2499,7 @@
 {"id":"46421","n":"Aura Mastery","t":"small"}
 ```
 
-### 78. Aura Mastery
+### 88. Aura Mastery
 
 - Match score: `35`
 - `id`: 52038
@@ -2391,7 +2510,7 @@
 {"id":"52038","n":"Aura Mastery","t":"small"}
 ```
 
-### 79. Aura Mastery
+### 89. Aura Mastery
 
 - Match score: `35`
 - `id`: 57775
@@ -2402,7 +2521,7 @@
 {"id":"57775","n":"Aura Mastery","t":"small"}
 ```
 
-### 80. Banner Aura Effect
+### 90. Banner Aura Effect
 
 - Match score: `35`
 - `id`: 65439
@@ -2414,7 +2533,7 @@
 {"id":"65439","n":"Banner Aura Effect","t":"small","sd":["Banner Skills have 12% increased Aura [BuffMagnitude|Magnitudes]"],"out":["12821"]}
 ```
 
-### 81. Banner Aura Effect
+### 91. Banner Aura Effect
 
 - Match score: `35`
 - `id`: 6623
@@ -2426,7 +2545,7 @@
 {"id":"6623","n":"Banner Aura Effect","t":"small","sd":["Banner Skills have 12% increased Aura [BuffMagnitude|Magnitudes]"],"out":["12821"]}
 ```
 
-### 82. Banner Duration
+### 92. Banner Duration
 
 - Match score: `35`
 - `id`: 10835
@@ -2438,7 +2557,7 @@
 {"id":"10835","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["48026","53367"]}
 ```
 
-### 83. Banner Duration
+### 93. Banner Duration
 
 - Match score: `35`
 - `id`: 11752
@@ -2450,7 +2569,7 @@
 {"id":"11752","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["62455","62258","57616"]}
 ```
 
-### 84. Banner Duration
+### 94. Banner Duration
 
 - Match score: `35`
 - `id`: 18801
@@ -2459,10 +2578,22 @@
 - `sd`: ["[Banner] Skills have 20% increased Duration"]
 
 ```json
-{"id":"18801","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["11752","63360"]}
+{"id":"18801","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["11752","63360","15182"]}
 ```
 
-### 85. Banner Duration
+### 95. Banner Duration
+
+- Match score: `35`
+- `id`: 3731
+- `n`: Banner Duration
+- `t`: small
+- `sd`: ["[Banner] Skills have 25% increased Duration"]
+
+```json
+{"id":"3731","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 25% increased Duration"],"out":["36189"]}
+```
+
+### 96. Banner Duration
 
 - Match score: `35`
 - `id`: 57616
@@ -2474,91 +2605,223 @@
 {"id":"57616","n":"Banner Duration","t":"small","sd":["[Banner] Skills have 20% increased Duration"],"out":["56388"]}
 ```
 
-### 86. Bleed Duration
+### 97. Bleed Duration
 
 - Match score: `35`
 - `id`: 48079
 - `n`: Bleed Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"]
+- `sd`: ["10% increased [Bleeding] Duration"]
 
 ```json
-{"id":"48079","n":"Bleed Duration","t":"small","sd":["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"],"out":["60014"]}
+{"id":"48079","n":"Bleed Duration","t":"small","sd":["10% increased [Bleeding] Duration"],"out":["60014"]}
 ```
 
-### 87. Bleed Duration
+### 98. Bleed Duration
 
 - Match score: `35`
 - `id`: 8248
 - `n`: Bleed Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"]
+- `sd`: ["10% increased [Bleeding] Duration"]
 
 ```json
-{"id":"8248","n":"Bleed Duration","t":"small","sd":["10% increased Bleeding Duration","20% chance for [Attack] [Hit|Hits] to apply [Incision]"],"out":["48079"]}
+{"id":"8248","n":"Bleed Duration","t":"small","sd":["10% increased [Bleeding] Duration"],"out":["48079"]}
 ```
 
-### 88. Bleeding Duration
+### 99. Bleeding Duration
+
+- Match score: `35`
+- `id`: 10587
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"10587","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["43834","665"]}
+```
+
+### 100. Bleeding Duration
 
 - Match score: `35`
 - `id`: 13425
 - `n`: Bleeding Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration"]
+- `sd`: ["5% increased [Bleeding] Duration"]
 
 ```json
-{"id":"13425","n":"Bleeding Duration","t":"small","sd":["10% increased Bleeding Duration"],"out":["315"]}
+{"id":"13425","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["315"]}
 ```
 
-### 89. Bleeding Duration
+### 101. Bleeding Duration
+
+- Match score: `35`
+- `id`: 15899
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"15899","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["21627"]}
+```
+
+### 102. Bleeding Duration
+
+- Match score: `35`
+- `id`: 16210
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"16210","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"]}
+```
+
+### 103. Bleeding Duration
+
+- Match score: `35`
+- `id`: 19129
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"19129","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["55066","9290"]}
+```
+
+### 104. Bleeding Duration
+
+- Match score: `35`
+- `id`: 21627
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"21627","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["19796"]}
+```
+
+### 105. Bleeding Duration
+
+- Match score: `35`
+- `id`: 29941
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"29941","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["60829","28268"]}
+```
+
+### 106. Bleeding Duration
 
 - Match score: `35`
 - `id`: 315
 - `n`: Bleeding Duration
 - `t`: small
-- `sd`: ["10% increased Bleeding Duration"]
+- `sd`: ["5% increased [Bleeding] Duration"]
 
 ```json
-{"id":"315","n":"Bleeding Duration","t":"small","sd":["10% increased Bleeding Duration"],"out":["33216"]}
+{"id":"315","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["6655"]}
 ```
 
-### 90. Chaos Damage and Duration
+### 107. Bleeding Duration
+
+- Match score: `35`
+- `id`: 33065
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"33065","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["16210","64471"]}
+```
+
+### 108. Bleeding Duration
+
+- Match score: `35`
+- `id`: 43834
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"43834","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["16210","65523"]}
+```
+
+### 109. Bleeding Duration
+
+- Match score: `35`
+- `id`: 60829
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"60829","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["36630"]}
+```
+
+### 110. Bleeding Duration
+
+- Match score: `35`
+- `id`: 62194
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"62194","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["19129"]}
+```
+
+### 111. Bleeding Duration
+
+- Match score: `35`
+- `id`: 9857
+- `n`: Bleeding Duration
+- `t`: small
+- `sd`: ["5% increased [Bleeding] Duration"]
+
+```json
+{"id":"9857","n":"Bleeding Duration","t":"small","sd":["5% increased [Bleeding] Duration"],"out":["54990"]}
+```
+
+### 112. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 12419
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"12419","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["56063"]}
+{"id":"12419","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["56063"]}
 ```
 
-### 91. Chaos Damage and Duration
+### 113. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 18913
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"18913","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["12419"]}
+{"id":"18913","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["12419"]}
 ```
 
-### 92. Chaos Damage and Duration
+### 114. Chaos Damage and Duration
 
 - Match score: `35`
 - `id`: 39987
 - `n`: Chaos Damage and Duration
 - `t`: small
-- `sd`: ["5% increased [Chaos] Damage","5% increased Skill Effect Duration"]
+- `sd`: ["7% increased [Chaos] Damage","5% increased Skill Effect Duration"]
 
 ```json
-{"id":"39987","n":"Chaos Damage and Duration","t":"small","sd":["5% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["18913","47177"]}
+{"id":"39987","n":"Chaos Damage and Duration","t":"small","sd":["7% increased [Chaos] Damage","5% increased Skill Effect Duration"],"out":["18913","47177"]}
 ```
 
-### 93. Chaos Damage and Resistance
+### 115. Chaos Damage and Resistance
 
 - Match score: `35`
 - `id`: 19359
@@ -2570,7 +2833,7 @@
 {"id":"19359","n":"Chaos Damage and Resistance","t":"small","sd":["5% increased [Chaos] Damage","+3% to [Resistances|Chaos Resistance]"],"out":["35095","52245"]}
 ```
 
-### 94. Chaos Damage and Resistance
+### 116. Chaos Damage and Resistance
 
 - Match score: `35`
 - `id`: 41886
@@ -2582,7 +2845,7 @@
 {"id":"41886","n":"Chaos Damage and Resistance","t":"small","sd":["5% increased [Chaos] Damage","+3% to [Resistances|Chaos Resistance]"],"out":["9663"]}
 ```
 
-### 95. Chaos Resistance
+### 117. Chaos Resistance
 
 - Match score: `35`
 - `id`: 24475
@@ -2594,7 +2857,7 @@
 {"id":"24475","n":"Chaos Resistance","t":"small","sd":["+7% to [Resistances|Chaos Resistance]"],"out":["59759"]}
 ```
 
-### 96. Chaos Resistance
+### 118. Chaos Resistance
 
 - Match score: `35`
 - `id`: 9663
@@ -2606,291 +2869,26 @@
 {"id":"9663","n":"Chaos Resistance","t":"small","sd":["+5% to [Resistances|Chaos Resistance]"],"out":["19359"]}
 ```
 
-### 97. Charge Duration
+### 119. Chaos Resistance Mastery
 
 - Match score: `35`
-- `id`: 19027
-- `n`: Charge Duration
+- `id`: 34366
+- `n`: Chaos Resistance Mastery
 - `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
 
 ```json
-{"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
+{"id":"34366","n":"Chaos Resistance Mastery","t":"small"}
 ```
 
-### 98. Charge Duration
+### 120. Chaos Resistance Mastery
 
 - Match score: `35`
-- `id`: 21156
-- `n`: Charge Duration
+- `id`: 54100
+- `n`: Chaos Resistance Mastery
 - `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
 
 ```json
-{"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
-```
-
-### 99. Charge Duration and Dexterity
-
-- Match score: `35`
-- `id`: 34623
-- `n`: Charge Duration and Dexterity
-- `t`: small
-- `sd`: ["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"]
-
-```json
-{"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
-```
-
-### 100. Charm Duration
-
-- Match score: `35`
-- `id`: 1631
-- `n`: Charm Duration
-- `t`: small
-- `sd`: ["10% increased [Charm] Effect Duration"]
-
-```json
-{"id":"1631","n":"Charm Duration","t":"small","sd":["10% increased [Charm] Effect Duration"],"out":["29049","14001"]}
-```
-
-### 101. Charm Duration
-
-- Match score: `35`
-- `id`: 29049
-- `n`: Charm Duration
-- `t`: small
-- `sd`: ["10% increased [Charm] Effect Duration"]
-
-```json
-{"id":"29049","n":"Charm Duration","t":"small","sd":["10% increased [Charm] Effect Duration"],"out":["56893"]}
-```
-
-### 102. Chill Duration
-
-- Match score: `35`
-- `id`: 13673
-- `n`: Chill Duration
-- `t`: small
-- `sd`: ["25% increased [Chill|Chill] Duration on Enemies"]
-
-```json
-{"id":"13673","n":"Chill Duration","t":"small","sd":["25% increased [Chill|Chill] Duration on Enemies"],"out":["61985"]}
-```
-
-### 103. Chill Duration
-
-- Match score: `35`
-- `id`: 29398
-- `n`: Chill Duration
-- `t`: small
-- `sd`: ["25% increased [Chill|Chill] Duration on Enemies"]
-
-```json
-{"id":"29398","n":"Chill Duration","t":"small","sd":["25% increased [Chill|Chill] Duration on Enemies"],"out":["18849"]}
-```
-
-### 104. Chill Magnitude and Duration
-
-- Match score: `35`
-- `id`: 14890
-- `n`: Chill Magnitude and Duration
-- `t`: small
-- `sd`: ["10% increased [Chill|Chill] Duration on Enemies","10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]
-
-```json
-{"id":"14890","n":"Chill Magnitude and Duration","t":"small","sd":["10% increased [Chill|Chill] Duration on Enemies","10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"],"out":["21080"]}
-```
-
-### 105. Chronomancer
-
-- Match score: `35`
-- `id`: 22147
-- `n`: Chronomancer
-- `t`: ascendancy_start
-
-```json
-{"id":"22147","n":"Chronomancer","t":"ascendancy_start","out":["18678","50219","1579","27990","43128","54194"]}
-```
-
-### 106. Cold Resistance
-
-- Match score: `35`
-- `id`: 35404
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"35404","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["43250"]}
-```
-
-### 107. Cold Resistance
-
-- Match score: `35`
-- `id`: 41414
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"41414","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["4547"]}
-```
-
-### 108. Cold Resistance
-
-- Match score: `35`
-- `id`: 8421
-- `n`: Cold Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Cold Resistance]"]
-
-```json
-{"id":"8421","n":"Cold Resistance","t":"small","sd":["+5% to [Resistances|Cold Resistance]"],"out":["35404"]}
-```
-
-### 109. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 22133
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"22133","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["39857"]}
-```
-
-### 110. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 35645
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"35645","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]}
-```
-
-### 111. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 6077
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"6077","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 20% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["35645"]}
-```
-
-### 112. Command Skill Cooldown
-
-- Match score: `35`
-- `id`: 761
-- `n`: Command Skill Cooldown
-- `t`: small
-- `sd`: ["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"]
-
-```json
-{"id":"761","n":"Command Skill Cooldown","t":"small","sd":["[Minion|Minions] have 25% increased [CooldownRecovery|Cooldown Recovery Rate] for [Command] Skills"],"out":["22133"]}
-```
-
-### 113. Companion Reservation
-
-- Match score: `35`
-- `id`: 44699
-- `n`: Companion Reservation
-- `t`: small
-- `sd`: ["8% increased [Reservation] [Efficiency] of [Companion] Skills"]
-
-```json
-{"id":"44699","n":"Companion Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Companion] Skills"],"out":["16150"]}
-```
-
-### 114. Companion Reservation
-
-- Match score: `35`
-- `id`: 47443
-- `n`: Companion Reservation
-- `t`: small
-- `sd`: ["8% increased [Reservation] [Efficiency] of [Companion] Skills"]
-
-```json
-{"id":"47443","n":"Companion Reservation","t":"small","sd":["8% increased [Reservation] [Efficiency] of [Companion] Skills"],"out":["31129"]}
-```
-
-### 115. Companion Resistance and Life
-
-- Match score: `35`
-- `id`: 50118
-- `n`: Companion Resistance and Life
-- `t`: small
-- `sd`: ["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"]
-
-```json
-{"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
-```
-
-### 116. Controlled Chaos
-
-- Match score: `35`
-- `id`: 30748
-- `n`: Controlled Chaos
-- `t`: notable
-- `sd`: ["Maximum [Volatility] is 30"]
-
-```json
-{"id":"30748","n":"Controlled Chaos","t":"notable","sd":["Maximum [Volatility] is 30"],"out":["21801"]}
-```
-
-### 117. Controlling Magic
-
-- Match score: `35`
-- `id`: 13823
-- `n`: Controlling Magic
-- `t`: notable
-- `sd`: ["25% increased [Critical|Critical Hit Chance] for [Spell|Spells]","[Hit|Hits] have 25% reduced [Critical|Critical Hit] Chance against you"]
-
-```json
-{"id":"13823","n":"Controlling Magic","t":"notable","sd":["25% increased [Critical|Critical Hit Chance] for [Spell|Spells]","[Hit|Hits] have 25% reduced [Critical|Critical Hit] Chance against you"],"out":["63861","32054"]}
-```
-
-### 118. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 11066
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"11066","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["26663"]}
-```
-
-### 119. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 12451
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"12451","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["24922"]}
-```
-
-### 120. Cooldown Recovery Rate
-
-- Match score: `35`
-- `id`: 14572
-- `n`: Cooldown Recovery Rate
-- `t`: small
-- `sd`: ["5% increased [CooldownRecovery|Cooldown Recovery Rate]"]
-
-```json
-{"id":"14572","n":"Cooldown Recovery Rate","t":"small","sd":["5% increased [CooldownRecovery|Cooldown Recovery Rate]"],"out":["49657","11037"]}
+{"id":"54100","n":"Chaos Resistance Mastery","t":"small"}
 ```
 
 ## Passive edges

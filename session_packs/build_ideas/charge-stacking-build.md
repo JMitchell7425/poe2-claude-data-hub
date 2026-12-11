@@ -1,6 +1,6 @@
 # Build Idea Pack — Charge-Stacking Build
 
-- Generated UTC: `2026-12-10T00:53:14+00:00`
+- Generated UTC: `2026-12-11T03:23:39+00:00`
 - Idea slug: `charge-stacking-build`
 - Purpose: Engineer around power, frenzy, endurance, charge generation, charge consumption, and charge scaling.
 - Keywords: `charge, charges, power charge, frenzy charge, endurance charge, gain charge, consume charge, maximum charge, critical, crit, duration, killing palm, charge profusion, overflowing power, damage, speed, boss, clear`
@@ -26,10 +26,10 @@
 - `id`: 30615
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]}
+{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]}
 ```
 
 ### 2. Critical Damage when consuming a Power Charge
@@ -38,10 +38,10 @@
 - `id`: 3336
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["30615"]}
+{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["30615"]}
 ```
 
 ### 3. Critical Damage when consuming a Power Charge
@@ -50,10 +50,10 @@
 - `id`: 36231
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["3336","31765"]}
+{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["3336","31765"]}
 ```
 
 ### 4. Archon Duration and Critical Damage
@@ -62,10 +62,10 @@
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
 ### 5. Archon Duration and Critical Damage
@@ -74,10 +74,10 @@
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
 ### 6. Archon Duration and Critical Damage
@@ -86,13 +86,73 @@
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 7. Endurance Charge Duration
+### 7. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 11472
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"11472","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["19880","40270"]}
+```
+
+### 8. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 19880
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"19880","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["59390"]}
+```
+
+### 9. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 27078
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"27078","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["30323","35604"]}
+```
+
+### 10. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 35604
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"35604","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["9005"]}
+```
+
+### 11. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 59390
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"59390","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["11472"]}
+```
+
+### 12. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 21390
@@ -104,7 +164,7 @@
 {"id":"21390","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["7972"]}
 ```
 
-### 8. Endurance Charge Duration
+### 13. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 25229
@@ -116,7 +176,7 @@
 {"id":"25229","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["21390"]}
 ```
 
-### 9. Endurance Charge Duration
+### 14. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 7972
@@ -128,67 +188,67 @@
 {"id":"7972","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["25229","5663"]}
 ```
 
-### 10. Endurance Charge Duration and Armour
+### 15. Endurance Charge Duration and Armour
 
 - Match score: `115`
 - `id`: 11027
 - `n`: Endurance Charge Duration and Armour
 - `t`: small
-- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
+- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"11027","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["59433"]}
+{"id":"11027","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["59433"]}
 ```
 
-### 11. Endurance Charge Duration and Armour
+### 16. Endurance Charge Duration and Armour
 
 - Match score: `115`
 - `id`: 41701
 - `n`: Endurance Charge Duration and Armour
 - `t`: small
-- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
+- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"41701","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["11741","11027"]}
+{"id":"41701","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["11741","11027"]}
 ```
 
-### 12. Fire Damage when consuming an Endurance Charge
+### 17. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 15494
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"15494","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["1865","43584"]}
+{"id":"15494","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["1865","43584"]}
 ```
 
-### 13. Fire Damage when consuming an Endurance Charge
+### 18. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 1865
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"1865","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["54934"]}
+{"id":"1865","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["54934","51921"]}
 ```
 
-### 14. Fire Damage when consuming an Endurance Charge
+### 19. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 54934
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"54934","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["15494"]}
+{"id":"54934","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["15494"]}
 ```
 
-### 15. Frenzy Charge Duration
+### 20. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 13341
@@ -197,10 +257,22 @@
 - `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
 
 ```json
-{"id":"13341","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["63255","56841","18451"]}
+{"id":"13341","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["56841","18451","63255"]}
 ```
 
-### 16. Frenzy Charge Duration
+### 21. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 151
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"151","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["6274"]}
+```
+
+### 22. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 18451
@@ -212,7 +284,7 @@
 {"id":"18451","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
 ```
 
-### 17. Frenzy Charge Duration
+### 23. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 24210
@@ -224,7 +296,7 @@
 {"id":"24210","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["26932"]}
 ```
 
-### 18. Frenzy Charge Duration
+### 24. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 24295
@@ -236,7 +308,7 @@
 {"id":"24295","n":"Frenzy Charge Duration","t":"small","sd":["25% increased [Charges|Frenzy Charge] Duration"],"out":["37336"]}
 ```
 
-### 19. Frenzy Charge Duration
+### 25. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 26932
@@ -248,7 +320,19 @@
 {"id":"26932","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["34543"]}
 ```
 
-### 20. Frenzy Charge Duration
+### 26. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 34747
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"34747","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["151","6274"]}
+```
+
+### 27. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 35801
@@ -260,7 +344,7 @@
 {"id":"35801","n":"Frenzy Charge Duration","t":"small","sd":["25% increased [Charges|Frenzy Charge] Duration"],"out":["23508"]}
 ```
 
-### 21. Frenzy Charge Duration
+### 28. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 41873
@@ -272,7 +356,7 @@
 {"id":"41873","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
 ```
 
-### 22. Frenzy Charge Duration
+### 29. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 55995
@@ -284,7 +368,7 @@
 {"id":"55995","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["41873"]}
 ```
 
-### 23. Frenzy Charge Duration
+### 30. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 56841
@@ -296,7 +380,7 @@
 {"id":"56841","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["18451"]}
 ```
 
-### 24. Frenzy Charge Duration
+### 31. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 57970
@@ -308,43 +392,91 @@
 {"id":"57970","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["55995","21537"]}
 ```
 
-### 25. Infusion and Power Charge Duration
+### 32. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 6274
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"6274","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
+```
+
+### 33. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 44188
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
+{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
 ```
 
-### 26. Infusion and Power Charge Duration
+### 34. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 51892
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
+{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
 ```
 
-### 27. Infusion and Power Charge Duration
+### 35. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 64427
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]}
+{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]}
 ```
 
-### 28. Power Charge Duration
+### 36. Power Charge Duration
+
+- Match score: `115`
+- `id`: 13777
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"13777","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["38532"]}
+```
+
+### 37. Power Charge Duration
+
+- Match score: `115`
+- `id`: 20791
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"20791","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["13777","11741"]}
+```
+
+### 38. Power Charge Duration
+
+- Match score: `115`
+- `id`: 21327
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"21327","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56876"]}
+```
+
+### 39. Power Charge Duration
 
 - Match score: `115`
 - `id`: 24812
@@ -356,7 +488,19 @@
 {"id":"24812","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["64643"]}
 ```
 
-### 29. Power Charge Duration
+### 40. Power Charge Duration
+
+- Match score: `115`
+- `id`: 46380
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"46380","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["21327"]}
+```
+
+### 41. Power Charge Duration
 
 - Match score: `115`
 - `id`: 56360
@@ -368,7 +512,19 @@
 {"id":"56360","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["24812"]}
 ```
 
-### 30. Power Charge Duration
+### 42. Power Charge Duration
+
+- Match score: `115`
+- `id`: 56876
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"56876","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["46380"]}
+```
+
+### 43. Power Charge Duration
 
 - Match score: `115`
 - `id`: 64643
@@ -380,55 +536,31 @@
 {"id":"64643","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56360","27176"]}
 ```
 
-### 31. Power Charge Duration and Energy Shield
-
-- Match score: `115`
-- `id`: 13777
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"13777","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["38532"]}
-```
-
-### 32. Power Charge Duration and Energy Shield
-
-- Match score: `115`
-- `id`: 20791
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"20791","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["13777","11741"]}
-```
-
-### 33. Attack and Cast Speed on Critical
+### 44. Ambush Critical Damage
 
 - Match score: `105`
-- `id`: 20236
-- `n`: Attack and Cast Speed on Critical
+- `id`: 52630
+- `n`: Ambush Critical Damage
 - `t`: small
-- `sd`: ["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"20236","n":"Attack and Cast Speed on Critical","t":"small","sd":["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["4346"]}
+{"id":"52630","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61800","28371"]}
 ```
 
-### 34. Attack Critical Damage
+### 45. Ambush Critical Damage
 
 - Match score: `105`
-- `id`: 19802
-- `n`: Attack Critical Damage
+- `id`: 61800
+- `n`: Ambush Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"19802","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64399"]}
+{"id":"61800","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 35. Attack Critical Damage
+### 46. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 26176
@@ -440,19 +572,43 @@
 {"id":"26176","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["43650"]}
 ```
 
-### 36. Attack Critical Damage
+### 47. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 2936
+- `id`: 32562
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"2936","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["13407"]}
+{"id":"32562","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["28722","3436","19802"]}
 ```
 
-### 37. Attack Critical Damage
+### 48. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 3436
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"3436","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["54254"]}
+```
+
+### 49. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 40097
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"40097","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64321"]}
+```
+
+### 50. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 53386
@@ -464,79 +620,115 @@
 {"id":"53386","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["57388"]}
 ```
 
-### 38. Attack Critical Damage
+### 51. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 64399
+- `id`: 54254
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"64399","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["2511"]}
+{"id":"54254","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["40097"]}
 ```
 
-### 39. Ballista Critical Damage
+### 52. Ballista Critical Damage
 
 - Match score: `105`
 - `id`: 56897
 - `n`: Ballista Critical Damage
 - `t`: small
-- `sd`: ["10% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["10% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 40. Ballista Critical Strike and Damage
+### 53. Ballista Critical Damage
 
 - Match score: `105`
 - `id`: 63828
-- `n`: Ballista Critical Strike and Damage
+- `n`: Ballista Critical Damage
 - `t`: small
-- `sd`: ["6% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Ballista] [Critical|Critical Hit Chance]"]
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"63828","n":"Ballista Critical Strike and Damage","t":"small","sd":["6% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Ballista] [Critical|Critical Hit Chance]"]}
+{"id":"63828","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 41. Bow Critical Damage
+### 54. Bow Critical Damage
 
 - Match score: `105`
 - `id`: 25586
 - `n`: Bow Critical Damage
 - `t`: small
-- `sd`: ["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
 
 ```json
-{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
+{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
 ```
 
-### 42. Bow Critical Damage
+### 55. Bow Critical Damage
 
 - Match score: `105`
 - `id`: 38993
 - `n`: Bow Critical Damage
 - `t`: small
-- `sd`: ["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
 
 ```json
-{"id":"38993","n":"Bow Critical Damage","t":"small","sd":["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["21112"]}
+{"id":"38993","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["21112"]}
 ```
 
-### 43. Critical Chance and Damage
+### 56. Critical Bleeding Damage
 
 - Match score: `105`
-- `id`: 43650
-- `n`: Critical Chance and Damage
+- `id`: 23786
+- `n`: Critical Bleeding Damage
 - `t`: small
-- `sd`: ["8% increased [CriticalDamageBonus|Critical Damage Bonus]","5% increased [Critical|Critical Hit Chance]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"43650","n":"Critical Chance and Damage","t":"small","sd":["8% increased [CriticalDamageBonus|Critical Damage Bonus]","5% increased [Critical|Critical Hit Chance]"],"out":["21070","53386"]}
+{"id":"23786","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["33391"]}
 ```
 
-### 44. Critical Damage
+### 57. Critical Bleeding Damage
+
+- Match score: `105`
+- `id`: 39570
+- `n`: Critical Bleeding Damage
+- `t`: small
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"39570","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["49394"]}
+```
+
+### 58. Critical Bleeding Damage
+
+- Match score: `105`
+- `id`: 49394
+- `n`: Critical Bleeding Damage
+- `t`: small
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"49394","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["23786"]}
+```
+
+### 59. Critical Bleeding Damage and Bleeding Damage
+
+- Match score: `105`
+- `id`: 33391
+- `n`: Critical Bleeding Damage and Bleeding Damage
+- `t`: small
+- `sd`: ["8% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict","10% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"33391","n":"Critical Bleeding Damage and Bleeding Damage","t":"small","sd":["8% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict","10% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["56330","49661"]}
+```
+
+### 60. Critical Damage
 
 - Match score: `105`
 - `id`: 13419
@@ -548,7 +740,19 @@
 {"id":"13419","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["14958"]}
 ```
 
-### 45. Critical Damage
+### 61. Critical Damage
+
+- Match score: `105`
+- `id`: 14958
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
+
+```json
+{"id":"14958","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["17548"]}
+```
+
+### 62. Critical Damage
 
 - Match score: `105`
 - `id`: 20024
@@ -560,31 +764,19 @@
 {"id":"20024","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["44223"]}
 ```
 
-### 46. Critical Damage
+### 63. Critical Damage
 
 - Match score: `105`
-- `id`: 21779
+- `id`: 21017
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"21779","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["57204"]}
+{"id":"21017","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["26969","55789"]}
 ```
 
-### 47. Critical Damage
-
-- Match score: `105`
-- `id`: 23040
-- `n`: Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"23040","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["38493"]}
-```
-
-### 48. Critical Damage
+### 64. Critical Damage
 
 - Match score: `105`
 - `id`: 23915
@@ -596,19 +788,19 @@
 {"id":"23915","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["41529"]}
 ```
 
-### 49. Critical Damage
+### 65. Critical Damage
 
 - Match score: `105`
-- `id`: 28021
+- `id`: 26319
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"28021","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["9782"]}
+{"id":"26319","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["30990"]}
 ```
 
-### 50. Critical Damage
+### 66. Critical Damage
 
 - Match score: `105`
 - `id`: 28223
@@ -620,7 +812,7 @@
 {"id":"28223","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["6100"]}
 ```
 
-### 51. Critical Damage
+### 67. Critical Damage
 
 - Match score: `105`
 - `id`: 29959
@@ -632,7 +824,19 @@
 {"id":"29959","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["6891","60362"]}
 ```
 
-### 52. Critical Damage
+### 68. Critical Damage
+
+- Match score: `105`
+- `id`: 32660
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"32660","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 69. Critical Damage
 
 - Match score: `105`
 - `id`: 3458
@@ -644,7 +848,7 @@
 {"id":"3458","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["45609"]}
 ```
 
-### 53. Critical Damage
+### 70. Critical Damage
 
 - Match score: `105`
 - `id`: 34621
@@ -656,7 +860,7 @@
 {"id":"34621","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["38541"]}
 ```
 
-### 54. Critical Damage
+### 71. Critical Damage
 
 - Match score: `105`
 - `id`: 36602
@@ -668,19 +872,31 @@
 {"id":"36602","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["18465"]}
 ```
 
-### 55. Critical Damage
+### 72. Critical Damage
 
 - Match score: `105`
-- `id`: 38493
+- `id`: 38541
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"38493","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["55621"]}
+{"id":"38541","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61601"]}
 ```
 
-### 56. Critical Damage
+### 73. Critical Damage
+
+- Match score: `105`
+- `id`: 39540
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"39540","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["55933","50558"]}
+```
+
+### 74. Critical Damage
 
 - Match score: `105`
 - `id`: 39569
@@ -689,10 +905,10 @@
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"39569","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["35901","3458","7353"]}
+{"id":"39569","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["3458","7353"]}
 ```
 
-### 57. Critical Damage
+### 75. Critical Damage
 
 - Match score: `105`
 - `id`: 41529
@@ -704,7 +920,19 @@
 {"id":"41529","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["21380"]}
 ```
 
-### 58. Critical Damage
+### 76. Critical Damage
+
+- Match score: `105`
+- `id`: 4157
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"4157","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["49220"]}
+```
+
+### 77. Critical Damage
 
 - Match score: `105`
 - `id`: 41665
@@ -716,7 +944,7 @@
 {"id":"41665","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["50562"]}
 ```
 
-### 59. Critical Damage
+### 78. Critical Damage
 
 - Match score: `105`
 - `id`: 44223
@@ -728,7 +956,31 @@
 {"id":"44223","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 60. Critical Damage
+### 79. Critical Damage
+
+- Match score: `105`
+- `id`: 44357
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"44357","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["63713"]}
+```
+
+### 80. Critical Damage
+
+- Match score: `105`
+- `id`: 44420
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"44420","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28021"]}
+```
+
+### 81. Critical Damage
 
 - Match score: `105`
 - `id`: 45609
@@ -740,19 +992,19 @@
 {"id":"45609","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 61. Critical Damage
+### 82. Critical Damage
 
 - Match score: `105`
-- `id`: 535
+- `id`: 55088
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"535","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34621"]}
+{"id":"55088","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61196"]}
 ```
 
-### 62. Critical Damage
+### 83. Critical Damage
 
 - Match score: `105`
 - `id`: 55596
@@ -764,7 +1016,7 @@
 {"id":"55596","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["8509"]}
 ```
 
-### 63. Critical Damage
+### 84. Critical Damage
 
 - Match score: `105`
 - `id`: 55789
@@ -776,7 +1028,19 @@
 {"id":"55789","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["41665"]}
 ```
 
-### 64. Critical Damage
+### 85. Critical Damage
+
+- Match score: `105`
+- `id`: 57181
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"57181","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["52448"]}
+```
+
+### 86. Critical Damage
 
 - Match score: `105`
 - `id`: 59039
@@ -788,19 +1052,19 @@
 {"id":"59039","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28223"]}
 ```
 
-### 65. Critical Damage
+### 87. Critical Damage
 
 - Match score: `105`
-- `id`: 59061
+- `id`: 59256
 - `n`: Critical Damage
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"59061","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["28267"]}
+{"id":"59256","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["8531"]}
 ```
 
-### 66. Critical Damage
+### 88. Critical Damage
 
 - Match score: `105`
 - `id`: 60362
@@ -812,7 +1076,7 @@
 {"id":"60362","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["56265"]}
 ```
 
-### 67. Critical Damage
+### 89. Critical Damage
 
 - Match score: `105`
 - `id`: 6100
@@ -824,7 +1088,7 @@
 {"id":"6100","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["20963"]}
 ```
 
-### 68. Critical Damage
+### 90. Critical Damage
 
 - Match score: `105`
 - `id`: 630
@@ -836,7 +1100,7 @@
 {"id":"630","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["13419"]}
 ```
 
-### 69. Critical Damage
+### 91. Critical Damage
 
 - Match score: `105`
 - `id`: 6891
@@ -848,31 +1112,103 @@
 {"id":"6891","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["56265"]}
 ```
 
-### 70. Critical Damage
+### 92. Critical Damage
 
 - Match score: `105`
-- `id`: 8509
-- `n`: Critical Damage
-- `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
-
-```json
-{"id":"8509","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["59061"]}
-```
-
-### 71. Critical Damage
-
-- Match score: `105`
-- `id`: 9782
+- `id`: 8631
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"9782","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["20677"]}
+{"id":"8631","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["32660","59256","30979"]}
 ```
 
-### 72. Critical Damage Bonus on You
+### 93. Critical Damage against Enemies exited your Presence Recently
+
+- Match score: `105`
+- `id`: 11509
+- `n`: Critical Damage against Enemies exited your Presence Recently
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"]
+
+```json
+{"id":"11509","n":"Critical Damage against Enemies exited your Presence Recently","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"],"out":["7465"]}
+```
+
+### 94. Critical Damage against Enemies exited your Presence Recently
+
+- Match score: `105`
+- `id`: 7465
+- `n`: Critical Damage against Enemies exited your Presence Recently
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"]
+
+```json
+{"id":"7465","n":"Critical Damage against Enemies exited your Presence Recently","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"],"out":["17664"]}
+```
+
+### 95. Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 21070
+- `n`: Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"21070","n":"Critical Damage against Stunned Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["57388"]}
+```
+
+### 96. Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 35048
+- `n`: Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"35048","n":"Critical Damage against Stunned Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["43650"]}
+```
+
+### 97. Critical Damage and Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 43650
+- `n`: Critical Damage and Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"43650","n":"Critical Damage and Critical Damage against Stunned Enemies","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["21070","53386"]}
+```
+
+### 98. Critical Damage and reduced Armour, Evasion and Energy Shield
+
+- Match score: `105`
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
+
+```json
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
+```
+
+### 99. Critical Damage and reduced Armour, Evasion and Energy Shield
+
+- Match score: `105`
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
+
+```json
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
+```
+
+### 100. Critical Damage Bonus on You
 
 - Match score: `105`
 - `id`: 25092
@@ -884,79 +1220,175 @@
 {"id":"25092","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 12% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34313"]}
 ```
 
-### 73. Critical Damage vs Full Life
+### 101. Critical Damage Bonus on You
 
 - Match score: `105`
-- `id`: 52630
-- `n`: Critical Damage vs Full Life
+- `id`: 59061
+- `n`: Critical Damage Bonus on You
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"52630","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"],"out":["61800","28371"]}
+{"id":"59061","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28267"]}
 ```
 
-### 74. Critical Damage vs Full Life
+### 102. Critical Damage Bonus on You
 
 - Match score: `105`
-- `id`: 61800
-- `n`: Critical Damage vs Full Life
+- `id`: 8509
+- `n`: Critical Damage Bonus on You
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"61800","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]}
+{"id":"8509","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["59061"]}
 ```
 
-### 75. Dagger Critical Damage
+### 103. Critical Damage while Readied
+
+- Match score: `105`
+- `id`: 38663
+- `n`: Critical Damage while Readied
+- `t`: small
+- `sd`: ["Skills used while [ReadyStance|Readied] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"38663","n":"Critical Damage while Readied","t":"small","sd":["Skills used while [ReadyStance|Readied] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["3516","39564","49618"]}
+```
+
+### 104. Critical Hit Damage
+
+- Match score: `105`
+- `id`: 30990
+- `n`: Critical Hit Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"30990","n":"Critical Hit Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["58939"]}
+```
+
+### 105. Critical Hit Damage
+
+- Match score: `105`
+- `id`: 33946
+- `n`: Critical Hit Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"33946","n":"Critical Hit Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34074","57227"]}
+```
+
+### 106. Critical Hit Damage against Bleeding Enemies
+
+- Match score: `105`
+- `id`: 57227
+- `n`: Critical Hit Damage against Bleeding Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against [Bleeding] Enemies"]
+
+```json
+{"id":"57227","n":"Critical Hit Damage against Bleeding Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against [Bleeding] Enemies"],"out":["23259"]}
+```
+
+### 107. Crossbow Critical Damage
+
+- Match score: `105`
+- `id`: 31763
+- `n`: Crossbow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"]
+
+```json
+{"id":"31763","n":"Crossbow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"],"out":["54127"]}
+```
+
+### 108. Crossbow Critical Damage
+
+- Match score: `105`
+- `id`: 33415
+- `n`: Crossbow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"]
+
+```json
+{"id":"33415","n":"Crossbow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"],"out":["31763"]}
+```
+
+### 109. Dagger Critical Damage
 
 - Match score: `105`
 - `id`: 35755
 - `n`: Dagger Critical Damage
 - `t`: small
-- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
 
 ```json
-{"id":"35755","n":"Dagger Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["54058"]}
+{"id":"35755","n":"Dagger Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["54058"]}
 ```
 
-### 76. Dagger Critical Damage
+### 110. Dagger Critical Damage
 
 - Match score: `105`
 - `id`: 54058
 - `n`: Dagger Critical Damage
 - `t`: small
-- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
 
 ```json
-{"id":"54058","n":"Dagger Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["62001"]}
+{"id":"54058","n":"Dagger Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["62001"]}
 ```
 
-### 77. Damage and Criticals vs Dazed Enemies
+### 111. Flask Charges and Physical Damage
 
 - Match score: `105`
-- `id`: 21945
-- `n`: Damage and Criticals vs Dazed Enemies
+- `id`: 10733
+- `n`: Flask Charges and Physical Damage
 - `t`: small
-- `sd`: ["5% chance to [Daze] on [Hit]"]
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
 
 ```json
-{"id":"21945","n":"Damage and Criticals vs Dazed Enemies","t":"small","sd":["5% chance to [Daze] on [Hit]"],"out":["61718","26572","39128","54545"]}
+{"id":"10733","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["38025","42118"]}
 ```
 
-### 78. Damage on Critical
+### 112. Flask Charges and Physical Damage
 
 - Match score: `105`
-- `id`: 4519
-- `n`: Damage on Critical
+- `id`: 34282
+- `n`: Flask Charges and Physical Damage
 - `t`: small
-- `sd`: ["10% increased Damage if you've dealt a [Critical|Critical Hit] [Recently]"]
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
 
 ```json
-{"id":"4519","n":"Damage on Critical","t":"small","sd":["10% increased Damage if you've dealt a [Critical|Critical Hit] [Recently]"],"out":["13724"]}
+{"id":"34282","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["1594"]}
 ```
 
-### 79. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 113. Flask Charges and Physical Damage
+
+- Match score: `105`
+- `id`: 44553
+- `n`: Flask Charges and Physical Damage
+- `t`: small
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
+
+```json
+{"id":"44553","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["4743"]}
+```
+
+### 114. Flask Charges and Physical Damage
+
+- Match score: `105`
+- `id`: 4743
+- `n`: Flask Charges and Physical Damage
+- `t`: small
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
+
+```json
+{"id":"4743","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["10733"]}
+```
+
+### 115. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 12601
@@ -968,7 +1400,7 @@
 {"id":"12601","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"],"out":["50908","35745"]}
 ```
 
-### 80. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 116. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 35745
@@ -980,7 +1412,7 @@
 {"id":"35745","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"]}
 ```
 
-### 81. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 117. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 483
@@ -992,7 +1424,7 @@
 {"id":"483","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"],"out":["12601","35745"]}
 ```
 
-### 82. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 118. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 25058
@@ -1004,7 +1436,7 @@
 {"id":"25058","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["48828","4681"]}
 ```
 
-### 83. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 119. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 4681
@@ -1016,7 +1448,7 @@
 {"id":"4681","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["48828","26228"]}
 ```
 
-### 84. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 120. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 48828
@@ -1026,438 +1458,6 @@
 
 ```json
 {"id":"48828","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["34840"]}
-```
-
-### 85. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 13228
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"13228","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["43486"]}
-```
-
-### 86. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 39102
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"39102","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["13228"]}
-```
-
-### 87. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 43486
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"43486","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["54289","39102"]}
-```
-
-### 88. Invocation Critical Damage
-
-- Match score: `105`
-- `id`: 16024
-- `n`: Invocation Critical Damage
-- `t`: small
-- `sd`: ["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"16024","n":"Invocation Critical Damage","t":"small","sd":["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["29288"]}
-```
-
-### 89. Minion Critical Damage
-
-- Match score: `105`
-- `id`: 34199
-- `n`: Minion Critical Damage
-- `t`: small
-- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"34199","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
-```
-
-### 90. Minion Critical Damage
-
-- Match score: `105`
-- `id`: 43557
-- `n`: Minion Critical Damage
-- `t`: small
-- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"43557","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
-```
-
-### 91. Physical Damage and Critical Chance
-
-- Match score: `105`
-- `id`: 1599
-- `n`: Physical Damage and Critical Chance
-- `t`: small
-- `sd`: ["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"]
-
-```json
-{"id":"1599","n":"Physical Damage and Critical Chance","t":"small","sd":["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"],"out":["31286"]}
-```
-
-### 92. Physical Damage and Critical Chance
-
-- Match score: `105`
-- `id`: 35173
-- `n`: Physical Damage and Critical Chance
-- `t`: small
-- `sd`: ["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"]
-
-```json
-{"id":"35173","n":"Physical Damage and Critical Chance","t":"small","sd":["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"],"out":["1599"]}
-```
-
-### 93. Quarterstaff Critical Damage
-
-- Match score: `105`
-- `id`: 52399
-- `n`: Quarterstaff Critical Damage
-- `t`: small
-- `sd`: ["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"]
-
-```json
-{"id":"52399","n":"Quarterstaff Critical Damage","t":"small","sd":["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"],"out":["9444"]}
-```
-
-### 94. Quarterstaff Critical Damage
-
-- Match score: `105`
-- `id`: 59694
-- `n`: Quarterstaff Critical Damage
-- `t`: small
-- `sd`: ["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"]
-
-```json
-{"id":"59694","n":"Quarterstaff Critical Damage","t":"small","sd":["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"],"out":["52399"]}
-```
-
-### 95. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 1143
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"1143","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["58170","50084"]}
-```
-
-### 96. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 15618
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"15618","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["57710"]}
-```
-
-### 97. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 26682
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"26682","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["3472","56640"]}
-```
-
-### 98. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 2672
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"2672","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["45569"]}
-```
-
-### 99. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 32054
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"32054","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["62153"]}
-```
-
-### 100. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 45569
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"45569","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55596"]}
-```
-
-### 101. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 48821
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"48821","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["15618"]}
-```
-
-### 102. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 56640
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"56640","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["10398"]}
-```
-
-### 103. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 61067
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"61067","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
-```
-
-### 104. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 62153
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"62153","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55947"]}
-```
-
-### 105. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 25458
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"25458","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["37568"]}
-```
-
-### 106. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 34853
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"34853","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["25458","43044"]}
-```
-
-### 107. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 37568
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"37568","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["45370"]}
-```
-
-### 108. Thorn Critical Damage
-
-- Match score: `105`
-- `id`: 14459
-- `n`: Thorn Critical Damage
-- `t`: small
-- `sd`: ["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"14459","n":"Thorn Critical Damage","t":"small","sd":["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"],"out":["5544"]}
-```
-
-### 109. Thorn Critical Damage
-
-- Match score: `105`
-- `id`: 5544
-- `n`: Thorn Critical Damage
-- `t`: small
-- `sd`: ["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"5544","n":"Thorn Critical Damage","t":"small","sd":["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"],"out":["43711"]}
-```
-
-### 110. Charge Duration
-
-- Match score: `90`
-- `id`: 19027
-- `n`: Charge Duration
-- `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
-
-```json
-{"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
-```
-
-### 111. Charge Duration
-
-- Match score: `90`
-- `id`: 21156
-- `n`: Charge Duration
-- `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
-
-```json
-{"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
-```
-
-### 112. Charge Duration and Dexterity
-
-- Match score: `90`
-- `id`: 34623
-- `n`: Charge Duration and Dexterity
-- `t`: small
-- `sd`: ["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"]
-
-```json
-{"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
-```
-
-### 113. Additional Power Charge Chance
-
-- Match score: `80`
-- `id`: 36643
-- `n`: Additional Power Charge Chance
-- `t`: small
-- `sd`: ["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"]
-
-```json
-{"id":"36643","n":"Additional Power Charge Chance","t":"small","sd":["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"],"out":["1739"]}
-```
-
-### 114. Arcane Surge on Critical Hit
-
-- Match score: `80`
-- `id`: 2244
-- `n`: Arcane Surge on Critical Hit
-- `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
-
-```json
-{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
-```
-
-### 115. Arcane Surge on Critical Hit
-
-- Match score: `80`
-- `id`: 54067
-- `n`: Arcane Surge on Critical Hit
-- `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
-
-```json
-{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
-```
-
-### 116. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 19122
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"19122","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["28432"]}
-```
-
-### 117. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 23062
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"23062","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["19122"]}
-```
-
-### 118. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 28432
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"28432","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["20416","23062"]}
-```
-
-### 119. Critical Overload
-
-- Match score: `80`
-- `id`: 5501
-- `n`: Critical Overload
-- `t`: notable
-- `sd`: ["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"5501","n":"Critical Overload","t":"notable","sd":["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["48821"]}
-```
-
-### 120. Energy Shield if Consumed Power Charge
-
-- Match score: `80`
-- `id`: 21327
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"21327","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["56876"]}
 ```
 
 ## Passive full compact
@@ -1471,10 +1471,10 @@
 - `id`: 30615
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]}
+{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]}
 ```
 
 ### 2. Critical Damage when consuming a Power Charge
@@ -1483,10 +1483,10 @@
 - `id`: 3336
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["30615"]}
+{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["30615"]}
 ```
 
 ### 3. Critical Damage when consuming a Power Charge
@@ -1495,10 +1495,10 @@
 - `id`: 36231
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["3336","31765"]}
+{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["3336","31765"]}
 ```
 
 ### 4. Archon Duration and Critical Damage
@@ -1507,10 +1507,10 @@
 - `id`: 23436
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
+{"id":"23436","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["29197"]}
 ```
 
 ### 5. Archon Duration and Critical Damage
@@ -1519,10 +1519,10 @@
 - `id`: 26300
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
+{"id":"26300","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["23436"]}
 ```
 
 ### 6. Archon Duration and Critical Damage
@@ -1531,13 +1531,73 @@
 - `id`: 29197
 - `n`: Archon Duration and Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"]
 
 ```json
-{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
+{"id":"29197","n":"Archon Duration and Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Archon] Buff duration"],"out":["11428"]}
 ```
 
-### 7. Endurance Charge Duration
+### 7. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 11472
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"11472","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["19880","40270"]}
+```
+
+### 8. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 19880
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"19880","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["59390"]}
+```
+
+### 9. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 27078
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"27078","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["30323","35604"]}
+```
+
+### 10. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 35604
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"35604","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["9005"]}
+```
+
+### 11. Damage if Consumed Frenzy Charge
+
+- Match score: `115`
+- `id`: 59390
+- `n`: Damage if Consumed Frenzy Charge
+- `t`: small
+- `sd`: ["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"]
+
+```json
+{"id":"59390","n":"Damage if Consumed Frenzy Charge","t":"small","sd":["15% increased Damage if you've consumed a [Charges|Frenzy Charge] in the past 8 seconds"],"out":["11472"]}
+```
+
+### 12. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 21390
@@ -1549,7 +1609,7 @@
 {"id":"21390","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["7972"]}
 ```
 
-### 8. Endurance Charge Duration
+### 13. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 25229
@@ -1561,7 +1621,7 @@
 {"id":"25229","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["21390"]}
 ```
 
-### 9. Endurance Charge Duration
+### 14. Endurance Charge Duration
 
 - Match score: `115`
 - `id`: 7972
@@ -1573,67 +1633,67 @@
 {"id":"7972","n":"Endurance Charge Duration","t":"small","sd":["20% increased [Charges|Endurance Charge] Duration"],"out":["25229","5663"]}
 ```
 
-### 10. Endurance Charge Duration and Armour
+### 15. Endurance Charge Duration and Armour
 
 - Match score: `115`
 - `id`: 11027
 - `n`: Endurance Charge Duration and Armour
 - `t`: small
-- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
+- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"11027","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["59433"]}
+{"id":"11027","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["59433"]}
 ```
 
-### 11. Endurance Charge Duration and Armour
+### 16. Endurance Charge Duration and Armour
 
 - Match score: `115`
 - `id`: 41701
 - `n`: Endurance Charge Duration and Armour
 - `t`: small
-- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
+- `sd`: ["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"41701","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["11741","11027"]}
+{"id":"41701","n":"Endurance Charge Duration and Armour","t":"small","sd":["10% increased [Charges|Endurance Charge] Duration","10% increased [Armour] if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["11741","11027"]}
 ```
 
-### 12. Fire Damage when consuming an Endurance Charge
+### 17. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 15494
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"15494","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["1865","43584"]}
+{"id":"15494","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["1865","43584"]}
 ```
 
-### 13. Fire Damage when consuming an Endurance Charge
+### 18. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 1865
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"1865","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["54934"]}
+{"id":"1865","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["54934","51921"]}
 ```
 
-### 14. Fire Damage when consuming an Endurance Charge
+### 19. Fire Damage if Consumed Endurance Charge
 
 - Match score: `115`
 - `id`: 54934
-- `n`: Fire Damage when consuming an Endurance Charge
+- `n`: Fire Damage if Consumed Endurance Charge
 - `t`: small
-- `sd`: ["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"]
+- `sd`: ["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"]
 
 ```json
-{"id":"54934","n":"Fire Damage when consuming an Endurance Charge","t":"small","sd":["3% increased [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]"],"out":["15494"]}
+{"id":"54934","n":"Fire Damage if Consumed Endurance Charge","t":"small","sd":["18% increased [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds"],"out":["15494"]}
 ```
 
-### 15. Frenzy Charge Duration
+### 20. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 13341
@@ -1642,10 +1702,22 @@
 - `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
 
 ```json
-{"id":"13341","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["63255","56841","18451"]}
+{"id":"13341","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["56841","18451","63255"]}
 ```
 
-### 16. Frenzy Charge Duration
+### 21. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 151
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"151","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["6274"]}
+```
+
+### 22. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 18451
@@ -1657,7 +1729,7 @@
 {"id":"18451","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
 ```
 
-### 17. Frenzy Charge Duration
+### 23. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 24210
@@ -1669,7 +1741,7 @@
 {"id":"24210","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["26932"]}
 ```
 
-### 18. Frenzy Charge Duration
+### 24. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 24295
@@ -1681,7 +1753,7 @@
 {"id":"24295","n":"Frenzy Charge Duration","t":"small","sd":["25% increased [Charges|Frenzy Charge] Duration"],"out":["37336"]}
 ```
 
-### 19. Frenzy Charge Duration
+### 25. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 26932
@@ -1693,7 +1765,19 @@
 {"id":"26932","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["34543"]}
 ```
 
-### 20. Frenzy Charge Duration
+### 26. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 34747
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"34747","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["151","6274"]}
+```
+
+### 27. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 35801
@@ -1705,7 +1789,7 @@
 {"id":"35801","n":"Frenzy Charge Duration","t":"small","sd":["25% increased [Charges|Frenzy Charge] Duration"],"out":["23508"]}
 ```
 
-### 21. Frenzy Charge Duration
+### 28. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 41873
@@ -1717,7 +1801,7 @@
 {"id":"41873","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
 ```
 
-### 22. Frenzy Charge Duration
+### 29. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 55995
@@ -1729,7 +1813,7 @@
 {"id":"55995","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["41873"]}
 ```
 
-### 23. Frenzy Charge Duration
+### 30. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 56841
@@ -1741,7 +1825,7 @@
 {"id":"56841","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["18451"]}
 ```
 
-### 24. Frenzy Charge Duration
+### 31. Frenzy Charge Duration
 
 - Match score: `115`
 - `id`: 57970
@@ -1753,43 +1837,91 @@
 {"id":"57970","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"],"out":["55995","21537"]}
 ```
 
-### 25. Infusion and Power Charge Duration
+### 32. Frenzy Charge Duration
+
+- Match score: `115`
+- `id`: 6274
+- `n`: Frenzy Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Frenzy Charge] Duration"]
+
+```json
+{"id":"6274","n":"Frenzy Charge Duration","t":"small","sd":["20% increased [Charges|Frenzy Charge] Duration"]}
+```
+
+### 33. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 44188
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
+{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
 ```
 
-### 26. Infusion and Power Charge Duration
+### 34. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 51892
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
+{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
 ```
 
-### 27. Infusion and Power Charge Duration
+### 35. Infusion and Power Charge Duration
 
 - Match score: `115`
 - `id`: 64427
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]}
+{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]}
 ```
 
-### 28. Power Charge Duration
+### 36. Power Charge Duration
+
+- Match score: `115`
+- `id`: 13777
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"13777","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["38532"]}
+```
+
+### 37. Power Charge Duration
+
+- Match score: `115`
+- `id`: 20791
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"20791","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["13777","11741"]}
+```
+
+### 38. Power Charge Duration
+
+- Match score: `115`
+- `id`: 21327
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"21327","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56876"]}
+```
+
+### 39. Power Charge Duration
 
 - Match score: `115`
 - `id`: 24812
@@ -1801,7 +1933,19 @@
 {"id":"24812","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["64643"]}
 ```
 
-### 29. Power Charge Duration
+### 40. Power Charge Duration
+
+- Match score: `115`
+- `id`: 46380
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"46380","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["21327"]}
+```
+
+### 41. Power Charge Duration
 
 - Match score: `115`
 - `id`: 56360
@@ -1813,7 +1957,19 @@
 {"id":"56360","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["24812"]}
 ```
 
-### 30. Power Charge Duration
+### 42. Power Charge Duration
+
+- Match score: `115`
+- `id`: 56876
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"56876","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["46380"]}
+```
+
+### 43. Power Charge Duration
 
 - Match score: `115`
 - `id`: 64643
@@ -1825,55 +1981,31 @@
 {"id":"64643","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56360","27176"]}
 ```
 
-### 31. Power Charge Duration and Energy Shield
-
-- Match score: `115`
-- `id`: 13777
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"13777","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["38532"]}
-```
-
-### 32. Power Charge Duration and Energy Shield
-
-- Match score: `115`
-- `id`: 20791
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"20791","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["13777","11741"]}
-```
-
-### 33. Attack and Cast Speed on Critical
+### 44. Ambush Critical Damage
 
 - Match score: `105`
-- `id`: 20236
-- `n`: Attack and Cast Speed on Critical
+- `id`: 52630
+- `n`: Ambush Critical Damage
 - `t`: small
-- `sd`: ["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"]
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"20236","n":"Attack and Cast Speed on Critical","t":"small","sd":["3% increased [Attack] Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]","3% increased Cast Speed if you've dealt a [Critical|Critical Hit] [Recently|Recently]"],"out":["4346"]}
+{"id":"52630","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61800","28371"]}
 ```
 
-### 34. Attack Critical Damage
+### 45. Ambush Critical Damage
 
 - Match score: `105`
-- `id`: 19802
-- `n`: Attack Critical Damage
+- `id`: 61800
+- `n`: Ambush Critical Damage
 - `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+- `sd`: ["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"19802","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64399"]}
+{"id":"61800","n":"Ambush Critical Damage","t":"small","sd":["[OpeningBlow|Opening Blows] have 30% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 35. Attack Critical Damage
+### 46. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 26176
@@ -1885,19 +2017,43 @@
 {"id":"26176","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["43650"]}
 ```
 
-### 36. Attack Critical Damage
+### 47. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 2936
+- `id`: 32562
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"2936","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["13407"]}
+{"id":"32562","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["28722","3436","19802"]}
 ```
 
-### 37. Attack Critical Damage
+### 48. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 3436
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"3436","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["54254"]}
+```
+
+### 49. Attack Critical Damage
+
+- Match score: `105`
+- `id`: 40097
+- `n`: Attack Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
+
+```json
+{"id":"40097","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["64321"]}
+```
+
+### 50. Attack Critical Damage
 
 - Match score: `105`
 - `id`: 53386
@@ -1909,79 +2065,115 @@
 {"id":"53386","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["57388"]}
 ```
 
-### 38. Attack Critical Damage
+### 51. Attack Critical Damage
 
 - Match score: `105`
-- `id`: 64399
+- `id`: 54254
 - `n`: Attack Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"]
 
 ```json
-{"id":"64399","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["2511"]}
+{"id":"54254","n":"Attack Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"],"out":["40097"]}
 ```
 
-### 39. Ballista Critical Damage
+### 52. Ballista Critical Damage
 
 - Match score: `105`
 - `id`: 56897
 - `n`: Ballista Critical Damage
 - `t`: small
-- `sd`: ["10% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["10% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
+{"id":"56897","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 40. Ballista Critical Strike and Damage
+### 53. Ballista Critical Damage
 
 - Match score: `105`
 - `id`: 63828
-- `n`: Ballista Critical Strike and Damage
+- `n`: Ballista Critical Damage
 - `t`: small
-- `sd`: ["6% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Ballista] [Critical|Critical Hit Chance]"]
+- `sd`: ["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"63828","n":"Ballista Critical Strike and Damage","t":"small","sd":["6% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]","10% increased [Ballista] [Critical|Critical Hit Chance]"]}
+{"id":"63828","n":"Ballista Critical Damage","t":"small","sd":["15% increased [Ballista] [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 41. Bow Critical Damage
+### 54. Bow Critical Damage
 
 - Match score: `105`
 - `id`: 25586
 - `n`: Bow Critical Damage
 - `t`: small
-- `sd`: ["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
 
 ```json
-{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
+{"id":"25586","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["38993"]}
 ```
 
-### 42. Bow Critical Damage
+### 55. Bow Critical Damage
 
 - Match score: `105`
 - `id`: 38993
 - `n`: Bow Critical Damage
 - `t`: small
-- `sd`: ["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"]
 
 ```json
-{"id":"38993","n":"Bow Critical Damage","t":"small","sd":["16% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["21112"]}
+{"id":"38993","n":"Bow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with Bows"],"out":["21112"]}
 ```
 
-### 43. Critical Chance and Damage
+### 56. Critical Bleeding Damage
 
 - Match score: `105`
-- `id`: 43650
-- `n`: Critical Chance and Damage
+- `id`: 23786
+- `n`: Critical Bleeding Damage
 - `t`: small
-- `sd`: ["8% increased [CriticalDamageBonus|Critical Damage Bonus]","5% increased [Critical|Critical Hit Chance]"]
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
 
 ```json
-{"id":"43650","n":"Critical Chance and Damage","t":"small","sd":["8% increased [CriticalDamageBonus|Critical Damage Bonus]","5% increased [Critical|Critical Hit Chance]"],"out":["21070","53386"]}
+{"id":"23786","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["33391"]}
 ```
 
-### 44. Critical Damage
+### 57. Critical Bleeding Damage
+
+- Match score: `105`
+- `id`: 39570
+- `n`: Critical Bleeding Damage
+- `t`: small
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"39570","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["49394"]}
+```
+
+### 58. Critical Bleeding Damage
+
+- Match score: `105`
+- `id`: 49394
+- `n`: Critical Bleeding Damage
+- `t`: small
+- `sd`: ["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"49394","n":"Critical Bleeding Damage","t":"small","sd":["15% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["23786"]}
+```
+
+### 59. Critical Bleeding Damage and Bleeding Damage
+
+- Match score: `105`
+- `id`: 33391
+- `n`: Critical Bleeding Damage and Bleeding Damage
+- `t`: small
+- `sd`: ["8% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict","10% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"]
+
+```json
+{"id":"33391","n":"Critical Bleeding Damage and Bleeding Damage","t":"small","sd":["8% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict","10% increased [BuffMagnitude|Magnitude] of [Bleeding|Bleeding] you inflict with [Critical|Critical Hits]"],"out":["56330","49661"]}
+```
+
+### 60. Critical Damage
 
 - Match score: `105`
 - `id`: 13419
@@ -1993,7 +2185,19 @@
 {"id":"13419","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["14958"]}
 ```
 
-### 45. Critical Damage
+### 61. Critical Damage
+
+- Match score: `105`
+- `id`: 14958
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
+
+```json
+{"id":"14958","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["17548"]}
+```
+
+### 62. Critical Damage
 
 - Match score: `105`
 - `id`: 20024
@@ -2005,31 +2209,19 @@
 {"id":"20024","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["44223"]}
 ```
 
-### 46. Critical Damage
+### 63. Critical Damage
 
 - Match score: `105`
-- `id`: 21779
+- `id`: 21017
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"21779","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["57204"]}
+{"id":"21017","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["26969","55789"]}
 ```
 
-### 47. Critical Damage
-
-- Match score: `105`
-- `id`: 23040
-- `n`: Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"23040","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["38493"]}
-```
-
-### 48. Critical Damage
+### 64. Critical Damage
 
 - Match score: `105`
 - `id`: 23915
@@ -2041,19 +2233,19 @@
 {"id":"23915","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["41529"]}
 ```
 
-### 49. Critical Damage
+### 65. Critical Damage
 
 - Match score: `105`
-- `id`: 28021
+- `id`: 26319
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"28021","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["9782"]}
+{"id":"26319","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["30990"]}
 ```
 
-### 50. Critical Damage
+### 66. Critical Damage
 
 - Match score: `105`
 - `id`: 28223
@@ -2065,7 +2257,7 @@
 {"id":"28223","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["6100"]}
 ```
 
-### 51. Critical Damage
+### 67. Critical Damage
 
 - Match score: `105`
 - `id`: 29959
@@ -2077,7 +2269,19 @@
 {"id":"29959","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["6891","60362"]}
 ```
 
-### 52. Critical Damage
+### 68. Critical Damage
+
+- Match score: `105`
+- `id`: 32660
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"32660","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
+```
+
+### 69. Critical Damage
 
 - Match score: `105`
 - `id`: 3458
@@ -2089,7 +2293,7 @@
 {"id":"3458","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["45609"]}
 ```
 
-### 53. Critical Damage
+### 70. Critical Damage
 
 - Match score: `105`
 - `id`: 34621
@@ -2101,7 +2305,7 @@
 {"id":"34621","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["38541"]}
 ```
 
-### 54. Critical Damage
+### 71. Critical Damage
 
 - Match score: `105`
 - `id`: 36602
@@ -2113,19 +2317,31 @@
 {"id":"36602","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["18465"]}
 ```
 
-### 55. Critical Damage
+### 72. Critical Damage
 
 - Match score: `105`
-- `id`: 38493
+- `id`: 38541
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"38493","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["55621"]}
+{"id":"38541","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61601"]}
 ```
 
-### 56. Critical Damage
+### 73. Critical Damage
+
+- Match score: `105`
+- `id`: 39540
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"39540","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["55933","50558"]}
+```
+
+### 74. Critical Damage
 
 - Match score: `105`
 - `id`: 39569
@@ -2134,10 +2350,10 @@
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"39569","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["35901","3458","7353"]}
+{"id":"39569","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["3458","7353"]}
 ```
 
-### 57. Critical Damage
+### 75. Critical Damage
 
 - Match score: `105`
 - `id`: 41529
@@ -2149,7 +2365,19 @@
 {"id":"41529","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["21380"]}
 ```
 
-### 58. Critical Damage
+### 76. Critical Damage
+
+- Match score: `105`
+- `id`: 4157
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"4157","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["49220"]}
+```
+
+### 77. Critical Damage
 
 - Match score: `105`
 - `id`: 41665
@@ -2161,7 +2389,7 @@
 {"id":"41665","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["50562"]}
 ```
 
-### 59. Critical Damage
+### 78. Critical Damage
 
 - Match score: `105`
 - `id`: 44223
@@ -2173,7 +2401,31 @@
 {"id":"44223","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 60. Critical Damage
+### 79. Critical Damage
+
+- Match score: `105`
+- `id`: 44357
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"44357","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["63713"]}
+```
+
+### 80. Critical Damage
+
+- Match score: `105`
+- `id`: 44420
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"44420","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28021"]}
+```
+
+### 81. Critical Damage
 
 - Match score: `105`
 - `id`: 45609
@@ -2185,19 +2437,19 @@
 {"id":"45609","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
 ```
 
-### 61. Critical Damage
+### 82. Critical Damage
 
 - Match score: `105`
-- `id`: 535
+- `id`: 55088
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"535","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34621"]}
+{"id":"55088","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["61196"]}
 ```
 
-### 62. Critical Damage
+### 83. Critical Damage
 
 - Match score: `105`
 - `id`: 55596
@@ -2209,7 +2461,7 @@
 {"id":"55596","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["8509"]}
 ```
 
-### 63. Critical Damage
+### 84. Critical Damage
 
 - Match score: `105`
 - `id`: 55789
@@ -2221,7 +2473,19 @@
 {"id":"55789","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["41665"]}
 ```
 
-### 64. Critical Damage
+### 85. Critical Damage
+
+- Match score: `105`
+- `id`: 57181
+- `n`: Critical Damage
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"57181","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["52448"]}
+```
+
+### 86. Critical Damage
 
 - Match score: `105`
 - `id`: 59039
@@ -2233,19 +2497,19 @@
 {"id":"59039","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28223"]}
 ```
 
-### 65. Critical Damage
+### 87. Critical Damage
 
 - Match score: `105`
-- `id`: 59061
+- `id`: 59256
 - `n`: Critical Damage
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"59061","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["28267"]}
+{"id":"59256","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["8531"]}
 ```
 
-### 66. Critical Damage
+### 88. Critical Damage
 
 - Match score: `105`
 - `id`: 60362
@@ -2257,7 +2521,7 @@
 {"id":"60362","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["56265"]}
 ```
 
-### 67. Critical Damage
+### 89. Critical Damage
 
 - Match score: `105`
 - `id`: 6100
@@ -2269,7 +2533,7 @@
 {"id":"6100","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["20963"]}
 ```
 
-### 68. Critical Damage
+### 90. Critical Damage
 
 - Match score: `105`
 - `id`: 630
@@ -2281,7 +2545,7 @@
 {"id":"630","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["13419"]}
 ```
 
-### 69. Critical Damage
+### 91. Critical Damage
 
 - Match score: `105`
 - `id`: 6891
@@ -2293,31 +2557,103 @@
 {"id":"6891","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["56265"]}
 ```
 
-### 70. Critical Damage
+### 92. Critical Damage
 
 - Match score: `105`
-- `id`: 8509
-- `n`: Critical Damage
-- `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"]
-
-```json
-{"id":"8509","n":"Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you haven't dealt a [Critical|Critical Hit] [Recently]"],"out":["59061"]}
-```
-
-### 71. Critical Damage
-
-- Match score: `105`
-- `id`: 9782
+- `id`: 8631
 - `n`: Critical Damage
 - `t`: small
 - `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"9782","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["20677"]}
+{"id":"8631","n":"Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["32660","59256","30979"]}
 ```
 
-### 72. Critical Damage Bonus on You
+### 93. Critical Damage against Enemies exited your Presence Recently
+
+- Match score: `105`
+- `id`: 11509
+- `n`: Critical Damage against Enemies exited your Presence Recently
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"]
+
+```json
+{"id":"11509","n":"Critical Damage against Enemies exited your Presence Recently","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"],"out":["7465"]}
+```
+
+### 94. Critical Damage against Enemies exited your Presence Recently
+
+- Match score: `105`
+- `id`: 7465
+- `n`: Critical Damage against Enemies exited your Presence Recently
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"]
+
+```json
+{"id":"7465","n":"Critical Damage against Enemies exited your Presence Recently","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that have exited your [Presence] [Recently]"],"out":["17664"]}
+```
+
+### 95. Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 21070
+- `n`: Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"21070","n":"Critical Damage against Stunned Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["57388"]}
+```
+
+### 96. Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 35048
+- `n`: Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"35048","n":"Critical Damage against Stunned Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["43650"]}
+```
+
+### 97. Critical Damage and Critical Damage against Stunned Enemies
+
+- Match score: `105`
+- `id`: 43650
+- `n`: Critical Damage and Critical Damage against Stunned Enemies
+- `t`: small
+- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"]
+
+```json
+{"id":"43650","n":"Critical Damage and Critical Damage against Stunned Enemies","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus]","10% increased [CriticalDamageBonus|Critical Damage Bonus] against Stunned Enemies"],"out":["21070","53386"]}
+```
+
+### 98. Critical Damage and reduced Armour, Evasion and Energy Shield
+
+- Match score: `105`
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
+
+```json
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
+```
+
+### 99. Critical Damage and reduced Armour, Evasion and Energy Shield
+
+- Match score: `105`
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
+- `t`: small
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
+
+```json
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
+```
+
+### 100. Critical Damage Bonus on You
 
 - Match score: `105`
 - `id`: 25092
@@ -2329,79 +2665,175 @@
 {"id":"25092","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 12% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34313"]}
 ```
 
-### 73. Critical Damage vs Full Life
+### 101. Critical Damage Bonus on You
 
 - Match score: `105`
-- `id`: 52630
-- `n`: Critical Damage vs Full Life
+- `id`: 59061
+- `n`: Critical Damage Bonus on You
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"52630","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"],"out":["61800","28371"]}
+{"id":"59061","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["28267"]}
 ```
 
-### 74. Critical Damage vs Full Life
+### 102. Critical Damage Bonus on You
 
 - Match score: `105`
-- `id`: 61800
-- `n`: Critical Damage vs Full Life
+- `id`: 8509
+- `n`: Critical Damage Bonus on You
 - `t`: small
-- `sd`: ["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]
+- `sd`: ["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"]
 
 ```json
-{"id":"61800","n":"Critical Damage vs Full Life","t":"small","sd":["40% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are on Full Life"]}
+{"id":"8509","n":"Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 15% reduced [CriticalDamageBonus|Critical Damage Bonus]"],"out":["59061"]}
 ```
 
-### 75. Dagger Critical Damage
+### 103. Critical Damage while Readied
+
+- Match score: `105`
+- `id`: 38663
+- `n`: Critical Damage while Readied
+- `t`: small
+- `sd`: ["Skills used while [ReadyStance|Readied] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"38663","n":"Critical Damage while Readied","t":"small","sd":["Skills used while [ReadyStance|Readied] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["3516","39564","49618"]}
+```
+
+### 104. Critical Hit Damage
+
+- Match score: `105`
+- `id`: 30990
+- `n`: Critical Hit Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"30990","n":"Critical Hit Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["58939"]}
+```
+
+### 105. Critical Hit Damage
+
+- Match score: `105`
+- `id`: 33946
+- `n`: Critical Hit Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
+
+```json
+{"id":"33946","n":"Critical Hit Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["34074","57227"]}
+```
+
+### 106. Critical Hit Damage against Bleeding Enemies
+
+- Match score: `105`
+- `id`: 57227
+- `n`: Critical Hit Damage against Bleeding Enemies
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] against [Bleeding] Enemies"]
+
+```json
+{"id":"57227","n":"Critical Hit Damage against Bleeding Enemies","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] against [Bleeding] Enemies"],"out":["23259"]}
+```
+
+### 107. Crossbow Critical Damage
+
+- Match score: `105`
+- `id`: 31763
+- `n`: Crossbow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"]
+
+```json
+{"id":"31763","n":"Crossbow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"],"out":["54127"]}
+```
+
+### 108. Crossbow Critical Damage
+
+- Match score: `105`
+- `id`: 33415
+- `n`: Crossbow Critical Damage
+- `t`: small
+- `sd`: ["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"]
+
+```json
+{"id":"33415","n":"Crossbow Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Damage Bonus] with [Crossbow|Crossbows]"],"out":["31763"]}
+```
+
+### 109. Dagger Critical Damage
 
 - Match score: `105`
 - `id`: 35755
 - `n`: Dagger Critical Damage
 - `t`: small
-- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
 
 ```json
-{"id":"35755","n":"Dagger Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["54058"]}
+{"id":"35755","n":"Dagger Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["54058"]}
 ```
 
-### 76. Dagger Critical Damage
+### 110. Dagger Critical Damage
 
 - Match score: `105`
 - `id`: 54058
 - `n`: Dagger Critical Damage
 - `t`: small
-- `sd`: ["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"]
 
 ```json
-{"id":"54058","n":"Dagger Critical Damage","t":"small","sd":["10% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["62001"]}
+{"id":"54058","n":"Dagger Critical Damage","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] with [Dagger|Daggers]"],"out":["62001"]}
 ```
 
-### 77. Damage and Criticals vs Dazed Enemies
+### 111. Flask Charges and Physical Damage
 
 - Match score: `105`
-- `id`: 21945
-- `n`: Damage and Criticals vs Dazed Enemies
+- `id`: 10733
+- `n`: Flask Charges and Physical Damage
 - `t`: small
-- `sd`: ["5% chance to [Daze] on [Hit]"]
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
 
 ```json
-{"id":"21945","n":"Damage and Criticals vs Dazed Enemies","t":"small","sd":["5% chance to [Daze] on [Hit]"],"out":["61718","26572","39128","54545"]}
+{"id":"10733","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["38025","42118"]}
 ```
 
-### 78. Damage on Critical
+### 112. Flask Charges and Physical Damage
 
 - Match score: `105`
-- `id`: 4519
-- `n`: Damage on Critical
+- `id`: 34282
+- `n`: Flask Charges and Physical Damage
 - `t`: small
-- `sd`: ["10% increased Damage if you've dealt a [Critical|Critical Hit] [Recently]"]
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
 
 ```json
-{"id":"4519","n":"Damage on Critical","t":"small","sd":["10% increased Damage if you've dealt a [Critical|Critical Hit] [Recently]"],"out":["13724"]}
+{"id":"34282","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["1594"]}
 ```
 
-### 79. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 113. Flask Charges and Physical Damage
+
+- Match score: `105`
+- `id`: 44553
+- `n`: Flask Charges and Physical Damage
+- `t`: small
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
+
+```json
+{"id":"44553","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["4743"]}
+```
+
+### 114. Flask Charges and Physical Damage
+
+- Match score: `105`
+- `id`: 4743
+- `n`: Flask Charges and Physical Damage
+- `t`: small
+- `sd`: ["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"]
+
+```json
+{"id":"4743","n":"Flask Charges and Physical Damage","t":"small","sd":["8% increased [Flask|Flask] Charges gained","8% increased [Physical] Damage"],"out":["10733"]}
+```
+
+### 115. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 12601
@@ -2413,7 +2845,7 @@
 {"id":"12601","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"],"out":["50908","35745"]}
 ```
 
-### 80. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 116. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 35745
@@ -2425,7 +2857,7 @@
 {"id":"35745","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"]}
 ```
 
-### 81. Gain Maximum Endurance Charges on Gaining Endurance Charge
+### 117. Gain Maximum Endurance Charges on Gaining Endurance Charge
 
 - Match score: `105`
 - `id`: 483
@@ -2437,7 +2869,7 @@
 {"id":"483","n":"Gain Maximum Endurance Charges on Gaining Endurance Charge","t":"small","sd":["2% chance that if you would gain [Charges|Endurance Charges], you instead gain up to maximum [Charges|Endurance Charges]"],"out":["12601","35745"]}
 ```
 
-### 82. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 118. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 25058
@@ -2449,7 +2881,7 @@
 {"id":"25058","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["48828","4681"]}
 ```
 
-### 83. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 119. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 4681
@@ -2461,7 +2893,7 @@
 {"id":"4681","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["48828","26228"]}
 ```
 
-### 84. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
+### 120. Gain Maximum Frenzy Charges on Gaining Frenzy Charge
 
 - Match score: `105`
 - `id`: 48828
@@ -2471,438 +2903,6 @@
 
 ```json
 {"id":"48828","n":"Gain Maximum Frenzy Charges on Gaining Frenzy Charge","t":"small","sd":["2% chance that if you would gain [Charges|Frenzy Charges], you instead gain up to your maximum number of [Charges|Frenzy Charges]"],"out":["34840"]}
-```
-
-### 85. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 13228
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"13228","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["43486"]}
-```
-
-### 86. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 39102
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"39102","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["13228"]}
-```
-
-### 87. Gain Maximum Power Charges on Gaining Power Charge
-
-- Match score: `105`
-- `id`: 43486
-- `n`: Gain Maximum Power Charges on Gaining Power Charge
-- `t`: small
-- `sd`: ["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"]
-
-```json
-{"id":"43486","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["54289","39102"]}
-```
-
-### 88. Invocation Critical Damage
-
-- Match score: `105`
-- `id`: 16024
-- `n`: Invocation Critical Damage
-- `t`: small
-- `sd`: ["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"16024","n":"Invocation Critical Damage","t":"small","sd":["[Invoke|Invocation] [Spell|Spells] have 20% increased [CriticalDamageBonus|Critical Damage Bonus]"],"out":["29288"]}
-```
-
-### 89. Minion Critical Damage
-
-- Match score: `105`
-- `id`: 34199
-- `n`: Minion Critical Damage
-- `t`: small
-- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"34199","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
-```
-
-### 90. Minion Critical Damage
-
-- Match score: `105`
-- `id`: 43557
-- `n`: Minion Critical Damage
-- `t`: small
-- `sd`: ["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"43557","n":"Minion Critical Damage","t":"small","sd":["[Minion|Minions] have 15% increased [CriticalDamageBonus|Critical Damage Bonus]"]}
-```
-
-### 91. Physical Damage and Critical Chance
-
-- Match score: `105`
-- `id`: 1599
-- `n`: Physical Damage and Critical Chance
-- `t`: small
-- `sd`: ["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"]
-
-```json
-{"id":"1599","n":"Physical Damage and Critical Chance","t":"small","sd":["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"],"out":["31286"]}
-```
-
-### 92. Physical Damage and Critical Chance
-
-- Match score: `105`
-- `id`: 35173
-- `n`: Physical Damage and Critical Chance
-- `t`: small
-- `sd`: ["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"]
-
-```json
-{"id":"35173","n":"Physical Damage and Critical Chance","t":"small","sd":["5% increased [Critical|Critical Hit Chance]","8% increased [Physical] Damage"],"out":["1599"]}
-```
-
-### 93. Quarterstaff Critical Damage
-
-- Match score: `105`
-- `id`: 52399
-- `n`: Quarterstaff Critical Damage
-- `t`: small
-- `sd`: ["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"]
-
-```json
-{"id":"52399","n":"Quarterstaff Critical Damage","t":"small","sd":["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"],"out":["9444"]}
-```
-
-### 94. Quarterstaff Critical Damage
-
-- Match score: `105`
-- `id`: 59694
-- `n`: Quarterstaff Critical Damage
-- `t`: small
-- `sd`: ["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"]
-
-```json
-{"id":"59694","n":"Quarterstaff Critical Damage","t":"small","sd":["18% increased [CriticalDamageBonus|Critical Damage Bonus] with [Quarterstaff|Quarterstaves]"],"out":["52399"]}
-```
-
-### 95. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 1143
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"1143","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["58170","50084"]}
-```
-
-### 96. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 15618
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"15618","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["57710"]}
-```
-
-### 97. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 26682
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"26682","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["3472","56640"]}
-```
-
-### 98. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 2672
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"2672","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["45569"]}
-```
-
-### 99. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 32054
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"32054","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["62153"]}
-```
-
-### 100. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 45569
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"45569","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55596"]}
-```
-
-### 101. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 48821
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"48821","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["15618"]}
-```
-
-### 102. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 56640
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"56640","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["10398"]}
-```
-
-### 103. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 61067
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"61067","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]}
-```
-
-### 104. Spell Critical Damage
-
-- Match score: `105`
-- `id`: 62153
-- `n`: Spell Critical Damage
-- `t`: small
-- `sd`: ["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"62153","n":"Spell Critical Damage","t":"small","sd":["15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["55947"]}
-```
-
-### 105. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 25458
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"25458","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["37568"]}
-```
-
-### 106. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 34853
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"34853","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["25458","43044"]}
-```
-
-### 107. Strength and Critical Damage Bonus on You
-
-- Match score: `105`
-- `id`: 37568
-- `n`: Strength and Critical Damage Bonus on You
-- `t`: small
-- `sd`: ["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"]
-
-```json
-{"id":"37568","n":"Strength and Critical Damage Bonus on You","t":"small","sd":["[Hit|Hits] against you have 5% reduced [CriticalDamageBonus|Critical Damage Bonus]","+5 to [Strength]"],"out":["45370"]}
-```
-
-### 108. Thorn Critical Damage
-
-- Match score: `105`
-- `id`: 14459
-- `n`: Thorn Critical Damage
-- `t`: small
-- `sd`: ["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"14459","n":"Thorn Critical Damage","t":"small","sd":["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"],"out":["5544"]}
-```
-
-### 109. Thorn Critical Damage
-
-- Match score: `105`
-- `id`: 5544
-- `n`: Thorn Critical Damage
-- `t`: small
-- `sd`: ["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"]
-
-```json
-{"id":"5544","n":"Thorn Critical Damage","t":"small","sd":["30% increased [Thorns|Thorns] [CriticalDamageBonus|Critical Damage Bonus]"],"out":["43711"]}
-```
-
-### 110. Charge Duration
-
-- Match score: `90`
-- `id`: 19027
-- `n`: Charge Duration
-- `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
-
-```json
-{"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
-```
-
-### 111. Charge Duration
-
-- Match score: `90`
-- `id`: 21156
-- `n`: Charge Duration
-- `t`: small
-- `sd`: ["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"]
-
-```json
-{"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
-```
-
-### 112. Charge Duration and Dexterity
-
-- Match score: `90`
-- `id`: 34623
-- `n`: Charge Duration and Dexterity
-- `t`: small
-- `sd`: ["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"]
-
-```json
-{"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
-```
-
-### 113. Additional Power Charge Chance
-
-- Match score: `80`
-- `id`: 36643
-- `n`: Additional Power Charge Chance
-- `t`: small
-- `sd`: ["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"]
-
-```json
-{"id":"36643","n":"Additional Power Charge Chance","t":"small","sd":["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"],"out":["1739"]}
-```
-
-### 114. Arcane Surge on Critical Hit
-
-- Match score: `80`
-- `id`: 2244
-- `n`: Arcane Surge on Critical Hit
-- `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
-
-```json
-{"id":"2244","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]}
-```
-
-### 115. Arcane Surge on Critical Hit
-
-- Match score: `80`
-- `id`: 54067
-- `n`: Arcane Surge on Critical Hit
-- `t`: small
-- `sd`: ["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"]
-
-```json
-{"id":"54067","n":"Arcane Surge on Critical Hit","t":"small","sd":["5% chance to Gain [ArcaneSurgeDuration|Arcane Surge] when you deal a [Critical|Critical Hit]"],"out":["27626","2244"]}
-```
-
-### 116. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 19122
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"19122","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["28432"]}
-```
-
-### 117. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 23062
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"23062","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["19122"]}
-```
-
-### 118. Armour if Consumed Endurance Charge
-
-- Match score: `80`
-- `id`: 28432
-- `n`: Armour if Consumed Endurance Charge
-- `t`: small
-- `sd`: ["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"]
-
-```json
-{"id":"28432","n":"Armour if Consumed Endurance Charge","t":"small","sd":["20% increased [Armour] if you've consumed an [Charges|Endurance Charge] [Recently]"],"out":["20416","23062"]}
-```
-
-### 119. Critical Overload
-
-- Match score: `80`
-- `id`: 5501
-- `n`: Critical Overload
-- `t`: notable
-- `sd`: ["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"]
-
-```json
-{"id":"5501","n":"Critical Overload","t":"notable","sd":["15% increased [Critical|Critical Hit Chance] for [Spell|Spells]","15% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"],"out":["48821"]}
-```
-
-### 120. Energy Shield if Consumed Power Charge
-
-- Match score: `80`
-- `id`: 21327
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"21327","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["56876"]}
 ```
 
 ## Passive edges

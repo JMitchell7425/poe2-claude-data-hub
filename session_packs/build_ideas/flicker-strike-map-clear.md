@@ -1,6 +1,6 @@
 # Build Idea Pack — Flicker Strike Map Clear (CI Monk)
 
-- Generated UTC: `2026-12-10T00:53:17+00:00`
+- Generated UTC: `2026-12-11T03:23:42+00:00`
 - Idea slug: `flicker-strike-map-clear`
 - Purpose: Engineer and optimize Flicker Strike as a primary map-clear skill for a CI Energy Shield Monk, focused on charge-fed teleport-strike clear speed, AoE coverage, and support gem selection aligned to clearing rather than bossing.
 - Keywords: `flicker strike, teleport, charge, power charge, charge profusion, perpetual charge, combo, culmination, ailith's chimes, shattering palm, killing palm, monk, martial artist, cold, conversion, energy shield, chaos inoculation, area, aoe, radius, close combat, concentrated area, blindside, blind, cooldown, clear, map, controller, ps5`
@@ -23,18 +23,6 @@
 ### 1. Energy Shield if Consumed Power Charge
 
 - Match score: `105`
-- `id`: 21327
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"21327","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["56876"]}
-```
-
-### 2. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
 - `id`: 2995
 - `n`: Energy Shield if Consumed Power Charge
 - `t`: small
@@ -44,55 +32,7 @@
 {"id":"2995","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["30% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["2516"]}
 ```
 
-### 3. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
-- `id`: 46380
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"46380","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["21327"]}
-```
-
-### 4. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
-- `id`: 56876
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"56876","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["46380"]}
-```
-
-### 5. Power Charge Duration and Energy Shield
-
-- Match score: `105`
-- `id`: 13777
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"13777","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["38532"]}
-```
-
-### 6. Power Charge Duration and Energy Shield
-
-- Match score: `105`
-- `id`: 20791
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"20791","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["13777","11741"]}
-```
-
-### 7. Additional Power Charge Chance
+### 2. Additional Power Charge Chance
 
 - Match score: `70`
 - `id`: 36643
@@ -104,7 +44,7 @@
 {"id":"36643","n":"Additional Power Charge Chance","t":"small","sd":["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"],"out":["1739"]}
 ```
 
-### 8. Attack Area and Combo
+### 3. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -116,7 +56,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 9. Attack Area and Combo
+### 4. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -128,7 +68,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 10. Attack Area and Combo
+### 5. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -140,43 +80,43 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 11. Critical Damage when consuming a Power Charge
+### 6. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 30615
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]}
+{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]}
 ```
 
-### 12. Critical Damage when consuming a Power Charge
+### 7. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 3336
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["30615"]}
+{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["30615"]}
 ```
 
-### 13. Critical Damage when consuming a Power Charge
+### 8. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 36231
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["3336","31765"]}
+{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["3336","31765"]}
 ```
 
-### 14. Energy Shield Recharge Rate
+### 9. Energy Shield Recharge Rate
 
 - Match score: `70`
 - `id`: 27686
@@ -188,7 +128,7 @@
 {"id":"27686","n":"Energy Shield Recharge Rate","t":"small","sd":["20% increased [ESRechargeRate|Energy Shield Recharge Rate]"],"out":["12876"]}
 ```
 
-### 15. Gain Maximum Power Charges on Gaining Power Charge
+### 10. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 13228
@@ -200,7 +140,7 @@
 {"id":"13228","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["43486"]}
 ```
 
-### 16. Gain Maximum Power Charges on Gaining Power Charge
+### 11. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 39102
@@ -212,7 +152,7 @@
 {"id":"39102","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["13228"]}
 ```
 
-### 17. Gain Maximum Power Charges on Gaining Power Charge
+### 12. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 43486
@@ -224,40 +164,100 @@
 {"id":"43486","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["54289","39102"]}
 ```
 
-### 18. Infusion and Power Charge Duration
+### 13. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 29474
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"29474","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["55114"]}
+```
+
+### 14. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 31471
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"31471","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["51844","37890","46656","30808"]}
+```
+
+### 15. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 44188
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
+{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
 ```
 
-### 19. Infusion and Power Charge Duration
+### 16. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 51892
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
+{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
 ```
 
-### 20. Infusion and Power Charge Duration
+### 17. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 64427
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]}
+{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]}
+```
+
+### 18. Power Charge Duration
+
+- Match score: `70`
+- `id`: 13777
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"13777","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["38532"]}
+```
+
+### 19. Power Charge Duration
+
+- Match score: `70`
+- `id`: 20791
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"20791","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["13777","11741"]}
+```
+
+### 20. Power Charge Duration
+
+- Match score: `70`
+- `id`: 21327
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"21327","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56876"]}
 ```
 
 ### 21. Power Charge Duration
@@ -275,6 +275,18 @@
 ### 22. Power Charge Duration
 
 - Match score: `70`
+- `id`: 46380
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"46380","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["21327"]}
+```
+
+### 23. Power Charge Duration
+
+- Match score: `70`
 - `id`: 56360
 - `n`: Power Charge Duration
 - `t`: small
@@ -284,7 +296,19 @@
 {"id":"56360","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["24812"]}
 ```
 
-### 23. Power Charge Duration
+### 24. Power Charge Duration
+
+- Match score: `70`
+- `id`: 56876
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"56876","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["46380"]}
+```
+
+### 25. Power Charge Duration
 
 - Match score: `70`
 - `id`: 64643
@@ -296,7 +320,7 @@
 {"id":"64643","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56360","27176"]}
 ```
 
-### 24. Power Charge Mastery
+### 26. Power Charge Mastery
 
 - Match score: `70`
 - `id`: 10162
@@ -307,7 +331,7 @@
 {"id":"10162","n":"Power Charge Mastery","t":"small"}
 ```
 
-### 25. Power Charge Mastery
+### 27. Power Charge Mastery
 
 - Match score: `70`
 - `id`: 31779
@@ -318,43 +342,43 @@
 {"id":"31779","n":"Power Charge Mastery","t":"small"}
 ```
 
-### 26. Recover Mana on consuming Power Charge
+### 28. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 25890
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"25890","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["54378"]}
+{"id":"25890","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["54378"]}
 ```
 
-### 27. Recover Mana on consuming Power Charge
+### 29. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 26863
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"26863","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["25890","58198"]}
+{"id":"26863","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["25890","58198"]}
 ```
 
-### 28. Recover Mana on consuming Power Charge
+### 30. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 54378
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"54378","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["26863"]}
+{"id":"54378","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["26863"]}
 ```
 
-### 29. Shapeshifted Energy Shield Recharge
+### 31. Shapeshifted Energy Shield Recharge
 
 - Match score: `70`
 - `id`: 41609
@@ -366,7 +390,7 @@
 {"id":"41609","n":"Shapeshifted Energy Shield Recharge","t":"small","sd":["15% increased [ESRechargeRate|Energy Shield Recharge Rate] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 30. Shapeshifted Energy Shield Recharge
+### 32. Shapeshifted Energy Shield Recharge
 
 - Match score: `70`
 - `id`: 541
@@ -378,7 +402,7 @@
 {"id":"541","n":"Shapeshifted Energy Shield Recharge","t":"small","sd":["15% increased [ESRechargeRate|Energy Shield Recharge Rate] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 31. Armour and Energy Shield
+### 33. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 10824
@@ -390,7 +414,7 @@
 {"id":"10824","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49734"]}
 ```
 
-### 32. Armour and Energy Shield
+### 34. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 25648
@@ -402,7 +426,7 @@
 {"id":"25648","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["10824","58894","45736"]}
 ```
 
-### 33. Armour and Energy Shield
+### 35. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 26592
@@ -414,7 +438,7 @@
 {"id":"26592","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58894"]}
 ```
 
-### 34. Armour and Energy Shield
+### 36. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 31290
@@ -426,7 +450,7 @@
 {"id":"31290","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32474","60332","32764","37609"]}
 ```
 
-### 35. Armour and Energy Shield
+### 37. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 43077
@@ -438,7 +462,7 @@
 {"id":"43077","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["26592","43250"]}
 ```
 
-### 36. Armour and Energy Shield
+### 38. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 45736
@@ -450,7 +474,7 @@
 {"id":"45736","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["15825"]}
 ```
 
-### 37. Armour and Energy Shield
+### 39. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 60332
@@ -462,7 +486,7 @@
 {"id":"60332","n":"Armour and Energy Shield","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["21213"]}
 ```
 
-### 38. Armour and Energy Shield Delay
+### 40. Armour and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 44213
@@ -474,7 +498,7 @@
 {"id":"44213","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["869"]}
 ```
 
-### 39. Armour and Energy Shield Delay
+### 41. Armour and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 869
@@ -486,7 +510,7 @@
 {"id":"869","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["18959"]}
 ```
 
-### 40. Armour Applies to Elemental Damage and Energy Shield Delay
+### 42. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 32964
@@ -498,7 +522,7 @@
 {"id":"32964","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34617"]}
 ```
 
-### 41. Armour Applies to Elemental Damage and Energy Shield Delay
+### 43. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 40377
@@ -510,7 +534,7 @@
 {"id":"40377","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["46318","7554","46628"]}
 ```
 
-### 42. Armour Applies to Elemental Damage and Energy Shield Delay
+### 44. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 41384
@@ -522,7 +546,7 @@
 {"id":"41384","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51672"]}
 ```
 
-### 43. Armour Applies to Elemental Damage and Energy Shield Delay
+### 45. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 46318
@@ -534,7 +558,7 @@
 {"id":"46318","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32964"]}
 ```
 
-### 44. Armour Applies to Elemental Damage and Energy Shield Delay
+### 46. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 51672
@@ -546,7 +570,7 @@
 {"id":"51672","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["31955"]}
 ```
 
-### 45. Armour Applies to Elemental Damage and Energy Shield Delay
+### 47. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 65509
@@ -558,7 +582,7 @@
 {"id":"65509","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["41384","51821"]}
 ```
 
-### 46. Charge Duration
+### 48. Charge Duration
 
 - Match score: `45`
 - `id`: 19027
@@ -570,7 +594,7 @@
 {"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
 ```
 
-### 47. Charge Duration
+### 49. Charge Duration
 
 - Match score: `45`
 - `id`: 21156
@@ -582,7 +606,7 @@
 {"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
 ```
 
-### 48. Charge Duration and Dexterity
+### 50. Charge Duration and Dexterity
 
 - Match score: `45`
 - `id`: 34623
@@ -594,7 +618,7 @@
 {"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
 ```
 
-### 49. Deflection and Energy Shield Delay
+### 51. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 15343
@@ -606,7 +630,7 @@
 {"id":"15343","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58692"]}
 ```
 
-### 50. Deflection and Energy Shield Delay
+### 52. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 21227
@@ -618,7 +642,7 @@
 {"id":"21227","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["36290"]}
 ```
 
-### 51. Deflection and Energy Shield Delay
+### 53. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 23046
@@ -630,7 +654,7 @@
 {"id":"23046","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["47976"]}
 ```
 
-### 52. Deflection and Energy Shield Delay
+### 54. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 26556
@@ -642,7 +666,7 @@
 {"id":"26556","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58692","59657"]}
 ```
 
-### 53. Deflection and Energy Shield Delay
+### 55. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 28464
@@ -654,7 +678,7 @@
 {"id":"28464","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["8908"]}
 ```
 
-### 54. Deflection and Energy Shield Delay
+### 56. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3203
@@ -666,7 +690,7 @@
 {"id":"3203","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["30562","28464"]}
 ```
 
-### 55. Deflection and Energy Shield Delay
+### 57. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 36290
@@ -678,7 +702,7 @@
 {"id":"36290","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23046"]}
 ```
 
-### 56. Deflection and Energy Shield Delay
+### 58. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 47831
@@ -690,7 +714,7 @@
 {"id":"47831","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["8734","49996"]}
 ```
 
-### 57. Deflection and Energy Shield Delay
+### 59. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 51040
@@ -702,7 +726,7 @@
 {"id":"51040","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["9652"]}
 ```
 
-### 58. Deflection and Energy Shield Delay
+### 60. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 58692
@@ -714,7 +738,7 @@
 {"id":"58692","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 59. Deflection and Energy Shield Delay
+### 61. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 58779
@@ -726,7 +750,7 @@
 {"id":"58779","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51040","327","23822","47976"]}
 ```
 
-### 60. Elemental Damage and Energy Shield Delay
+### 62. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 13359
@@ -738,7 +762,7 @@
 {"id":"13359","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["31943"]}
 ```
 
-### 61. Elemental Damage and Energy Shield Delay
+### 63. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31943
@@ -750,7 +774,7 @@
 {"id":"31943","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["8382"]}
 ```
 
-### 62. Elemental Damage and Energy Shield Delay
+### 64. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 61863
@@ -762,7 +786,7 @@
 {"id":"61863","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["42045"]}
 ```
 
-### 63. Elemental Damage and Energy Shield Delay
+### 65. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 8382
@@ -774,7 +798,7 @@
 {"id":"8382","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["61863"]}
 ```
 
-### 64. Energy Shield Delay
+### 66. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 14739
@@ -786,7 +810,7 @@
 {"id":"14739","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49235"]}
 ```
 
-### 65. Energy Shield Delay
+### 67. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 21404
@@ -798,7 +822,7 @@
 {"id":"21404","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["42825"]}
 ```
 
-### 66. Energy Shield Delay
+### 68. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 22691
@@ -810,7 +834,7 @@
 {"id":"22691","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["39037","61027"]}
 ```
 
-### 67. Energy Shield Delay
+### 69. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 25893
@@ -822,7 +846,7 @@
 {"id":"25893","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51169"]}
 ```
 
-### 68. Energy Shield Delay
+### 70. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27671
@@ -834,7 +858,7 @@
 {"id":"27671","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32681"]}
 ```
 
-### 69. Energy Shield Delay
+### 71. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27674
@@ -846,7 +870,7 @@
 {"id":"27674","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["44082"]}
 ```
 
-### 70. Energy Shield Delay
+### 72. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 29695
@@ -858,7 +882,7 @@
 {"id":"29695","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 71. Energy Shield Delay
+### 73. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 30634
@@ -870,7 +894,7 @@
 {"id":"30634","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 72. Energy Shield Delay
+### 74. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31630
@@ -882,7 +906,7 @@
 {"id":"31630","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64474"]}
 ```
 
-### 73. Energy Shield Delay
+### 75. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31644
@@ -894,7 +918,7 @@
 {"id":"31644","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["14739","34058"]}
 ```
 
-### 74. Energy Shield Delay
+### 76. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3628
@@ -906,7 +930,7 @@
 {"id":"3628","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64474","3251"]}
 ```
 
-### 75. Energy Shield Delay
+### 77. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 36746
@@ -918,7 +942,7 @@
 {"id":"36746","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["40691"]}
 ```
 
-### 76. Energy Shield Delay
+### 78. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 40691
@@ -930,7 +954,7 @@
 {"id":"40691","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["25893"]}
 ```
 
-### 77. Energy Shield Delay
+### 79. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 42825
@@ -942,7 +966,7 @@
 {"id":"42825","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["31238"]}
 ```
 
-### 78. Energy Shield Delay
+### 80. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 43736
@@ -954,7 +978,7 @@
 {"id":"43736","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["29695"]}
 ```
 
-### 79. Energy Shield Delay
+### 81. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 44082
@@ -966,19 +990,7 @@
 {"id":"44082","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["4931"]}
 ```
 
-### 80. Energy Shield Delay
-
-- Match score: `45`
-- `id`: 46857
-- `n`: Energy Shield Delay
-- `t`: small
-- `sd`: ["Gain [Deflect|Deflection Rating] equal to 4% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","5% increased Mana Cost [Efficiency]"]
-
-```json
-{"id":"46857","n":"Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 4% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","5% increased Mana Cost [Efficiency]"],"out":["52971"]}
-```
-
-### 81. Energy Shield Delay
+### 82. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 4748
@@ -990,7 +1002,7 @@
 {"id":"4748","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["2254"]}
 ```
 
-### 82. Energy Shield Delay
+### 83. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 49235
@@ -1002,7 +1014,7 @@
 {"id":"49235","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["42077"]}
 ```
 
-### 83. Energy Shield Delay
+### 84. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 52743
@@ -1014,7 +1026,7 @@
 {"id":"52743","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34541"]}
 ```
 
-### 84. Energy Shield Delay
+### 85. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 64474
@@ -1026,7 +1038,7 @@
 {"id":"64474","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 85. Energy Shield Delay
+### 86. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 65437
@@ -1038,7 +1050,7 @@
 {"id":"65437","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["63064"]}
 ```
 
-### 86. Energy Shield Delay
+### 87. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 8734
@@ -1050,7 +1062,7 @@
 {"id":"8734","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["52743"]}
 ```
 
-### 87. Energy Shield Delay and Armour Applies to Elemental Damage
+### 88. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `45`
 - `id`: 23039
@@ -1062,7 +1074,7 @@
 {"id":"23039","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64770"]}
 ```
 
-### 88. Energy Shield Delay and Armour Applies to Elemental Damage
+### 89. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `45`
 - `id`: 7554
@@ -1074,7 +1086,7 @@
 {"id":"7554","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23039"]}
 ```
 
-### 89. Energy Shield Delay while Shapeshifted
+### 90. Energy Shield Delay while Shapeshifted
 
 - Match score: `45`
 - `id`: 31673
@@ -1086,7 +1098,7 @@
 {"id":"31673","n":"Energy Shield Delay while Shapeshifted","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"],"out":["48649"]}
 ```
 
-### 90. Evasion and Energy Shield Delay
+### 91. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 32681
@@ -1098,7 +1110,7 @@
 {"id":"32681","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32664","38668"]}
 ```
 
-### 91. Evasion and Energy Shield Delay
+### 92. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3630
@@ -1110,7 +1122,7 @@
 {"id":"3630","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["62624"]}
 ```
 
-### 92. Evasion and Energy Shield Delay
+### 93. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 45631
@@ -1122,7 +1134,7 @@
 {"id":"45631","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["3630"]}
 ```
 
-### 93. Evasion and Energy Shield Delay
+### 94. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 5188
@@ -1131,10 +1143,10 @@
 - `sd`: ["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
 
 ```json
-{"id":"5188","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["27671","38668","24165"]}
+{"id":"5188","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["27671","38668"]}
 ```
 
-### 94. Rapid Recharge
+### 95. Rapid Recharge
 
 - Match score: `45`
 - `id`: 17973
@@ -1146,7 +1158,7 @@
 {"id":"17973","n":"Rapid Recharge","t":"notable","sd":["12% increased [ESRechargeRate|Energy Shield Recharge Rate]","12% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["4748","22691"]}
 ```
 
-### 95. Shapeshifted Energy Shield Delay
+### 96. Shapeshifted Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27216
@@ -1158,7 +1170,7 @@
 {"id":"27216","n":"Shapeshifted Energy Shield Delay","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"],"out":["30546"]}
 ```
 
-### 96. Shapeshifted Energy Shield Delay
+### 97. Shapeshifted Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31010
@@ -1170,7 +1182,7 @@
 {"id":"31010","n":"Shapeshifted Energy Shield Delay","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 97. Cirel of Tarth's Light
+### 98. Cirel of Tarth's Light
 
 - Match score: `40`
 - `id`: 21213
@@ -1182,19 +1194,19 @@
 {"id":"21213","n":"Cirel of Tarth's Light","t":"notable","sd":["+10% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","10% [FasterESRechargeStart|faster start of Energy Shield Recharge]","10% increased [LightRadius|Light Radius]","10% increased [Accuracy] Rating","10% increased Area of Effect"]}
 ```
 
-### 98. Ailment Threshold from Energy Shield
+### 99. Ailment Threshold from Energy Shield
 
 - Match score: `35`
 - `id`: 59798
 - `n`: Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"],"out":["5335"]}
+{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["5335"]}
 ```
 
-### 99. Ancestral Boosted Area and Damage
+### 100. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 18207
@@ -1206,7 +1218,7 @@
 {"id":"18207","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["53261"]}
 ```
 
-### 100. Ancestral Boosted Area and Damage
+### 101. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 30780
@@ -1218,7 +1230,7 @@
 {"id":"30780","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["17112","5410"]}
 ```
 
-### 101. Ancestral Boosted Area and Damage
+### 102. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 53261
@@ -1230,7 +1242,7 @@
 {"id":"53261","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["30780"]}
 ```
 
-### 102. Area and Presence
+### 103. Area and Presence
 
 - Match score: `35`
 - `id`: 23364
@@ -1242,7 +1254,7 @@
 {"id":"23364","n":"Area and Presence","t":"small","sd":["9% increased [Presence|Presence] Area of Effect","3% increased Area of Effect"],"out":["33781","48614"]}
 ```
 
-### 103. Area and Presence
+### 104. Area and Presence
 
 - Match score: `35`
 - `id`: 33781
@@ -1254,7 +1266,7 @@
 {"id":"33781","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["65493"]}
 ```
 
-### 104. Area and Presence
+### 105. Area and Presence
 
 - Match score: `35`
 - `id`: 48614
@@ -1266,7 +1278,7 @@
 {"id":"48614","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["9018"]}
 ```
 
-### 105. Area and Presence
+### 106. Area and Presence
 
 - Match score: `35`
 - `id`: 65493
@@ -1278,7 +1290,7 @@
 {"id":"65493","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["43854"]}
 ```
 
-### 106. Area and Presence
+### 107. Area and Presence
 
 - Match score: `35`
 - `id`: 9018
@@ -1290,7 +1302,7 @@
 {"id":"9018","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["35918"]}
 ```
 
-### 107. Area Damage
+### 108. Area Damage
 
 - Match score: `35`
 - `id`: 1170
@@ -1302,7 +1314,7 @@
 {"id":"1170","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["58295"]}
 ```
 
-### 108. Area Damage
+### 109. Area Damage
 
 - Match score: `35`
 - `id`: 19277
@@ -1314,7 +1326,7 @@
 {"id":"19277","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["44783"]}
 ```
 
-### 109. Area Damage
+### 110. Area Damage
 
 - Match score: `35`
 - `id`: 20645
@@ -1326,7 +1338,7 @@
 {"id":"20645","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64284"]}
 ```
 
-### 110. Area Damage
+### 111. Area Damage
 
 - Match score: `35`
 - `id`: 36737
@@ -1338,7 +1350,19 @@
 {"id":"36737","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["7542"]}
 ```
 
-### 111. Area Damage
+### 112. Area Damage
+
+- Match score: `35`
+- `id`: 3980
+- `n`: Area Damage
+- `t`: small
+- `sd`: ["10% increased [Attack] Area Damage"]
+
+```json
+{"id":"3980","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1466"]}
+```
+
+### 113. Area Damage
 
 - Match score: `35`
 - `id`: 3999
@@ -1350,7 +1374,7 @@
 {"id":"3999","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37665","57863"]}
 ```
 
-### 112. Area Damage
+### 114. Area Damage
 
 - Match score: `35`
 - `id`: 41126
@@ -1362,7 +1386,7 @@
 {"id":"41126","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1170","9918"]}
 ```
 
-### 113. Area Damage
+### 115. Area Damage
 
 - Match score: `35`
 - `id`: 44783
@@ -1374,7 +1398,7 @@
 {"id":"44783","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["22949"]}
 ```
 
-### 114. Area Damage
+### 116. Area Damage
 
 - Match score: `35`
 - `id`: 53443
@@ -1386,7 +1410,7 @@
 {"id":"53443","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["5710","59767"]}
 ```
 
-### 115. Area Damage
+### 117. Area Damage
 
 - Match score: `35`
 - `id`: 57405
@@ -1398,7 +1422,7 @@
 {"id":"57405","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64807"]}
 ```
 
-### 116. Area Damage
+### 118. Area Damage
 
 - Match score: `35`
 - `id`: 59480
@@ -1410,7 +1434,7 @@
 {"id":"59480","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["3999"]}
 ```
 
-### 117. Area Damage
+### 119. Area Damage
 
 - Match score: `35`
 - `id`: 61362
@@ -1422,7 +1446,7 @@
 {"id":"61362","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["36737"]}
 ```
 
-### 118. Area Damage
+### 120. Area Damage
 
 - Match score: `35`
 - `id`: 9918
@@ -1432,30 +1456,6 @@
 
 ```json
 {"id":"9918","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["16626"]}
-```
-
-### 119. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 37665
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"37665","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["35739"]}
-```
-
-### 120. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 42410
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"42410","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["9737"]}
 ```
 
 ## Passive full compact
@@ -1466,18 +1466,6 @@
 ### 1. Energy Shield if Consumed Power Charge
 
 - Match score: `105`
-- `id`: 21327
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"21327","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["56876"]}
-```
-
-### 2. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
 - `id`: 2995
 - `n`: Energy Shield if Consumed Power Charge
 - `t`: small
@@ -1487,55 +1475,7 @@
 {"id":"2995","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["30% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["2516"]}
 ```
 
-### 3. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
-- `id`: 46380
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"46380","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["21327"]}
-```
-
-### 4. Energy Shield if Consumed Power Charge
-
-- Match score: `105`
-- `id`: 56876
-- `n`: Energy Shield if Consumed Power Charge
-- `t`: small
-- `sd`: ["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"56876","n":"Energy Shield if Consumed Power Charge","t":"small","sd":["20% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["46380"]}
-```
-
-### 5. Power Charge Duration and Energy Shield
-
-- Match score: `105`
-- `id`: 13777
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"13777","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["38532"]}
-```
-
-### 6. Power Charge Duration and Energy Shield
-
-- Match score: `105`
-- `id`: 20791
-- `n`: Power Charge Duration and Energy Shield
-- `t`: small
-- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"]
-
-```json
-{"id":"20791","n":"Power Charge Duration and Energy Shield","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]"],"out":["13777","11741"]}
-```
-
-### 7. Additional Power Charge Chance
+### 2. Additional Power Charge Chance
 
 - Match score: `70`
 - `id`: 36643
@@ -1547,7 +1487,7 @@
 {"id":"36643","n":"Additional Power Charge Chance","t":"small","sd":["10% chance when you gain a [Charges|Power Charge] to gain an additional [Charges|Power Charge]"],"out":["1739"]}
 ```
 
-### 8. Attack Area and Combo
+### 3. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 24883
@@ -1559,7 +1499,7 @@
 {"id":"24883","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["44573"]}
 ```
 
-### 9. Attack Area and Combo
+### 4. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 26211
@@ -1571,7 +1511,7 @@
 {"id":"26211","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["24883"]}
 ```
 
-### 10. Attack Area and Combo
+### 5. Attack Area and Combo
 
 - Match score: `70`
 - `id`: 55377
@@ -1583,43 +1523,43 @@
 {"id":"55377","n":"Attack Area and Combo","t":"small","sd":["4% increased Area of Effect for [Attack|Attacks]","5% Chance to build an additional [Combo] on [Hit]"],"out":["26211","33463"]}
 ```
 
-### 11. Critical Damage when consuming a Power Charge
+### 6. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 30615
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]}
+{"id":"30615","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]}
 ```
 
-### 12. Critical Damage when consuming a Power Charge
+### 7. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 3336
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["30615"]}
+{"id":"3336","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["30615"]}
 ```
 
-### 13. Critical Damage when consuming a Power Charge
+### 8. Critical Damage when consuming a Power Charge
 
 - Match score: `70`
 - `id`: 36231
 - `n`: Critical Damage when consuming a Power Charge
 - `t`: small
-- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"]
 
 ```json
-{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]"],"out":["3336","31765"]}
+{"id":"36231","n":"Critical Damage when consuming a Power Charge","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds"],"out":["3336","31765"]}
 ```
 
-### 14. Energy Shield Recharge Rate
+### 9. Energy Shield Recharge Rate
 
 - Match score: `70`
 - `id`: 27686
@@ -1631,7 +1571,7 @@
 {"id":"27686","n":"Energy Shield Recharge Rate","t":"small","sd":["20% increased [ESRechargeRate|Energy Shield Recharge Rate]"],"out":["12876"]}
 ```
 
-### 15. Gain Maximum Power Charges on Gaining Power Charge
+### 10. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 13228
@@ -1643,7 +1583,7 @@
 {"id":"13228","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["43486"]}
 ```
 
-### 16. Gain Maximum Power Charges on Gaining Power Charge
+### 11. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 39102
@@ -1655,7 +1595,7 @@
 {"id":"39102","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["13228"]}
 ```
 
-### 17. Gain Maximum Power Charges on Gaining Power Charge
+### 12. Gain Maximum Power Charges on Gaining Power Charge
 
 - Match score: `70`
 - `id`: 43486
@@ -1667,40 +1607,100 @@
 {"id":"43486","n":"Gain Maximum Power Charges on Gaining Power Charge","t":"small","sd":["2% chance that if you would gain [Charges|Power Charges], you instead gain up to\nyour maximum number of [Charges|Power Charges]"],"out":["54289","39102"]}
 ```
 
-### 18. Infusion and Power Charge Duration
+### 13. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 29474
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"29474","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["55114"]}
+```
+
+### 14. Hazard Area of Effect and Trap Cooldown Recovery Rate
+
+- Match score: `70`
+- `id`: 31471
+- `n`: Hazard Area of Effect and Trap Cooldown Recovery Rate
+- `t`: small
+- `sd`: ["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"]
+
+```json
+{"id":"31471","n":"Hazard Area of Effect and Trap Cooldown Recovery Rate","t":"small","sd":["6% increased [CooldownRecovery|Cooldown Recovery Rate] for throwing [Trap|Traps]","4% increased [Hazard] Area of Effect"],"out":["51844","37890","46656","30808"]}
+```
+
+### 15. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 44188
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["8% increased [Charges|Power Charge] Duration","8% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
+{"id":"44188","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["64427"]}
 ```
 
-### 19. Infusion and Power Charge Duration
+### 16. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 51892
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
+{"id":"51892","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"],"out":["59387","64427","44188"]}
 ```
 
-### 20. Infusion and Power Charge Duration
+### 17. Infusion and Power Charge Duration
 
 - Match score: `70`
 - `id`: 64427
 - `n`: Infusion and Power Charge Duration
 - `t`: small
-- `sd`: ["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]
+- `sd`: ["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]
 
 ```json
-{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["6% increased [Charges|Power Charge] Duration","6% increased [ElementalInfusion|Elemental Infusion] duration"]}
+{"id":"64427","n":"Infusion and Power Charge Duration","t":"small","sd":["10% increased [Charges|Power Charge] Duration","10% increased [ElementalInfusion|Elemental Infusion] duration"]}
+```
+
+### 18. Power Charge Duration
+
+- Match score: `70`
+- `id`: 13777
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"13777","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["38532"]}
+```
+
+### 19. Power Charge Duration
+
+- Match score: `70`
+- `id`: 20791
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"20791","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["13777","11741"]}
+```
+
+### 20. Power Charge Duration
+
+- Match score: `70`
+- `id`: 21327
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"21327","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56876"]}
 ```
 
 ### 21. Power Charge Duration
@@ -1718,6 +1718,18 @@
 ### 22. Power Charge Duration
 
 - Match score: `70`
+- `id`: 46380
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"46380","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["21327"]}
+```
+
+### 23. Power Charge Duration
+
+- Match score: `70`
 - `id`: 56360
 - `n`: Power Charge Duration
 - `t`: small
@@ -1727,7 +1739,19 @@
 {"id":"56360","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["24812"]}
 ```
 
-### 23. Power Charge Duration
+### 24. Power Charge Duration
+
+- Match score: `70`
+- `id`: 56876
+- `n`: Power Charge Duration
+- `t`: small
+- `sd`: ["20% increased [Charges|Power Charge] Duration"]
+
+```json
+{"id":"56876","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["46380"]}
+```
+
+### 25. Power Charge Duration
 
 - Match score: `70`
 - `id`: 64643
@@ -1739,7 +1763,7 @@
 {"id":"64643","n":"Power Charge Duration","t":"small","sd":["20% increased [Charges|Power Charge] Duration"],"out":["56360","27176"]}
 ```
 
-### 24. Power Charge Mastery
+### 26. Power Charge Mastery
 
 - Match score: `70`
 - `id`: 10162
@@ -1750,7 +1774,7 @@
 {"id":"10162","n":"Power Charge Mastery","t":"small"}
 ```
 
-### 25. Power Charge Mastery
+### 27. Power Charge Mastery
 
 - Match score: `70`
 - `id`: 31779
@@ -1761,43 +1785,43 @@
 {"id":"31779","n":"Power Charge Mastery","t":"small"}
 ```
 
-### 26. Recover Mana on consuming Power Charge
+### 28. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 25890
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"25890","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["54378"]}
+{"id":"25890","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["54378"]}
 ```
 
-### 27. Recover Mana on consuming Power Charge
+### 29. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 26863
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"26863","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["25890","58198"]}
+{"id":"26863","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["25890","58198"]}
 ```
 
-### 28. Recover Mana on consuming Power Charge
+### 30. Recover Mana on consuming Power Charge
 
 - Match score: `70`
 - `id`: 54378
 - `n`: Recover Mana on consuming Power Charge
 - `t`: small
-- `sd`: ["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"]
+- `sd`: ["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"]
 
 ```json
-{"id":"54378","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 2% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["26863"]}
+{"id":"54378","n":"Recover Mana on consuming Power Charge","t":"small","sd":["Recover 1% of maximum Mana when you consume a [Charges|Power Charge]"],"out":["26863"]}
 ```
 
-### 29. Shapeshifted Energy Shield Recharge
+### 31. Shapeshifted Energy Shield Recharge
 
 - Match score: `70`
 - `id`: 41609
@@ -1809,7 +1833,7 @@
 {"id":"41609","n":"Shapeshifted Energy Shield Recharge","t":"small","sd":["15% increased [ESRechargeRate|Energy Shield Recharge Rate] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 30. Shapeshifted Energy Shield Recharge
+### 32. Shapeshifted Energy Shield Recharge
 
 - Match score: `70`
 - `id`: 541
@@ -1821,7 +1845,7 @@
 {"id":"541","n":"Shapeshifted Energy Shield Recharge","t":"small","sd":["15% increased [ESRechargeRate|Energy Shield Recharge Rate] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 31. Armour and Energy Shield
+### 33. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 10824
@@ -1833,7 +1857,7 @@
 {"id":"10824","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49734"]}
 ```
 
-### 32. Armour and Energy Shield
+### 34. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 25648
@@ -1845,7 +1869,7 @@
 {"id":"25648","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["10824","58894","45736"]}
 ```
 
-### 33. Armour and Energy Shield
+### 35. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 26592
@@ -1857,7 +1881,7 @@
 {"id":"26592","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58894"]}
 ```
 
-### 34. Armour and Energy Shield
+### 36. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 31290
@@ -1869,7 +1893,7 @@
 {"id":"31290","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32474","60332","32764","37609"]}
 ```
 
-### 35. Armour and Energy Shield
+### 37. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 43077
@@ -1881,7 +1905,7 @@
 {"id":"43077","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["26592","43250"]}
 ```
 
-### 36. Armour and Energy Shield
+### 38. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 45736
@@ -1893,7 +1917,7 @@
 {"id":"45736","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["15825"]}
 ```
 
-### 37. Armour and Energy Shield
+### 39. Armour and Energy Shield
 
 - Match score: `45`
 - `id`: 60332
@@ -1905,7 +1929,7 @@
 {"id":"60332","n":"Armour and Energy Shield","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["21213"]}
 ```
 
-### 38. Armour and Energy Shield Delay
+### 40. Armour and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 44213
@@ -1917,7 +1941,7 @@
 {"id":"44213","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["869"]}
 ```
 
-### 39. Armour and Energy Shield Delay
+### 41. Armour and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 869
@@ -1929,7 +1953,7 @@
 {"id":"869","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["18959"]}
 ```
 
-### 40. Armour Applies to Elemental Damage and Energy Shield Delay
+### 42. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 32964
@@ -1941,7 +1965,7 @@
 {"id":"32964","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34617"]}
 ```
 
-### 41. Armour Applies to Elemental Damage and Energy Shield Delay
+### 43. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 40377
@@ -1953,7 +1977,7 @@
 {"id":"40377","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["46318","7554","46628"]}
 ```
 
-### 42. Armour Applies to Elemental Damage and Energy Shield Delay
+### 44. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 41384
@@ -1965,7 +1989,7 @@
 {"id":"41384","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51672"]}
 ```
 
-### 43. Armour Applies to Elemental Damage and Energy Shield Delay
+### 45. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 46318
@@ -1977,7 +2001,7 @@
 {"id":"46318","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32964"]}
 ```
 
-### 44. Armour Applies to Elemental Damage and Energy Shield Delay
+### 46. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 51672
@@ -1989,7 +2013,7 @@
 {"id":"51672","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["31955"]}
 ```
 
-### 45. Armour Applies to Elemental Damage and Energy Shield Delay
+### 47. Armour Applies to Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 65509
@@ -2001,7 +2025,7 @@
 {"id":"65509","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["41384","51821"]}
 ```
 
-### 46. Charge Duration
+### 48. Charge Duration
 
 - Match score: `45`
 - `id`: 19027
@@ -2013,7 +2037,7 @@
 {"id":"19027","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["21156","7847"]}
 ```
 
-### 47. Charge Duration
+### 49. Charge Duration
 
 - Match score: `45`
 - `id`: 21156
@@ -2025,7 +2049,7 @@
 {"id":"21156","n":"Charge Duration","t":"small","sd":["15% increased [Charges|Endurance, Frenzy and Power Charge] Duration"],"out":["34623"]}
 ```
 
-### 48. Charge Duration and Dexterity
+### 50. Charge Duration and Dexterity
 
 - Match score: `45`
 - `id`: 34623
@@ -2037,7 +2061,7 @@
 {"id":"34623","n":"Charge Duration and Dexterity","t":"small","sd":["10% increased [Charges|Endurance, Frenzy and Power Charge] Duration","+5 to [Dexterity]"],"out":["14769","14262"]}
 ```
 
-### 49. Deflection and Energy Shield Delay
+### 51. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 15343
@@ -2049,7 +2073,7 @@
 {"id":"15343","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58692"]}
 ```
 
-### 50. Deflection and Energy Shield Delay
+### 52. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 21227
@@ -2061,7 +2085,7 @@
 {"id":"21227","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["36290"]}
 ```
 
-### 51. Deflection and Energy Shield Delay
+### 53. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 23046
@@ -2073,7 +2097,7 @@
 {"id":"23046","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["47976"]}
 ```
 
-### 52. Deflection and Energy Shield Delay
+### 54. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 26556
@@ -2085,7 +2109,7 @@
 {"id":"26556","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58692","59657"]}
 ```
 
-### 53. Deflection and Energy Shield Delay
+### 55. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 28464
@@ -2097,7 +2121,7 @@
 {"id":"28464","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["8908"]}
 ```
 
-### 54. Deflection and Energy Shield Delay
+### 56. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3203
@@ -2109,7 +2133,7 @@
 {"id":"3203","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["30562","28464"]}
 ```
 
-### 55. Deflection and Energy Shield Delay
+### 57. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 36290
@@ -2121,7 +2145,7 @@
 {"id":"36290","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23046"]}
 ```
 
-### 56. Deflection and Energy Shield Delay
+### 58. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 47831
@@ -2133,7 +2157,7 @@
 {"id":"47831","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["8734","49996"]}
 ```
 
-### 57. Deflection and Energy Shield Delay
+### 59. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 51040
@@ -2145,7 +2169,7 @@
 {"id":"51040","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["9652"]}
 ```
 
-### 58. Deflection and Energy Shield Delay
+### 60. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 58692
@@ -2157,7 +2181,7 @@
 {"id":"58692","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 59. Deflection and Energy Shield Delay
+### 61. Deflection and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 58779
@@ -2169,7 +2193,7 @@
 {"id":"58779","n":"Deflection and Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 5% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51040","327","23822","47976"]}
 ```
 
-### 60. Elemental Damage and Energy Shield Delay
+### 62. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 13359
@@ -2181,7 +2205,7 @@
 {"id":"13359","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["31943"]}
 ```
 
-### 61. Elemental Damage and Energy Shield Delay
+### 63. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31943
@@ -2193,7 +2217,7 @@
 {"id":"31943","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["8382"]}
 ```
 
-### 62. Elemental Damage and Energy Shield Delay
+### 64. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 61863
@@ -2205,7 +2229,7 @@
 {"id":"61863","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["42045"]}
 ```
 
-### 63. Elemental Damage and Energy Shield Delay
+### 65. Elemental Damage and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 8382
@@ -2217,7 +2241,7 @@
 {"id":"8382","n":"Elemental Damage and Energy Shield Delay","t":"small","sd":["4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","8% increased [ElementalDamage|Elemental Damage]"],"out":["61863"]}
 ```
 
-### 64. Energy Shield Delay
+### 66. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 14739
@@ -2229,7 +2253,7 @@
 {"id":"14739","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49235"]}
 ```
 
-### 65. Energy Shield Delay
+### 67. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 21404
@@ -2241,7 +2265,7 @@
 {"id":"21404","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["42825"]}
 ```
 
-### 66. Energy Shield Delay
+### 68. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 22691
@@ -2253,7 +2277,7 @@
 {"id":"22691","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["39037","61027"]}
 ```
 
-### 67. Energy Shield Delay
+### 69. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 25893
@@ -2265,7 +2289,7 @@
 {"id":"25893","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["51169"]}
 ```
 
-### 68. Energy Shield Delay
+### 70. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27671
@@ -2277,7 +2301,7 @@
 {"id":"27671","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32681"]}
 ```
 
-### 69. Energy Shield Delay
+### 71. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27674
@@ -2289,7 +2313,7 @@
 {"id":"27674","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["44082"]}
 ```
 
-### 70. Energy Shield Delay
+### 72. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 29695
@@ -2301,7 +2325,7 @@
 {"id":"29695","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 71. Energy Shield Delay
+### 73. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 30634
@@ -2313,7 +2337,7 @@
 {"id":"30634","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 72. Energy Shield Delay
+### 74. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31630
@@ -2325,7 +2349,7 @@
 {"id":"31630","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64474"]}
 ```
 
-### 73. Energy Shield Delay
+### 75. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31644
@@ -2337,7 +2361,7 @@
 {"id":"31644","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["14739","34058"]}
 ```
 
-### 74. Energy Shield Delay
+### 76. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3628
@@ -2349,7 +2373,7 @@
 {"id":"3628","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64474","3251"]}
 ```
 
-### 75. Energy Shield Delay
+### 77. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 36746
@@ -2361,7 +2385,7 @@
 {"id":"36746","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["40691"]}
 ```
 
-### 76. Energy Shield Delay
+### 78. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 40691
@@ -2373,7 +2397,7 @@
 {"id":"40691","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["25893"]}
 ```
 
-### 77. Energy Shield Delay
+### 79. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 42825
@@ -2385,7 +2409,7 @@
 {"id":"42825","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["31238"]}
 ```
 
-### 78. Energy Shield Delay
+### 80. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 43736
@@ -2397,7 +2421,7 @@
 {"id":"43736","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["29695"]}
 ```
 
-### 79. Energy Shield Delay
+### 81. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 44082
@@ -2409,19 +2433,7 @@
 {"id":"44082","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["4931"]}
 ```
 
-### 80. Energy Shield Delay
-
-- Match score: `45`
-- `id`: 46857
-- `n`: Energy Shield Delay
-- `t`: small
-- `sd`: ["Gain [Deflect|Deflection Rating] equal to 4% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","5% increased Mana Cost [Efficiency]"]
-
-```json
-{"id":"46857","n":"Energy Shield Delay","t":"small","sd":["Gain [Deflect|Deflection Rating] equal to 4% of [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]","5% increased Mana Cost [Efficiency]"],"out":["52971"]}
-```
-
-### 81. Energy Shield Delay
+### 82. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 4748
@@ -2433,7 +2445,7 @@
 {"id":"4748","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["2254"]}
 ```
 
-### 82. Energy Shield Delay
+### 83. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 49235
@@ -2445,7 +2457,7 @@
 {"id":"49235","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["42077"]}
 ```
 
-### 83. Energy Shield Delay
+### 84. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 52743
@@ -2457,7 +2469,7 @@
 {"id":"52743","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34541"]}
 ```
 
-### 84. Energy Shield Delay
+### 85. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 64474
@@ -2469,7 +2481,7 @@
 {"id":"64474","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]}
 ```
 
-### 85. Energy Shield Delay
+### 86. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 65437
@@ -2481,7 +2493,7 @@
 {"id":"65437","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["63064"]}
 ```
 
-### 86. Energy Shield Delay
+### 87. Energy Shield Delay
 
 - Match score: `45`
 - `id`: 8734
@@ -2493,7 +2505,7 @@
 {"id":"8734","n":"Energy Shield Delay","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["52743"]}
 ```
 
-### 87. Energy Shield Delay and Armour Applies to Elemental Damage
+### 88. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `45`
 - `id`: 23039
@@ -2505,7 +2517,7 @@
 {"id":"23039","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["64770"]}
 ```
 
-### 88. Energy Shield Delay and Armour Applies to Elemental Damage
+### 89. Energy Shield Delay and Armour Applies to Elemental Damage
 
 - Match score: `45`
 - `id`: 7554
@@ -2517,7 +2529,7 @@
 {"id":"7554","n":"Energy Shield Delay and Armour Applies to Elemental Damage","t":"small","sd":["+3% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","5% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["23039"]}
 ```
 
-### 89. Energy Shield Delay while Shapeshifted
+### 90. Energy Shield Delay while Shapeshifted
 
 - Match score: `45`
 - `id`: 31673
@@ -2529,7 +2541,7 @@
 {"id":"31673","n":"Energy Shield Delay while Shapeshifted","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"],"out":["48649"]}
 ```
 
-### 90. Evasion and Energy Shield Delay
+### 91. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 32681
@@ -2541,7 +2553,7 @@
 {"id":"32681","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32664","38668"]}
 ```
 
-### 91. Evasion and Energy Shield Delay
+### 92. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 3630
@@ -2553,7 +2565,7 @@
 {"id":"3630","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["62624"]}
 ```
 
-### 92. Evasion and Energy Shield Delay
+### 93. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 45631
@@ -2565,7 +2577,7 @@
 {"id":"45631","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["3630"]}
 ```
 
-### 93. Evasion and Energy Shield Delay
+### 94. Evasion and Energy Shield Delay
 
 - Match score: `45`
 - `id`: 5188
@@ -2574,10 +2586,10 @@
 - `sd`: ["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
 
 ```json
-{"id":"5188","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["27671","38668","24165"]}
+{"id":"5188","n":"Evasion and Energy Shield Delay","t":"small","sd":["12% increased [Evasion|Evasion Rating]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["27671","38668"]}
 ```
 
-### 94. Rapid Recharge
+### 95. Rapid Recharge
 
 - Match score: `45`
 - `id`: 17973
@@ -2589,7 +2601,7 @@
 {"id":"17973","n":"Rapid Recharge","t":"notable","sd":["12% increased [ESRechargeRate|Energy Shield Recharge Rate]","12% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["4748","22691"]}
 ```
 
-### 95. Shapeshifted Energy Shield Delay
+### 96. Shapeshifted Energy Shield Delay
 
 - Match score: `45`
 - `id`: 27216
@@ -2601,7 +2613,7 @@
 {"id":"27216","n":"Shapeshifted Energy Shield Delay","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"],"out":["30546"]}
 ```
 
-### 96. Shapeshifted Energy Shield Delay
+### 97. Shapeshifted Energy Shield Delay
 
 - Match score: `45`
 - `id`: 31010
@@ -2613,7 +2625,7 @@
 {"id":"31010","n":"Shapeshifted Energy Shield Delay","t":"small","sd":["10% [FasterESRechargeStart|faster start of Energy Shield Recharge] while [Shapeshift|Shapeshifted]"]}
 ```
 
-### 97. Cirel of Tarth's Light
+### 98. Cirel of Tarth's Light
 
 - Match score: `40`
 - `id`: 21213
@@ -2625,19 +2637,19 @@
 {"id":"21213","n":"Cirel of Tarth's Light","t":"notable","sd":["+10% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","10% [FasterESRechargeStart|faster start of Energy Shield Recharge]","10% increased [LightRadius|Light Radius]","10% increased [Accuracy] Rating","10% increased Area of Effect"]}
 ```
 
-### 98. Ailment Threshold from Energy Shield
+### 99. Ailment Threshold from Energy Shield
 
 - Match score: `35`
 - `id`: 59798
 - `n`: Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"],"out":["5335"]}
+{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["5335"]}
 ```
 
-### 99. Ancestral Boosted Area and Damage
+### 100. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 18207
@@ -2649,7 +2661,7 @@
 {"id":"18207","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["53261"]}
 ```
 
-### 100. Ancestral Boosted Area and Damage
+### 101. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 30780
@@ -2661,7 +2673,7 @@
 {"id":"30780","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["17112","5410"]}
 ```
 
-### 101. Ancestral Boosted Area and Damage
+### 102. Ancestral Boosted Area and Damage
 
 - Match score: `35`
 - `id`: 53261
@@ -2673,7 +2685,7 @@
 {"id":"53261","n":"Ancestral Boosted Area and Damage","t":"small","sd":["4% increased Area of Effect of [AncestralBoost|Ancestrally Boosted] [Attack|Attacks]","[AncestralBoost|Ancestrally Boosted] [Attack|Attacks] deal 8% increased Damage"],"out":["30780"]}
 ```
 
-### 102. Area and Presence
+### 103. Area and Presence
 
 - Match score: `35`
 - `id`: 23364
@@ -2685,7 +2697,7 @@
 {"id":"23364","n":"Area and Presence","t":"small","sd":["9% increased [Presence|Presence] Area of Effect","3% increased Area of Effect"],"out":["33781","48614"]}
 ```
 
-### 103. Area and Presence
+### 104. Area and Presence
 
 - Match score: `35`
 - `id`: 33781
@@ -2697,7 +2709,7 @@
 {"id":"33781","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["65493"]}
 ```
 
-### 104. Area and Presence
+### 105. Area and Presence
 
 - Match score: `35`
 - `id`: 48614
@@ -2709,7 +2721,7 @@
 {"id":"48614","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["9018"]}
 ```
 
-### 105. Area and Presence
+### 106. Area and Presence
 
 - Match score: `35`
 - `id`: 65493
@@ -2721,7 +2733,7 @@
 {"id":"65493","n":"Area and Presence","t":"small","sd":["15% reduced [Presence|Presence] Area of Effect","6% increased Area of Effect"],"out":["43854"]}
 ```
 
-### 106. Area and Presence
+### 107. Area and Presence
 
 - Match score: `35`
 - `id`: 9018
@@ -2733,7 +2745,7 @@
 {"id":"9018","n":"Area and Presence","t":"small","sd":["20% increased [Presence|Presence] Area of Effect","3% reduced Area of Effect"],"out":["35918"]}
 ```
 
-### 107. Area Damage
+### 108. Area Damage
 
 - Match score: `35`
 - `id`: 1170
@@ -2745,7 +2757,7 @@
 {"id":"1170","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["58295"]}
 ```
 
-### 108. Area Damage
+### 109. Area Damage
 
 - Match score: `35`
 - `id`: 19277
@@ -2757,7 +2769,7 @@
 {"id":"19277","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["44783"]}
 ```
 
-### 109. Area Damage
+### 110. Area Damage
 
 - Match score: `35`
 - `id`: 20645
@@ -2769,7 +2781,7 @@
 {"id":"20645","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64284"]}
 ```
 
-### 110. Area Damage
+### 111. Area Damage
 
 - Match score: `35`
 - `id`: 36737
@@ -2781,7 +2793,19 @@
 {"id":"36737","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["7542"]}
 ```
 
-### 111. Area Damage
+### 112. Area Damage
+
+- Match score: `35`
+- `id`: 3980
+- `n`: Area Damage
+- `t`: small
+- `sd`: ["10% increased [Attack] Area Damage"]
+
+```json
+{"id":"3980","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1466"]}
+```
+
+### 113. Area Damage
 
 - Match score: `35`
 - `id`: 3999
@@ -2793,7 +2817,7 @@
 {"id":"3999","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["37665","57863"]}
 ```
 
-### 112. Area Damage
+### 114. Area Damage
 
 - Match score: `35`
 - `id`: 41126
@@ -2805,7 +2829,7 @@
 {"id":"41126","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["1170","9918"]}
 ```
 
-### 113. Area Damage
+### 115. Area Damage
 
 - Match score: `35`
 - `id`: 44783
@@ -2817,7 +2841,7 @@
 {"id":"44783","n":"Area Damage","t":"small","sd":["10% increased [Spell] Area Damage"],"out":["22949"]}
 ```
 
-### 114. Area Damage
+### 116. Area Damage
 
 - Match score: `35`
 - `id`: 53443
@@ -2829,7 +2853,7 @@
 {"id":"53443","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["5710","59767"]}
 ```
 
-### 115. Area Damage
+### 117. Area Damage
 
 - Match score: `35`
 - `id`: 57405
@@ -2841,7 +2865,7 @@
 {"id":"57405","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["64807"]}
 ```
 
-### 116. Area Damage
+### 118. Area Damage
 
 - Match score: `35`
 - `id`: 59480
@@ -2853,7 +2877,7 @@
 {"id":"59480","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["3999"]}
 ```
 
-### 117. Area Damage
+### 119. Area Damage
 
 - Match score: `35`
 - `id`: 61362
@@ -2865,7 +2889,7 @@
 {"id":"61362","n":"Area Damage","t":"small","sd":["10% increased Area Damage"],"out":["36737"]}
 ```
 
-### 118. Area Damage
+### 120. Area Damage
 
 - Match score: `35`
 - `id`: 9918
@@ -2875,30 +2899,6 @@
 
 ```json
 {"id":"9918","n":"Area Damage","t":"small","sd":["10% increased [Attack] Area Damage"],"out":["16626"]}
-```
-
-### 119. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 37665
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"37665","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["35739"]}
-```
-
-### 120. Area Damage and Armour Break
-
-- Match score: `35`
-- `id`: 42410
-- `n`: Area Damage and Armour Break
-- `t`: small
-- `sd`: ["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"]
-
-```json
-{"id":"42410","n":"Area Damage and Armour Break","t":"small","sd":["[ArmourBreak|Break] 10% increased [Armour|Armour]","6% increased [Attack] Area Damage"],"out":["9737"]}
 ```
 
 ## Passive edges

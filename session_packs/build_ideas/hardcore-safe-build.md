@@ -1,6 +1,6 @@
 # Build Idea Pack — Hardcore-Safe Build
 
-- Generated UTC: `2026-12-10T00:53:15+00:00`
+- Generated UTC: `2026-12-11T03:23:40+00:00`
 - Idea slug: `hardcore-safe-build`
 - Purpose: Engineer a conservative survival-first build with reliable damage and minimal mechanical risk.
 - Keywords: `hardcore, safe, survival, defense, life, maximum life, energy shield, armour, evasion, block, resistance, chaos resistance, recovery, regen, leech, recoup, ailment, stun, guard, boss, map, controller, ps5`
@@ -92,115 +92,139 @@
 {"id":"56956","n":"Minion Life and Chaos Resistance","t":"small","sd":["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] have +7% to [Chaos] [Resistances|Resistance]"],"out":["15885","54632"]}
 ```
 
-### 7. Stun and Ailment Threshold from Energy Shield
+### 7. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `105`
-- `id`: 13307
-- `n`: Stun and Ailment Threshold from Energy Shield
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"13307","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]}
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
 ```
 
-### 8. Stun and Ailment Threshold from Energy Shield
+### 8. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `105`
-- `id`: 14666
-- `n`: Stun and Ailment Threshold from Energy Shield
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"14666","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]}
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
 ```
 
 ### 9. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 17602
+- `id`: 13307
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"17602","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["59799","59798"]}
+{"id":"13307","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]}
 ```
 
 ### 10. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 25363
+- `id`: 14666
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"25363","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["44098","1823","34531"]}
+{"id":"14666","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]}
 ```
 
 ### 11. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 26614
+- `id`: 17602
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"26614","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["44344","46275"]}
+{"id":"17602","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["59799","59798"]}
 ```
 
 ### 12. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 44098
+- `id`: 25363
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"44098","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["4061","34531"]}
+{"id":"25363","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["44098","1823","34531"]}
 ```
 
 ### 13. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 46275
+- `id`: 26614
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"46275","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["3894"]}
+{"id":"26614","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["44344","46275"]}
 ```
 
 ### 14. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 517
+- `id`: 44098
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"517","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["39037","61027"]}
+{"id":"44098","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["4061","34531"]}
 ```
 
 ### 15. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
+- `id`: 46275
+- `n`: Stun and Ailment Threshold from Energy Shield
+- `t`: small
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
+
+```json
+{"id":"46275","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["3894"]}
+```
+
+### 16. Stun and Ailment Threshold from Energy Shield
+
+- Match score: `105`
+- `id`: 517
+- `n`: Stun and Ailment Threshold from Energy Shield
+- `t`: small
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
+
+```json
+{"id":"517","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["39037","61027"]}
+```
+
+### 17. Stun and Ailment Threshold from Energy Shield
+
+- Match score: `105`
 - `id`: 58789
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"58789","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["13307"]}
+{"id":"58789","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["13307"]}
 ```
 
-### 16. Armour and Evasion
+### 18. Armour and Evasion
 
 - Match score: `80`
 - `id`: 14394
@@ -212,7 +236,7 @@
 {"id":"14394","n":"Armour and Evasion","t":"small","sd":["+2% to [Resistances|Lightning Resistance]","8% increased [Armour] and [Evasion] Rating"],"out":["35743"]}
 ```
 
-### 17. Armour and Evasion
+### 19. Armour and Evasion
 
 - Match score: `80`
 - `id`: 50124
@@ -224,7 +248,7 @@
 {"id":"50124","n":"Armour and Evasion","t":"small","sd":["+2% to [Resistances|Cold Resistance]","8% increased [Armour] and [Evasion] Rating"],"out":["62237"]}
 ```
 
-### 18. Companion Resistance and Life
+### 20. Companion Resistance and Life
 
 - Match score: `80`
 - `id`: 50118
@@ -236,19 +260,19 @@
 {"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
 ```
 
-### 19. Life Leech and Physical Damage
+### 21. Life Leech and Life
 
 - Match score: `80`
 - `id`: 9583
-- `n`: Life Leech and Physical Damage
+- `n`: Life Leech and Life
 - `t`: small
 - `sd`: ["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"]
 
 ```json
-{"id":"9583","n":"Life Leech and Physical Damage","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
+{"id":"9583","n":"Life Leech and Life","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
 ```
 
-### 20. Life Regeneration
+### 22. Life Regeneration
 
 - Match score: `80`
 - `id`: 11916
@@ -260,7 +284,7 @@
 {"id":"11916","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"]}
 ```
 
-### 21. Life Regeneration
+### 23. Life Regeneration
 
 - Match score: `80`
 - `id`: 14926
@@ -272,7 +296,7 @@
 {"id":"14926","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["50609","56910"]}
 ```
 
-### 22. Life Regeneration
+### 24. Life Regeneration
 
 - Match score: `80`
 - `id`: 22045
@@ -284,7 +308,7 @@
 {"id":"22045","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["13505"]}
 ```
 
-### 23. Life Regeneration
+### 25. Life Regeneration
 
 - Match score: `80`
 - `id`: 4665
@@ -296,7 +320,7 @@
 {"id":"4665","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["1913"]}
 ```
 
-### 24. Life Regeneration
+### 26. Life Regeneration
 
 - Match score: `80`
 - `id`: 51690
@@ -308,7 +332,7 @@
 {"id":"51690","n":"Life Regeneration","t":"small","sd":["Regenerate 0.5% of maximum Life per second"],"out":["12000"]}
 ```
 
-### 25. Life Regeneration
+### 27. Life Regeneration
 
 - Match score: `80`
 - `id`: 61534
@@ -320,7 +344,7 @@
 {"id":"61534","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["4665"]}
 ```
 
-### 26. Life Regeneration and Damage
+### 28. Life Regeneration and Damage
 
 - Match score: `80`
 - `id`: 30704
@@ -332,7 +356,7 @@
 {"id":"30704","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["22045"]}
 ```
 
-### 27. Life Regeneration and Damage
+### 29. Life Regeneration and Damage
 
 - Match score: `80`
 - `id`: 63209
@@ -344,7 +368,19 @@
 {"id":"63209","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["30704","22045","17655","36602"]}
 ```
 
-### 28. Defences and Companion Life
+### 30. Life Regeneration on Low Life
+
+- Match score: `80`
+- `id`: 13562
+- `n`: Life Regeneration on Low Life
+- `t`: small
+- `sd`: ["20% increased Life Recovery from [Flask|Flasks] used when on [LowLife|Low Life]"]
+
+```json
+{"id":"13562","n":"Life Regeneration on Low Life","t":"small","sd":["20% increased Life Recovery from [Flask|Flasks] used when on [LowLife|Low Life]"],"out":["23650"]}
+```
+
+### 31. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 16568
@@ -356,7 +392,7 @@
 {"id":"16568","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["60992"]}
 ```
 
-### 29. Defences and Companion Life
+### 32. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 22368
@@ -365,10 +401,10 @@
 - `sd`: ["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"]
 
 ```json
-{"id":"22368","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63182","29930","16484"]}
+{"id":"22368","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63182","29930"]}
 ```
 
-### 30. Defences and Companion Life
+### 33. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 27048
@@ -380,7 +416,7 @@
 {"id":"27048","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["47375"]}
 ```
 
-### 31. Defences and Companion Life
+### 34. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 47375
@@ -392,7 +428,7 @@
 {"id":"47375","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63618"]}
 ```
 
-### 32. Defences and Companion Life
+### 35. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 51807
@@ -404,7 +440,7 @@
 {"id":"51807","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["57089"]}
 ```
 
-### 33. Defences and Companion Life
+### 36. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 57089
@@ -416,7 +452,7 @@
 {"id":"57089","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"]}
 ```
 
-### 34. Defences and Companion Life
+### 37. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 59647
@@ -428,7 +464,7 @@
 {"id":"59647","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["8791"]}
 ```
 
-### 35. Defences and Companion Life
+### 38. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 63182
@@ -440,7 +476,7 @@
 {"id":"63182","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["29930"]}
 ```
 
-### 36. Defences and Companion Life
+### 39. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 63618
@@ -452,7 +488,7 @@
 {"id":"63618","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["31129"]}
 ```
 
-### 37. Quick Recovery
+### 40. Quick Recovery
 
 - Match score: `75`
 - `id`: 48240
@@ -464,7 +500,7 @@
 {"id":"48240","n":"Quick Recovery","t":"notable","sd":["40% increased [StunRecovery|Stun Recovery]","Regenerate 5% of maximum Life over 1 second when [Stun|Stunned]"],"out":["48505"]}
 ```
 
-### 38. Ailment Threshold and Companion Resistance
+### 41. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 10041
@@ -476,7 +512,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 39. Ailment Threshold and Companion Resistance
+### 42. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 23961
@@ -488,7 +524,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 40. Ailment Threshold and Companion Resistance
+### 43. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 63246
@@ -500,19 +536,19 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 41. Ailment Threshold from Energy Shield
+### 44. Ailment Threshold from Energy Shield
 
 - Match score: `70`
 - `id`: 59798
 - `n`: Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"],"out":["5335"]}
+{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["5335"]}
 ```
 
-### 42. Arcane Surge Effect and Life Regeneration
+### 45. Arcane Surge Effect and Life Regeneration
 
 - Match score: `70`
 - `id`: 11572
@@ -524,7 +560,7 @@
 {"id":"11572","n":"Arcane Surge Effect and Life Regeneration","t":"small","sd":["5% increased Life Regeneration rate","10% increased [BuffEffect|effect] of [ArcaneSurge|Arcane Surge] on you"],"out":["32923"]}
 ```
 
-### 43. Arcane Surge Effect and Life Regeneration
+### 46. Arcane Surge Effect and Life Regeneration
 
 - Match score: `70`
 - `id`: 32923
@@ -536,7 +572,7 @@
 {"id":"32923","n":"Arcane Surge Effect and Life Regeneration","t":"small","sd":["5% increased Life Regeneration rate","10% increased [BuffEffect|effect] of [ArcaneSurge|Arcane Surge] on you"],"out":["58215"]}
 ```
 
-### 44. Armour and Block Chance
+### 47. Armour and Block Chance
 
 - Match score: `70`
 - `id`: 28201
@@ -548,7 +584,7 @@
 {"id":"28201","n":"Armour and Block Chance","t":"small","sd":["5% increased [Block] chance","15% increased [Armour] while stationary"],"out":["56174","10636"]}
 ```
 
-### 45. Armour and Energy Shield
+### 48. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10452
@@ -560,7 +596,7 @@
 {"id":"10452","n":"Armour and Energy Shield","t":"small","sd":["10% increased [Armour]","10% increased maximum [EnergyShield|Energy Shield]"],"out":["44213","1878"]}
 ```
 
-### 46. Armour and Energy Shield
+### 49. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10635
@@ -572,7 +608,7 @@
 {"id":"10635","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["31724"]}
 ```
 
-### 47. Armour and Energy Shield
+### 50. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10824
@@ -584,7 +620,7 @@
 {"id":"10824","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49734"]}
 ```
 
-### 48. Armour and Energy Shield
+### 51. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 12777
@@ -596,7 +632,7 @@
 {"id":"12777","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["28950"]}
 ```
 
-### 49. Armour and Energy Shield
+### 52. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 13855
@@ -608,7 +644,7 @@
 {"id":"13855","n":"Armour and Energy Shield","t":"small","sd":["+10 to [Armour]","+5 to maximum [EnergyShield|Energy Shield]"],"out":["50626","64370"]}
 ```
 
-### 50. Armour and Energy Shield
+### 53. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 14342
@@ -620,7 +656,7 @@
 {"id":"14342","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["49256"]}
 ```
 
-### 51. Armour and Energy Shield
+### 54. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 14439
@@ -632,19 +668,7 @@
 {"id":"14439","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["5728"]}
 ```
 
-### 52. Armour and Energy Shield
-
-- Match score: `70`
-- `id`: 17349
-- `n`: Armour and Energy Shield
-- `t`: small
-- `sd`: ["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"]
-
-```json
-{"id":"17349","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["23940","58138"]}
-```
-
-### 53. Armour and Energy Shield
+### 55. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 21081
@@ -656,7 +680,7 @@
 {"id":"21081","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["25745"]}
 ```
 
-### 54. Armour and Energy Shield
+### 56. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 25648
@@ -668,7 +692,7 @@
 {"id":"25648","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["10824","58894","45736"]}
 ```
 
-### 55. Armour and Energy Shield
+### 57. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 25745
@@ -680,7 +704,7 @@
 {"id":"25745","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["31890"]}
 ```
 
-### 56. Armour and Energy Shield
+### 58. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 26592
@@ -692,7 +716,7 @@
 {"id":"26592","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58894"]}
 ```
 
-### 57. Armour and Energy Shield
+### 59. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 31290
@@ -704,7 +728,7 @@
 {"id":"31290","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32474","60332","32764","37609"]}
 ```
 
-### 58. Armour and Energy Shield
+### 60. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 31890
@@ -716,7 +740,7 @@
 {"id":"31890","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["38827"]}
 ```
 
-### 59. Armour and Energy Shield
+### 61. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 32597
@@ -728,7 +752,7 @@
 {"id":"32597","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["12777"]}
 ```
 
-### 60. Armour and Energy Shield
+### 62. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 32764
@@ -740,7 +764,7 @@
 {"id":"32764","n":"Armour and Energy Shield","t":"small","sd":["+8% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["21213","37609"]}
 ```
 
-### 61. Armour and Energy Shield
+### 63. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 37609
@@ -752,7 +776,7 @@
 {"id":"37609","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["21213","60332"]}
 ```
 
-### 62. Armour and Energy Shield
+### 64. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 38827
@@ -764,7 +788,7 @@
 {"id":"38827","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["1546"]}
 ```
 
-### 63. Armour and Energy Shield
+### 65. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 43077
@@ -776,7 +800,7 @@
 {"id":"43077","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["26592","43250"]}
 ```
 
-### 64. Armour and Energy Shield
+### 66. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 45736
@@ -788,7 +812,7 @@
 {"id":"45736","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["15825"]}
 ```
 
-### 65. Armour and Energy Shield
+### 67. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 49256
@@ -800,7 +824,7 @@
 {"id":"49256","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["14439"]}
 ```
 
-### 66. Armour and Energy Shield
+### 68. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 506
@@ -812,7 +836,7 @@
 {"id":"506","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["6416"]}
 ```
 
-### 67. Armour and Energy Shield
+### 69. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 50626
@@ -824,7 +848,7 @@
 {"id":"50626","n":"Armour and Energy Shield","t":"small","sd":["+10 to [Armour]","+5 to maximum [EnergyShield|Energy Shield]"],"out":["32597"]}
 ```
 
-### 68. Armour and Energy Shield
+### 70. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 51183
@@ -836,7 +860,7 @@
 {"id":"51183","n":"Armour and Energy Shield","t":"small","sd":["10% increased [Armour]","10% increased maximum [EnergyShield|Energy Shield]"],"out":["45301","10635"]}
 ```
 
-### 69. Armour and Energy Shield
+### 71. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 55888
@@ -848,7 +872,7 @@
 {"id":"55888","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["18746","49256","440"]}
 ```
 
-### 70. Armour and Energy Shield
+### 72. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 60332
@@ -860,7 +884,7 @@
 {"id":"60332","n":"Armour and Energy Shield","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["21213"]}
 ```
 
-### 71. Armour and Energy Shield
+### 73. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 6416
@@ -872,7 +896,7 @@
 {"id":"6416","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["51821"]}
 ```
 
-### 72. Armour and Energy Shield
+### 74. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 64357
@@ -884,7 +908,7 @@
 {"id":"64357","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["50062","506"]}
 ```
 
-### 73. Armour and Energy Shield Delay
+### 75. Armour and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 44213
@@ -896,7 +920,7 @@
 {"id":"44213","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["869"]}
 ```
 
-### 74. Armour and Energy Shield Delay
+### 76. Armour and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 869
@@ -908,7 +932,7 @@
 {"id":"869","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["18959"]}
 ```
 
-### 75. Armour and Energy Shield Mastery
+### 77. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 18713
@@ -919,7 +943,7 @@
 {"id":"18713","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 76. Armour and Energy Shield Mastery
+### 78. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 2074
@@ -930,7 +954,7 @@
 {"id":"2074","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 77. Armour and Energy Shield Mastery
+### 79. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 30393
@@ -941,7 +965,7 @@
 {"id":"30393","n":"Armour and Energy Shield Mastery","t":"small","out":["58894","15825"]}
 ```
 
-### 78. Armour and Energy Shield Mastery
+### 80. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 37641
@@ -952,7 +976,7 @@
 {"id":"37641","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 79. Armour and Energy Shield Mastery
+### 81. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 55843
@@ -963,7 +987,7 @@
 {"id":"55843","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 80. Armour and Energy Shield Mastery
+### 82. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 58138
@@ -974,7 +998,7 @@
 {"id":"58138","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 81. Armour and Energy Shield Mastery
+### 83. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 62948
@@ -985,7 +1009,7 @@
 {"id":"62948","n":"Armour and Energy Shield Mastery","t":"small","out":["34617","64770"]}
 ```
 
-### 82. Armour and Evasion
+### 84. Armour and Evasion
 
 - Match score: `70`
 - `id`: 1019
@@ -994,10 +1018,10 @@
 - `sd`: ["12% increased [Armour] and [Evasion] Rating"]
 
 ```json
-{"id":"1019","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["45037"]}
+{"id":"1019","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["45037","21274"]}
 ```
 
-### 83. Armour and Evasion
+### 85. Armour and Evasion
 
 - Match score: `70`
 - `id`: 11311
@@ -1009,7 +1033,7 @@
 {"id":"11311","n":"Armour and Evasion","t":"small","sd":["+10 to [Armour]","+8 to [Evasion] Rating"],"out":["38057"]}
 ```
 
-### 84. Armour and Evasion
+### 86. Armour and Evasion
 
 - Match score: `70`
 - `id`: 1221
@@ -1021,7 +1045,19 @@
 {"id":"1221","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["62237","35743"]}
 ```
 
-### 85. Armour and Evasion
+### 87. Armour and Evasion
+
+- Match score: `70`
+- `id`: 1276
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"1276","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["57008"]}
+```
+
+### 88. Armour and Evasion
 
 - Match score: `70`
 - `id`: 21438
@@ -1033,7 +1069,7 @@
 {"id":"21438","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["1019"]}
 ```
 
-### 86. Armour and Evasion
+### 89. Armour and Evasion
 
 - Match score: `70`
 - `id`: 23888
@@ -1045,7 +1081,7 @@
 {"id":"23888","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["7390","54099"]}
 ```
 
-### 87. Armour and Evasion
+### 90. Armour and Evasion
 
 - Match score: `70`
 - `id`: 24009
@@ -1057,7 +1093,7 @@
 {"id":"24009","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["34433","21755"]}
 ```
 
-### 88. Armour and Evasion
+### 91. Armour and Evasion
 
 - Match score: `70`
 - `id`: 24256
@@ -1069,7 +1105,7 @@
 {"id":"24256","n":"Armour and Evasion","t":"small","sd":["10% increased [Evasion|Evasion Rating]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["63541"]}
 ```
 
-### 89. Armour and Evasion
+### 92. Armour and Evasion
 
 - Match score: `70`
 - `id`: 28693
@@ -1081,7 +1117,7 @@
 {"id":"28693","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["49280"]}
 ```
 
-### 90. Armour and Evasion
+### 93. Armour and Evasion
 
 - Match score: `70`
 - `id`: 29399
@@ -1093,7 +1129,7 @@
 {"id":"29399","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["23888","51446"]}
 ```
 
-### 91. Armour and Evasion
+### 94. Armour and Evasion
 
 - Match score: `70`
 - `id`: 30151
@@ -1105,7 +1141,7 @@
 {"id":"30151","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["32637"]}
 ```
 
-### 92. Armour and Evasion
+### 95. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34061
@@ -1117,7 +1153,7 @@
 {"id":"34061","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["52442","38057"]}
 ```
 
-### 93. Armour and Evasion
+### 96. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34433
@@ -1129,7 +1165,7 @@
 {"id":"34433","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["32354"]}
 ```
 
-### 94. Armour and Evasion
+### 97. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34501
@@ -1141,7 +1177,7 @@
 {"id":"34501","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["6935"]}
 ```
 
-### 95. Armour and Evasion
+### 98. Armour and Evasion
 
 - Match score: `70`
 - `id`: 36170
@@ -1153,7 +1189,7 @@
 {"id":"36170","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["53853","7628"]}
 ```
 
-### 96. Armour and Evasion
+### 99. Armour and Evasion
 
 - Match score: `70`
 - `id`: 38057
@@ -1165,7 +1201,7 @@
 {"id":"38057","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"]}
 ```
 
-### 97. Armour and Evasion
+### 100. Armour and Evasion
 
 - Match score: `70`
 - `id`: 38779
@@ -1177,7 +1213,7 @@
 {"id":"38779","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["44605","44836"]}
 ```
 
-### 98. Armour and Evasion
+### 101. Armour and Evasion
 
 - Match score: `70`
 - `id`: 45037
@@ -1189,7 +1225,19 @@
 {"id":"45037","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["9736"]}
 ```
 
-### 99. Armour and Evasion
+### 102. Armour and Evasion
+
+- Match score: `70`
+- `id`: 45394
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"45394","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"]}
+```
+
+### 103. Armour and Evasion
 
 - Match score: `70`
 - `id`: 46475
@@ -1198,10 +1246,10 @@
 - `sd`: ["12% increased [Armour] and [Evasion] Rating"]
 
 ```json
-{"id":"46475","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["18186","51299","16385"]}
+{"id":"46475","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["18186","51299"]}
 ```
 
-### 100. Armour and Evasion
+### 104. Armour and Evasion
 
 - Match score: `70`
 - `id`: 47150
@@ -1213,7 +1261,7 @@
 {"id":"47150","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["56910"]}
 ```
 
-### 101. Armour and Evasion
+### 105. Armour and Evasion
 
 - Match score: `70`
 - `id`: 49280
@@ -1225,7 +1273,7 @@
 {"id":"49280","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["36170"]}
 ```
 
-### 102. Armour and Evasion
+### 106. Armour and Evasion
 
 - Match score: `70`
 - `id`: 53647
@@ -1237,7 +1285,7 @@
 {"id":"53647","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"]}
 ```
 
-### 103. Armour and Evasion
+### 107. Armour and Evasion
 
 - Match score: `70`
 - `id`: 54892
@@ -1249,7 +1297,19 @@
 {"id":"54892","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["44371"]}
 ```
 
-### 104. Armour and Evasion
+### 108. Armour and Evasion
+
+- Match score: `70`
+- `id`: 55891
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"55891","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["39210"]}
+```
+
+### 109. Armour and Evasion
 
 - Match score: `70`
 - `id`: 59281
@@ -1261,7 +1321,7 @@
 {"id":"59281","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["14394","1221","50124","58109"]}
 ```
 
-### 105. Armour and Evasion
+### 110. Armour and Evasion
 
 - Match score: `70`
 - `id`: 59779
@@ -1273,7 +1333,19 @@
 {"id":"59779","n":"Armour and Evasion","t":"small","sd":["+10 to [Armour]","+8 to [Evasion] Rating"],"out":["50986","42350","97","11311"]}
 ```
 
-### 106. Armour and Evasion
+### 111. Armour and Evasion
+
+- Match score: `70`
+- `id`: 60122
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"60122","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["14460"]}
+```
+
+### 112. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61318
@@ -1285,7 +1357,7 @@
 {"id":"61318","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["61396"]}
 ```
 
-### 107. Armour and Evasion
+### 113. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61396
@@ -1297,7 +1369,7 @@
 {"id":"61396","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["10998"]}
 ```
 
-### 108. Armour and Evasion
+### 114. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61897
@@ -1309,7 +1381,7 @@
 {"id":"61897","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["38601"]}
 ```
 
-### 109. Armour and Evasion
+### 115. Armour and Evasion
 
 - Match score: `70`
 - `id`: 6626
@@ -1321,7 +1393,7 @@
 {"id":"6626","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["46475"]}
 ```
 
-### 110. Armour and Evasion
+### 116. Armour and Evasion
 
 - Match score: `70`
 - `id`: 7390
@@ -1333,7 +1405,7 @@
 {"id":"7390","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["17150"]}
 ```
 
-### 111. Armour and Evasion Mastery
+### 117. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 19750
@@ -1344,7 +1416,7 @@
 {"id":"19750","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 112. Armour and Evasion Mastery
+### 118. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 37434
@@ -1355,7 +1427,7 @@
 {"id":"37434","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 113. Armour and Evasion Mastery
+### 119. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 57320
@@ -1366,7 +1438,7 @@
 {"id":"57320","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 114. Armour and Evasion Mastery
+### 120. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 60116
@@ -1375,77 +1447,6 @@
 
 ```json
 {"id":"60116","n":"Armour and Evasion Mastery","t":"small"}
-```
-
-### 115. Armour and Evasion Mastery
-
-- Match score: `70`
-- `id`: 62235
-- `n`: Armour and Evasion Mastery
-- `t`: small
-
-```json
-{"id":"62235","n":"Armour and Evasion Mastery","t":"small"}
-```
-
-### 116. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 29914
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"29914","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["46931"]}
-```
-
-### 117. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 45585
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"45585","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["55617","37258"]}
-```
-
-### 118. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 55617
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"55617","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["29914","19546"]}
-```
-
-### 119. Armour Applies to Elemental Damage and Energy Shield Delay
-
-- Match score: `70`
-- `id`: 32964
-- `n`: Armour Applies to Elemental Damage and Energy Shield Delay
-- `t`: small
-- `sd`: ["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
-
-```json
-{"id":"32964","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34617"]}
-```
-
-### 120. Armour Applies to Elemental Damage and Energy Shield Delay
-
-- Match score: `70`
-- `id`: 40377
-- `n`: Armour Applies to Elemental Damage and Energy Shield Delay
-- `t`: small
-- `sd`: ["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
-
-```json
-{"id":"40377","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["46318","7554","46628"]}
 ```
 
 ## Passive full compact
@@ -1525,115 +1526,139 @@
 {"id":"56956","n":"Minion Life and Chaos Resistance","t":"small","sd":["[Minion|Minions] have 8% increased maximum Life","[Minion|Minions] have +7% to [Chaos] [Resistances|Resistance]"],"out":["15885","54632"]}
 ```
 
-### 7. Stun and Ailment Threshold from Energy Shield
+### 7. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `105`
-- `id`: 13307
-- `n`: Stun and Ailment Threshold from Energy Shield
+- `id`: 7353
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"13307","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]}
+{"id":"7353","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["9046"]}
 ```
 
-### 8. Stun and Ailment Threshold from Energy Shield
+### 8. Critical Damage and reduced Armour, Evasion and Energy Shield
 
 - Match score: `105`
-- `id`: 14666
-- `n`: Stun and Ailment Threshold from Energy Shield
+- `id`: 9046
+- `n`: Critical Damage and reduced Armour, Evasion and Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"]
 
 ```json
-{"id":"14666","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]}
+{"id":"9046","n":"Critical Damage and reduced Armour, Evasion and Energy Shield","t":"small","sd":["20% increased [CriticalDamageBonus|Critical Damage Bonus]","10% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]"],"out":["56776"]}
 ```
 
 ### 9. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 17602
+- `id`: 13307
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"17602","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["59799","59798"]}
+{"id":"13307","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]}
 ```
 
 ### 10. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 25363
+- `id`: 14666
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"25363","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["44098","1823","34531"]}
+{"id":"14666","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]}
 ```
 
 ### 11. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 26614
+- `id`: 17602
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"26614","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["44344","46275"]}
+{"id":"17602","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["59799","59798"]}
 ```
 
 ### 12. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 44098
+- `id`: 25363
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"44098","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["4061","34531"]}
+{"id":"25363","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["44098","1823","34531"]}
 ```
 
 ### 13. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 46275
+- `id`: 26614
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"46275","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["3894"]}
+{"id":"26614","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["44344","46275"]}
 ```
 
 ### 14. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
-- `id`: 517
+- `id`: 44098
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"517","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["39037","61027"]}
+{"id":"44098","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["4061","34531"]}
 ```
 
 ### 15. Stun and Ailment Threshold from Energy Shield
 
 - Match score: `105`
+- `id`: 46275
+- `n`: Stun and Ailment Threshold from Energy Shield
+- `t`: small
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
+
+```json
+{"id":"46275","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["3894"]}
+```
+
+### 16. Stun and Ailment Threshold from Energy Shield
+
+- Match score: `105`
+- `id`: 517
+- `n`: Stun and Ailment Threshold from Energy Shield
+- `t`: small
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
+
+```json
+{"id":"517","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["39037","61027"]}
+```
+
+### 17. Stun and Ailment Threshold from Energy Shield
+
+- Match score: `105`
 - `id`: 58789
 - `n`: Stun and Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"58789","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]","Gain additional [StunThreshold|Stun Threshold] equal to 8% of maximum [EnergyShield|Energy Shield]"],"out":["13307"]}
+{"id":"58789","n":"Stun and Ailment Threshold from Energy Shield","t":"small","sd":["Add 8% of maximum [EnergyShield|Energy Shield] to your [StunThreshold|Stun Threshold]","Add 8% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["13307"]}
 ```
 
-### 16. Armour and Evasion
+### 18. Armour and Evasion
 
 - Match score: `80`
 - `id`: 14394
@@ -1645,7 +1670,7 @@
 {"id":"14394","n":"Armour and Evasion","t":"small","sd":["+2% to [Resistances|Lightning Resistance]","8% increased [Armour] and [Evasion] Rating"],"out":["35743"]}
 ```
 
-### 17. Armour and Evasion
+### 19. Armour and Evasion
 
 - Match score: `80`
 - `id`: 50124
@@ -1657,7 +1682,7 @@
 {"id":"50124","n":"Armour and Evasion","t":"small","sd":["+2% to [Resistances|Cold Resistance]","8% increased [Armour] and [Evasion] Rating"],"out":["62237"]}
 ```
 
-### 18. Companion Resistance and Life
+### 20. Companion Resistance and Life
 
 - Match score: `80`
 - `id`: 50118
@@ -1669,19 +1694,19 @@
 {"id":"50118","n":"Companion Resistance and Life","t":"small","sd":["[Companion|Companions] have +12% to all Elemental [Resistances]","[Companion|Companions] have 12% increased maximum Life"],"out":["55450"]}
 ```
 
-### 19. Life Leech and Physical Damage
+### 21. Life Leech and Life
 
 - Match score: `80`
 - `id`: 9583
-- `n`: Life Leech and Physical Damage
+- `n`: Life Leech and Life
 - `t`: small
 - `sd`: ["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"]
 
 ```json
-{"id":"9583","n":"Life Leech and Physical Damage","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
+{"id":"9583","n":"Life Leech and Life","t":"small","sd":["1% increased maximum Life","8% increased amount of Life [LifeLeech|Leeched]"],"out":["47316"]}
 ```
 
-### 20. Life Regeneration
+### 22. Life Regeneration
 
 - Match score: `80`
 - `id`: 11916
@@ -1693,7 +1718,7 @@
 {"id":"11916","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"]}
 ```
 
-### 21. Life Regeneration
+### 23. Life Regeneration
 
 - Match score: `80`
 - `id`: 14926
@@ -1705,7 +1730,7 @@
 {"id":"14926","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["50609","56910"]}
 ```
 
-### 22. Life Regeneration
+### 24. Life Regeneration
 
 - Match score: `80`
 - `id`: 22045
@@ -1717,7 +1742,7 @@
 {"id":"22045","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["13505"]}
 ```
 
-### 23. Life Regeneration
+### 25. Life Regeneration
 
 - Match score: `80`
 - `id`: 4665
@@ -1729,7 +1754,7 @@
 {"id":"4665","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["1913"]}
 ```
 
-### 24. Life Regeneration
+### 26. Life Regeneration
 
 - Match score: `80`
 - `id`: 51690
@@ -1741,7 +1766,7 @@
 {"id":"51690","n":"Life Regeneration","t":"small","sd":["Regenerate 0.5% of maximum Life per second"],"out":["12000"]}
 ```
 
-### 25. Life Regeneration
+### 27. Life Regeneration
 
 - Match score: `80`
 - `id`: 61534
@@ -1753,7 +1778,7 @@
 {"id":"61534","n":"Life Regeneration","t":"small","sd":["Regenerate 0.2% of maximum Life per second"],"out":["4665"]}
 ```
 
-### 26. Life Regeneration and Damage
+### 28. Life Regeneration and Damage
 
 - Match score: `80`
 - `id`: 30704
@@ -1765,7 +1790,7 @@
 {"id":"30704","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["22045"]}
 ```
 
-### 27. Life Regeneration and Damage
+### 29. Life Regeneration and Damage
 
 - Match score: `80`
 - `id`: 63209
@@ -1777,7 +1802,19 @@
 {"id":"63209","n":"Life Regeneration and Damage","t":"small","sd":["5% increased Damage","Regenerate 0.1% of maximum Life per second"],"out":["30704","22045","17655","36602"]}
 ```
 
-### 28. Defences and Companion Life
+### 30. Life Regeneration on Low Life
+
+- Match score: `80`
+- `id`: 13562
+- `n`: Life Regeneration on Low Life
+- `t`: small
+- `sd`: ["20% increased Life Recovery from [Flask|Flasks] used when on [LowLife|Low Life]"]
+
+```json
+{"id":"13562","n":"Life Regeneration on Low Life","t":"small","sd":["20% increased Life Recovery from [Flask|Flasks] used when on [LowLife|Low Life]"],"out":["23650"]}
+```
+
+### 31. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 16568
@@ -1789,7 +1826,7 @@
 {"id":"16568","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["60992"]}
 ```
 
-### 29. Defences and Companion Life
+### 32. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 22368
@@ -1798,10 +1835,10 @@
 - `sd`: ["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"]
 
 ```json
-{"id":"22368","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63182","29930","16484"]}
+{"id":"22368","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63182","29930"]}
 ```
 
-### 30. Defences and Companion Life
+### 33. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 27048
@@ -1813,7 +1850,7 @@
 {"id":"27048","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["47375"]}
 ```
 
-### 31. Defences and Companion Life
+### 34. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 47375
@@ -1825,7 +1862,7 @@
 {"id":"47375","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["63618"]}
 ```
 
-### 32. Defences and Companion Life
+### 35. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 51807
@@ -1837,7 +1874,7 @@
 {"id":"51807","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["57089"]}
 ```
 
-### 33. Defences and Companion Life
+### 36. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 57089
@@ -1849,7 +1886,7 @@
 {"id":"57089","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"]}
 ```
 
-### 34. Defences and Companion Life
+### 37. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 59647
@@ -1861,7 +1898,7 @@
 {"id":"59647","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["8791"]}
 ```
 
-### 35. Defences and Companion Life
+### 38. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 63182
@@ -1873,7 +1910,7 @@
 {"id":"63182","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["29930"]}
 ```
 
-### 36. Defences and Companion Life
+### 39. Defences and Companion Life
 
 - Match score: `75`
 - `id`: 63618
@@ -1885,7 +1922,7 @@
 {"id":"63618","n":"Defences and Companion Life","t":"small","sd":["[Companion|Companions] have 12% increased maximum Life","10% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while your [Companion] is in your [Presence]"],"out":["31129"]}
 ```
 
-### 37. Quick Recovery
+### 40. Quick Recovery
 
 - Match score: `75`
 - `id`: 48240
@@ -1897,7 +1934,7 @@
 {"id":"48240","n":"Quick Recovery","t":"notable","sd":["40% increased [StunRecovery|Stun Recovery]","Regenerate 5% of maximum Life over 1 second when [Stun|Stunned]"],"out":["48505"]}
 ```
 
-### 38. Ailment Threshold and Companion Resistance
+### 41. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 10041
@@ -1909,7 +1946,7 @@
 {"id":"10041","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["32799"]}
 ```
 
-### 39. Ailment Threshold and Companion Resistance
+### 42. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 23961
@@ -1921,7 +1958,7 @@
 {"id":"23961","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["8791"]}
 ```
 
-### 40. Ailment Threshold and Companion Resistance
+### 43. Ailment Threshold and Companion Resistance
 
 - Match score: `70`
 - `id`: 63246
@@ -1933,19 +1970,19 @@
 {"id":"63246","n":"Ailment Threshold and Companion Resistance","t":"small","sd":["8% increased [AilmentThreshold|Elemental Ailment Threshold]","[Companion|Companions] have +12% to all Elemental [Resistances]"],"out":["33585"]}
 ```
 
-### 41. Ailment Threshold from Energy Shield
+### 44. Ailment Threshold from Energy Shield
 
 - Match score: `70`
 - `id`: 59798
 - `n`: Ailment Threshold from Energy Shield
 - `t`: small
-- `sd`: ["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"]
+- `sd`: ["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"]
 
 ```json
-{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Gain additional [AilmentThreshold|Ailment Threshold] equal to 12% of maximum [EnergyShield|Energy Shield]"],"out":["5335"]}
+{"id":"59798","n":"Ailment Threshold from Energy Shield","t":"small","sd":["Add 12% of maximum [EnergyShield|Energy Shield] to your [AilmentThreshold|Ailment Threshold]"],"out":["5335"]}
 ```
 
-### 42. Arcane Surge Effect and Life Regeneration
+### 45. Arcane Surge Effect and Life Regeneration
 
 - Match score: `70`
 - `id`: 11572
@@ -1957,7 +1994,7 @@
 {"id":"11572","n":"Arcane Surge Effect and Life Regeneration","t":"small","sd":["5% increased Life Regeneration rate","10% increased [BuffEffect|effect] of [ArcaneSurge|Arcane Surge] on you"],"out":["32923"]}
 ```
 
-### 43. Arcane Surge Effect and Life Regeneration
+### 46. Arcane Surge Effect and Life Regeneration
 
 - Match score: `70`
 - `id`: 32923
@@ -1969,7 +2006,7 @@
 {"id":"32923","n":"Arcane Surge Effect and Life Regeneration","t":"small","sd":["5% increased Life Regeneration rate","10% increased [BuffEffect|effect] of [ArcaneSurge|Arcane Surge] on you"],"out":["58215"]}
 ```
 
-### 44. Armour and Block Chance
+### 47. Armour and Block Chance
 
 - Match score: `70`
 - `id`: 28201
@@ -1981,7 +2018,7 @@
 {"id":"28201","n":"Armour and Block Chance","t":"small","sd":["5% increased [Block] chance","15% increased [Armour] while stationary"],"out":["56174","10636"]}
 ```
 
-### 45. Armour and Energy Shield
+### 48. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10452
@@ -1993,7 +2030,7 @@
 {"id":"10452","n":"Armour and Energy Shield","t":"small","sd":["10% increased [Armour]","10% increased maximum [EnergyShield|Energy Shield]"],"out":["44213","1878"]}
 ```
 
-### 46. Armour and Energy Shield
+### 49. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10635
@@ -2005,7 +2042,7 @@
 {"id":"10635","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["31724"]}
 ```
 
-### 47. Armour and Energy Shield
+### 50. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 10824
@@ -2017,7 +2054,7 @@
 {"id":"10824","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["49734"]}
 ```
 
-### 48. Armour and Energy Shield
+### 51. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 12777
@@ -2029,7 +2066,7 @@
 {"id":"12777","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["28950"]}
 ```
 
-### 49. Armour and Energy Shield
+### 52. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 13855
@@ -2041,7 +2078,7 @@
 {"id":"13855","n":"Armour and Energy Shield","t":"small","sd":["+10 to [Armour]","+5 to maximum [EnergyShield|Energy Shield]"],"out":["50626","64370"]}
 ```
 
-### 50. Armour and Energy Shield
+### 53. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 14342
@@ -2053,7 +2090,7 @@
 {"id":"14342","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["49256"]}
 ```
 
-### 51. Armour and Energy Shield
+### 54. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 14439
@@ -2065,19 +2102,7 @@
 {"id":"14439","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["5728"]}
 ```
 
-### 52. Armour and Energy Shield
-
-- Match score: `70`
-- `id`: 17349
-- `n`: Armour and Energy Shield
-- `t`: small
-- `sd`: ["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"]
-
-```json
-{"id":"17349","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["23940","58138"]}
-```
-
-### 53. Armour and Energy Shield
+### 55. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 21081
@@ -2089,7 +2114,7 @@
 {"id":"21081","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["25745"]}
 ```
 
-### 54. Armour and Energy Shield
+### 56. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 25648
@@ -2101,7 +2126,7 @@
 {"id":"25648","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["10824","58894","45736"]}
 ```
 
-### 55. Armour and Energy Shield
+### 57. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 25745
@@ -2113,7 +2138,7 @@
 {"id":"25745","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["31890"]}
 ```
 
-### 56. Armour and Energy Shield
+### 58. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 26592
@@ -2125,7 +2150,7 @@
 {"id":"26592","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["58894"]}
 ```
 
-### 57. Armour and Energy Shield
+### 59. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 31290
@@ -2137,7 +2162,7 @@
 {"id":"31290","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["32474","60332","32764","37609"]}
 ```
 
-### 58. Armour and Energy Shield
+### 60. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 31890
@@ -2149,7 +2174,7 @@
 {"id":"31890","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["38827"]}
 ```
 
-### 59. Armour and Energy Shield
+### 61. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 32597
@@ -2161,7 +2186,7 @@
 {"id":"32597","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["12777"]}
 ```
 
-### 60. Armour and Energy Shield
+### 62. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 32764
@@ -2173,7 +2198,7 @@
 {"id":"32764","n":"Armour and Energy Shield","t":"small","sd":["+8% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["21213","37609"]}
 ```
 
-### 61. Armour and Energy Shield
+### 63. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 37609
@@ -2185,7 +2210,7 @@
 {"id":"37609","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["21213","60332"]}
 ```
 
-### 62. Armour and Energy Shield
+### 64. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 38827
@@ -2197,7 +2222,7 @@
 {"id":"38827","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["1546"]}
 ```
 
-### 63. Armour and Energy Shield
+### 65. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 43077
@@ -2209,7 +2234,7 @@
 {"id":"43077","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["26592","43250"]}
 ```
 
-### 64. Armour and Energy Shield
+### 66. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 45736
@@ -2221,7 +2246,7 @@
 {"id":"45736","n":"Armour and Energy Shield","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["15825"]}
 ```
 
-### 65. Armour and Energy Shield
+### 67. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 49256
@@ -2233,7 +2258,7 @@
 {"id":"49256","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["14439"]}
 ```
 
-### 66. Armour and Energy Shield
+### 68. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 506
@@ -2245,7 +2270,7 @@
 {"id":"506","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["6416"]}
 ```
 
-### 67. Armour and Energy Shield
+### 69. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 50626
@@ -2257,7 +2282,7 @@
 {"id":"50626","n":"Armour and Energy Shield","t":"small","sd":["+10 to [Armour]","+5 to maximum [EnergyShield|Energy Shield]"],"out":["32597"]}
 ```
 
-### 68. Armour and Energy Shield
+### 70. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 51183
@@ -2269,7 +2294,7 @@
 {"id":"51183","n":"Armour and Energy Shield","t":"small","sd":["10% increased [Armour]","10% increased maximum [EnergyShield|Energy Shield]"],"out":["45301","10635"]}
 ```
 
-### 69. Armour and Energy Shield
+### 71. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 55888
@@ -2281,7 +2306,7 @@
 {"id":"55888","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["18746","49256","440"]}
 ```
 
-### 70. Armour and Energy Shield
+### 72. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 60332
@@ -2293,7 +2318,7 @@
 {"id":"60332","n":"Armour and Energy Shield","t":"small","sd":["6% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["21213"]}
 ```
 
-### 71. Armour and Energy Shield
+### 73. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 6416
@@ -2305,7 +2330,7 @@
 {"id":"6416","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["51821"]}
 ```
 
-### 72. Armour and Energy Shield
+### 74. Armour and Energy Shield
 
 - Match score: `70`
 - `id`: 64357
@@ -2317,7 +2342,7 @@
 {"id":"64357","n":"Armour and Energy Shield","t":"small","sd":["12% increased [Armour]","12% increased maximum [EnergyShield|Energy Shield]"],"out":["50062","506"]}
 ```
 
-### 73. Armour and Energy Shield Delay
+### 75. Armour and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 44213
@@ -2329,7 +2354,7 @@
 {"id":"44213","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["869"]}
 ```
 
-### 74. Armour and Energy Shield Delay
+### 76. Armour and Energy Shield Delay
 
 - Match score: `70`
 - `id`: 869
@@ -2341,7 +2366,7 @@
 {"id":"869","n":"Armour and Energy Shield Delay","t":"small","sd":["12% increased [Armour]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["18959"]}
 ```
 
-### 75. Armour and Energy Shield Mastery
+### 77. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 18713
@@ -2352,7 +2377,7 @@
 {"id":"18713","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 76. Armour and Energy Shield Mastery
+### 78. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 2074
@@ -2363,7 +2388,7 @@
 {"id":"2074","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 77. Armour and Energy Shield Mastery
+### 79. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 30393
@@ -2374,7 +2399,7 @@
 {"id":"30393","n":"Armour and Energy Shield Mastery","t":"small","out":["58894","15825"]}
 ```
 
-### 78. Armour and Energy Shield Mastery
+### 80. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 37641
@@ -2385,7 +2410,7 @@
 {"id":"37641","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 79. Armour and Energy Shield Mastery
+### 81. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 55843
@@ -2396,7 +2421,7 @@
 {"id":"55843","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 80. Armour and Energy Shield Mastery
+### 82. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 58138
@@ -2407,7 +2432,7 @@
 {"id":"58138","n":"Armour and Energy Shield Mastery","t":"small"}
 ```
 
-### 81. Armour and Energy Shield Mastery
+### 83. Armour and Energy Shield Mastery
 
 - Match score: `70`
 - `id`: 62948
@@ -2418,7 +2443,7 @@
 {"id":"62948","n":"Armour and Energy Shield Mastery","t":"small","out":["34617","64770"]}
 ```
 
-### 82. Armour and Evasion
+### 84. Armour and Evasion
 
 - Match score: `70`
 - `id`: 1019
@@ -2427,10 +2452,10 @@
 - `sd`: ["12% increased [Armour] and [Evasion] Rating"]
 
 ```json
-{"id":"1019","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["45037"]}
+{"id":"1019","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["45037","21274"]}
 ```
 
-### 83. Armour and Evasion
+### 85. Armour and Evasion
 
 - Match score: `70`
 - `id`: 11311
@@ -2442,7 +2467,7 @@
 {"id":"11311","n":"Armour and Evasion","t":"small","sd":["+10 to [Armour]","+8 to [Evasion] Rating"],"out":["38057"]}
 ```
 
-### 84. Armour and Evasion
+### 86. Armour and Evasion
 
 - Match score: `70`
 - `id`: 1221
@@ -2454,7 +2479,19 @@
 {"id":"1221","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["62237","35743"]}
 ```
 
-### 85. Armour and Evasion
+### 87. Armour and Evasion
+
+- Match score: `70`
+- `id`: 1276
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"1276","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["57008"]}
+```
+
+### 88. Armour and Evasion
 
 - Match score: `70`
 - `id`: 21438
@@ -2466,7 +2503,7 @@
 {"id":"21438","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["1019"]}
 ```
 
-### 86. Armour and Evasion
+### 89. Armour and Evasion
 
 - Match score: `70`
 - `id`: 23888
@@ -2478,7 +2515,7 @@
 {"id":"23888","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["7390","54099"]}
 ```
 
-### 87. Armour and Evasion
+### 90. Armour and Evasion
 
 - Match score: `70`
 - `id`: 24009
@@ -2490,7 +2527,7 @@
 {"id":"24009","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["34433","21755"]}
 ```
 
-### 88. Armour and Evasion
+### 91. Armour and Evasion
 
 - Match score: `70`
 - `id`: 24256
@@ -2502,7 +2539,7 @@
 {"id":"24256","n":"Armour and Evasion","t":"small","sd":["10% increased [Evasion|Evasion Rating]","+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]"],"out":["63541"]}
 ```
 
-### 89. Armour and Evasion
+### 92. Armour and Evasion
 
 - Match score: `70`
 - `id`: 28693
@@ -2514,7 +2551,7 @@
 {"id":"28693","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["49280"]}
 ```
 
-### 90. Armour and Evasion
+### 93. Armour and Evasion
 
 - Match score: `70`
 - `id`: 29399
@@ -2526,7 +2563,7 @@
 {"id":"29399","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["23888","51446"]}
 ```
 
-### 91. Armour and Evasion
+### 94. Armour and Evasion
 
 - Match score: `70`
 - `id`: 30151
@@ -2538,7 +2575,7 @@
 {"id":"30151","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["32637"]}
 ```
 
-### 92. Armour and Evasion
+### 95. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34061
@@ -2550,7 +2587,7 @@
 {"id":"34061","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["52442","38057"]}
 ```
 
-### 93. Armour and Evasion
+### 96. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34433
@@ -2562,7 +2599,7 @@
 {"id":"34433","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["32354"]}
 ```
 
-### 94. Armour and Evasion
+### 97. Armour and Evasion
 
 - Match score: `70`
 - `id`: 34501
@@ -2574,7 +2611,7 @@
 {"id":"34501","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["6935"]}
 ```
 
-### 95. Armour and Evasion
+### 98. Armour and Evasion
 
 - Match score: `70`
 - `id`: 36170
@@ -2586,7 +2623,7 @@
 {"id":"36170","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["53853","7628"]}
 ```
 
-### 96. Armour and Evasion
+### 99. Armour and Evasion
 
 - Match score: `70`
 - `id`: 38057
@@ -2598,7 +2635,7 @@
 {"id":"38057","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"]}
 ```
 
-### 97. Armour and Evasion
+### 100. Armour and Evasion
 
 - Match score: `70`
 - `id`: 38779
@@ -2610,7 +2647,7 @@
 {"id":"38779","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["44605","44836"]}
 ```
 
-### 98. Armour and Evasion
+### 101. Armour and Evasion
 
 - Match score: `70`
 - `id`: 45037
@@ -2622,7 +2659,19 @@
 {"id":"45037","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["9736"]}
 ```
 
-### 99. Armour and Evasion
+### 102. Armour and Evasion
+
+- Match score: `70`
+- `id`: 45394
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"45394","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"]}
+```
+
+### 103. Armour and Evasion
 
 - Match score: `70`
 - `id`: 46475
@@ -2631,10 +2680,10 @@
 - `sd`: ["12% increased [Armour] and [Evasion] Rating"]
 
 ```json
-{"id":"46475","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["18186","51299","16385"]}
+{"id":"46475","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["18186","51299"]}
 ```
 
-### 100. Armour and Evasion
+### 104. Armour and Evasion
 
 - Match score: `70`
 - `id`: 47150
@@ -2646,7 +2695,7 @@
 {"id":"47150","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["56910"]}
 ```
 
-### 101. Armour and Evasion
+### 105. Armour and Evasion
 
 - Match score: `70`
 - `id`: 49280
@@ -2658,7 +2707,7 @@
 {"id":"49280","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["36170"]}
 ```
 
-### 102. Armour and Evasion
+### 106. Armour and Evasion
 
 - Match score: `70`
 - `id`: 53647
@@ -2670,7 +2719,7 @@
 {"id":"53647","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"]}
 ```
 
-### 103. Armour and Evasion
+### 107. Armour and Evasion
 
 - Match score: `70`
 - `id`: 54892
@@ -2682,7 +2731,19 @@
 {"id":"54892","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["44371"]}
 ```
 
-### 104. Armour and Evasion
+### 108. Armour and Evasion
+
+- Match score: `70`
+- `id`: 55891
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"55891","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["39210"]}
+```
+
+### 109. Armour and Evasion
 
 - Match score: `70`
 - `id`: 59281
@@ -2694,7 +2755,7 @@
 {"id":"59281","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["14394","1221","50124","58109"]}
 ```
 
-### 105. Armour and Evasion
+### 110. Armour and Evasion
 
 - Match score: `70`
 - `id`: 59779
@@ -2706,7 +2767,19 @@
 {"id":"59779","n":"Armour and Evasion","t":"small","sd":["+10 to [Armour]","+8 to [Evasion] Rating"],"out":["50986","42350","97","11311"]}
 ```
 
-### 106. Armour and Evasion
+### 111. Armour and Evasion
+
+- Match score: `70`
+- `id`: 60122
+- `n`: Armour and Evasion
+- `t`: small
+- `sd`: ["15% increased [Armour] and [Evasion] Rating"]
+
+```json
+{"id":"60122","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["14460"]}
+```
+
+### 112. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61318
@@ -2718,7 +2791,7 @@
 {"id":"61318","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["61396"]}
 ```
 
-### 107. Armour and Evasion
+### 113. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61396
@@ -2730,7 +2803,7 @@
 {"id":"61396","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["10998"]}
 ```
 
-### 108. Armour and Evasion
+### 114. Armour and Evasion
 
 - Match score: `70`
 - `id`: 61897
@@ -2742,7 +2815,7 @@
 {"id":"61897","n":"Armour and Evasion","t":"small","sd":["15% increased [Armour] and [Evasion] Rating"],"out":["38601"]}
 ```
 
-### 109. Armour and Evasion
+### 115. Armour and Evasion
 
 - Match score: `70`
 - `id`: 6626
@@ -2754,7 +2827,7 @@
 {"id":"6626","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["46475"]}
 ```
 
-### 110. Armour and Evasion
+### 116. Armour and Evasion
 
 - Match score: `70`
 - `id`: 7390
@@ -2766,7 +2839,7 @@
 {"id":"7390","n":"Armour and Evasion","t":"small","sd":["12% increased [Armour] and [Evasion] Rating"],"out":["17150"]}
 ```
 
-### 111. Armour and Evasion Mastery
+### 117. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 19750
@@ -2777,7 +2850,7 @@
 {"id":"19750","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 112. Armour and Evasion Mastery
+### 118. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 37434
@@ -2788,7 +2861,7 @@
 {"id":"37434","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 113. Armour and Evasion Mastery
+### 119. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 57320
@@ -2799,7 +2872,7 @@
 {"id":"57320","n":"Armour and Evasion Mastery","t":"small"}
 ```
 
-### 114. Armour and Evasion Mastery
+### 120. Armour and Evasion Mastery
 
 - Match score: `70`
 - `id`: 60116
@@ -2808,77 +2881,6 @@
 
 ```json
 {"id":"60116","n":"Armour and Evasion Mastery","t":"small"}
-```
-
-### 115. Armour and Evasion Mastery
-
-- Match score: `70`
-- `id`: 62235
-- `n`: Armour and Evasion Mastery
-- `t`: small
-
-```json
-{"id":"62235","n":"Armour and Evasion Mastery","t":"small"}
-```
-
-### 116. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 29914
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"29914","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["46931"]}
-```
-
-### 117. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 45585
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"45585","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["55617","37258"]}
-```
-
-### 118. Armour and Evasion while Surrounded
-
-- Match score: `70`
-- `id`: 55617
-- `n`: Armour and Evasion while Surrounded
-- `t`: small
-- `sd`: ["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"]
-
-```json
-{"id":"55617","n":"Armour and Evasion while Surrounded","t":"small","sd":["20% increased [Armour|Armour] while [Surrounded|Surrounded]","20% increased [Evasion|Evasion Rating] while [Surrounded|Surrounded]"],"out":["29914","19546"]}
-```
-
-### 119. Armour Applies to Elemental Damage and Energy Shield Delay
-
-- Match score: `70`
-- `id`: 32964
-- `n`: Armour Applies to Elemental Damage and Energy Shield Delay
-- `t`: small
-- `sd`: ["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
-
-```json
-{"id":"32964","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+6% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","3% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["34617"]}
-```
-
-### 120. Armour Applies to Elemental Damage and Energy Shield Delay
-
-- Match score: `70`
-- `id`: 40377
-- `n`: Armour Applies to Elemental Damage and Energy Shield Delay
-- `t`: small
-- `sd`: ["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"]
-
-```json
-{"id":"40377","n":"Armour Applies to Elemental Damage and Energy Shield Delay","t":"small","sd":["+5% of [Armour|Armour] also applies to [ElementalDamage|Elemental Damage]","4% [FasterESRechargeStart|faster start of Energy Shield Recharge]"],"out":["46318","7554","46628"]}
 ```
 
 ## Passive edges
