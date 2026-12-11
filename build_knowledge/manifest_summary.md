@@ -1,13 +1,13 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-10T00:52:42+00:00`
+- Generated UTC: `2026-12-11T03:23:07+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
 
 | Status | File | Records | Size | Source |
 |---|---|---:|---:|---|
-| OK | `sources/ggg/passive_tree_data.json` | 11 | 5,140,821 | https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json |
+| OK | `sources/ggg/passive_tree_data.json` | 10 | 5,332,408 | https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json |
 | OK | `sources/repoe_poe2/skill_gems.json` | 1,191 | 1,353,199 | https://repoe-fork.github.io/poe2/skill_gems.json |
 | OK | `sources/repoe_poe2/skills.json` | 8,351 | 27,970,684 | https://repoe-fork.github.io/poe2/skills.json |
 | OK | `sources/repoe_poe2/gem_tags.json` | 67 | 1,711 | https://repoe-fork.github.io/poe2/gem_tags.json |
@@ -48,9 +48,9 @@
 | `manifest_summary.md` | 1 | 5,603 | YES |
 | `misc_index.json` | 27,943 | 5,564,992 | OPTIONAL |
 | `mod_index.json` | 19,561 | 5,487,591 | YES, if size allows |
-| `passive_tree_edges.json` | 5,131 | 236,430 | ONLY when exact pathing is needed |
-| `passive_tree_full_compact.json` | 5,153 | 696,323 | ONLY when exact small-node routing is needed |
-| `passive_tree_key_nodes.json` | 4,922 | 685,812 | YES |
+| `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
+| `passive_tree_full_compact.json` | 5,593 | 763,637 | ONLY when exact small-node routing is needed |
+| `passive_tree_key_nodes.json` | 5,427 | 755,937 | YES |
 | `rune_mod_index.json` | 305 | 35,161 | YES |
 | `unique_index.json` | 449 | 58,594 | YES |
 
