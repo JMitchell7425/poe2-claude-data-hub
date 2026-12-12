@@ -1,6 +1,6 @@
 # Build Idea Pack — Minion Build
 
-- Generated UTC: `2026-12-11T03:23:32+00:00`
+- Generated UTC: `2026-12-12T03:21:15+00:00`
 - Idea slug: `minion-build`
 - Purpose: Engineer a minion-focused build for safe clear, boss damage, and low mechanical strain.
 - Keywords: `minion, summon, skeleton, zombie, spirit, persistent, aura, command, revive, ally, damage, life, resistance, energy shield, curse, support, boss, clear, witch, infernalist, blood mage`
@@ -3045,63 +3045,35 @@ _No keyword matches in this index._
 {"k":"SupportHandOfChayulaRogueExileWitch2","n":"SupportHandOfChayulaRogueExileWitch2","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["AppliesCurse","Mark","OR"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 11. SupportLifeFlaskPlayer
-
-- Match score: `90`
-- `k`: SupportLifeFlaskPlayer
-- `n`: SupportLifeFlaskPlayer
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
-- `is_support`: True
-
-```json
-{"k":"SupportLifeFlaskPlayer","n":"SupportLifeFlaskPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
-```
-
-### 12. SupportLifeOnCullPlayer
-
-- Match score: `90`
-- `k`: SupportLifeOnCullPlayer
-- `n`: SupportLifeOnCullPlayer
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
-- `is_support`: True
-
-```json
-{"k":"SupportLifeOnCullPlayer","n":"SupportLifeOnCullPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
-```
-
-### 13. SupportMinionPactPlayer
+### 11. SupportMinionPactPlayer
 
 - Match score: `90`
 - `k`: SupportMinionPactPlayer
 - `n`: SupportMinionPactPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","DamageOverTime","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit","DamageOverTime"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportMinionPactPlayer","n":"SupportMinionPactPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","DamageOverTime","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportMinionPactPlayer","n":"SupportMinionPactPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit","DamageOverTime"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 14. SupportMinionPactPlayerTwo
+### 12. SupportMinionPactPlayerTwo
 
 - Match score: `90`
 - `k`: SupportMinionPactPlayerTwo
 - `n`: SupportMinionPactPlayerTwo
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","DamageOverTime","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit","DamageOverTime"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportMinionPactPlayerTwo","n":"SupportMinionPactPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","DamageOverTime","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportMinionPactPlayerTwo","n":"SupportMinionPactPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit","DamageOverTime"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 15. SupportRallyPlayer
+### 13. SupportRallyPlayer
 
 - Match score: `90`
 - `k`: SupportRallyPlayer
@@ -3115,7 +3087,7 @@ _No keyword matches in this index._
 {"k":"SupportRallyPlayer","n":"SupportRallyPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["ConsumesCharges","SkillConsumesEnduranceChargesOnUse","SupportedByRally"],"allowed_types":["Melee"],"excluded_types":["UsedByProxy","Triggered","Persistent","SkillConsumesEnduranceChargesOnUse","SupportedByRally","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 16. ArcSkeletonMageMinion
+### 14. ArcSkeletonMageMinion
 
 - Match score: `80`
 - `k`: ArcSkeletonMageMinion
@@ -3128,7 +3100,7 @@ _No keyword matches in this index._
 {"k":"ArcSkeletonMageMinion","n":"ArcSkeletonMageMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 17. AttackEssenceSummonSkeleton
+### 15. AttackEssenceSummonSkeleton
 
 - Match score: `80`
 - `k`: AttackEssenceSummonSkeleton
@@ -3141,7 +3113,7 @@ _No keyword matches in this index._
 {"k":"AttackEssenceSummonSkeleton","n":"AttackEssenceSummonSkeleton","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 18. BoneCultistReviveSkeletons
+### 16. BoneCultistReviveSkeletons
 
 - Match score: `80`
 - `k`: BoneCultistReviveSkeletons
@@ -3154,7 +3126,7 @@ _No keyword matches in this index._
 {"k":"BoneCultistReviveSkeletons","n":"BoneCultistReviveSkeletons","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 19. BoneCultistSummonSkeletons
+### 17. BoneCultistSummonSkeletons
 
 - Match score: `80`
 - `k`: BoneCultistSummonSkeletons
@@ -3167,7 +3139,7 @@ _No keyword matches in this index._
 {"k":"BoneCultistSummonSkeletons","n":"BoneCultistSummonSkeletons","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 20. CGEGiantSkeletonSnakeBossFlameGeyser
+### 18. CGEGiantSkeletonSnakeBossFlameGeyser
 
 - Match score: `80`
 - `k`: CGEGiantSkeletonSnakeBossFlameGeyser
@@ -3180,7 +3152,7 @@ _No keyword matches in this index._
 {"k":"CGEGiantSkeletonSnakeBossFlameGeyser","n":"CGEGiantSkeletonSnakeBossFlameGeyser","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 21. DeathStormSkeletonStormMageMinion
+### 19. DeathStormSkeletonStormMageMinion
 
 - Match score: `80`
 - `k`: DeathStormSkeletonStormMageMinion
@@ -3193,7 +3165,7 @@ _No keyword matches in this index._
 {"k":"DeathStormSkeletonStormMageMinion","n":"DeathStormSkeletonStormMageMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 22. DeliriumDaemonSummonDemonMinion1
+### 20. DeliriumDaemonSummonDemonMinion1
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinion1
@@ -3206,7 +3178,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinion1","n":"DeliriumDaemonSummonDemonMinion1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 23. DeliriumDaemonSummonDemonMinion2
+### 21. DeliriumDaemonSummonDemonMinion2
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinion2
@@ -3219,7 +3191,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinion2","n":"DeliriumDaemonSummonDemonMinion2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 24. DeliriumDaemonSummonDemonMinion3
+### 22. DeliriumDaemonSummonDemonMinion3
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinion3
@@ -3232,7 +3204,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinion3","n":"DeliriumDaemonSummonDemonMinion3","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 25. DeliriumDaemonSummonDemonMinionMagic1
+### 23. DeliriumDaemonSummonDemonMinionMagic1
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinionMagic1
@@ -3245,7 +3217,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinionMagic1","n":"DeliriumDaemonSummonDemonMinionMagic1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 26. DeliriumDaemonSummonDemonMinionMagic2
+### 24. DeliriumDaemonSummonDemonMinionMagic2
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinionMagic2
@@ -3258,7 +3230,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinionMagic2","n":"DeliriumDaemonSummonDemonMinionMagic2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 27. DeliriumDaemonSummonDemonMinionMagic3
+### 25. DeliriumDaemonSummonDemonMinionMagic3
 
 - Match score: `80`
 - `k`: DeliriumDaemonSummonDemonMinionMagic3
@@ -3271,7 +3243,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDaemonSummonDemonMinionMagic3","n":"DeliriumDaemonSummonDemonMinionMagic3","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 28. DestructiveLinkSkeletonBombadierMinion
+### 26. DestructiveLinkSkeletonBombadierMinion
 
 - Match score: `80`
 - `k`: DestructiveLinkSkeletonBombadierMinion
@@ -3282,6 +3254,32 @@ _No keyword matches in this index._
 
 ```json
 {"k":"DestructiveLinkSkeletonBombadierMinion","n":"DestructiveLinkSkeletonBombadierMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 27. DwarvenBossMinionWalkEmerge
+
+- Match score: `80`
+- `k`: DwarvenBossMinionWalkEmerge
+- `n`: DwarvenBossMinionWalkEmerge
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"DwarvenBossMinionWalkEmerge","n":"DwarvenBossMinionWalkEmerge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 28. EAACountessDreamBossSwordSpinnerSummon
+
+- Match score: `80`
+- `k`: EAACountessDreamBossSwordSpinnerSummon
+- `n`: EAACountessDreamBossSwordSpinnerSummon
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EAACountessDreamBossSwordSpinnerSummon","n":"EAACountessDreamBossSwordSpinnerSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ### 29. EASAncestralBattlehornAllyRevive
@@ -3362,7 +3360,20 @@ _No keyword matches in this index._
 {"k":"EASConsumeBossSummonTheAbyss","n":"EASConsumeBossSummonTheAbyss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 35. EASDoomBossMinionPhase
+### 35. EASCountessDreamBossWindowSummon
+
+- Match score: `80`
+- `k`: EASCountessDreamBossWindowSummon
+- `n`: EASCountessDreamBossWindowSummon
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASCountessDreamBossWindowSummon","n":"EASCountessDreamBossWindowSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 36. EASDoomBossMinionPhase
 
 - Match score: `80`
 - `k`: EASDoomBossMinionPhase
@@ -3373,19 +3384,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"EASDoomBossMinionPhase","n":"EASDoomBossMinionPhase","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 36. EASDwarvenPipeBossSummonMiniboss
-
-- Match score: `80`
-- `k`: EASDwarvenPipeBossSummonMiniboss
-- `n`: EASDwarvenPipeBossSummonMiniboss
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"EASDwarvenPipeBossSummonMiniboss","n":"EASDwarvenPipeBossSummonMiniboss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ### 37. EASDwarvenPipeBossSummonSmokeClones
@@ -3466,7 +3464,85 @@ _No keyword matches in this index._
 {"k":"EASImperialGraveyardKnightMinionSwordSummon","n":"EASImperialGraveyardKnightMinionSwordSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 43. EASSerpentBossCurseWallNuke
+### 43. EASLumeriusBossCommandArtillery
+
+- Match score: `80`
+- `k`: EASLumeriusBossCommandArtillery
+- `n`: EASLumeriusBossCommandArtillery
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASLumeriusBossCommandArtillery","n":"EASLumeriusBossCommandArtillery","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 44. EASLumeriusBossCommandSpellBombard
+
+- Match score: `80`
+- `k`: EASLumeriusBossCommandSpellBombard
+- `n`: EASLumeriusBossCommandSpellBombard
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASLumeriusBossCommandSpellBombard","n":"EASLumeriusBossCommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 45. EASLumeriusBossP2CommandArtillery
+
+- Match score: `80`
+- `k`: EASLumeriusBossP2CommandArtillery
+- `n`: EASLumeriusBossP2CommandArtillery
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASLumeriusBossP2CommandArtillery","n":"EASLumeriusBossP2CommandArtillery","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 46. EASLumeriusBossP2CommandReinforcements
+
+- Match score: `80`
+- `k`: EASLumeriusBossP2CommandReinforcements
+- `n`: EASLumeriusBossP2CommandReinforcements
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASLumeriusBossP2CommandReinforcements","n":"EASLumeriusBossP2CommandReinforcements","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 47. EASLumeriusBossP2CommandSpellBombard
+
+- Match score: `80`
+- `k`: EASLumeriusBossP2CommandSpellBombard
+- `n`: EASLumeriusBossP2CommandSpellBombard
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASLumeriusBossP2CommandSpellBombard","n":"EASLumeriusBossP2CommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 48. EASPrimordialBlightedCoreSummonBoss
+
+- Match score: `80`
+- `k`: EASPrimordialBlightedCoreSummonBoss
+- `n`: EASPrimordialBlightedCoreSummonBoss
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASPrimordialBlightedCoreSummonBoss","n":"EASPrimordialBlightedCoreSummonBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 49. EASSerpentBossCurseWallNuke
 
 - Match score: `80`
 - `k`: EASSerpentBossCurseWallNuke
@@ -3479,7 +3555,20 @@ _No keyword matches in this index._
 {"k":"EASSerpentBossCurseWallNuke","n":"EASSerpentBossCurseWallNuke","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 44. EASVoodooKingSummonDeathAuraEffigy
+### 50. EASTheBeastPhase1SummonMinions
+
+- Match score: `80`
+- `k`: EASTheBeastPhase1SummonMinions
+- `n`: EASTheBeastPhase1SummonMinions
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EASTheBeastPhase1SummonMinions","n":"EASTheBeastPhase1SummonMinions","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 51. EASVoodooKingSummonDeathAuraEffigy
 
 - Match score: `80`
 - `k`: EASVoodooKingSummonDeathAuraEffigy
@@ -3492,7 +3581,7 @@ _No keyword matches in this index._
 {"k":"EASVoodooKingSummonDeathAuraEffigy","n":"EASVoodooKingSummonDeathAuraEffigy","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. EGDredgeFiendBossZombieCall
+### 52. EGDredgeFiendBossZombieCall
 
 - Match score: `80`
 - `k`: EGDredgeFiendBossZombieCall
@@ -3505,7 +3594,20 @@ _No keyword matches in this index._
 {"k":"EGDredgeFiendBossZombieCall","n":"EGDredgeFiendBossZombieCall","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 46. EGWildSpiritRevive
+### 53. EGDwarvenPipeBossSummonSmoke
+
+- Match score: `80`
+- `k`: EGDwarvenPipeBossSummonSmoke
+- `n`: EGDwarvenPipeBossSummonSmoke
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"EGDwarvenPipeBossSummonSmoke","n":"EGDwarvenPipeBossSummonSmoke","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 54. EGWildSpiritRevive
 
 - Match score: `80`
 - `k`: EGWildSpiritRevive
@@ -3518,7 +3620,7 @@ _No keyword matches in this index._
 {"k":"EGWildSpiritRevive","n":"EGWildSpiritRevive","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 47. EnrageSkeletonReaverMinion
+### 55. EnrageSkeletonReaverMinion
 
 - Match score: `80`
 - `k`: EnrageSkeletonReaverMinion
@@ -3531,7 +3633,7 @@ _No keyword matches in this index._
 {"k":"EnrageSkeletonReaverMinion","n":"EnrageSkeletonReaverMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 48. FireBombSkeletonMinion
+### 56. FireBombSkeletonMinion
 
 - Match score: `80`
 - `k`: FireBombSkeletonMinion
@@ -3544,7 +3646,7 @@ _No keyword matches in this index._
 {"k":"FireBombSkeletonMinion","n":"FireBombSkeletonMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 49. FrostBoltSkeletonMageMinion
+### 57. FrostBoltSkeletonMageMinion
 
 - Match score: `80`
 - `k`: FrostBoltSkeletonMageMinion
@@ -3557,7 +3659,7 @@ _No keyword matches in this index._
 {"k":"FrostBoltSkeletonMageMinion","n":"FrostBoltSkeletonMageMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 50. GAArenaBeastBossFissureDamage
+### 58. GAArenaBeastBossFissureDamage
 
 - Match score: `80`
 - `k`: GAArenaBeastBossFissureDamage
@@ -3570,7 +3672,7 @@ _No keyword matches in this index._
 {"k":"GAArenaBeastBossFissureDamage","n":"GAArenaBeastBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 51. GAChaosGodOwlBossBatDamage
+### 59. GAChaosGodOwlBossBatDamage
 
 - Match score: `80`
 - `k`: GAChaosGodOwlBossBatDamage
@@ -3583,7 +3685,33 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossBatDamage","n":"GAChaosGodOwlBossBatDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 52. GADeliriumMinionDisgustTentacleSlamDamage
+### 60. GAConqCountessDreamBossSwordSpinnerDamage
+
+- Match score: `80`
+- `k`: GAConqCountessDreamBossSwordSpinnerDamage
+- `n`: GAConqCountessDreamBossSwordSpinnerDamage
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GAConqCountessDreamBossSwordSpinnerDamage","n":"GAConqCountessDreamBossSwordSpinnerDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 61. GACountessDreamBossSwordSpinnerDamage
+
+- Match score: `80`
+- `k`: GACountessDreamBossSwordSpinnerDamage
+- `n`: GACountessDreamBossSwordSpinnerDamage
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GACountessDreamBossSwordSpinnerDamage","n":"GACountessDreamBossSwordSpinnerDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 62. GADeliriumMinionDisgustTentacleSlamDamage
 
 - Match score: `80`
 - `k`: GADeliriumMinionDisgustTentacleSlamDamage
@@ -3596,7 +3724,7 @@ _No keyword matches in this index._
 {"k":"GADeliriumMinionDisgustTentacleSlamDamage","n":"GADeliriumMinionDisgustTentacleSlamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 53. GADoomBossMinionPhaseSecondSlam
+### 63. GADoomBossMinionPhaseSecondSlam
 
 - Match score: `80`
 - `k`: GADoomBossMinionPhaseSecondSlam
@@ -3609,7 +3737,7 @@ _No keyword matches in this index._
 {"k":"GADoomBossMinionPhaseSecondSlam","n":"GADoomBossMinionPhaseSecondSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 54. GADoomBossMinionPhaseSlam
+### 64. GADoomBossMinionPhaseSlam
 
 - Match score: `80`
 - `k`: GADoomBossMinionPhaseSlam
@@ -3622,7 +3750,7 @@ _No keyword matches in this index._
 {"k":"GADoomBossMinionPhaseSlam","n":"GADoomBossMinionPhaseSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 55. GAHellscapeDemonBossLeapSlamDamage
+### 65. GAHellscapeDemonBossLeapSlamDamage
 
 - Match score: `80`
 - `k`: GAHellscapeDemonBossLeapSlamDamage
@@ -3635,7 +3763,7 @@ _No keyword matches in this index._
 {"k":"GAHellscapeDemonBossLeapSlamDamage","n":"GAHellscapeDemonBossLeapSlamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 56. GAKaruiCaptainBoss2JadeSunderMinionSpike
+### 66. GAKaruiCaptainBoss2JadeSunderMinionSpike
 
 - Match score: `80`
 - `k`: GAKaruiCaptainBoss2JadeSunderMinionSpike
@@ -3648,7 +3776,7 @@ _No keyword matches in this index._
 {"k":"GAKaruiCaptainBoss2JadeSunderMinionSpike","n":"GAKaruiCaptainBoss2JadeSunderMinionSpike","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 57. GAKaruiCaptainBossJadeSunderMinionSpike
+### 67. GAKaruiCaptainBossJadeSunderMinionSpike
 
 - Match score: `80`
 - `k`: GAKaruiCaptainBossJadeSunderMinionSpike
@@ -3661,7 +3789,7 @@ _No keyword matches in this index._
 {"k":"GAKaruiCaptainBossJadeSunderMinionSpike","n":"GAKaruiCaptainBossJadeSunderMinionSpike","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 58. GAKaruiCaptainBossSpiritChieftainSlam
+### 68. GAKaruiCaptainBossSpiritChieftainSlam
 
 - Match score: `80`
 - `k`: GAKaruiCaptainBossSpiritChieftainSlam
@@ -3674,7 +3802,7 @@ _No keyword matches in this index._
 {"k":"GAKaruiCaptainBossSpiritChieftainSlam","n":"GAKaruiCaptainBossSpiritChieftainSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 59. GASerpentCasterBossTailSwipeDamage
+### 69. GASerpentCasterBossTailSwipeDamage
 
 - Match score: `80`
 - `k`: GASerpentCasterBossTailSwipeDamage
@@ -3687,7 +3815,7 @@ _No keyword matches in this index._
 {"k":"GASerpentCasterBossTailSwipeDamage","n":"GASerpentCasterBossTailSwipeDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 60. GASkeletonSnakeBossHeadSlam
+### 70. GASkeletonSnakeBossHeadSlam
 
 - Match score: `80`
 - `k`: GASkeletonSnakeBossHeadSlam
@@ -3700,7 +3828,7 @@ _No keyword matches in this index._
 {"k":"GASkeletonSnakeBossHeadSlam","n":"GASkeletonSnakeBossHeadSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 61. GASkeletonSnakeBossHeadSlam180
+### 71. GASkeletonSnakeBossHeadSlam180
 
 - Match score: `80`
 - `k`: GASkeletonSnakeBossHeadSlam180
@@ -3713,7 +3841,7 @@ _No keyword matches in this index._
 {"k":"GASkeletonSnakeBossHeadSlam180","n":"GASkeletonSnakeBossHeadSlam180","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 62. GASoulcoreFusedSkeletonBossCascadeSlam
+### 72. GASoulcoreFusedSkeletonBossCascadeSlam
 
 - Match score: `80`
 - `k`: GASoulcoreFusedSkeletonBossCascadeSlam
@@ -3726,7 +3854,7 @@ _No keyword matches in this index._
 {"k":"GASoulcoreFusedSkeletonBossCascadeSlam","n":"GASoulcoreFusedSkeletonBossCascadeSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 63. GASoulcoreFusedSkeletonBossDoubleSlam
+### 73. GASoulcoreFusedSkeletonBossDoubleSlam
 
 - Match score: `80`
 - `k`: GASoulcoreFusedSkeletonBossDoubleSlam
@@ -3739,7 +3867,7 @@ _No keyword matches in this index._
 {"k":"GASoulcoreFusedSkeletonBossDoubleSlam","n":"GASoulcoreFusedSkeletonBossDoubleSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 64. GASoulcoreFusedSkeletonBossWaveSlam
+### 74. GASoulcoreFusedSkeletonBossWaveSlam
 
 - Match score: `80`
 - `k`: GASoulcoreFusedSkeletonBossWaveSlam
@@ -3752,7 +3880,7 @@ _No keyword matches in this index._
 {"k":"GASoulcoreFusedSkeletonBossWaveSlam","n":"GASoulcoreFusedSkeletonBossWaveSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 65. GasShotSkeletonSniperMinion
+### 75. GasShotSkeletonSniperMinion
 
 - Match score: `80`
 - `k`: GasShotSkeletonSniperMinion
@@ -3765,7 +3893,7 @@ _No keyword matches in this index._
 {"k":"GasShotSkeletonSniperMinion","n":"GasShotSkeletonSniperMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 66. GATitanBossFissureDamage
+### 76. GATitanBossFissureDamage
 
 - Match score: `80`
 - `k`: GATitanBossFissureDamage
@@ -3778,7 +3906,7 @@ _No keyword matches in this index._
 {"k":"GATitanBossFissureDamage","n":"GATitanBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 67. GAVolcanicMinibossFissureDamage
+### 77. GAVolcanicMinibossFissureDamage
 
 - Match score: `80`
 - `k`: GAVolcanicMinibossFissureDamage
@@ -3791,7 +3919,7 @@ _No keyword matches in this index._
 {"k":"GAVolcanicMinibossFissureDamage","n":"GAVolcanicMinibossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 68. GenericMinionCommandPlayer
+### 78. GenericMinionCommandPlayer
 
 - Match score: `80`
 - `k`: GenericMinionCommandPlayer
@@ -3804,7 +3932,7 @@ _No keyword matches in this index._
 {"k":"GenericMinionCommandPlayer","n":"GenericMinionCommandPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 69. GhoulCommanderVomitBoss
+### 79. GhoulCommanderVomitBoss
 
 - Match score: `80`
 - `k`: GhoulCommanderVomitBoss
@@ -3817,7 +3945,7 @@ _No keyword matches in this index._
 {"k":"GhoulCommanderVomitBoss","n":"GhoulCommanderVomitBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 70. GPSKaruiSpiritMinionProjectile
+### 80. GPSKaruiSpiritMinionProjectile
 
 - Match score: `80`
 - `k`: GPSKaruiSpiritMinionProjectile
@@ -3830,7 +3958,20 @@ _No keyword matches in this index._
 {"k":"GPSKaruiSpiritMinionProjectile","n":"GPSKaruiSpiritMinionProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 71. GSCyclopsSpiderBossComboBeamDamage
+### 81. GSBaronWolfSummonDeathExplodeMinion
+
+- Match score: `80`
+- `k`: GSBaronWolfSummonDeathExplodeMinion
+- `n`: GSBaronWolfSummonDeathExplodeMinion
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSBaronWolfSummonDeathExplodeMinion","n":"GSBaronWolfSummonDeathExplodeMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 82. GSCyclopsSpiderBossComboBeamDamage
 
 - Match score: `80`
 - `k`: GSCyclopsSpiderBossComboBeamDamage
@@ -3843,7 +3984,7 @@ _No keyword matches in this index._
 {"k":"GSCyclopsSpiderBossComboBeamDamage","n":"GSCyclopsSpiderBossComboBeamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 72. GSCyclopsSpiderBossWebRockFlyingDamage
+### 83. GSCyclopsSpiderBossWebRockFlyingDamage
 
 - Match score: `80`
 - `k`: GSCyclopsSpiderBossWebRockFlyingDamage
@@ -3856,7 +3997,7 @@ _No keyword matches in this index._
 {"k":"GSCyclopsSpiderBossWebRockFlyingDamage","n":"GSCyclopsSpiderBossWebRockFlyingDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 73. GSDemonClawBossBulletHellDamageHigh
+### 84. GSDemonClawBossBulletHellDamageHigh
 
 - Match score: `80`
 - `k`: GSDemonClawBossBulletHellDamageHigh
@@ -3869,7 +4010,7 @@ _No keyword matches in this index._
 {"k":"GSDemonClawBossBulletHellDamageHigh","n":"GSDemonClawBossBulletHellDamageHigh","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 74. GSDemonClawBossBulletHellDamageLow
+### 85. GSDemonClawBossBulletHellDamageLow
 
 - Match score: `80`
 - `k`: GSDemonClawBossBulletHellDamageLow
@@ -3882,7 +4023,7 @@ _No keyword matches in this index._
 {"k":"GSDemonClawBossBulletHellDamageLow","n":"GSDemonClawBossBulletHellDamageLow","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 75. GSDoomBossSummoningSlam
+### 86. GSDoomBossSummoningSlam
 
 - Match score: `80`
 - `k`: GSDoomBossSummoningSlam
@@ -3895,7 +4036,7 @@ _No keyword matches in this index._
 {"k":"GSDoomBossSummoningSlam","n":"GSDoomBossSummoningSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 76. GSDoomBossSummoningSlamMarker
+### 87. GSDoomBossSummoningSlamMarker
 
 - Match score: `80`
 - `k`: GSDoomBossSummoningSlamMarker
@@ -3908,7 +4049,33 @@ _No keyword matches in this index._
 {"k":"GSDoomBossSummoningSlamMarker","n":"GSDoomBossSummoningSlamMarker","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 77. GSFallenGodBossWaveRevive
+### 88. GSDwarvenPipeBossSpotLightSkillDamage
+
+- Match score: `80`
+- `k`: GSDwarvenPipeBossSpotLightSkillDamage
+- `n`: GSDwarvenPipeBossSpotLightSkillDamage
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSDwarvenPipeBossSpotLightSkillDamage","n":"GSDwarvenPipeBossSpotLightSkillDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 89. GSFallenGodBossFireBeamDamage
+
+- Match score: `80`
+- `k`: GSFallenGodBossFireBeamDamage
+- `n`: GSFallenGodBossFireBeamDamage
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSFallenGodBossFireBeamDamage","n":"GSFallenGodBossFireBeamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 90. GSFallenGodBossWaveRevive
 
 - Match score: `80`
 - `k`: GSFallenGodBossWaveRevive
@@ -3921,7 +4088,7 @@ _No keyword matches in this index._
 {"k":"GSFallenGodBossWaveRevive","n":"GSFallenGodBossWaveRevive","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 78. GSIceOwlBossIceSpikeDamage
+### 91. GSIceOwlBossIceSpikeDamage
 
 - Match score: `80`
 - `k`: GSIceOwlBossIceSpikeDamage
@@ -3934,7 +4101,7 @@ _No keyword matches in this index._
 {"k":"GSIceOwlBossIceSpikeDamage","n":"GSIceOwlBossIceSpikeDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 79. GSKaruiCaptainBoss2LaserDamage
+### 92. GSKaruiCaptainBoss2LaserDamage
 
 - Match score: `80`
 - `k`: GSKaruiCaptainBoss2LaserDamage
@@ -3947,7 +4114,33 @@ _No keyword matches in this index._
 {"k":"GSKaruiCaptainBoss2LaserDamage","n":"GSKaruiCaptainBoss2LaserDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 80. GSOverlordBossRaiseAndRazeExplosionDamage
+### 93. GSLumeriusBossCommandArtilleryImpact
+
+- Match score: `80`
+- `k`: GSLumeriusBossCommandArtilleryImpact
+- `n`: GSLumeriusBossCommandArtilleryImpact
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSLumeriusBossCommandArtilleryImpact","n":"GSLumeriusBossCommandArtilleryImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 94. GSLumeriusBossCommandSpellBombardImpact
+
+- Match score: `80`
+- `k`: GSLumeriusBossCommandSpellBombardImpact
+- `n`: GSLumeriusBossCommandSpellBombardImpact
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSLumeriusBossCommandSpellBombardImpact","n":"GSLumeriusBossCommandSpellBombardImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 95. GSOverlordBossRaiseAndRazeExplosionDamage
 
 - Match score: `80`
 - `k`: GSOverlordBossRaiseAndRazeExplosionDamage
@@ -3960,7 +4153,7 @@ _No keyword matches in this index._
 {"k":"GSOverlordBossRaiseAndRazeExplosionDamage","n":"GSOverlordBossRaiseAndRazeExplosionDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 81. GSOverlordBossRaiseAndRazeRockUpwardDamage
+### 96. GSOverlordBossRaiseAndRazeRockUpwardDamage
 
 - Match score: `80`
 - `k`: GSOverlordBossRaiseAndRazeRockUpwardDamage
@@ -3973,7 +4166,7 @@ _No keyword matches in this index._
 {"k":"GSOverlordBossRaiseAndRazeRockUpwardDamage","n":"GSOverlordBossRaiseAndRazeRockUpwardDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 82. GSSerpentCasterBossMinionEmerge
+### 97. GSSerpentCasterBossMinionEmerge
 
 - Match score: `80`
 - `k`: GSSerpentCasterBossMinionEmerge
@@ -3986,7 +4179,7 @@ _No keyword matches in this index._
 {"k":"GSSerpentCasterBossMinionEmerge","n":"GSSerpentCasterBossMinionEmerge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 83. GSShipwreckBossWaveDamage
+### 98. GSShipwreckBossWaveDamage
 
 - Match score: `80`
 - `k`: GSShipwreckBossWaveDamage
@@ -3999,7 +4192,7 @@ _No keyword matches in this index._
 {"k":"GSShipwreckBossWaveDamage","n":"GSShipwreckBossWaveDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 84. GSSkeletonSnakeBossFlameBlast
+### 99. GSSkeletonSnakeBossFlameBlast
 
 - Match score: `80`
 - `k`: GSSkeletonSnakeBossFlameBlast
@@ -4012,7 +4205,7 @@ _No keyword matches in this index._
 {"k":"GSSkeletonSnakeBossFlameBlast","n":"GSSkeletonSnakeBossFlameBlast","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 85. GSSkeletonSnakeBossRibCageBarrageImpact
+### 100. GSSkeletonSnakeBossRibCageBarrageImpact
 
 - Match score: `80`
 - `k`: GSSkeletonSnakeBossRibCageBarrageImpact
@@ -4025,7 +4218,20 @@ _No keyword matches in this index._
 {"k":"GSSkeletonSnakeBossRibCageBarrageImpact","n":"GSSkeletonSnakeBossRibCageBarrageImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 86. GTBearSpiritSummon
+### 101. GSUtulaTribeConquerorsBossFissureDamage
+
+- Match score: `80`
+- `k`: GSUtulaTribeConquerorsBossFissureDamage
+- `n`: GSUtulaTribeConquerorsBossFissureDamage
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSUtulaTribeConquerorsBossFissureDamage","n":"GSUtulaTribeConquerorsBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 102. GTBearSpiritSummon
 
 - Match score: `80`
 - `k`: GTBearSpiritSummon
@@ -4038,7 +4244,7 @@ _No keyword matches in this index._
 {"k":"GTBearSpiritSummon","n":"GTBearSpiritSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 87. GTBearSpiritSummonPlayer
+### 103. GTBearSpiritSummonPlayer
 
 - Match score: `80`
 - `k`: GTBearSpiritSummonPlayer
@@ -4051,7 +4257,7 @@ _No keyword matches in this index._
 {"k":"GTBearSpiritSummonPlayer","n":"GTBearSpiritSummonPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 88. GTCorruptedEssenceDeliriumMinionSummon
+### 104. GTCorruptedEssenceDeliriumMinionSummon
 
 - Match score: `80`
 - `k`: GTCorruptedEssenceDeliriumMinionSummon
@@ -4064,7 +4270,7 @@ _No keyword matches in this index._
 {"k":"GTCorruptedEssenceDeliriumMinionSummon","n":"GTCorruptedEssenceDeliriumMinionSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 89. GTDredgeFiendShamanBossZombieBullrush
+### 105. GTDredgeFiendShamanBossZombieBullrush
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieBullrush
@@ -4077,7 +4283,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieBullrush","n":"GTDredgeFiendShamanBossZombieBullrush","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 90. GTDredgeFiendShamanBossZombieCircleDefensive
+### 106. GTDredgeFiendShamanBossZombieCircleDefensive
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieCircleDefensive
@@ -4090,7 +4296,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieCircleDefensive","n":"GTDredgeFiendShamanBossZombieCircleDefensive","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 91. GTDredgeFiendShamanBossZombieCircleOffensive
+### 107. GTDredgeFiendShamanBossZombieCircleOffensive
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieCircleOffensive
@@ -4103,7 +4309,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieCircleOffensive","n":"GTDredgeFiendShamanBossZombieCircleOffensive","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 92. GTDredgeFiendShamanBossZombieLeft
+### 108. GTDredgeFiendShamanBossZombieLeft
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieLeft
@@ -4116,7 +4322,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieLeft","n":"GTDredgeFiendShamanBossZombieLeft","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 93. GTDredgeFiendShamanBossZombieRight
+### 109. GTDredgeFiendShamanBossZombieRight
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieRight
@@ -4129,7 +4335,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieRight","n":"GTDredgeFiendShamanBossZombieRight","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 94. GTDredgeFiendShamanBossZombieWall
+### 110. GTDredgeFiendShamanBossZombieWall
 
 - Match score: `80`
 - `k`: GTDredgeFiendShamanBossZombieWall
@@ -4142,7 +4348,7 @@ _No keyword matches in this index._
 {"k":"GTDredgeFiendShamanBossZombieWall","n":"GTDredgeFiendShamanBossZombieWall","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 95. GTHellscapeFleshBossSummonTentacleField
+### 111. GTHellscapeFleshBossSummonTentacleField
 
 - Match score: `80`
 - `k`: GTHellscapeFleshBossSummonTentacleField
@@ -4155,7 +4361,33 @@ _No keyword matches in this index._
 {"k":"GTHellscapeFleshBossSummonTentacleField","n":"GTHellscapeFleshBossSummonTentacleField","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 96. GTOwlSpiritSummon
+### 112. GTLumeriusBossCommandArtillery
+
+- Match score: `80`
+- `k`: GTLumeriusBossCommandArtillery
+- `n`: GTLumeriusBossCommandArtillery
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GTLumeriusBossCommandArtillery","n":"GTLumeriusBossCommandArtillery","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 113. GTLumeriusBossCommandSpellBombard
+
+- Match score: `80`
+- `k`: GTLumeriusBossCommandSpellBombard
+- `n`: GTLumeriusBossCommandSpellBombard
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GTLumeriusBossCommandSpellBombard","n":"GTLumeriusBossCommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 114. GTOwlSpiritSummon
 
 - Match score: `80`
 - `k`: GTOwlSpiritSummon
@@ -4168,7 +4400,7 @@ _No keyword matches in this index._
 {"k":"GTOwlSpiritSummon","n":"GTOwlSpiritSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 97. GTOwlSpiritSummonPlayer
+### 115. GTOwlSpiritSummonPlayer
 
 - Match score: `80`
 - `k`: GTOwlSpiritSummonPlayer
@@ -4181,7 +4413,7 @@ _No keyword matches in this index._
 {"k":"GTOwlSpiritSummonPlayer","n":"GTOwlSpiritSummonPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 98. GTPrimateSpiritsSummon
+### 116. GTPrimateSpiritsSummon
 
 - Match score: `80`
 - `k`: GTPrimateSpiritsSummon
@@ -4194,7 +4426,7 @@ _No keyword matches in this index._
 {"k":"GTPrimateSpiritsSummon","n":"GTPrimateSpiritsSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 99. GTPrimateSpiritsSummonPlayer
+### 117. GTPrimateSpiritsSummonPlayer
 
 - Match score: `80`
 - `k`: GTPrimateSpiritsSummonPlayer
@@ -4207,7 +4439,7 @@ _No keyword matches in this index._
 {"k":"GTPrimateSpiritsSummonPlayer","n":"GTPrimateSpiritsSummonPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 100. GTSerpentClanCasterBossSummonSnakesSTANDALONE
+### 118. GTSerpentClanCasterBossSummonSnakesSTANDALONE
 
 - Match score: `80`
 - `k`: GTSerpentClanCasterBossSummonSnakesSTANDALONE
@@ -4220,7 +4452,7 @@ _No keyword matches in this index._
 {"k":"GTSerpentClanCasterBossSummonSnakesSTANDALONE","n":"GTSerpentClanCasterBossSummonSnakesSTANDALONE","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 101. GTSkeletonSnakeBossSoulerCoasterBarrage
+### 119. GTSkeletonSnakeBossSoulerCoasterBarrage
 
 - Match score: `80`
 - `k`: GTSkeletonSnakeBossSoulerCoasterBarrage
@@ -4233,7 +4465,7 @@ _No keyword matches in this index._
 {"k":"GTSkeletonSnakeBossSoulerCoasterBarrage","n":"GTSkeletonSnakeBossSoulerCoasterBarrage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 102. GTSpiritOxSummon
+### 120. GTSpiritOxSummon
 
 - Match score: `80`
 - `k`: GTSpiritOxSummon
@@ -4244,242 +4476,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"GTSpiritOxSummon","n":"GTSpiritOxSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 103. GTSpiritOxSummonPlayer
-
-- Match score: `80`
-- `k`: GTSpiritOxSummonPlayer
-- `n`: GTSpiritOxSummonPlayer
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"GTSpiritOxSummonPlayer","n":"GTSpiritOxSummonPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 104. GTSummonKaruiSpirits
-
-- Match score: `80`
-- `k`: GTSummonKaruiSpirits
-- `n`: GTSummonKaruiSpirits
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"GTSummonKaruiSpirits","n":"GTSummonKaruiSpirits","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 105. GTSwollenMillerZombieSummon
-
-- Match score: `80`
-- `k`: GTSwollenMillerZombieSummon
-- `n`: GTSwollenMillerZombieSummon
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"GTSwollenMillerZombieSummon","n":"GTSwollenMillerZombieSummon","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 106. HagBossSummonWolves
-
-- Match score: `80`
-- `k`: HagBossSummonWolves
-- `n`: HagBossSummonWolves
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"HagBossSummonWolves","n":"HagBossSummonWolves","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 107. HealSkeletonClericMinion
-
-- Match score: `80`
-- `k`: HealSkeletonClericMinion
-- `n`: HealSkeletonClericMinion
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"HealSkeletonClericMinion","n":"HealSkeletonClericMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 108. IceArmourSkeletonMageMinion
-
-- Match score: `80`
-- `k`: IceArmourSkeletonMageMinion
-- `n`: IceArmourSkeletonMageMinion
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"IceArmourSkeletonMageMinion","n":"IceArmourSkeletonMageMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 109. IceBombSkeletonMageMinion
-
-- Match score: `80`
-- `k`: IceBombSkeletonMageMinion
-- `n`: IceBombSkeletonMageMinion
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"IceBombSkeletonMageMinion","n":"IceBombSkeletonMageMinion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 110. Metadata/Items/Gem/SupportGemCommandment
-
-- Match score: `80`
-- `k`: Metadata/Items/Gem/SupportGemCommandment
-- `n`: Metadata/Items/Gem/SupportGemCommandment
-- `cat`: repoe_skill_gems
-- `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","minion","command"]
-- `base`: {"display_name":"Commandment","id":"Metadata/Items/Gem/SupportGemCommandment","release_state":"released"}
-
-```json
-{"k":"Metadata/Items/Gem/SupportGemCommandment","n":"Metadata/Items/Gem/SupportGemCommandment","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Commandment","id":"Metadata/Items/Gem/SupportGemCommandment","release_state":"released"},"tags":["support","minion","command"]}
-```
-
-### 111. Metadata/Items/Gem/SupportGemCrazedMinions
-
-- Match score: `80`
-- `k`: Metadata/Items/Gem/SupportGemCrazedMinions
-- `n`: Metadata/Items/Gem/SupportGemCrazedMinions
-- `cat`: repoe_skill_gems
-- `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","minion","persistent"]
-- `base`: {"display_name":"Crazed Minions","id":"Metadata/Items/Gem/SupportGemCrazedMinions","release_state":"released"}
-
-```json
-{"k":"Metadata/Items/Gem/SupportGemCrazedMinions","n":"Metadata/Items/Gem/SupportGemCrazedMinions","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Crazed Minions","id":"Metadata/Items/Gem/SupportGemCrazedMinions","release_state":"released"},"tags":["support","minion","persistent"]}
-```
-
-### 112. MonsterModPhysicalDamageAura1
-
-- Match score: `80`
-- `k`: MonsterModPhysicalDamageAura1
-- `n`: MonsterModPhysicalDamageAura1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"MonsterModPhysicalDamageAura1","n":"MonsterModPhysicalDamageAura1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 113. MonsterModResistanceAura1
-
-- Match score: `80`
-- `k`: MonsterModResistanceAura1
-- `n`: MonsterModResistanceAura1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"MonsterModResistanceAura1","n":"MonsterModResistanceAura1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 114. MPSSkeletonSnakeBossSoulerCoaster
-
-- Match score: `80`
-- `k`: MPSSkeletonSnakeBossSoulerCoaster
-- `n`: MPSSkeletonSnakeBossSoulerCoaster
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"MPSSkeletonSnakeBossSoulerCoaster","n":"MPSSkeletonSnakeBossSoulerCoaster","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 115. NecromancerReviveSkeleton
-
-- Match score: `80`
-- `k`: NecromancerReviveSkeleton
-- `n`: NecromancerReviveSkeleton
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"NecromancerReviveSkeleton","n":"NecromancerReviveSkeleton","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 116. NemesisDaemonSummonSkeleton
-
-- Match score: `80`
-- `k`: NemesisDaemonSummonSkeleton
-- `n`: NemesisDaemonSummonSkeleton
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"NemesisDaemonSummonSkeleton","n":"NemesisDaemonSummonSkeleton","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 117. PlayerMonsterModEnergyShieldAuraMinion1
-
-- Match score: `80`
-- `k`: PlayerMonsterModEnergyShieldAuraMinion1
-- `n`: PlayerMonsterModEnergyShieldAuraMinion1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"PlayerMonsterModEnergyShieldAuraMinion1","n":"PlayerMonsterModEnergyShieldAuraMinion1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 118. PlayerMonsterModIncreasedSpeedAuraMinion1
-
-- Match score: `80`
-- `k`: PlayerMonsterModIncreasedSpeedAuraMinion1
-- `n`: PlayerMonsterModIncreasedSpeedAuraMinion1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"PlayerMonsterModIncreasedSpeedAuraMinion1","n":"PlayerMonsterModIncreasedSpeedAuraMinion1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 119. PlayerMonsterModPhysicalDamageAura1
-
-- Match score: `80`
-- `k`: PlayerMonsterModPhysicalDamageAura1
-- `n`: PlayerMonsterModPhysicalDamageAura1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"PlayerMonsterModPhysicalDamageAura1","n":"PlayerMonsterModPhysicalDamageAura1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 120. PlayerMonsterModResistanceAura1
-
-- Match score: `80`
-- `k`: PlayerMonsterModResistanceAura1
-- `n`: PlayerMonsterModResistanceAura1
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"PlayerMonsterModResistanceAura1","n":"PlayerMonsterModResistanceAura1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ## Item bases/classes
@@ -4526,13 +4522,13 @@ _No keyword matches in this index._
 ### 4. minion_damage
 
 - Match score: `70`
-- `k`: 1298
+- `k`: 1306
 - `n`: minion_damage
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1298","n":"minion_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_damage"}
+{"k":"1306","n":"minion_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_damage"}
 ```
 
 ### 5. minion_resistance
@@ -4550,13 +4546,13 @@ _No keyword matches in this index._
 ### 6. minion_resistance
 
 - Match score: `70`
-- `k`: 1296
+- `k`: 1304
 - `n`: minion_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1296","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
+{"k":"1304","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
 ```
 
 ### 7. sea_witch_boss_area
@@ -4989,7 +4985,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/HarvestSeedBoss","n":"Sacred Crystallised Lifeforce","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["currency","default"],"domain":"undefined"}
 ```
 
-### 38. [DNT-UNUSED] Bone Cultist Shield Boss Drop
+### 38. Spirit of Ngamahu
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu
+- `n`: Spirit of Ngamahu
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu","n":"Spirit of Ngamahu","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 39. [DNT-UNUSED] Bone Cultist Shield Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act2/BoneCultistShieldBossDrop
@@ -5001,20 +5011,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/QuestItems/Gallows/Act2/BoneCultistShieldBossDrop","n":"[DNT-UNUSED] Bone Cultist Shield Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
-```
-
-### 39. [DNT-UNUSED] Cyclops Boss Drop
-
-- Match score: `35`
-- `k`: Metadata/Items/QuestItems/Gallows/Act5/CyclopsBossDrop
-- `n`: [DNT-UNUSED] Cyclops Boss Drop
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["quest_item","quest_item","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/QuestItems/Gallows/Act5/CyclopsBossDrop","n":"[DNT-UNUSED] Cyclops Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
 ### 40. [DNT-UNUSED] Dominating Aura
@@ -5087,7 +5083,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act4/FountainStatueBossDrop","n":"[DNT-UNUSED] Fountain Statue Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 45. [DNT-UNUSED] Quadrilla Boss Drop
+### 45. [DNT-UNUSED] Maelstrom Of Blades Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemMaelstromOfBlades
+- `n`: [DNT-UNUSED] Maelstrom Of Blades Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemMaelstromOfBlades","n":"[DNT-UNUSED] Maelstrom Of Blades Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 46. [DNT-UNUSED] Quadrilla Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act3/QuadrillaBossDrop
@@ -5101,7 +5111,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act3/QuadrillaBossDrop","n":"[DNT-UNUSED] Quadrilla Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 46. [DNT-UNUSED] Shipwreck Boss Drop
+### 47. [DNT-UNUSED] Shipwreck Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act4/ShipwreckBossDrop
@@ -5115,7 +5125,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act4/ShipwreckBossDrop","n":"[DNT-UNUSED] Shipwreck Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 47. [DNT-UNUSED] Sudoku Boss Drop
+### 48. [DNT-UNUSED] Spirit of the Fox
+
+- Match score: `35`
+- `k`: Metadata/Items/Gem/SkillGemSpiritOfTheFox
+- `n`: [DNT-UNUSED] Spirit of the Fox
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gem/SkillGemSpiritOfTheFox","n":"[DNT-UNUSED] Spirit of the Fox","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 49. [DNT-UNUSED] Sudoku Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act4/SudokuBossDrop
@@ -5129,7 +5153,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act4/SudokuBossDrop","n":"[DNT-UNUSED] Sudoku Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 48. [DNT-UNUSED] Twilight Order Guard Boss
+### 50. [DNT-UNUSED] Twilight Order Guard Boss
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act4/TwilightOrderGuardBoss
@@ -5143,7 +5167,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act4/TwilightOrderGuardBoss","n":"[DNT-UNUSED] Twilight Order Guard Boss","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 49. [DNT-UNUSED] Vaal Blood Priestess Boss Drop
+### 51. [DNT-UNUSED] Vaal Blood Priestess Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act3/VaalBloodPriestessBossDrop
@@ -5157,7 +5181,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act3/VaalBloodPriestessBossDrop","n":"[DNT-UNUSED] Vaal Blood Priestess Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 50. [DNT-UNUSED] Vaal Sun Worshipper Boss Drop
+### 52. [DNT-UNUSED] Vaal Sun Worshipper Boss Drop
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act3/VaalSunWorshipperBossDrop
@@ -5171,7 +5195,105 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act3/VaalSunWorshipperBossDrop","n":"[DNT-UNUSED] Vaal Sun Worshipper Boss Drop","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 51. abyss_commander_monster
+### 53. [DNT] Additional Maximum Stage Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemAdditionalMaximumStage
+- `n`: [DNT] Additional Maximum Stage Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemAdditionalMaximumStage","n":"[DNT] Additional Maximum Stage Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 54. [DNT] Empower For Blades Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemEmpowerForBlades
+- `n`: [DNT] Empower For Blades Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemEmpowerForBlades","n":"[DNT] Empower For Blades Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 55. [DNT] Spiritrealm Infusions
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSpiritrealmInfusions
+- `n`: [DNT] Spiritrealm Infusions
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSpiritrealmInfusions","n":"[DNT] Spiritrealm Infusions","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 56. [DNT] Summon Bloodbound Courtesan
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSummonBloodboundCourtesan
+- `n`: [DNT] Summon Bloodbound Courtesan
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSummonBloodboundCourtesan","n":"[DNT] Summon Bloodbound Courtesan","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 57. [DNT] SummonBloodboundCleric
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSummonBloodboundCleric
+- `n`: [DNT] SummonBloodboundCleric
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSummonBloodboundCleric","n":"[DNT] SummonBloodboundCleric","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 58. [DNT] SummonBloodboundFodder
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSummonBloodboundFodder
+- `n`: [DNT] SummonBloodboundFodder
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSummonBloodboundFodder","n":"[DNT] SummonBloodboundFodder","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 59. [DNT] SummonBloodboundTank
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSummonBloodboundTank
+- `n`: [DNT] SummonBloodboundTank
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSummonBloodboundTank","n":"[DNT] SummonBloodboundTank","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 60. abyss_commander_monster
 
 - Match score: `35`
 - `k`: abyss_commander_monster
@@ -5183,7 +5305,7 @@ _No keyword matches in this index._
 {"k":"abyss_commander_monster","n":"abyss_commander_monster","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 52. abyss_commander_monster
+### 61. abyss_commander_monster
 
 - Match score: `35`
 - `k`: 847
@@ -5195,7 +5317,7 @@ _No keyword matches in this index._
 {"k":"847","n":"abyss_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_commander_monster"}
 ```
 
-### 53. abyss_jewel_summoner
+### 62. abyss_jewel_summoner
 
 - Match score: `35`
 - `k`: abyss_jewel_summoner
@@ -5207,7 +5329,7 @@ _No keyword matches in this index._
 {"k":"abyss_jewel_summoner","n":"abyss_jewel_summoner","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 54. abyss_jewel_summoner
+### 63. abyss_jewel_summoner
 
 - Match score: `35`
 - `k`: 238
@@ -5219,7 +5341,7 @@ _No keyword matches in this index._
 {"k":"238","n":"abyss_jewel_summoner","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_jewel_summoner"}
 ```
 
-### 55. abyss_lich_boss
+### 64. abyss_lich_boss
 
 - Match score: `35`
 - `k`: abyss_lich_boss
@@ -5231,7 +5353,7 @@ _No keyword matches in this index._
 {"k":"abyss_lich_boss","n":"abyss_lich_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 56. abyss_lich_boss
+### 65. abyss_lich_boss
 
 - Match score: `35`
 - `k`: 860
@@ -5243,7 +5365,7 @@ _No keyword matches in this index._
 {"k":"860","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
 ```
 
-### 57. act_boss_area
+### 66. act_boss_area
 
 - Match score: `35`
 - `k`: act_boss_area
@@ -5255,7 +5377,7 @@ _No keyword matches in this index._
 {"k":"act_boss_area","n":"act_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 58. act_boss_area
+### 67. act_boss_area
 
 - Match score: `35`
 - `k`: 159
@@ -5267,7 +5389,7 @@ _No keyword matches in this index._
 {"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
-### 59. affliction_boss
+### 68. affliction_boss
 
 - Match score: `35`
 - `k`: affliction_boss
@@ -5279,7 +5401,7 @@ _No keyword matches in this index._
 {"k":"affliction_boss","n":"affliction_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 60. affliction_boss
+### 69. affliction_boss
 
 - Match score: `35`
 - `k`: 993
@@ -5291,7 +5413,7 @@ _No keyword matches in this index._
 {"k":"993","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
 ```
 
-### 61. Ancestral Spirits
+### 70. Ancestral Spirits
 
 - Match score: `35`
 - `k`: Metadata/Items/Gem/SkillGemAscendancyAncestralSpirits
@@ -5305,7 +5427,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemAscendancyAncestralSpirits","n":"Ancestral Spirits","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 62. Ancient Rune of Witchcraft
+### 71. Ancient Rune of Witchcraft
 
 - Match score: `35`
 - `k`: Metadata/Items/SoulCores/RuneOfTheAncients9
@@ -5319,7 +5441,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneOfTheAncients9","n":"Ancient Rune of Witchcraft","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","default"],"domain":"undefined"}
 ```
 
-### 63. archer_boss
+### 72. archer_boss
 
 - Match score: `35`
 - `k`: archer_boss
@@ -5331,7 +5453,7 @@ _No keyword matches in this index._
 {"k":"archer_boss","n":"archer_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 64. archer_boss
+### 73. archer_boss
 
 - Match score: `35`
 - `k`: 834
@@ -5343,7 +5465,7 @@ _No keyword matches in this index._
 {"k":"834","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
 ```
 
-### 65. archer_boss_area
+### 74. archer_boss_area
 
 - Match score: `35`
 - `k`: archer_boss_area
@@ -5355,7 +5477,7 @@ _No keyword matches in this index._
 {"k":"archer_boss_area","n":"archer_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 66. archer_boss_area
+### 75. archer_boss_area
 
 - Match score: `35`
 - `k`: 835
@@ -5367,7 +5489,7 @@ _No keyword matches in this index._
 {"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
-### 67. atziri_boss
+### 76. atziri_boss
 
 - Match score: `35`
 - `k`: atziri_boss
@@ -5379,7 +5501,7 @@ _No keyword matches in this index._
 {"k":"atziri_boss","n":"atziri_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 68. atziri_boss
+### 77. atziri_boss
 
 - Match score: `35`
 - `k`: 899
@@ -5391,7 +5513,7 @@ _No keyword matches in this index._
 {"k":"899","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
 ```
 
-### 69. Aura
+### 78. Aura
 
 - Match score: `35`
 - `k`: aura
@@ -5403,7 +5525,7 @@ _No keyword matches in this index._
 {"k":"aura","n":"Aura","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 70. aura
+### 79. aura
 
 - Match score: `35`
 - `k`: 323
@@ -5415,7 +5537,7 @@ _No keyword matches in this index._
 {"k":"323","n":"aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura"}
 ```
 
-### 71. aura_bearer
+### 80. aura_bearer
 
 - Match score: `35`
 - `k`: aura_bearer
@@ -5427,7 +5549,7 @@ _No keyword matches in this index._
 {"k":"aura_bearer","n":"aura_bearer","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 72. aura_bearer
+### 81. aura_bearer
 
 - Match score: `35`
 - `k`: 724
@@ -5439,7 +5561,7 @@ _No keyword matches in this index._
 {"k":"724","n":"aura_bearer","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura_bearer"}
 ```
 
-### 73. bear_boss_map
+### 82. bear_boss_map
 
 - Match score: `35`
 - `k`: bear_boss_map
@@ -5451,7 +5573,7 @@ _No keyword matches in this index._
 {"k":"bear_boss_map","n":"bear_boss_map","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 74. bear_boss_map
+### 83. bear_boss_map
 
 - Match score: `35`
 - `k`: 962
@@ -5463,7 +5585,7 @@ _No keyword matches in this index._
 {"k":"962","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
 ```
 
-### 75. bestiary_beast_boss
+### 84. bestiary_beast_boss
 
 - Match score: `35`
 - `k`: bestiary_beast_boss
@@ -5475,7 +5597,7 @@ _No keyword matches in this index._
 {"k":"bestiary_beast_boss","n":"bestiary_beast_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 76. bestiary_beast_boss
+### 85. bestiary_beast_boss
 
 - Match score: `35`
 - `k`: 293
@@ -5487,7 +5609,7 @@ _No keyword matches in this index._
 {"k":"293","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
 ```
 
-### 77. beyond_commander_monster
+### 86. beyond_commander_monster
 
 - Match score: `35`
 - `k`: beyond_commander_monster
@@ -5499,7 +5621,7 @@ _No keyword matches in this index._
 {"k":"beyond_commander_monster","n":"beyond_commander_monster","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 78. beyond_commander_monster
+### 87. beyond_commander_monster
 
 - Match score: `35`
 - `k`: 853
@@ -5511,7 +5633,7 @@ _No keyword matches in this index._
 {"k":"853","n":"beyond_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beyond_commander_monster"}
 ```
 
-### 79. blight_boss
+### 88. blight_boss
 
 - Match score: `35`
 - `k`: blight_boss
@@ -5523,7 +5645,7 @@ _No keyword matches in this index._
 {"k":"blight_boss","n":"blight_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 80. blight_boss
+### 89. blight_boss
 
 - Match score: `35`
 - `k`: 649
@@ -5535,7 +5657,7 @@ _No keyword matches in this index._
 {"k":"649","n":"blight_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_boss"}
 ```
 
-### 81. blood_mage_boss_map
+### 90. blood_mage_boss_map
 
 - Match score: `35`
 - `k`: blood_mage_boss_map
@@ -5547,7 +5669,7 @@ _No keyword matches in this index._
 {"k":"blood_mage_boss_map","n":"blood_mage_boss_map","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 82. blood_mage_boss_map
+### 91. blood_mage_boss_map
 
 - Match score: `35`
 - `k`: 944
@@ -5559,7 +5681,7 @@ _No keyword matches in this index._
 {"k":"944","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
 ```
 
-### 83. boss
+### 92. boss
 
 - Match score: `35`
 - `k`: boss
@@ -5571,19 +5693,19 @@ _No keyword matches in this index._
 {"k":"boss","n":"boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 84. boss
+### 93. boss
 
 - Match score: `35`
-- `k`: 1103
+- `k`: 1105
 - `n`: boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1103","n":"boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"boss"}
+{"k":"1105","n":"boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"boss"}
 ```
 
-### 85. breach_commander
+### 94. breach_commander
 
 - Match score: `35`
 - `k`: breach_commander
@@ -5595,7 +5717,7 @@ _No keyword matches in this index._
 {"k":"breach_commander","n":"breach_commander","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 86. breach_commander
+### 95. breach_commander
 
 - Match score: `35`
 - `k`: 200
@@ -5607,7 +5729,7 @@ _No keyword matches in this index._
 {"k":"200","n":"breach_commander","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_commander"}
 ```
 
-### 87. breachlord_boss_domain
+### 96. breachlord_boss_domain
 
 - Match score: `35`
 - `k`: breachlord_boss_domain
@@ -5619,7 +5741,7 @@ _No keyword matches in this index._
 {"k":"breachlord_boss_domain","n":"breachlord_boss_domain","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 88. breachlord_boss_domain
+### 97. breachlord_boss_domain
 
 - Match score: `35`
 - `k`: 887
@@ -5631,7 +5753,7 @@ _No keyword matches in this index._
 {"k":"887","n":"breachlord_boss_domain","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breachlord_boss_domain"}
 ```
 
-### 89. brute_boss
+### 98. brute_boss
 
 - Match score: `35`
 - `k`: brute_boss
@@ -5643,7 +5765,7 @@ _No keyword matches in this index._
 {"k":"brute_boss","n":"brute_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 90. brute_boss
+### 99. brute_boss
 
 - Match score: `35`
 - `k`: 967
@@ -5655,7 +5777,7 @@ _No keyword matches in this index._
 {"k":"967","n":"brute_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"brute_boss"}
 ```
 
-### 91. cannot_possess_boss
+### 100. cannot_possess_boss
 
 - Match score: `35`
 - `k`: cannot_possess_boss
@@ -5667,7 +5789,7 @@ _No keyword matches in this index._
 {"k":"cannot_possess_boss","n":"cannot_possess_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 92. cannot_possess_boss
+### 101. cannot_possess_boss
 
 - Match score: `35`
 - `k`: 948
@@ -5679,7 +5801,7 @@ _No keyword matches in this index._
 {"k":"948","n":"cannot_possess_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_possess_boss"}
 ```
 
-### 93. Captured Soul of Captain Clayborne, The Accursed
+### 102. Captured Soul of Captain Clayborne, The Accursed
 
 - Match score: `35`
 - `k`: Metadata/Items/PantheonSouls/PantheonSoulLunarisUpgrade3
@@ -5693,7 +5815,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/PantheonSouls/PantheonSoulLunarisUpgrade3","n":"Captured Soul of Captain Clayborne, The Accursed","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"PantheonSoul","tags":["default"],"domain":"undefined"}
 ```
 
-### 94. Cast on Minion Death
+### 103. Cast on Minion Death
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemCastOnMinionDeath
@@ -5707,7 +5829,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnMinionDeath","n":"Cast on Minion Death","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 95. Cast when Damage Taken
+### 104. Cast when Damage Taken
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemCastWhenDamageTaken
@@ -5721,7 +5843,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastWhenDamageTaken","n":"Cast when Damage Taken","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 96. caster_damage
+### 105. caster_damage
 
 - Match score: `35`
 - `k`: caster_damage
@@ -5733,7 +5855,7 @@ _No keyword matches in this index._
 {"k":"caster_damage","n":"caster_damage","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 97. caster_damage
+### 106. caster_damage
 
 - Match score: `35`
 - `k`: 614
@@ -5745,7 +5867,7 @@ _No keyword matches in this index._
 {"k":"614","n":"caster_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_damage"}
 ```
 
-### 98. chaos_damage
+### 107. chaos_damage
 
 - Match score: `35`
 - `k`: chaos_damage
@@ -5757,7 +5879,7 @@ _No keyword matches in this index._
 {"k":"chaos_damage","n":"chaos_damage","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 99. chaos_damage
+### 108. chaos_damage
 
 - Match score: `35`
 - `k`: 659
@@ -5769,7 +5891,7 @@ _No keyword matches in this index._
 {"k":"659","n":"chaos_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_damage"}
 ```
 
-### 100. chaos_golem_boss_area
+### 109. chaos_golem_boss_area
 
 - Match score: `35`
 - `k`: chaos_golem_boss_area
@@ -5781,7 +5903,7 @@ _No keyword matches in this index._
 {"k":"chaos_golem_boss_area","n":"chaos_golem_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 101. chaos_golem_boss_area
+### 110. chaos_golem_boss_area
 
 - Match score: `35`
 - `k`: 807
@@ -5793,7 +5915,7 @@ _No keyword matches in this index._
 {"k":"807","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
 ```
 
-### 102. chaos_resistance
+### 111. chaos_resistance
 
 - Match score: `35`
 - `k`: chaos_resistance
@@ -5805,19 +5927,19 @@ _No keyword matches in this index._
 {"k":"chaos_resistance","n":"chaos_resistance","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 103. chaos_resistance
+### 112. chaos_resistance
 
 - Match score: `35`
-- `k`: 1295
+- `k`: 1303
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1295","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
-### 104. chayula_boss
+### 113. chayula_boss
 
 - Match score: `35`
 - `k`: chayula_boss
@@ -5829,7 +5951,7 @@ _No keyword matches in this index._
 {"k":"chayula_boss","n":"chayula_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 105. chayula_boss
+### 114. chayula_boss
 
 - Match score: `35`
 - `k`: 862
@@ -5841,7 +5963,7 @@ _No keyword matches in this index._
 {"k":"862","n":"chayula_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chayula_boss"}
 ```
 
-### 106. cold_resistance
+### 115. cold_resistance
 
 - Match score: `35`
 - `k`: cold_resistance
@@ -5853,19 +5975,19 @@ _No keyword matches in this index._
 {"k":"cold_resistance","n":"cold_resistance","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 107. cold_resistance
+### 116. cold_resistance
 
 - Match score: `35`
-- `k`: 1266
+- `k`: 1274
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1266","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
-### 108. Colossal Life Flask
+### 117. Colossal Life Flask
 
 - Match score: `35`
 - `k`: Metadata/Items/Flasks/FourFlaskLife6
@@ -5879,7 +6001,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Flasks/FourFlaskLife6","n":"Colossal Life Flask","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"LifeFlask","tags":["life_flask","flask","default"],"domain":"flask"}
 ```
 
-### 109. Commander Gauntlets
+### 118. Commander Gauntlets
 
 - Match score: `35`
 - `k`: Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame
@@ -5894,7 +6016,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame","n":"Commander Gauntlets","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Gloves","tags":["str_dex_armour","gloves","armour","default"],"req":{"dexterity":48,"intelligence":0,"level":70,"strength":48},"domain":"item"}
 ```
 
-### 110. Commander Greathelm
+### 119. Commander Greathelm
 
 - Match score: `35`
 - `k`: Metadata/Items/Armours/Helmets/FourHelmetStr7
@@ -5909,134 +6031,19 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Helmets/FourHelmetStr7","n":"Commander Greathelm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Helmet","tags":["str_armour","karui_basetype","helmet","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
 ```
 
-### 111. Commander Sword
+### 120. Commander Sword
 
 - Match score: `35`
 - `k`: Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12
 - `n`: Commander Sword
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["sword","one_hand_weapon","onehand","weapon","default"]
-- `req`: {"dexterity":53,"intelligence":0,"level":54,"strength":53}
+- `tags`: ["oriath_basetype","sword","one_hand_weapon","onehand","weapon","default"]
+- `req`: {"dexterity":62,"intelligence":0,"level":54,"strength":44}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12","n":"Commander Sword","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"One Hand Sword","tags":["sword","one_hand_weapon","onehand","weapon","default"],"req":{"dexterity":53,"intelligence":0,"level":54,"strength":53},"domain":"item"}
-```
-
-### 112. Commanding Arm
-
-- Match score: `35`
-- `k`: Metadata/Items/Incursion/Arm6
-- `n`: Commanding Arm
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["default"]
-- `domain`: incursion_limb
-
-```json
-{"k":"Metadata/Items/Incursion/Arm6","n":"Commanding Arm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"IncursionArm","tags":["default"],"domain":"incursion_limb"}
-```
-
-### 113. cortex_boss
-
-- Match score: `35`
-- `k`: cortex_boss
-- `n`: cortex_boss
-- `cat`: repoe_tag_details
-- `src`: repoe_poe2/tag_details.json
-
-```json
-{"k":"cortex_boss","n":"cortex_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
-```
-
-### 114. cortex_boss
-
-- Match score: `35`
-- `k`: 938
-- `n`: cortex_boss
-- `cat`: repoe_tags
-- `src`: repoe_poe2/tags.json
-
-```json
-{"k":"938","n":"cortex_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cortex_boss"}
-```
-
-### 115. crusader_conqueror_boss
-
-- Match score: `35`
-- `k`: crusader_conqueror_boss
-- `n`: crusader_conqueror_boss
-- `cat`: repoe_tag_details
-- `src`: repoe_poe2/tag_details.json
-
-```json
-{"k":"crusader_conqueror_boss","n":"crusader_conqueror_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
-```
-
-### 116. crusader_conqueror_boss
-
-- Match score: `35`
-- `k`: 886
-- `n`: crusader_conqueror_boss
-- `cat`: repoe_tags
-- `src`: repoe_poe2/tags.json
-
-```json
-{"k":"886","n":"crusader_conqueror_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"crusader_conqueror_boss"}
-```
-
-### 117. Curse
-
-- Match score: `35`
-- `k`: curse
-- `n`: Curse
-- `cat`: repoe_tag_details
-- `src`: repoe_poe2/tag_details.json
-
-```json
-{"k":"curse","n":"Curse","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
-```
-
-### 118. curse
-
-- Match score: `35`
-- `k`: 593
-- `n`: curse
-- `cat`: repoe_tags
-- `src`: repoe_poe2/tags.json
-
-```json
-{"k":"593","n":"curse","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"curse"}
-```
-
-### 119. Curse on Block
-
-- Match score: `35`
-- `k`: Metadata/Items/Gems/SkillGemCastCurseOnBlock
-- `n`: Curse on Block
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemCastCurseOnBlock","n":"Curse on Block","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 120. Cursespeaker's Robe
-
-- Match score: `35`
-- `k`: Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel
-- `n`: Cursespeaker's Robe
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["int_armour","body_armour","armour","default"]
-- `req`: {"dexterity":0,"intelligence":77,"level":48,"strength":0}
-- `domain`: item
-
-```json
-{"k":"Metadata/Items/Armours/BodyArmours/FourBodyInt3Cruel","n":"Cursespeaker's Robe","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Body Armour","tags":["int_armour","body_armour","armour","default"],"req":{"dexterity":0,"intelligence":77,"level":48,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12","n":"Commander Sword","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"One Hand Sword","tags":["oriath_basetype","sword","one_hand_weapon","onehand","weapon","default"],"req":{"dexterity":62,"intelligence":0,"level":54,"strength":44},"domain":"item"}
 ```
 
 ## Mods and affixes
@@ -6240,7 +6247,39 @@ _No keyword matches in this index._
 {"k":"UniqueMinionAddedColdDamageMaximumLife1","n":"UniqueMinionAddedColdDamageMaximumLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_attack_added_cold_damage_as_%_parent_maximum_life","max":5,"min":5}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 15. TormentSpiritCharlatanDegenerationAura
+### 15. UniqueMutatedVaalMinionDamageAndCritPerLife1
+
+- Match score: `105`
+- `k`: UniqueMutatedVaalMinionDamageAndCritPerLife1
+- `n`: UniqueMutatedVaalMinionDamageAndCritPerLife1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"life_degeneration_%_per_minute_not_in_grace","max":240,"min":240},{"id":"minion_damage_+%_per_100_max_life","max":7,"min":7},{"id":"minion_critical_strike_chance_+%_per_100_max_life","max":2,"min":2}]
+
+```json
+{"k":"UniqueMutatedVaalMinionDamageAndCritPerLife1","n":"UniqueMutatedVaalMinionDamageAndCritPerLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_degeneration_%_per_minute_not_in_grace","max":240,"min":240},{"id":"minion_damage_+%_per_100_max_life","max":7,"min":7},{"id":"minion_critical_strike_chance_+%_per_100_max_life","max":2,"min":2}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 16. UniqueUndeadMinionsLessDamagePerMissingLife1
+
+- Match score: `105`
+- `k`: UniqueUndeadMinionsLessDamagePerMissingLife1
+- `n`: UniqueUndeadMinionsLessDamagePerMissingLife1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 30
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"undead_minions_damage_+%_final_per_5%_of_maximum_life_missing","max":-5,"min":-5}]
+
+```json
+{"k":"UniqueUndeadMinionsLessDamagePerMissingLife1","n":"UniqueUndeadMinionsLessDamagePerMissingLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"undead_minions_damage_+%_final_per_5%_of_maximum_life_missing","max":-5,"min":-5}],"domain":"item","gen":"unique","lvl":30}
+```
+
+### 17. TormentSpiritCharlatanDegenerationAura
 
 - Match score: `90`
 - `k`: TormentSpiritCharlatanDegenerationAura
@@ -6256,7 +6295,7 @@ _No keyword matches in this index._
 {"k":"TormentSpiritCharlatanDegenerationAura","n":"TormentSpiritCharlatanDegenerationAura","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_physical_damage_%_of_maximum_life_taken_per_minute","max":240,"min":240}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 16. AuraEffectOnMinionsUnique__1_
+### 18. AuraEffectOnMinionsUnique__1_
 
 - Match score: `80`
 - `k`: AuraEffectOnMinionsUnique__1_
@@ -6272,7 +6311,7 @@ _No keyword matches in this index._
 {"k":"AuraEffectOnMinionsUnique__1_","n":"AuraEffectOnMinionsUnique__1_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minions_have_non_curse_aura_effect_+%_from_parent_skills","max":20,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 17. AuraEffectOnMinionsUniqueShieldInt2
+### 19. AuraEffectOnMinionsUniqueShieldInt2
 
 - Match score: `80`
 - `k`: AuraEffectOnMinionsUniqueShieldInt2
@@ -6288,7 +6327,7 @@ _No keyword matches in this index._
 {"k":"AuraEffectOnMinionsUniqueShieldInt2","n":"AuraEffectOnMinionsUniqueShieldInt2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minions_have_non_curse_aura_effect_+%_from_parent_skills","max":20,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 18. BestiarySpiritBossFerocity
+### 20. BestiarySpiritBossFerocity
 
 - Match score: `80`
 - `k`: BestiarySpiritBossFerocity
@@ -6304,7 +6343,7 @@ _No keyword matches in this index._
 {"k":"BestiarySpiritBossFerocity","n":"BestiarySpiritBossFerocity","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":0,"min":0},{"id":"attack_speed_+%","max":20,"min":20},{"id":"base_movement_velocity_+%","max":40,"min":40},{"id":"base_damage_taken_+%","max":-25,"min":-25}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 19. ChaosResistanceOnLowLifeUniqueRing9
+### 21. ChaosResistanceOnLowLifeUniqueRing9
 
 - Match score: `80`
 - `k`: ChaosResistanceOnLowLifeUniqueRing9
@@ -6320,7 +6359,7 @@ _No keyword matches in this index._
 {"k":"ChaosResistanceOnLowLifeUniqueRing9","n":"ChaosResistanceOnLowLifeUniqueRing9","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"chaos_damage_resistance_%_when_on_low_life","max":25,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 20. DarkSeaWitchReducedCurseEffect
+### 22. DarkSeaWitchReducedCurseEffect
 
 - Match score: `80`
 - `k`: DarkSeaWitchReducedCurseEffect
@@ -6336,7 +6375,7 @@ _No keyword matches in this index._
 {"k":"DarkSeaWitchReducedCurseEffect","n":"DarkSeaWitchReducedCurseEffect","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"unique_boss_curse_effect_on_self_+%_final","max":-10,"min":-10}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 21. DemonBossSideAreaEnrageOnLowLife
+### 23. DemonBossSideAreaEnrageOnLowLife
 
 - Match score: `80`
 - `k`: DemonBossSideAreaEnrageOnLowLife
@@ -6352,7 +6391,7 @@ _No keyword matches in this index._
 {"k":"DemonBossSideAreaEnrageOnLowLife","n":"DemonBossSideAreaEnrageOnLowLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_speed_+%_when_on_low_life","max":60,"min":60},{"id":"cast_speed_+%_when_on_low_life","max":60,"min":60},{"id":"movement_velocity_+%_when_on_low_life","max":60,"min":60},{"id":"damage_+%_when_on_low_life","max":35,"min":35},{"id":"monster_enrages_on_low_life_text","max":1,"min":1}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 22. DexMissionRhoaBossMinionCausticCloudOnDeath
+### 24. DexMissionRhoaBossMinionCausticCloudOnDeath
 
 - Match score: `80`
 - `k`: DexMissionRhoaBossMinionCausticCloudOnDeath
@@ -6368,7 +6407,7 @@ _No keyword matches in this index._
 {"k":"DexMissionRhoaBossMinionCausticCloudOnDeath","n":"DexMissionRhoaBossMinionCausticCloudOnDeath","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_caustic_cloud_on_death_%_max_damage_to_deal_per_minute","max":800,"min":800},{"id":"monster_caustic_cloud_on_death_base_area_of_effect_radius","max":12,"min":12},{"id":"monster_ground_effect_on_death_base_duration_ms","max":3000,"min":3000}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 23. Energy Shield Aura
+### 25. Energy Shield Aura
 
 - Match score: `80`
 - `k`: MonsterAuraEnergyShield1
@@ -6384,7 +6423,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnergyShield1","n":"Energy Shield Aura","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_life_%_to_gain_as_total_energy_shield","max":30,"min":30}],"domain":"monster","gen":"unique","weights":[{"tag":"magic","weight":0},{"tag":"ward_armour","weight":0},{"tag":"default","weight":1}],"lvl":12}
 ```
 
-### 24. GemlingBossLifeLeechAgainstBleedingEnemies
+### 26. GemlingBossLifeLeechAgainstBleedingEnemies
 
 - Match score: `80`
 - `k`: GemlingBossLifeLeechAgainstBleedingEnemies
@@ -6394,13 +6433,13 @@ _No keyword matches in this index._
 - `lvl`: 1
 - `gen`: unique
 - `domain`: monster
-- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}]
+- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":25000,"min":25000}]
 
 ```json
-{"k":"GemlingBossLifeLeechAgainstBleedingEnemies","n":"GemlingBossLifeLeechAgainstBleedingEnemies","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"GemlingBossLifeLeechAgainstBleedingEnemies","n":"GemlingBossLifeLeechAgainstBleedingEnemies","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":25000,"min":25000}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 25. MapBossesSpawnZombieGiant
+### 27. MapBossesSpawnZombieGiant
 
 - Match score: `80`
 - `k`: MapBossesSpawnZombieGiant
@@ -6416,7 +6455,7 @@ _No keyword matches in this index._
 {"k":"MapBossesSpawnZombieGiant","n":"MapBossesSpawnZombieGiant","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_bosses_have_summon_zombie_giant","max":1,"min":1}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 26. MonsterAuraEnemyLifeDegen1
+### 28. MonsterAuraEnemyLifeDegen1
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegen1
@@ -6432,7 +6471,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegen1","n":"MonsterAuraEnemyLifeDegen1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_chaos_damage_%_of_maximum_life_taken_per_minute","max":240,"min":240}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 27. MonsterAuraEnemyLifeDegen2_
+### 29. MonsterAuraEnemyLifeDegen2_
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegen2_
@@ -6448,7 +6487,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegen2_","n":"MonsterAuraEnemyLifeDegen2_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_chaos_damage_%_of_maximum_life_taken_per_minute","max":360,"min":360}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 28. MonsterAuraEnemyLifeDegenCold
+### 30. MonsterAuraEnemyLifeDegenCold
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegenCold
@@ -6464,7 +6503,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegenCold","n":"MonsterAuraEnemyLifeDegenCold","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_%_of_maximum_life_plus_maximum_ES_taken_per_minute","max":900,"min":900}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 29. MonsterAuraEnemyLifeDegenDexMission
+### 31. MonsterAuraEnemyLifeDegenDexMission
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegenDexMission
@@ -6480,7 +6519,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegenDexMission","n":"MonsterAuraEnemyLifeDegenDexMission","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_chaos_damage_%_of_maximum_life_taken_per_minute","max":240,"min":240}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 30. MonsterAuraEnemyLifeDegenFire
+### 32. MonsterAuraEnemyLifeDegenFire
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegenFire
@@ -6496,7 +6535,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegenFire","n":"MonsterAuraEnemyLifeDegenFire","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_fire_damage_%_of_maximum_life_plus_maximum_ES_taken_per_minute","max":900,"min":900}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 31. MonsterAuraEnemyLifeDegenLightning
+### 33. MonsterAuraEnemyLifeDegenLightning
 
 - Match score: `80`
 - `k`: MonsterAuraEnemyLifeDegenLightning
@@ -6512,7 +6551,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEnemyLifeDegenLightning","n":"MonsterAuraEnemyLifeDegenLightning","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_lightning_damage_%_of_maximum_life_plus_maximum_ES_taken_per_minute","max":900,"min":900}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 32. MonsterAuraEssenceEnemyLifeDegen1
+### 34. MonsterAuraEssenceEnemyLifeDegen1
 
 - Match score: `80`
 - `k`: MonsterAuraEssenceEnemyLifeDegen1
@@ -6528,7 +6567,7 @@ _No keyword matches in this index._
 {"k":"MonsterAuraEssenceEnemyLifeDegen1","n":"MonsterAuraEssenceEnemyLifeDegen1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_chaos_damage_%_of_maximum_life_taken_per_minute","max":240,"min":240}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 33. MonsterMinionsTakeLifeInsteadMinions1
+### 35. MonsterMinionsTakeLifeInsteadMinions1
 
 - Match score: `80`
 - `k`: MonsterMinionsTakeLifeInsteadMinions1
@@ -6544,7 +6583,7 @@ _No keyword matches in this index._
 {"k":"MonsterMinionsTakeLifeInsteadMinions1","n":"MonsterMinionsTakeLifeInsteadMinions1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_removed_from_pack_minions_before_life_or_es_%","max":0,"min":0}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 34. MonsterTotemAuraEnemyLifeDegen1
+### 36. MonsterTotemAuraEnemyLifeDegen1
 
 - Match score: `80`
 - `k`: MonsterTotemAuraEnemyLifeDegen1
@@ -6560,7 +6599,7 @@ _No keyword matches in this index._
 {"k":"MonsterTotemAuraEnemyLifeDegen1","n":"MonsterTotemAuraEnemyLifeDegen1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_chaos_damage_%_of_maximum_life_taken_per_minute","max":240,"min":240}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 35. NumberOfZombiesSummonedPercentageUniqueSceptre3
+### 37. NumberOfZombiesSummonedPercentageUniqueSceptre3
 
 - Match score: `80`
 - `k`: NumberOfZombiesSummonedPercentageUniqueSceptre3
@@ -6576,7 +6615,7 @@ _No keyword matches in this index._
 {"k":"NumberOfZombiesSummonedPercentageUniqueSceptre3","n":"NumberOfZombiesSummonedPercentageUniqueSceptre3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"number_of_zombies_allowed_+%","max":-50,"min":-50}],"domain":"item","gen":"unique","adds_tags":["minion_unique_weapon"],"lvl":1}
 ```
 
-### 36. PassageUniqueAmanamuYouAndAllyChaosResistance
+### 38. PassageUniqueAmanamuYouAndAllyChaosResistance
 
 - Match score: `80`
 - `k`: PassageUniqueAmanamuYouAndAllyChaosResistance
@@ -6592,7 +6631,7 @@ _No keyword matches in this index._
 {"k":"PassageUniqueAmanamuYouAndAllyChaosResistance","n":"PassageUniqueAmanamuYouAndAllyChaosResistance","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"you_and_allies_in_presence_chaos_damage_resistance_%","max":23,"min":17}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 37. SummonedWolfLifeLeech
+### 39. SummonedWolfLifeLeech
 
 - Match score: `80`
 - `k`: SummonedWolfLifeLeech
@@ -6608,7 +6647,7 @@ _No keyword matches in this index._
 {"k":"SummonedWolfLifeLeech","n":"SummonedWolfLifeLeech","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":10000,"min":10000}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 38. SummonRagingSpiritOnKillUnique__1
+### 40. SummonRagingSpiritOnKillUnique__1
 
 - Match score: `80`
 - `k`: SummonRagingSpiritOnKillUnique__1
@@ -6624,7 +6663,39 @@ _No keyword matches in this index._
 {"k":"SummonRagingSpiritOnKillUnique__1","n":"SummonRagingSpiritOnKillUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_summon_raging_spirit_on_kill_%","max":25,"min":25}],"domain":"item","gen":"unique","adds_tags":["minion_unique_weapon"],"lvl":1}
 ```
 
-### 39. TormentSpiritCharlatanRegenerationAura
+### 41. SwordImplictRallyAura1
+
+- Match score: `80`
+- `k`: SwordImplictRallyAura1
+- `n`: SwordImplictRallyAura1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"local_aura_grant_%_base_attack_damage_to_nearby_allies","max":12,"min":10}]
+
+```json
+{"k":"SwordImplictRallyAura1","n":"SwordImplictRallyAura1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_aura_grant_%_base_attack_damage_to_nearby_allies","max":12,"min":10}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 42. SwordImplictRallyAura2
+
+- Match score: `80`
+- `k`: SwordImplictRallyAura2
+- `n`: SwordImplictRallyAura2
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"local_aura_grant_%_base_attack_damage_to_nearby_allies","max":12,"min":10}]
+
+```json
+{"k":"SwordImplictRallyAura2","n":"SwordImplictRallyAura2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_aura_grant_%_base_attack_damage_to_nearby_allies","max":12,"min":10}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 43. TormentSpiritCharlatanRegenerationAura
 
 - Match score: `80`
 - `k`: TormentSpiritCharlatanRegenerationAura
@@ -6640,7 +6711,7 @@ _No keyword matches in this index._
 {"k":"TormentSpiritCharlatanRegenerationAura","n":"TormentSpiritCharlatanRegenerationAura","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":150,"min":150}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 40. UltimatumUniqueMapDealNoDamagePeriodically
+### 44. UltimatumUniqueMapDealNoDamagePeriodically
 
 - Match score: `80`
 - `k`: UltimatumUniqueMapDealNoDamagePeriodically
@@ -6656,7 +6727,7 @@ _No keyword matches in this index._
 {"k":"UltimatumUniqueMapDealNoDamagePeriodically","n":"UltimatumUniqueMapDealNoDamagePeriodically","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_ultimatum_unique_map_boss_deal_no_damage_periodically","max":1,"min":1}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 41. UniqueHeartPrefixMinionReviveSpeed
+### 45. UniqueHeartPrefixMinionReviveSpeed
 
 - Match score: `80`
 - `k`: UniqueHeartPrefixMinionReviveSpeed
@@ -6672,7 +6743,7 @@ _No keyword matches in this index._
 {"k":"UniqueHeartPrefixMinionReviveSpeed","n":"UniqueHeartPrefixMinionReviveSpeed","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":10,"min":5}],"domain":"desecrated","gen":"unique","weights":[{"tag":"heart_unique_jewel_prefix","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 42. UniqueKulemakChaosDamageCurseLowersChaosRes_1
+### 46. UniqueKulemakChaosDamageCurseLowersChaosRes_1
 
 - Match score: `80`
 - `k`: UniqueKulemakChaosDamageCurseLowersChaosRes_1
@@ -6688,7 +6759,7 @@ _No keyword matches in this index._
 {"k":"UniqueKulemakChaosDamageCurseLowersChaosRes_1","n":"UniqueKulemakChaosDamageCurseLowersChaosRes_1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"chaos_damage_+%","max":160,"min":100},{"id":"enemies_chaos_resistance_%_while_cursed","max":-5,"min":-8}],"domain":"desecrated","gen":"prefix","weights":[{"tag":"kulemak_abyss_special_prefix","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 43. UniqueMinionReviveSpeed1
+### 47. UniqueMinionReviveSpeed1
 
 - Match score: `80`
 - `k`: UniqueMinionReviveSpeed1
@@ -6704,7 +6775,7 @@ _No keyword matches in this index._
 {"k":"UniqueMinionReviveSpeed1","n":"UniqueMinionReviveSpeed1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":50,"min":50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 44. UniqueMinionReviveSpeed2
+### 48. UniqueMinionReviveSpeed2
 
 - Match score: `80`
 - `k`: UniqueMinionReviveSpeed2
@@ -6720,7 +6791,7 @@ _No keyword matches in this index._
 {"k":"UniqueMinionReviveSpeed2","n":"UniqueMinionReviveSpeed2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":15,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 45. UniqueMinionReviveSpeed3
+### 49. UniqueMinionReviveSpeed3
 
 - Match score: `80`
 - `k`: UniqueMinionReviveSpeed3
@@ -6736,7 +6807,87 @@ _No keyword matches in this index._
 {"k":"UniqueMinionReviveSpeed3","n":"UniqueMinionReviveSpeed3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":-50,"min":-50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 46. ZombieDamageUniqueSceptre3
+### 50. UniqueMinionReviveSpeed4
+
+- Match score: `80`
+- `k`: UniqueMinionReviveSpeed4
+- `n`: UniqueMinionReviveSpeed4
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"minion_resummon_speed_+%","max":25,"min":15}]
+
+```json
+{"k":"UniqueMinionReviveSpeed4","n":"UniqueMinionReviveSpeed4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":25,"min":15}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 51. UniqueMinionReviveSpeed5
+
+- Match score: `80`
+- `k`: UniqueMinionReviveSpeed5
+- `n`: UniqueMinionReviveSpeed5
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 57
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"minion_resummon_speed_+%","max":-30,"min":-50}]
+
+```json
+{"k":"UniqueMinionReviveSpeed5","n":"UniqueMinionReviveSpeed5","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":-30,"min":-50}],"domain":"item","gen":"unique","lvl":57}
+```
+
+### 52. UniqueMinionReviveSpeed6
+
+- Match score: `80`
+- `k`: UniqueMinionReviveSpeed6
+- `n`: UniqueMinionReviveSpeed6
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"minion_resummon_speed_+%","max":80,"min":60}]
+
+```json
+{"k":"UniqueMinionReviveSpeed6","n":"UniqueMinionReviveSpeed6","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"minion_resummon_speed_+%","max":80,"min":60}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 53. UniqueSpellsRemoveLifeFromNearbyMinion1
+
+- Match score: `80`
+- `k`: UniqueSpellsRemoveLifeFromNearbyMinion1
+- `n`: UniqueSpellsRemoveLifeFromNearbyMinion1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"spells_remove_%_of_maximum_life_from_a_nearby_minion","max":100,"min":100},{"id":"spells_deal_%_more_damage_when_life_removed_from_a_nearby_minion","max":60,"min":40}]
+
+```json
+{"k":"UniqueSpellsRemoveLifeFromNearbyMinion1","n":"UniqueSpellsRemoveLifeFromNearbyMinion1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"spells_remove_%_of_maximum_life_from_a_nearby_minion","max":100,"min":100},{"id":"spells_deal_%_more_damage_when_life_removed_from_a_nearby_minion","max":60,"min":40}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 54. UniqueTakePhysicalDamageOnRaisingZombies1
+
+- Match score: `80`
+- `k`: UniqueTakePhysicalDamageOnRaisingZombies1
+- `n`: UniqueTakePhysicalDamageOnRaisingZombies1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 33
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"raise_zombie_self_physical_damage_%_of_maximum_life_and_energy_shield","max":20,"min":20}]
+
+```json
+{"k":"UniqueTakePhysicalDamageOnRaisingZombies1","n":"UniqueTakePhysicalDamageOnRaisingZombies1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"raise_zombie_self_physical_damage_%_of_maximum_life_and_energy_shield","max":20,"min":20}],"domain":"item","gen":"unique","lvl":33}
+```
+
+### 55. ZombieDamageUniqueSceptre3
 
 - Match score: `80`
 - `k`: ZombieDamageUniqueSceptre3
@@ -6752,7 +6903,7 @@ _No keyword matches in this index._
 {"k":"ZombieDamageUniqueSceptre3","n":"ZombieDamageUniqueSceptre3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"zombie_physical_damage_+%_final","max":125,"min":100}],"domain":"item","gen":"unique","adds_tags":["minion_unique_weapon"],"lvl":1}
 ```
 
-### 47. ZombieLifeUniqueSceptre3
+### 56. ZombieLifeUniqueSceptre3
 
 - Match score: `80`
 - `k`: ZombieLifeUniqueSceptre3
@@ -6768,12 +6919,12 @@ _No keyword matches in this index._
 {"k":"ZombieLifeUniqueSceptre3","n":"ZombieLifeUniqueSceptre3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"zombie_maximum_life_+","max":5000,"min":5000}],"domain":"item","gen":"unique","adds_tags":["minion_unique_weapon"],"lvl":1}
 ```
 
-### 48. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+### 57. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 
 - Match score: `70`
 - `k`: ExpeditionMonsterModRunePrismatic
@@ -6782,7 +6933,7 @@ _No keyword matches in this index._
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
@@ -6791,24 +6942,24 @@ _No keyword matches in this index._
 - `stats`: [{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
 
 ```json
-{"k":"ExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{All Elemental Resistance}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 49. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+### 58. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
-<rgb(135,134,253)>{Damage gained as a Random Element}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 
 - Match score: `70`
 - `k`: ExpeditionMonsterModRunePrismaticPower
 - `n`: <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
-<rgb(135,134,253)>{Damage gained as a Random Element}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
@@ -6817,10 +6968,56 @@ _No keyword matches in this index._
 - `stats`: [{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
 
 ```json
-{"k":"ExpeditionMonsterModRunePrismaticPower","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{All Elemental Resistance}\r\n<rgb(135,134,253)>{Damage gained as a Random Element}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRunePrismaticPower","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 50. AddedChaosDamageToAttacksBeastialMinionUnique__1
+### 59. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<rgb(135,134,253)>{All Damage can Shock}
+<rgb(135,134,253)>{All Damage can Chill}
+<rgb(135,134,253)>{All Damage can Ignite}
+<rgb(135,134,253)>{Increased Elemental Resistances}
+
+- Match score: `70`
+- `k`: PlayerExpeditionMonsterModRunePrismatic
+- `n`: <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<rgb(135,134,253)>{All Damage can Shock}
+<rgb(135,134,253)>{All Damage can Chill}
+<rgb(135,134,253)>{All Damage can Ignite}
+<rgb(135,134,253)>{Increased Elemental Resistances}
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: monster
+- `stats`: [{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
+
+```json
+{"k":"PlayerExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+```
+
+### 60. <<ExpedRuneSoul>><rgb(219,217,206)>{Soul Rune}
+<rgb(135,134,253)>{Increased Mana}
+<rgb(135,134,253)>{Mana protects Life}
+<rgb(135,134,253)>{Damage on full Mana}
+
+- Match score: `70`
+- `k`: PlayerExpeditionModRuneSoul
+- `n`: <<ExpedRuneSoul>><rgb(219,217,206)>{Soul Rune}
+<rgb(135,134,253)>{Increased Mana}
+<rgb(135,134,253)>{Mana protects Life}
+<rgb(135,134,253)>{Damage on full Mana}
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: monster
+- `stats`: [{"id":"maximum_mana_+%","max":20,"min":20},{"id":"mana_regeneration_rate_+%","max":50,"min":50},{"id":"base_damage_removed_from_mana_before_life_%","max":20,"min":20},{"id":"damage_+%_on_full_mana","max":100,"min":100}]
+
+```json
+{"k":"PlayerExpeditionModRuneSoul","n":"<<ExpedRuneSoul>><rgb(219,217,206)>{Soul Rune}\r\n<rgb(135,134,253)>{Increased Mana}\r\n<rgb(135,134,253)>{Mana protects Life}\r\n<rgb(135,134,253)>{Damage on full Mana}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"maximum_mana_+%","max":20,"min":20},{"id":"mana_regeneration_rate_+%","max":50,"min":50},{"id":"base_damage_removed_from_mana_before_life_%","max":20,"min":20},{"id":"damage_+%_on_full_mana","max":100,"min":100}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+```
+
+### 61. AddedChaosDamageToAttacksBeastialMinionUnique__1
 
 - Match score: `70`
 - `k`: AddedChaosDamageToAttacksBeastialMinionUnique__1
@@ -6836,7 +7033,7 @@ _No keyword matches in this index._
 {"k":"AddedChaosDamageToAttacksBeastialMinionUnique__1","n":"AddedChaosDamageToAttacksBeastialMinionUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_minimum_added_chaos_damage_if_you_have_beast_minion","max":19,"min":13},{"id":"attack_maximum_added_chaos_damage_if_you_have_beast_minion","max":29,"min":23}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 51. AddedPhysicalDamageToAttacksBeastialMinionUnique__1
+### 62. AddedPhysicalDamageToAttacksBeastialMinionUnique__1
 
 - Match score: `70`
 - `k`: AddedPhysicalDamageToAttacksBeastialMinionUnique__1
@@ -6852,7 +7049,7 @@ _No keyword matches in this index._
 {"k":"AddedPhysicalDamageToAttacksBeastialMinionUnique__1","n":"AddedPhysicalDamageToAttacksBeastialMinionUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_minimum_added_physical_damage_if_you_have_beast_minion","max":16,"min":11},{"id":"attack_maximum_added_physical_damage_if_you_have_beast_minion","max":25,"min":21}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 52. AdditionalCurseOnEnemiesMapBossGeofri_
+### 63. AdditionalCurseOnEnemiesMapBossGeofri_
 
 - Match score: `70`
 - `k`: AdditionalCurseOnEnemiesMapBossGeofri_
@@ -6868,7 +7065,7 @@ _No keyword matches in this index._
 {"k":"AdditionalCurseOnEnemiesMapBossGeofri_","n":"AdditionalCurseOnEnemiesMapBossGeofri_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"number_of_additional_curses_allowed","max":3,"min":3}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 53. AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
+### 64. AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
 
 - Match score: `70`
 - `k`: AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
@@ -6884,7 +7081,7 @@ _No keyword matches in this index._
 {"k":"AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1","n":"AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 54. BeyondDemonVaalSummonSkeleton
+### 65. BeyondDemonVaalSummonSkeleton
 
 - Match score: `70`
 - `k`: BeyondDemonVaalSummonSkeleton
@@ -6900,7 +7097,7 @@ _No keyword matches in this index._
 {"k":"BeyondDemonVaalSummonSkeleton","n":"BeyondDemonVaalSummonSkeleton","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"display_monster_mod_nemesis_test","max":0,"min":0}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 55. BlackguardZombieBossSideAreaSpeedStance
+### 66. BlackguardZombieBossSideAreaSpeedStance
 
 - Match score: `70`
 - `k`: BlackguardZombieBossSideAreaSpeedStance
@@ -6916,7 +7113,7 @@ _No keyword matches in this index._
 {"k":"BlackguardZombieBossSideAreaSpeedStance","n":"BlackguardZombieBossSideAreaSpeedStance","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"stance_movement_speed_+%_final","max":600,"min":600},{"id":"attack_speed_+%","max":150,"min":150}],"domain":"monster","gen":"unique","lvl":0}
 ```
 
-### 56. BodyArmourImplicitDamageRemovedFromManaBeforeLife1
+### 67. BodyArmourImplicitDamageRemovedFromManaBeforeLife1
 
 - Match score: `70`
 - `k`: BodyArmourImplicitDamageRemovedFromManaBeforeLife1
@@ -6932,7 +7129,7 @@ _No keyword matches in this index._
 {"k":"BodyArmourImplicitDamageRemovedFromManaBeforeLife1","n":"BodyArmourImplicitDamageRemovedFromManaBeforeLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_damage_removed_from_mana_before_life_%","max":10,"min":5}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 57. BossMinionFlaskChargeIncrease100
+### 68. BossMinionFlaskChargeIncrease100
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease100
@@ -6948,7 +7145,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease100","n":"BossMinionFlaskChargeIncrease100","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":100,"min":100}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 58. BossMinionFlaskChargeIncrease150
+### 69. BossMinionFlaskChargeIncrease150
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease150
@@ -6964,7 +7161,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease150","n":"BossMinionFlaskChargeIncrease150","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":150,"min":150}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 59. BossMinionFlaskChargeIncrease200
+### 70. BossMinionFlaskChargeIncrease200
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease200
@@ -6980,7 +7177,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease200","n":"BossMinionFlaskChargeIncrease200","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":200,"min":200}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 60. BossMinionFlaskChargeIncrease250
+### 71. BossMinionFlaskChargeIncrease250
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease250
@@ -6996,7 +7193,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease250","n":"BossMinionFlaskChargeIncrease250","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":250,"min":250}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 61. BossMinionFlaskChargeIncrease300
+### 72. BossMinionFlaskChargeIncrease300
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease300
@@ -7012,7 +7209,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease300","n":"BossMinionFlaskChargeIncrease300","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":300,"min":300}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 62. BossMinionFlaskChargeIncrease350
+### 73. BossMinionFlaskChargeIncrease350
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease350
@@ -7028,7 +7225,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease350","n":"BossMinionFlaskChargeIncrease350","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":350,"min":350}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 63. BossMinionFlaskChargeIncrease400
+### 74. BossMinionFlaskChargeIncrease400
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease400
@@ -7044,7 +7241,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease400","n":"BossMinionFlaskChargeIncrease400","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":400,"min":400}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 64. BossMinionFlaskChargeIncrease50
+### 75. BossMinionFlaskChargeIncrease50
 
 - Match score: `70`
 - `k`: BossMinionFlaskChargeIncrease50
@@ -7060,7 +7257,7 @@ _No keyword matches in this index._
 {"k":"BossMinionFlaskChargeIncrease50","n":"BossMinionFlaskChargeIncrease50","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"monster_slain_flask_charges_granted_+%","max":50,"min":50}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 65. ChaosDamageDoesNotBypassESNotLowLifeOrManaUnique__1
+### 76. ChaosDamageDoesNotBypassESNotLowLifeOrManaUnique__1
 
 - Match score: `70`
 - `k`: ChaosDamageDoesNotBypassESNotLowLifeOrManaUnique__1
@@ -7076,7 +7273,7 @@ _No keyword matches in this index._
 {"k":"ChaosDamageDoesNotBypassESNotLowLifeOrManaUnique__1","n":"ChaosDamageDoesNotBypassESNotLowLifeOrManaUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"chaos_damage_does_not_damage_energy_shield_extra_hard_while_not_low_life","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 66. ChestSummonVaalSideAreaBoss__
+### 77. ChestSummonVaalSideAreaBoss__
 
 - Match score: `70`
 - `k`: ChestSummonVaalSideAreaBoss__
@@ -7092,7 +7289,7 @@ _No keyword matches in this index._
 {"k":"ChestSummonVaalSideAreaBoss__","n":"ChestSummonVaalSideAreaBoss__","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"chest_delay_drops_until_daemons_finish","max":1,"min":1},{"id":"summoned_monster_rarity","max":0,"min":0},{"id":"number_of_packs_to_summon","max":3,"min":3},{"id":"number_of_vaal_side_area_bosses_to_summon","max":1,"min":1}],"domain":"chest","gen":"unique","lvl":1}
 ```
 
-### 67. ColdDamagePerResistanceAbove75Unique__1
+### 78. ColdDamagePerResistanceAbove75Unique__1
 
 - Match score: `70`
 - `k`: ColdDamagePerResistanceAbove75Unique__1
@@ -7108,7 +7305,7 @@ _No keyword matches in this index._
 {"k":"ColdDamagePerResistanceAbove75Unique__1","n":"ColdDamagePerResistanceAbove75Unique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"cold_damage_+%_per_cold_resistance_above_75","max":20,"min":15}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 68. CorruptionDamageTakenGainedAsLife1
+### 79. CorruptionDamageTakenGainedAsLife1
 
 - Match score: `70`
 - `k`: CorruptionDamageTakenGainedAsLife1
@@ -7124,7 +7321,7 @@ _No keyword matches in this index._
 {"k":"CorruptionDamageTakenGainedAsLife1","n":"CorruptionDamageTakenGainedAsLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":20,"min":10}],"domain":"item","gen":"corrupted","weights":[{"tag":"body_armour","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 69. CorruptionUpgradeDamageRemovedFromManaBeforeLife
+### 80. CorruptionUpgradeDamageRemovedFromManaBeforeLife
 
 - Match score: `70`
 - `k`: CorruptionUpgradeDamageRemovedFromManaBeforeLife
@@ -7140,7 +7337,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeDamageRemovedFromManaBeforeLife","n":"CorruptionUpgradeDamageRemovedFromManaBeforeLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_damage_removed_from_mana_before_life_%","max":20,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 70. CorruptionUpgradeDamageTakenGainedAsLife
+### 81. CorruptionUpgradeDamageTakenGainedAsLife
 
 - Match score: `70`
 - `k`: CorruptionUpgradeDamageTakenGainedAsLife
@@ -7156,7 +7353,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeDamageTakenGainedAsLife","n":"CorruptionUpgradeDamageTakenGainedAsLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":20,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 71. CorruptionUpgradeDamageTakenGainedAsLife1
+### 82. CorruptionUpgradeDamageTakenGainedAsLife1
 
 - Match score: `70`
 - `k`: CorruptionUpgradeDamageTakenGainedAsLife1
@@ -7172,7 +7369,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeDamageTakenGainedAsLife1","n":"CorruptionUpgradeDamageTakenGainedAsLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":35,"min":25}],"domain":"item","gen":"unique","weights":[{"tag":"body_armour","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 72. CorruptionUpgradeDamageTakenGoesToLifeManaESPercent
+### 83. CorruptionUpgradeDamageTakenGoesToLifeManaESPercent
 
 - Match score: `70`
 - `k`: CorruptionUpgradeDamageTakenGoesToLifeManaESPercent
@@ -7188,7 +7385,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeDamageTakenGoesToLifeManaESPercent","n":"CorruptionUpgradeDamageTakenGoesToLifeManaESPercent","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_mana_es_over_4_seconds_%","max":20,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 73. CorruptionUpgradeDeflectDamageTakenRecoupedAsLife
+### 84. CorruptionUpgradeDeflectDamageTakenRecoupedAsLife
 
 - Match score: `70`
 - `k`: CorruptionUpgradeDeflectDamageTakenRecoupedAsLife
@@ -7204,7 +7401,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeDeflectDamageTakenRecoupedAsLife","n":"CorruptionUpgradeDeflectDamageTakenRecoupedAsLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"deflected_hit_damage_taken_%_recouped_as_life","max":10,"min":5}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 74. CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10
+### 85. CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10
 
 - Match score: `70`
 - `k`: CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10
@@ -7220,7 +7417,7 @@ _No keyword matches in this index._
 {"k":"CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10","n":"CorruptThresholdLifeLeechUsesChaosDamageUniqueCorruptedJewel10","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":5,"min":5}],"domain":"misc","gen":"unique","lvl":1}
 ```
 
-### 75. DaemonAbyssCrystalMinionSummon_
+### 86. DaemonAbyssCrystalMinionSummon_
 
 - Match score: `70`
 - `k`: DaemonAbyssCrystalMinionSummon_
@@ -7236,7 +7433,7 @@ _No keyword matches in this index._
 {"k":"DaemonAbyssCrystalMinionSummon_","n":"DaemonAbyssCrystalMinionSummon_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"display_monster_mod_nemesis_test","max":0,"min":0}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 76. DaemonMapBossSummonKamikazeDemon_
+### 87. DaemonMapBossSummonKamikazeDemon_
 
 - Match score: `70`
 - `k`: DaemonMapBossSummonKamikazeDemon_
@@ -7252,7 +7449,7 @@ _No keyword matches in this index._
 {"k":"DaemonMapBossSummonKamikazeDemon_","n":"DaemonMapBossSummonKamikazeDemon_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"display_monster_mod_nemesis_test","max":0,"min":0}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 77. DamageAuraUniqueHelmetDexInt2
+### 88. DamageAuraUniqueHelmetDexInt2
 
 - Match score: `70`
 - `k`: DamageAuraUniqueHelmetDexInt2
@@ -7268,7 +7465,7 @@ _No keyword matches in this index._
 {"k":"DamageAuraUniqueHelmetDexInt2","n":"DamageAuraUniqueHelmetDexInt2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":50,"min":50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 78. DamageRemovedFromManaBeforeLife1
+### 89. DamageRemovedFromManaBeforeLife1
 
 - Match score: `70`
 - `k`: DamageRemovedFromManaBeforeLife1
@@ -7280,7 +7477,7 @@ _No keyword matches in this index._
 {"k":"DamageRemovedFromManaBeforeLife1","n":"DamageRemovedFromManaBeforeLife1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":23}
 ```
 
-### 79. DamageRemovedFromManaBeforeLife2
+### 90. DamageRemovedFromManaBeforeLife2
 
 - Match score: `70`
 - `k`: DamageRemovedFromManaBeforeLife2
@@ -7292,7 +7489,7 @@ _No keyword matches in this index._
 {"k":"DamageRemovedFromManaBeforeLife2","n":"DamageRemovedFromManaBeforeLife2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":39}
 ```
 
-### 80. DamageRemovedFromManaBeforeLife3
+### 91. DamageRemovedFromManaBeforeLife3
 
 - Match score: `70`
 - `k`: DamageRemovedFromManaBeforeLife3
@@ -7304,7 +7501,7 @@ _No keyword matches in this index._
 {"k":"DamageRemovedFromManaBeforeLife3","n":"DamageRemovedFromManaBeforeLife3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":52}
 ```
 
-### 81. DamageRemovedFromManaBeforeLife4
+### 92. DamageRemovedFromManaBeforeLife4
 
 - Match score: `70`
 - `k`: DamageRemovedFromManaBeforeLife4
@@ -7316,7 +7513,7 @@ _No keyword matches in this index._
 {"k":"DamageRemovedFromManaBeforeLife4","n":"DamageRemovedFromManaBeforeLife4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":77}
 ```
 
-### 82. DamageRemovedFromManaBeforeLifeTestMod
+### 93. DamageRemovedFromManaBeforeLifeTestMod
 
 - Match score: `70`
 - `k`: DamageRemovedFromManaBeforeLifeTestMod
@@ -7332,7 +7529,7 @@ _No keyword matches in this index._
 {"k":"DamageRemovedFromManaBeforeLifeTestMod","n":"DamageRemovedFromManaBeforeLifeTestMod","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_damage_removed_from_mana_before_life_%","max":30,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 83. DamageTakenFromSkeletonsUniqueOneHandSword12_
+### 94. DamageTakenFromSkeletonsUniqueOneHandSword12_
 
 - Match score: `70`
 - `k`: DamageTakenFromSkeletonsUniqueOneHandSword12_
@@ -7348,7 +7545,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenFromSkeletonsUniqueOneHandSword12_","n":"DamageTakenFromSkeletonsUniqueOneHandSword12_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_+%_from_skeletons","max":10,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 84. DamageTakenGainedAsLife1___
+### 95. DamageTakenGainedAsLife1___
 
 - Match score: `70`
 - `k`: DamageTakenGainedAsLife1___
@@ -7360,7 +7557,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenGainedAsLife1___","n":"DamageTakenGainedAsLife1___","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":30}
 ```
 
-### 85. DamageTakenGainedAsLife2
+### 96. DamageTakenGainedAsLife2
 
 - Match score: `70`
 - `k`: DamageTakenGainedAsLife2
@@ -7372,7 +7569,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenGainedAsLife2","n":"DamageTakenGainedAsLife2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":44}
 ```
 
-### 86. DamageTakenGainedAsLife3
+### 97. DamageTakenGainedAsLife3
 
 - Match score: `70`
 - `k`: DamageTakenGainedAsLife3
@@ -7384,7 +7581,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenGainedAsLife3","n":"DamageTakenGainedAsLife3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":56}
 ```
 
-### 87. DamageTakenGainedAsLife4_
+### 98. DamageTakenGainedAsLife4_
 
 - Match score: `70`
 - `k`: DamageTakenGainedAsLife4_
@@ -7396,7 +7593,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenGainedAsLife4_","n":"DamageTakenGainedAsLife4_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":68}
 ```
 
-### 88. DamageTakenGainedAsLife5
+### 99. DamageTakenGainedAsLife5
 
 - Match score: `70`
 - `k`: DamageTakenGainedAsLife5
@@ -7408,7 +7605,7 @@ _No keyword matches in this index._
 {"k":"DamageTakenGainedAsLife5","n":"DamageTakenGainedAsLife5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":79}
 ```
 
-### 89. DarkExileWitchCurseDuration_
+### 100. DarkExileWitchCurseDuration_
 
 - Match score: `70`
 - `k`: DarkExileWitchCurseDuration_
@@ -7424,7 +7621,7 @@ _No keyword matches in this index._
 {"k":"DarkExileWitchCurseDuration_","n":"DarkExileWitchCurseDuration_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"curses_never_expire","max":1,"min":1}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 90. DisplayDamageAuraUniqueHelmetDexInt2
+### 101. DisplayDamageAuraUniqueHelmetDexInt2
 
 - Match score: `70`
 - `k`: DisplayDamageAuraUniqueHelmetDexInt2
@@ -7440,7 +7637,7 @@ _No keyword matches in this index._
 {"k":"DisplayDamageAuraUniqueHelmetDexInt2","n":"DisplayDamageAuraUniqueHelmetDexInt2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_aura_damage_+%","max":50,"min":50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 91. DisplayLifeRegenerationAuraUniqueAmulet21
+### 102. DisplayLifeRegenerationAuraUniqueAmulet21
 
 - Match score: `70`
 - `k`: DisplayLifeRegenerationAuraUniqueAmulet21
@@ -7456,7 +7653,7 @@ _No keyword matches in this index._
 {"k":"DisplayLifeRegenerationAuraUniqueAmulet21","n":"DisplayLifeRegenerationAuraUniqueAmulet21","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"shapers_seed_unique_aura_life_regeneration_rate_per_minute_%","max":240,"min":240}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 92. DisplaySupportedByAddedColdDamageUnique__1
+### 103. DisplaySupportedByAddedColdDamageUnique__1
 
 - Match score: `70`
 - `k`: DisplaySupportedByAddedColdDamageUnique__1
@@ -7472,7 +7669,7 @@ _No keyword matches in this index._
 {"k":"DisplaySupportedByAddedColdDamageUnique__1","n":"DisplaySupportedByAddedColdDamageUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_socketed_gems_supported_by_x_added_cold_damage","max":15,"min":15}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 93. DisplaySupportedByAddedColdDamageUnique__1Royale
+### 104. DisplaySupportedByAddedColdDamageUnique__1Royale
 
 - Match score: `70`
 - `k`: DisplaySupportedByAddedColdDamageUnique__1Royale
@@ -7488,7 +7685,7 @@ _No keyword matches in this index._
 {"k":"DisplaySupportedByAddedColdDamageUnique__1Royale","n":"DisplaySupportedByAddedColdDamageUnique__1Royale","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_socketed_gems_supported_by_x_added_cold_damage","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 94. ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_
+### 105. ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_
 
 - Match score: `70`
 - `k`: ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_
@@ -7504,7 +7701,7 @@ _No keyword matches in this index._
 {"k":"ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_","n":"ElementalDamageLeechedAsLifePermyriadUniqueSceptre7_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":20,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 95. ElementalDamageLeechedAsLifeUniqueSceptre7
+### 106. ElementalDamageLeechedAsLifeUniqueSceptre7
 
 - Match score: `70`
 - `k`: ElementalDamageLeechedAsLifeUniqueSceptre7
@@ -7520,7 +7717,7 @@ _No keyword matches in this index._
 {"k":"ElementalDamageLeechedAsLifeUniqueSceptre7","n":"ElementalDamageLeechedAsLifeUniqueSceptre7","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 96. EnemiesOnLowLifeTakeMoreDamagePerFrenzyChargeUniqueBootsDex4
+### 107. EnemiesOnLowLifeTakeMoreDamagePerFrenzyChargeUniqueBootsDex4
 
 - Match score: `70`
 - `k`: EnemiesOnLowLifeTakeMoreDamagePerFrenzyChargeUniqueBootsDex4
@@ -7536,7 +7733,7 @@ _No keyword matches in this index._
 {"k":"EnemiesOnLowLifeTakeMoreDamagePerFrenzyChargeUniqueBootsDex4","n":"EnemiesOnLowLifeTakeMoreDamagePerFrenzyChargeUniqueBootsDex4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%_vs_enemies_on_low_life_per_frenzy_charge","max":30,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 97. EnemyExtraDamageRollsOnFullLifeUnique__1
+### 108. EnemyExtraDamageRollsOnFullLifeUnique__1
 
 - Match score: `70`
 - `k`: EnemyExtraDamageRollsOnFullLifeUnique__1
@@ -7552,7 +7749,7 @@ _No keyword matches in this index._
 {"k":"EnemyExtraDamageRollsOnFullLifeUnique__1","n":"EnemyExtraDamageRollsOnFullLifeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"enemy_extra_damage_rolls_when_on_full_life","max":-1,"min":-1}],"domain":"item","gen":"unique","lvl":68}
 ```
 
-### 98. EnemyExtraDamageRollsOnFullLifeUnique__2
+### 109. EnemyExtraDamageRollsOnFullLifeUnique__2
 
 - Match score: `70`
 - `k`: EnemyExtraDamageRollsOnFullLifeUnique__2
@@ -7568,7 +7765,7 @@ _No keyword matches in this index._
 {"k":"EnemyExtraDamageRollsOnFullLifeUnique__2","n":"EnemyExtraDamageRollsOnFullLifeUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"enemy_extra_damage_rolls_when_on_full_life","max":-1,"min":-1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 99. EnemyExtraDamageRollsOnLowLifeUniqueRing9
+### 110. EnemyExtraDamageRollsOnLowLifeUniqueRing9
 
 - Match score: `70`
 - `k`: EnemyExtraDamageRollsOnLowLifeUniqueRing9
@@ -7584,7 +7781,7 @@ _No keyword matches in this index._
 {"k":"EnemyExtraDamageRollsOnLowLifeUniqueRing9","n":"EnemyExtraDamageRollsOnLowLifeUniqueRing9","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"enemy_extra_damage_rolls_when_on_low_life","max":-1,"min":-1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 100. EssenceDaemonModLifeAndDamageCorrupt
+### 111. EssenceDaemonModLifeAndDamageCorrupt
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageCorrupt
@@ -7600,7 +7797,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageCorrupt","n":"EssenceDaemonModLifeAndDamageCorrupt","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":23,"min":23},{"id":"monster_life_+%_final_from_rarity","max":1150,"min":1150}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 101. EssenceDaemonModLifeAndDamageCorruptMemoryLine
+### 112. EssenceDaemonModLifeAndDamageCorruptMemoryLine
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageCorruptMemoryLine
@@ -7616,7 +7813,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageCorruptMemoryLine","n":"EssenceDaemonModLifeAndDamageCorruptMemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":23,"min":23},{"id":"monster_life_+%_final_from_rarity","max":507,"min":507}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 102. EssenceDaemonModLifeAndDamageLevel1
+### 113. EssenceDaemonModLifeAndDamageLevel1
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel1
@@ -7632,7 +7829,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel1","n":"EssenceDaemonModLifeAndDamageLevel1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":11,"min":11},{"id":"monster_life_+%_final_from_rarity","max":80,"min":80}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 103. EssenceDaemonModLifeAndDamageLevel1MemoryLine
+### 114. EssenceDaemonModLifeAndDamageLevel1MemoryLine
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel1MemoryLine
@@ -7648,7 +7845,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel1MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel1MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":11,"min":11},{"id":"monster_life_+%_final_from_rarity","max":35,"min":35}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 104. EssenceDaemonModLifeAndDamageLevel2
+### 115. EssenceDaemonModLifeAndDamageLevel2
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel2
@@ -7664,7 +7861,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel2","n":"EssenceDaemonModLifeAndDamageLevel2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":13,"min":13},{"id":"monster_life_+%_final_from_rarity","max":200,"min":200}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 105. EssenceDaemonModLifeAndDamageLevel2MemoryLine
+### 116. EssenceDaemonModLifeAndDamageLevel2MemoryLine
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel2MemoryLine
@@ -7680,7 +7877,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel2MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel2MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":13,"min":13},{"id":"monster_life_+%_final_from_rarity","max":87,"min":87}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 106. EssenceDaemonModLifeAndDamageLevel3
+### 117. EssenceDaemonModLifeAndDamageLevel3
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel3
@@ -7696,7 +7893,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel3","n":"EssenceDaemonModLifeAndDamageLevel3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":15,"min":15},{"id":"monster_life_+%_final_from_rarity","max":500,"min":500}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 107. EssenceDaemonModLifeAndDamageLevel3MemoryLine
+### 118. EssenceDaemonModLifeAndDamageLevel3MemoryLine
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel3MemoryLine
@@ -7712,7 +7909,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel3MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel3MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":15,"min":15},{"id":"monster_life_+%_final_from_rarity","max":227,"min":227}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 108. EssenceDaemonModLifeAndDamageLevel4
+### 119. EssenceDaemonModLifeAndDamageLevel4
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel4
@@ -7728,7 +7925,7 @@ _No keyword matches in this index._
 {"k":"EssenceDaemonModLifeAndDamageLevel4","n":"EssenceDaemonModLifeAndDamageLevel4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":19,"min":19},{"id":"monster_life_+%_final_from_rarity","max":700,"min":700}],"domain":"monster","gen":"essence","lvl":1}
 ```
 
-### 109. EssenceDaemonModLifeAndDamageLevel4MemoryLine
+### 120. EssenceDaemonModLifeAndDamageLevel4MemoryLine
 
 - Match score: `70`
 - `k`: EssenceDaemonModLifeAndDamageLevel4MemoryLine
@@ -7742,181 +7939,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"EssenceDaemonModLifeAndDamageLevel4MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel4MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":19,"min":19},{"id":"monster_life_+%_final_from_rarity","max":297,"min":297}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 110. EssenceDaemonModLifeAndDamageLevel5
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel5
-- `n`: EssenceDaemonModLifeAndDamageLevel5
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":21,"min":21},{"id":"monster_life_+%_final_from_rarity","max":900,"min":900}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel5","n":"EssenceDaemonModLifeAndDamageLevel5","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":21,"min":21},{"id":"monster_life_+%_final_from_rarity","max":900,"min":900}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 111. EssenceDaemonModLifeAndDamageLevel5MemoryLine
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel5MemoryLine
-- `n`: EssenceDaemonModLifeAndDamageLevel5MemoryLine
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":21,"min":21},{"id":"monster_life_+%_final_from_rarity","max":402,"min":402}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel5MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel5MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":21,"min":21},{"id":"monster_life_+%_final_from_rarity","max":402,"min":402}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 112. EssenceDaemonModLifeAndDamageLevel6
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel6
-- `n`: EssenceDaemonModLifeAndDamageLevel6
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":25,"min":25},{"id":"monster_life_+%_final_from_rarity","max":1200,"min":1200}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel6","n":"EssenceDaemonModLifeAndDamageLevel6","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":25,"min":25},{"id":"monster_life_+%_final_from_rarity","max":1200,"min":1200}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 113. EssenceDaemonModLifeAndDamageLevel6MemoryLine
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel6MemoryLine
-- `n`: EssenceDaemonModLifeAndDamageLevel6MemoryLine
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":25,"min":25},{"id":"monster_life_+%_final_from_rarity","max":507,"min":507}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel6MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel6MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":25,"min":25},{"id":"monster_life_+%_final_from_rarity","max":507,"min":507}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 114. EssenceDaemonModLifeAndDamageLevel7
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel7
-- `n`: EssenceDaemonModLifeAndDamageLevel7
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":33,"min":33},{"id":"monster_life_+%_final_from_rarity","max":1600,"min":1600}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel7","n":"EssenceDaemonModLifeAndDamageLevel7","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":33,"min":33},{"id":"monster_life_+%_final_from_rarity","max":1600,"min":1600}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 115. EssenceDaemonModLifeAndDamageLevel7MemoryLine
-
-- Match score: `70`
-- `k`: EssenceDaemonModLifeAndDamageLevel7MemoryLine
-- `n`: EssenceDaemonModLifeAndDamageLevel7MemoryLine
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: essence
-- `domain`: monster
-- `stats`: [{"id":"damage_+%","max":33,"min":33},{"id":"monster_life_+%_final_from_rarity","max":682,"min":682}]
-
-```json
-{"k":"EssenceDaemonModLifeAndDamageLevel7MemoryLine","n":"EssenceDaemonModLifeAndDamageLevel7MemoryLine","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_+%","max":33,"min":33},{"id":"monster_life_+%_final_from_rarity","max":682,"min":682}],"domain":"monster","gen":"essence","lvl":1}
-```
-
-### 116. ExpeditionRelicDownsideDamageAttackCastMovementSpeedLowLife
-
-- Match score: `70`
-- `k`: ExpeditionRelicDownsideDamageAttackCastMovementSpeedLowLife
-- `n`: ExpeditionRelicDownsideDamageAttackCastMovementSpeedLowLife
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: prefix
-- `domain`: expedition_relic
-- `stats`: [{"id":"attack_speed_+%_when_on_low_life","max":30,"min":30},{"id":"cast_speed_+%_when_on_low_life","max":40,"min":40},{"id":"movement_velocity_+%_when_on_low_life","max":25,"min":25},{"id":"damage_+%_when_on_low_life","max":0,"min":0}]
-
-```json
-{"k":"ExpeditionRelicDownsideDamageAttackCastMovementSpeedLowLife","n":"ExpeditionRelicDownsideDamageAttackCastMovementSpeedLowLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_speed_+%_when_on_low_life","max":30,"min":30},{"id":"cast_speed_+%_when_on_low_life","max":40,"min":40},{"id":"movement_velocity_+%_when_on_low_life","max":25,"min":25},{"id":"damage_+%_when_on_low_life","max":0,"min":0}],"domain":"expedition_relic","gen":"prefix","weights":[{"tag":"expedition_atoll_remnant_logbook","weight":1},{"tag":"expedition_tundra_remnant_logbook","weight":1},{"tag":"default","weight":0}],"lvl":1}
-```
-
-### 117. FigureheadChestBossRagingSpiritDaemon
-
-- Match score: `70`
-- `k`: FigureheadChestBossRagingSpiritDaemon
-- `n`: FigureheadChestBossRagingSpiritDaemon
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: monster
-
-```json
-{"k":"FigureheadChestBossRagingSpiritDaemon","n":"FigureheadChestBossRagingSpiritDaemon","cat":"repoe_mods","src":"repoe_poe2/mods.json","domain":"monster","gen":"unique","lvl":1}
-```
-
-### 118. FireDamageLeechedAsLifeWhileIgnitedUnique__1
-
-- Match score: `70`
-- `k`: FireDamageLeechedAsLifeWhileIgnitedUnique__1
-- `n`: FireDamageLeechedAsLifeWhileIgnitedUnique__1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"dummy_stat_display_nothing","max":200,"min":200}]
-
-```json
-{"k":"FireDamageLeechedAsLifeWhileIgnitedUnique__1","n":"FireDamageLeechedAsLifeWhileIgnitedUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":200,"min":200}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 119. FlaskTakeChaosDamagePercentageOfLifeUniqueFlask2
-
-- Match score: `70`
-- `k`: FlaskTakeChaosDamagePercentageOfLifeUniqueFlask2
-- `n`: FlaskTakeChaosDamagePercentageOfLifeUniqueFlask2
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: flask
-- `stats`: [{"id":"local_flask_deals_%_maximum_life_as_chaos_damage_on_use","max":50,"min":50}]
-
-```json
-{"k":"FlaskTakeChaosDamagePercentageOfLifeUniqueFlask2","n":"FlaskTakeChaosDamagePercentageOfLifeUniqueFlask2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_flask_deals_%_maximum_life_as_chaos_damage_on_use","max":50,"min":50}],"domain":"flask","gen":"unique","lvl":1}
-```
-
-### 120. GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_
-
-- Match score: `70`
-- `k`: GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_
-- `n`: GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"gain_%_life_when_spirit_charge_expires_or_consumed","max":0,"min":0}]
-
-```json
-{"k":"GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_","n":"GainLifeWhenSpiritChargeExpiresOrConsumedUnique__1_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"gain_%_life_when_spirit_charge_expires_or_consumed","max":0,"min":0}],"domain":"item","gen":"unique","lvl":1}
 ```
 
 ## Rune mods
@@ -8071,1321 +8093,7 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. [Minion|Minions] deal {0}% increased Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-
-- Match score: `140`
-- `k`: [Minion|Minions] deal {0}% increased Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-- `n`: [Minion|Minions] deal {0}% increased Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] deal {0}% increased Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]","n":"[Minion|Minions] deal {0}% increased Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 2. [Minion|Minions] deal {0}% reduced Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-
-- Match score: `140`
-- `k`: [Minion|Minions] deal {0}% reduced Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-- `n`: [Minion|Minions] deal {0}% reduced Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] deal {0}% reduced Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]","n":"[Minion|Minions] deal {0}% reduced Damage with [Command] Skills for each different type of [Persistent] [Minion] in your [Presence]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 3. [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
-
-- Match score: `140`
-- `k`: [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
-- `n`: [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","n":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 4. [Minion|Minions] from Supported Skills deal {0}% of their maximum Life as [Fire] Damage per second to nearby Enemies
-
-- Match score: `140`
-- `k`: [Minion|Minions] from Supported Skills deal {0}% of their maximum Life as [Fire] Damage per second to nearby Enemies
-- `n`: [Minion|Minions] from Supported Skills deal {0}% of their maximum Life as [Fire] Damage per second to nearby Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills deal {0}% of their maximum Life as [Fire] Damage per second to nearby Enemies","n":"[Minion|Minions] from Supported Skills deal {0}% of their maximum Life as [Fire] Damage per second to nearby Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 5. [Minion|Minions] from Supported Skills explode when reduced to [LowLife|Low Life], dealing {0}% of their maximum Life as [Fire] Damage to surrounding Enemies
-
-- Match score: `140`
-- `k`: [Minion|Minions] from Supported Skills explode when reduced to [LowLife|Low Life], dealing {0}% of their maximum Life as [Fire] Damage to surrounding Enemies
-- `n`: [Minion|Minions] from Supported Skills explode when reduced to [LowLife|Low Life], dealing {0}% of their maximum Life as [Fire] Damage to surrounding Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills explode when reduced to [LowLife|Low Life], dealing {0}% of their maximum Life as [Fire] Damage to surrounding Enemies","n":"[Minion|Minions] from Supported Skills explode when reduced to [LowLife|Low Life], dealing {0}% of their maximum Life as [Fire] Damage to surrounding Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 6. [Minion|Minions] from Supported Skills take {0}% of their maximum Life as [Fire] Damage per second
-
-- Match score: `140`
-- `k`: [Minion|Minions] from Supported Skills take {0}% of their maximum Life as [Fire] Damage per second
-- `n`: [Minion|Minions] from Supported Skills take {0}% of their maximum Life as [Fire] Damage per second
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills take {0}% of their maximum Life as [Fire] Damage per second","n":"[Minion|Minions] from Supported Skills take {0}% of their maximum Life as [Fire] Damage per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 7. [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
-
-- Match score: `140`
-- `k`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
-- `n`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","n":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 8. Minions from Supported Skills deal {0}% increased Damage while on Full Life
-
-- Match score: `140`
-- `k`: Minions from Supported Skills deal {0}% increased Damage while on Full Life
-- `n`: Minions from Supported Skills deal {0}% increased Damage while on Full Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Minions from Supported Skills deal {0}% increased Damage while on Full Life","n":"Minions from Supported Skills deal {0}% increased Damage while on Full Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 9. Minions from Supported Skills deal {0}% reduced Damage while on Full Life
-
-- Match score: `140`
-- `k`: Minions from Supported Skills deal {0}% reduced Damage while on Full Life
-- `n`: Minions from Supported Skills deal {0}% reduced Damage while on Full Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Minions from Supported Skills deal {0}% reduced Damage while on Full Life","n":"Minions from Supported Skills deal {0}% reduced Damage while on Full Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 10. Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-
-- Match score: `140`
-- `k`: Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-- `n`: Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to [CriticalDamageBonus|Critical Damage Bonus]","n":"Raised Spectres, Raised Zombies, and Summoned Skeletons have +{0}% to [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 11. Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-
-- Match score: `140`
-- `k`: Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-- `n`: Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to [CriticalDamageBonus|Critical Damage Bonus]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to [CriticalDamageBonus|Critical Damage Bonus]","n":"Raised Spectres, Raised Zombies, and Summoned Skeletons have -{0}% to [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 12. Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage
-
-- Match score: `140`
-- `k`: Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage
-- `n`: Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage","n":"Summoned Raging Spirits take {0}% of their Maximum Life per second as Chaos Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 13. Summoned Skeletons take {0}% of their Maximum Life per second as Fire Damage
-
-- Match score: `140`
-- `k`: Summoned Skeletons take {0}% of their Maximum Life per second as Fire Damage
-- `n`: Summoned Skeletons take {0}% of their Maximum Life per second as Fire Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Summoned Skeletons take {0}% of their Maximum Life per second as Fire Damage","n":"Summoned Skeletons take {0}% of their Maximum Life per second as Fire Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 14. Supported [Minion|Minions'] Command Skills deal {0}% less Damage
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions'] Command Skills deal {0}% less Damage
-- `n`: Supported [Minion|Minions'] Command Skills deal {0}% less Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions'] Command Skills deal {0}% less Damage","n":"Supported [Minion|Minions'] Command Skills deal {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 15. Supported [Minion|Minions'] Command Skills deal {0}% more Damage
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions'] Command Skills deal {0}% more Damage
-- `n`: Supported [Minion|Minions'] Command Skills deal {0}% more Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions'] Command Skills deal {0}% more Damage","n":"Supported [Minion|Minions'] Command Skills deal {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 16. Supported [Minion|Minions] deal {0}% less damage for each different type of [Reviving] [Minion] you have summoned
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% less damage for each different type of [Reviving] [Minion] you have summoned
-- `n`: Supported [Minion|Minions] deal {0}% less damage for each different type of [Reviving] [Minion] you have summoned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% less damage for each different type of [Reviving] [Minion] you have summoned","n":"Supported [Minion|Minions] deal {0}% less damage for each different type of [Reviving] [Minion] you have summoned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 17. Supported [Minion|Minions] deal {0}% less Damage if they have [Reviving|Revived] [Recently]
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% less Damage if they have [Reviving|Revived] [Recently]
-- `n`: Supported [Minion|Minions] deal {0}% less Damage if they have [Reviving|Revived] [Recently]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% less Damage if they have [Reviving|Revived] [Recently]","n":"Supported [Minion|Minions] deal {0}% less Damage if they have [Reviving|Revived] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 18. Supported [Minion|Minions] deal {0}% less Damage with non-command Skills
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% less Damage with non-command Skills
-- `n`: Supported [Minion|Minions] deal {0}% less Damage with non-command Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% less Damage with non-command Skills","n":"Supported [Minion|Minions] deal {0}% less Damage with non-command Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 19. Supported [Minion|Minions] deal {0}% more damage for each different type of [Reviving] [Minion] you have summoned
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% more damage for each different type of [Reviving] [Minion] you have summoned
-- `n`: Supported [Minion|Minions] deal {0}% more damage for each different type of [Reviving] [Minion] you have summoned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% more damage for each different type of [Reviving] [Minion] you have summoned","n":"Supported [Minion|Minions] deal {0}% more damage for each different type of [Reviving] [Minion] you have summoned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 20. Supported [Minion|Minions] deal {0}% more Damage if they have [Reviving|Revived] [Recently]
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% more Damage if they have [Reviving|Revived] [Recently]
-- `n`: Supported [Minion|Minions] deal {0}% more Damage if they have [Reviving|Revived] [Recently]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% more Damage if they have [Reviving|Revived] [Recently]","n":"Supported [Minion|Minions] deal {0}% more Damage if they have [Reviving|Revived] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 21. Supported [Minion|Minions] deal {0}% more Damage with non-command Skills
-
-- Match score: `140`
-- `k`: Supported [Minion|Minions] deal {0}% more Damage with non-command Skills
-- `n`: Supported [Minion|Minions] deal {0}% more Damage with non-command Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported [Minion|Minions] deal {0}% more Damage with non-command Skills","n":"Supported [Minion|Minions] deal {0}% more Damage with non-command Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 22. Supported Skills remove {0}% of your maximum Life from a nearby [Minion] on use to deal {1}% more damage
-
-- Match score: `140`
-- `k`: Supported Skills remove {0}% of your maximum Life from a nearby [Minion] on use to deal {1}% more damage
-- `n`: Supported Skills remove {0}% of your maximum Life from a nearby [Minion] on use to deal {1}% more damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Supported Skills remove {0}% of your maximum Life from a nearby [Minion] on use to deal {1}% more damage","n":"Supported Skills remove {0}% of your maximum Life from a nearby [Minion] on use to deal {1}% more damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 23. Totems and Minions summoned by Supported Skills have {0}% Cold Resistance
-
-- Match score: `140`
-- `k`: Totems and Minions summoned by Supported Skills have {0}% Cold Resistance
-- `n`: Totems and Minions summoned by Supported Skills have {0}% Cold Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Totems and Minions summoned by Supported Skills have {0}% Cold Resistance","n":"Totems and Minions summoned by Supported Skills have {0}% Cold Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 24. Totems and Minions summoned by Supported Skills have {0}% Fire Resistance
-
-- Match score: `140`
-- `k`: Totems and Minions summoned by Supported Skills have {0}% Fire Resistance
-- `n`: Totems and Minions summoned by Supported Skills have {0}% Fire Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Totems and Minions summoned by Supported Skills have {0}% Fire Resistance","n":"Totems and Minions summoned by Supported Skills have {0}% Fire Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 25. Totems and Minions summoned by Supported Skills have {0}% Lightning Resistance
-
-- Match score: `140`
-- `k`: Totems and Minions summoned by Supported Skills have {0}% Lightning Resistance
-- `n`: Totems and Minions summoned by Supported Skills have {0}% Lightning Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Totems and Minions summoned by Supported Skills have {0}% Lightning Resistance","n":"Totems and Minions summoned by Supported Skills have {0}% Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 26. You [Recoup] {0}% of Damage taken from Supported [Minion|Minion's] Life this way as Life
-
-- Match score: `140`
-- `k`: You [Recoup] {0}% of Damage taken from Supported [Minion|Minion's] Life this way as Life
-- `n`: You [Recoup] {0}% of Damage taken from Supported [Minion|Minion's] Life this way as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"You [Recoup] {0}% of Damage taken from Supported [Minion|Minion's] Life this way as Life","n":"You [Recoup] {0}% of Damage taken from Supported [Minion|Minion's] Life this way as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 27. You have no [Spirit]
-Base Maximum Darkness is {0}
-Damage taken is Reserved from Darkness before being taken from Life or [EnergyShield|Energy Shield]
-
-- Match score: `140`
-- `k`: You have no [Spirit]
-Base Maximum Darkness is {0}
-Damage taken is Reserved from Darkness before being taken from Life or [EnergyShield|Energy Shield]
-- `n`: You have no [Spirit]
-Base Maximum Darkness is {0}
-Damage taken is Reserved from Darkness before being taken from Life or [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"You have no [Spirit]\nBase Maximum Darkness is {0}\nDamage taken is Reserved from Darkness before being taken from Life or [EnergyShield|Energy Shield]","n":"You have no [Spirit]\nBase Maximum Darkness is {0}\nDamage taken is Reserved from Darkness before being taken from Life or [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 28. 100% of Physical Damage Converted to other Damage Types matching the Supported [Curse] Gem's Tags
-
-- Match score: `105`
-- `k`: 100% of Physical Damage Converted to other Damage Types matching the Supported [Curse] Gem's Tags
-- `n`: 100% of Physical Damage Converted to other Damage Types matching the Supported [Curse] Gem's Tags
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"100% of Physical Damage Converted to other Damage Types matching the Supported [Curse] Gem's Tags","n":"100% of Physical Damage Converted to other Damage Types matching the Supported [Curse] Gem's Tags","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 29. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
-
-- Match score: `105`
-- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
-- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 30. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
-
-- Match score: `105`
-- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
-- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 31. [Aura] grants [Minion|Minions] {0}% increased damage
-
-- Match score: `105`
-- `k`: [Aura] grants [Minion|Minions] {0}% increased damage
-- `n`: [Aura] grants [Minion|Minions] {0}% increased damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Aura] grants [Minion|Minions] {0}% increased damage","n":"[Aura] grants [Minion|Minions] {0}% increased damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 32. [Aura] grants [Minion|Minions] {0}% reduced damage
-
-- Match score: `105`
-- `k`: [Aura] grants [Minion|Minions] {0}% reduced damage
-- `n`: [Aura] grants [Minion|Minions] {0}% reduced damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Aura] grants [Minion|Minions] {0}% reduced damage","n":"[Aura] grants [Minion|Minions] {0}% reduced damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 33. [Chaos] Damage taken does not cause double loss of [EnergyShield|Energy Shield] while not on [LowLife|Low Life]
-
-- Match score: `105`
-- `k`: [Chaos] Damage taken does not cause double loss of [EnergyShield|Energy Shield] while not on [LowLife|Low Life]
-- `n`: [Chaos] Damage taken does not cause double loss of [EnergyShield|Energy Shield] while not on [LowLife|Low Life]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Chaos] Damage taken does not cause double loss of [EnergyShield|Energy Shield] while not on [LowLife|Low Life]","n":"[Chaos] Damage taken does not cause double loss of [EnergyShield|Energy Shield] while not on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 34. [Chaos] Damage taken does not cause double loss of Minions' [EnergyShield|Energy Shield]
-
-- Match score: `105`
-- `k`: [Chaos] Damage taken does not cause double loss of Minions' [EnergyShield|Energy Shield]
-- `n`: [Chaos] Damage taken does not cause double loss of Minions' [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Chaos] Damage taken does not cause double loss of Minions' [EnergyShield|Energy Shield]","n":"[Chaos] Damage taken does not cause double loss of Minions' [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 35. [Curse] inflicts {0}% to [ElementalDamage|Elemental] [Resistances]
-
-- Match score: `105`
-- `k`: [Curse] inflicts {0}% to [ElementalDamage|Elemental] [Resistances]
-- `n`: [Curse] inflicts {0}% to [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse] inflicts {0}% to [ElementalDamage|Elemental] [Resistances]","n":"[Curse] inflicts {0}% to [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 36. [Curse|Cursed] Enemies killed by [Allies] in your [Presence] have a {1}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies killed by [Allies] in your [Presence] have a {1}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `n`: [Curse|Cursed] Enemies killed by [Allies] in your [Presence] have a {1}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies killed by [Allies] in your [Presence] have a {1}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","n":"[Curse|Cursed] Enemies killed by [Allies] in your [Presence] have a {1}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 37. [Curse|Cursed] Enemies Killed by [Allies] in your [Presence] have a {1}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies Killed by [Allies] in your [Presence] have a {1}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `n`: [Curse|Cursed] Enemies Killed by [Allies] in your [Presence] have a {1}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies Killed by [Allies] in your [Presence] have a {1}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","n":"[Curse|Cursed] Enemies Killed by [Allies] in your [Presence] have a {1}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 38. [Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `n`: [Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","n":"[Curse|Cursed] Enemies killed by you, or by [Allies] in your [Presence], have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 39. [Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `n`: [Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","n":"[Curse|Cursed] Enemies Killed by you, or by [Allies] in your [Presence], have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 40. [Curse|Cursed] Enemies you kill have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies you kill have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `n`: [Curse|Cursed] Enemies you kill have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies you kill have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","n":"[Curse|Cursed] Enemies you kill have a {0}% chance to explode, dealing a quarter of their maximum Life as [Chaos] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 41. [Curse|Cursed] Enemies you Kill have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-
-- Match score: `105`
-- `k`: [Curse|Cursed] Enemies you Kill have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `n`: [Curse|Cursed] Enemies you Kill have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Curse|Cursed] Enemies you Kill have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","n":"[Curse|Cursed] Enemies you Kill have a {0}% chance to Explode, dealing a quarter of their maximum Life as [Physical] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 42. [DNT-UNUSED] Deal [Cold] damage equal to {0}% of the killed [Minion|Minion's] maximum Life
-
-- Match score: `105`
-- `k`: [DNT-UNUSED] Deal [Cold] damage equal to {0}% of the killed [Minion|Minion's] maximum Life
-- `n`: [DNT-UNUSED] Deal [Cold] damage equal to {0}% of the killed [Minion|Minion's] maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[DNT-UNUSED] Deal [Cold] damage equal to {0}% of the killed [Minion|Minion's] maximum Life","n":"[DNT-UNUSED] Deal [Cold] damage equal to {0}% of the killed [Minion|Minion's] maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 43. [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
-
-- Match score: `105`
-- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
-- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 44. [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
-
-- Match score: `105`
-- `k`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
-- `n`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","n":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 45. [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-
-- Match score: `105`
-- `k`: [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-- `n`: [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']","n":"[GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 46. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-
-- Match score: `105`
-- `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `n`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 47. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-
-- Match score: `105`
-- `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `n`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 48. [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
-
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
-- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 49. [Minion|Minion] life Sacrificed for [Physical] damage@{0}%
-
-- Match score: `105`
-- `k`: [Minion|Minion] life Sacrificed for [Physical] damage@{0}%
-- `n`: [Minion|Minion] life Sacrificed for [Physical] damage@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minion] life Sacrificed for [Physical] damage@{0}%","n":"[Minion|Minion] life Sacrificed for [Physical] damage@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 50. [Minion|Minions] [Recoup] {0}% of Damage taken as Life
-
-- Match score: `105`
-- `k`: [Minion|Minions] [Recoup] {0}% of Damage taken as Life
-- `n`: [Minion|Minions] [Recoup] {0}% of Damage taken as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] [Recoup] {0}% of Damage taken as Life","n":"[Minion|Minions] [Recoup] {0}% of Damage taken as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 51. [Minion|Minions] deal {0}% increased Damage with [Command] Skills
-
-- Match score: `105`
-- `k`: [Minion|Minions] deal {0}% increased Damage with [Command] Skills
-- `n`: [Minion|Minions] deal {0}% increased Damage with [Command] Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] deal {0}% increased Damage with [Command] Skills","n":"[Minion|Minions] deal {0}% increased Damage with [Command] Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 52. [Minion|Minions] deal {0}% reduced Damage with [Command] Skills
-
-- Match score: `105`
-- `k`: [Minion|Minions] deal {0}% reduced Damage with [Command] Skills
-- `n`: [Minion|Minions] deal {0}% reduced Damage with [Command] Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] deal {0}% reduced Damage with [Command] Skills","n":"[Minion|Minions] deal {0}% reduced Damage with [Command] Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 53. [Minion|Minions] explode on death, dealing {0}% of their maximum
-life as [Physical] [Hit|Damage] to enemies within 2 metres
-
-- Match score: `105`
-- `k`: [Minion|Minions] explode on death, dealing {0}% of their maximum
-life as [Physical] [Hit|Damage] to enemies within 2 metres
-- `n`: [Minion|Minions] explode on death, dealing {0}% of their maximum
-life as [Physical] [Hit|Damage] to enemies within 2 metres
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] explode on death, dealing {0}% of their maximum\nlife as [Physical] [Hit|Damage] to enemies within 2 metres","n":"[Minion|Minions] explode on death, dealing {0}% of their maximum\nlife as [Physical] [Hit|Damage] to enemies within 2 metres","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 54. [Minion|Minions] from Supported Skills deal {0}% less Damage
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills deal {0}% less Damage
-- `n`: [Minion|Minions] from Supported Skills deal {0}% less Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills deal {0}% less Damage","n":"[Minion|Minions] from Supported Skills deal {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 55. [Minion|Minions] from Supported Skills deal {0}% more Damage
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills deal {0}% more Damage
-- `n`: [Minion|Minions] from Supported Skills deal {0}% more Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills deal {0}% more Damage","n":"[Minion|Minions] from Supported Skills deal {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 56. [Minion|Minions] from Supported Skills die {0} second after their Life is reduced to 0
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills die {0} second after their Life is reduced to 0
-- `n`: [Minion|Minions] from Supported Skills die {0} second after their Life is reduced to 0
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills die {0} second after their Life is reduced to 0","n":"[Minion|Minions] from Supported Skills die {0} second after their Life is reduced to 0","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 57. [Minion|Minions] from Supported Skills die {0} seconds after their Life is reduced to 0
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills die {0} seconds after their Life is reduced to 0
-- `n`: [Minion|Minions] from Supported Skills die {0} seconds after their Life is reduced to 0
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills die {0} seconds after their Life is reduced to 0","n":"[Minion|Minions] from Supported Skills die {0} seconds after their Life is reduced to 0","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 58. [Minion|Minions] from Supported Skills gain [SoulEater|Soul Eater] when their Life is reduced to 0
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills gain [SoulEater|Soul Eater] when their Life is reduced to 0
-- `n`: [Minion|Minions] from Supported Skills gain [SoulEater|Soul Eater] when their Life is reduced to 0
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills gain [SoulEater|Soul Eater] when their Life is reduced to 0","n":"[Minion|Minions] from Supported Skills gain [SoulEater|Soul Eater] when their Life is reduced to 0","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 59. [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} second when [Command|Commanded]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} second when [Command|Commanded]
-- `n`: [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} second when [Command|Commanded]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} second when [Command|Commanded]","n":"[Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} second when [Command|Commanded]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 60. [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} seconds when [Command|Commanded]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} seconds when [Command|Commanded]
-- `n`: [Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} seconds when [Command|Commanded]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} seconds when [Command|Commanded]","n":"[Minion|Minions] from Supported Skills gain [UnholyMight|Unholy Might] for {0} seconds when [Command|Commanded]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 61. [Minion|Minions] from Supported Skills gain {0}% increased [Attack] and Cast Speed when their Life is reduced to 0
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills gain {0}% increased [Attack] and Cast Speed when their Life is reduced to 0
-- `n`: [Minion|Minions] from Supported Skills gain {0}% increased [Attack] and Cast Speed when their Life is reduced to 0
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills gain {0}% increased [Attack] and Cast Speed when their Life is reduced to 0","n":"[Minion|Minions] from Supported Skills gain {0}% increased [Attack] and Cast Speed when their Life is reduced to 0","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 62. [Minion|Minions] from Supported Skills gain {0}% reduced [Attack] and Cast Speed when their Life is reduced to 0
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills gain {0}% reduced [Attack] and Cast Speed when their Life is reduced to 0
-- `n`: [Minion|Minions] from Supported Skills gain {0}% reduced [Attack] and Cast Speed when their Life is reduced to 0
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills gain {0}% reduced [Attack] and Cast Speed when their Life is reduced to 0","n":"[Minion|Minions] from Supported Skills gain {0}% reduced [Attack] and Cast Speed when their Life is reduced to 0","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 63. [Minion|Minions] from Supported Skills have {0}% additional [Physical] Damage Reduction
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% additional [Physical] Damage Reduction
-- `n`: [Minion|Minions] from Supported Skills have {0}% additional [Physical] Damage Reduction
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% additional [Physical] Damage Reduction","n":"[Minion|Minions] from Supported Skills have {0}% additional [Physical] Damage Reduction","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 64. [Minion|Minions] from Supported Skills have {0}% chance to deal Double Damage
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% chance to deal Double Damage
-- `n`: [Minion|Minions] from Supported Skills have {0}% chance to deal Double Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% chance to deal Double Damage","n":"[Minion|Minions] from Supported Skills have {0}% chance to deal Double Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 65. [Minion|Minions] from Supported Skills have {0}% less maximum Life
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% less maximum Life
-- `n`: [Minion|Minions] from Supported Skills have {0}% less maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% less maximum Life","n":"[Minion|Minions] from Supported Skills have {0}% less maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 66. [Minion|Minions] from Supported Skills have {0}% more maximum Life
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% more maximum Life
-- `n`: [Minion|Minions] from Supported Skills have {0}% more maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% more maximum Life","n":"[Minion|Minions] from Supported Skills have {0}% more maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 67. [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `n`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 68. [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
-- `n`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 69. [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
-- `n`: [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","n":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 70. [Minion|Minions] from Supported Skills heal [Allies|Allied] [Minion|Minions] within {1} metres for {0}% of Supported [Minion|Minions'] life on death, as well as removing all [Ailments] from those [Minion|Minions]
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills heal [Allies|Allied] [Minion|Minions] within {1} metres for {0}% of Supported [Minion|Minions'] life on death, as well as removing all [Ailments] from those [Minion|Minions]
-- `n`: [Minion|Minions] from Supported Skills heal [Allies|Allied] [Minion|Minions] within {1} metres for {0}% of Supported [Minion|Minions'] life on death, as well as removing all [Ailments] from those [Minion|Minions]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills heal [Allies|Allied] [Minion|Minions] within {1} metres for {0}% of Supported [Minion|Minions'] life on death, as well as removing all [Ailments] from those [Minion|Minions]","n":"[Minion|Minions] from Supported Skills heal [Allies|Allied] [Minion|Minions] within {1} metres for {0}% of Supported [Minion|Minions'] life on death, as well as removing all [Ailments] from those [Minion|Minions]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 71. [Minion|Minions] from Supported Skills take {0}% less Damage
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills take {0}% less Damage
-- `n`: [Minion|Minions] from Supported Skills take {0}% less Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills take {0}% less Damage","n":"[Minion|Minions] from Supported Skills take {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 72. [Minion|Minions] from Supported Skills take {0}% more Damage
-
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills take {0}% more Damage
-- `n`: [Minion|Minions] from Supported Skills take {0}% more Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] from Supported Skills take {0}% more Damage","n":"[Minion|Minions] from Supported Skills take {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 73. [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
-
-- Match score: `105`
-- `k`: [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
-- `n`: [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]","n":"[Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 74. [Minion|Minions] have {0}% chance to deal Double Damage while they are on Full Life
-
-- Match score: `105`
-- `k`: [Minion|Minions] have {0}% chance to deal Double Damage while they are on Full Life
-- `n`: [Minion|Minions] have {0}% chance to deal Double Damage while they are on Full Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] have {0}% chance to deal Double Damage while they are on Full Life","n":"[Minion|Minions] have {0}% chance to deal Double Damage while they are on Full Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 75. [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands]
-
-- Match score: `105`
-- `k`: [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands]
-- `n`: [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands]","n":"[Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 76. [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands] per 10 Tribute
-
-- Match score: `105`
-- `k`: [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands] per 10 Tribute
-- `n`: [Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands] per 10 Tribute
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands] per 10 Tribute","n":"[Minion|Minions] lose {0}% Life per 10 Tribute you have when following [Command|Commands] per 10 Tribute","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 77. [Poison|Poison] from Supported Skills also adds {0}% of Damage per Second to Enemy as Plague, up to a maximum of {1}% of Enemy's maximum Life
-
-- Match score: `105`
-- `k`: [Poison|Poison] from Supported Skills also adds {0}% of Damage per Second to Enemy as Plague, up to a maximum of {1}% of Enemy's maximum Life
-- `n`: [Poison|Poison] from Supported Skills also adds {0}% of Damage per Second to Enemy as Plague, up to a maximum of {1}% of Enemy's maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Poison|Poison] from Supported Skills also adds {0}% of Damage per Second to Enemy as Plague, up to a maximum of {1}% of Enemy's maximum Life","n":"[Poison|Poison] from Supported Skills also adds {0}% of Damage per Second to Enemy as Plague, up to a maximum of {1}% of Enemy's maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 78. [Recoup] {0}% of your maximum Mana when a [Persistent] [Reviving] [Minion] created by Supported Skill dies
-
-- Match score: `105`
-- `k`: [Recoup] {0}% of your maximum Mana when a [Persistent] [Reviving] [Minion] created by Supported Skill dies
-- `n`: [Recoup] {0}% of your maximum Mana when a [Persistent] [Reviving] [Minion] created by Supported Skill dies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Recoup] {0}% of your maximum Mana when a [Persistent] [Reviving] [Minion] created by Supported Skill dies","n":"[Recoup] {0}% of your maximum Mana when a [Persistent] [Reviving] [Minion] created by Supported Skill dies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 79. [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses [ReleaseAzmeriSpirits|Release Spirits] on death
-
-- Match score: `105`
-- `k`: [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses [ReleaseAzmeriSpirits|Release Spirits] on death
-- `n`: [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses [ReleaseAzmeriSpirits|Release Spirits] on death
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses [ReleaseAzmeriSpirits|Release Spirits] on death","n":"[SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses [ReleaseAzmeriSpirits|Release Spirits] on death","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 80. [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses have {0}% chance to [ReleaseAzmeriSpirits|Release Spirits] on death
-
-- Match score: `105`
-- `k`: [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses have {0}% chance to [ReleaseAzmeriSpirits|Release Spirits] on death
-- `n`: [SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses have {0}% chance to [ReleaseAzmeriSpirits|Release Spirits] on death
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses have {0}% chance to [ReleaseAzmeriSpirits|Release Spirits] on death","n":"[SpiritPossessed|Possessed] [StoneSummoningCircle|Summoning Circle] Bosses have {0}% chance to [ReleaseAzmeriSpirits|Release Spirits] on death","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 81. [Totem|Totems] created by Supported Skills create a Blood Font with a radius of {1} metres
-[Allies] in Blood Fonts [LifeLeech|Leech Life] equal to {0}% of [Physical] Damage dealt by Supported [Totem]
-
-- Match score: `105`
-- `k`: [Totem|Totems] created by Supported Skills create a Blood Font with a radius of {1} metres
-[Allies] in Blood Fonts [LifeLeech|Leech Life] equal to {0}% of [Physical] Damage dealt by Supported [Totem]
-- `n`: [Totem|Totems] created by Supported Skills create a Blood Font with a radius of {1} metres
-[Allies] in Blood Fonts [LifeLeech|Leech Life] equal to {0}% of [Physical] Damage dealt by Supported [Totem]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Totem|Totems] created by Supported Skills create a Blood Font with a radius of {1} metres\n[Allies] in Blood Fonts [LifeLeech|Leech Life] equal to {0}% of [Physical] Damage dealt by Supported [Totem]","n":"[Totem|Totems] created by Supported Skills create a Blood Font with a radius of {1} metres\n[Allies] in Blood Fonts [LifeLeech|Leech Life] equal to {0}% of [Physical] Damage dealt by Supported [Totem]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 82. [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-
-- Match score: `105`
-- `k`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `n`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 83. All Damage taken bypasses Energy Shield
-50% of Elemental Damage taken as Chaos Damage
-+5% to maximum Chaos Resistance
-
-- Match score: `105`
-- `k`: All Damage taken bypasses Energy Shield
-50% of Elemental Damage taken as Chaos Damage
-+5% to maximum Chaos Resistance
-- `n`: All Damage taken bypasses Energy Shield
-50% of Elemental Damage taken as Chaos Damage
-+5% to maximum Chaos Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"All Damage taken bypasses Energy Shield\n50% of Elemental Damage taken as Chaos Damage\n+5% to maximum Chaos Resistance","n":"All Damage taken bypasses Energy Shield\n50% of Elemental Damage taken as Chaos Damage\n+5% to maximum Chaos Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 84. Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
-
-- Match score: `105`
-- `k`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
-- `n`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","n":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 85. Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-
-- Match score: `105`
-- `k`: Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-- `n`: Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']","n":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted|''Instructor's'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 86. Damage over Time bypasses your [EnergyShield|Energy Shield]
-While not on Full Life, [Sacrifice|Sacrifice] {0}% of maximum Mana per Second to Recover that much Life
-
-- Match score: `105`
-- `k`: Damage over Time bypasses your [EnergyShield|Energy Shield]
-While not on Full Life, [Sacrifice|Sacrifice] {0}% of maximum Mana per Second to Recover that much Life
-- `n`: Damage over Time bypasses your [EnergyShield|Energy Shield]
-While not on Full Life, [Sacrifice|Sacrifice] {0}% of maximum Mana per Second to Recover that much Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Damage over Time bypasses your [EnergyShield|Energy Shield]\nWhile not on Full Life, [Sacrifice|Sacrifice] {0}% of maximum Mana per Second to Recover that much Life","n":"Damage over Time bypasses your [EnergyShield|Energy Shield]\nWhile not on Full Life, [Sacrifice|Sacrifice] {0}% of maximum Mana per Second to Recover that much Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 87. Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
-
-- Match score: `105`
-- `k`: Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
-- `n`: Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","n":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 88. Damage Penetrates {0}% Elemental Resistances against [Curse|Cursed] Enemies
-
-- Match score: `105`
-- `k`: Damage Penetrates {0}% Elemental Resistances against [Curse|Cursed] Enemies
-- `n`: Damage Penetrates {0}% Elemental Resistances against [Curse|Cursed] Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Damage Penetrates {0}% Elemental Resistances against [Curse|Cursed] Enemies","n":"Damage Penetrates {0}% Elemental Resistances against [Curse|Cursed] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 89. Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
-
-- Match score: `105`
-- `k`: Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
-- `n`: Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]","n":"Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 90. Deal {0}% increased [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-
-- Match score: `105`
-- `k`: Deal {0}% increased [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-- `n`: Deal {0}% increased [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Deal {0}% increased [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active","n":"Deal {0}% increased [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 91. Deal {0}% increased [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-
-- Match score: `105`
-- `k`: Deal {0}% increased [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-- `n`: Deal {0}% increased [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Deal {0}% increased [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active","n":"Deal {0}% increased [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 92. Deal {0}% reduced [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-
-- Match score: `105`
-- `k`: Deal {0}% reduced [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-- `n`: Deal {0}% reduced [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Deal {0}% reduced [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active","n":"Deal {0}% reduced [Attack] Damage while on [LowLife|Low Life] while a Supported Skill is active","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 93. Deal {0}% reduced [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-
-- Match score: `105`
-- `k`: Deal {0}% reduced [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-- `n`: Deal {0}% reduced [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Deal {0}% reduced [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active","n":"Deal {0}% reduced [Spell] Damage while on full [EnergyShield|Energy Shield] while a Supported Skill is active","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 94. Deals additional [Fire] damage equal to {0}% of [Minion]'s maximum Life
-
-- Match score: `105`
-- `k`: Deals additional [Fire] damage equal to {0}% of [Minion]'s maximum Life
-- `n`: Deals additional [Fire] damage equal to {0}% of [Minion]'s maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Deals additional [Fire] damage equal to {0}% of [Minion]'s maximum Life","n":"Deals additional [Fire] damage equal to {0}% of [Minion]'s maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 95. Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
-
-- Match score: `105`
-- `k`: Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
-- `n`: Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]","n":"Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 96. Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} second, up to a [Limit] of {1}
-
-- Match score: `105`
-- `k`: Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} second, up to a [Limit] of {1}
-- `n`: Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} second, up to a [Limit] of {1}
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} second, up to a [Limit] of {1}","n":"Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} second, up to a [Limit] of {1}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 97. Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} seconds, up to a [Limit] of {1}
-
-- Match score: `105`
-- `k`: Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} seconds, up to a [Limit] of {1}
-- `n`: Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} seconds, up to a [Limit] of {1}
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} seconds, up to a [Limit] of {1}","n":"Each [Curse|Cursed] Ground area from Supported Skills spawns a Witchtoad every {0} seconds, up to a [Limit] of {1}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 98. Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
-
-- Match score: `105`
-- `k`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
-- `n`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","n":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 99. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-
-- Match score: `105`
-- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 100. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-
-- Match score: `105`
-- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 101. Enemies Killed by Zombies' Hits Explode, dealing {0}% of their Life as Fire Damage
-
-- Match score: `105`
-- `k`: Enemies Killed by Zombies' Hits Explode, dealing {0}% of their Life as Fire Damage
-- `n`: Enemies Killed by Zombies' Hits Explode, dealing {0}% of their Life as Fire Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies Killed by Zombies' Hits Explode, dealing {0}% of their Life as Fire Damage","n":"Enemies Killed by Zombies' Hits Explode, dealing {0}% of their Life as Fire Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 102. Enemies near corpses affected by your [Curse|Curses] are Blinded
-Enemies Killed near corpses affected by your [Curse|Curses] explode, dealing
-{0}% of their Life as Physical Damage
-
-- Match score: `105`
-- `k`: Enemies near corpses affected by your [Curse|Curses] are Blinded
-Enemies Killed near corpses affected by your [Curse|Curses] explode, dealing
-{0}% of their Life as Physical Damage
-- `n`: Enemies near corpses affected by your [Curse|Curses] are Blinded
-Enemies Killed near corpses affected by your [Curse|Curses] explode, dealing
-{0}% of their Life as Physical Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies near corpses affected by your [Curse|Curses] are Blinded\nEnemies Killed near corpses affected by your [Curse|Curses] explode, dealing\n{0}% of their Life as Physical Damage","n":"Enemies near corpses affected by your [Curse|Curses] are Blinded\nEnemies Killed near corpses affected by your [Curse|Curses] explode, dealing\n{0}% of their Life as Physical Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 103. Explosion deals base [Fire|Fire] Damage equal to {0}% of the [Minion|Minion's] maximum Life
-
-- Match score: `105`
-- `k`: Explosion deals base [Fire|Fire] Damage equal to {0}% of the [Minion|Minion's] maximum Life
-- `n`: Explosion deals base [Fire|Fire] Damage equal to {0}% of the [Minion|Minion's] maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Explosion deals base [Fire|Fire] Damage equal to {0}% of the [Minion|Minion's] maximum Life","n":"Explosion deals base [Fire|Fire] Damage equal to {0}% of the [Minion|Minion's] maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 104. First minion summoned have no base spirit reservation
-
-- Match score: `105`
-- `k`: First minion summoned have no base spirit reservation
-- `n`: First minion summoned have no base spirit reservation
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"First minion summoned have no base spirit reservation","n":"First minion summoned have no base spirit reservation","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 105. First {0} minions summoned have no base spirit reservation
-
-- Match score: `105`
-- `k`: First {0} minions summoned have no base spirit reservation
-- `n`: First {0} minions summoned have no base spirit reservation
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"First {0} minions summoned have no base spirit reservation","n":"First {0} minions summoned have no base spirit reservation","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 106. Gain [UnholyMight|Unholy Might] for {0} second on [Command|Commanding] [Minion|Minions] from Supported Skills
-
-- Match score: `105`
-- `k`: Gain [UnholyMight|Unholy Might] for {0} second on [Command|Commanding] [Minion|Minions] from Supported Skills
-- `n`: Gain [UnholyMight|Unholy Might] for {0} second on [Command|Commanding] [Minion|Minions] from Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Gain [UnholyMight|Unholy Might] for {0} second on [Command|Commanding] [Minion|Minions] from Supported Skills","n":"Gain [UnholyMight|Unholy Might] for {0} second on [Command|Commanding] [Minion|Minions] from Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 107. Gain [UnholyMight|Unholy Might] for {0} seconds on [Command|Commanding] [Minion|Minions] from Supported Skills
-
-- Match score: `105`
-- `k`: Gain [UnholyMight|Unholy Might] for {0} seconds on [Command|Commanding] [Minion|Minions] from Supported Skills
-- `n`: Gain [UnholyMight|Unholy Might] for {0} seconds on [Command|Commanding] [Minion|Minions] from Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Gain [UnholyMight|Unholy Might] for {0} seconds on [Command|Commanding] [Minion|Minions] from Supported Skills","n":"Gain [UnholyMight|Unholy Might] for {0} seconds on [Command|Commanding] [Minion|Minions] from Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 108. GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted
+### 1. GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted
 
 - Match score: `105`
 - `k`: GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted
@@ -9397,157 +8105,1432 @@ Enemies Killed near corpses affected by your [Curse|Curses] explode, dealing
 {"k":"GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted","n":"GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 109. Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
+### 2. GenesisTreeBeltMinionsGiganticRevivedRecentlyCrafted
 
-- Match score: `105`
-- `k`: Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
-- `n`: Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: GenesisTreeBeltMinionsGiganticRevivedRecentlyCrafted
+- `n`: GenesisTreeBeltMinionsGiganticRevivedRecentlyCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills","n":"Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeBeltMinionsGiganticRevivedRecentlyCrafted","n":"GenesisTreeBeltMinionsGiganticRevivedRecentlyCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 110. Maximum [Ward|Runic Ward] spent
-Total [Minion] Life [Reviving|Revived] per [Ward|Runic Ward] spent@{0}
-{1}
+### 3. GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
 
-- Match score: `105`
-- `k`: Maximum [Ward|Runic Ward] spent
-Total [Minion] Life [Reviving|Revived] per [Ward|Runic Ward] spent@{0}
-{1}
-- `n`: Maximum [Ward|Runic Ward] spent
-Total [Minion] Life [Reviving|Revived] per [Ward|Runic Ward] spent@{0}
-{1}
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
+- `n`: GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Maximum [Ward|Runic Ward] spent\nTotal [Minion] Life [Reviving|Revived] per [Ward|Runic Ward] spent@{0}\n{1}","n":"Maximum [Ward|Runic Ward] spent\nTotal [Minion] Life [Reviving|Revived] per [Ward|Runic Ward] spent@{0}\n{1}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted","n":"GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 111. Minion Life is increased by their Overcapped Fire Resistance
+### 4. JewelMinionChaosResistance
 
-- Match score: `105`
-- `k`: Minion Life is increased by their Overcapped Fire Resistance
-- `n`: Minion Life is increased by their Overcapped Fire Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionChaosResistance
+- `n`: JewelMinionChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minion Life is increased by their Overcapped Fire Resistance","n":"Minion Life is increased by their Overcapped Fire Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionChaosResistance","n":"JewelMinionChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 112. Minions [Ignite|Ignite] Enemies within a radius of {1} metre as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
+### 5. JewelMinionDamage
 
-- Match score: `105`
-- `k`: Minions [Ignite|Ignite] Enemies within a radius of {1} metre as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
-- `n`: Minions [Ignite|Ignite] Enemies within a radius of {1} metre as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionDamage
+- `n`: JewelMinionDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions [Ignite|Ignite] Enemies within a radius of {1} metre as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life","n":"Minions [Ignite|Ignite] Enemies within a radius of {1} metre as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionDamage","n":"JewelMinionDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 113. Minions [Ignite|Ignite] Enemies within a radius of {1} metres as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
+### 6. JewelMinionLife
 
-- Match score: `105`
-- `k`: Minions [Ignite|Ignite] Enemies within a radius of {1} metres as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
-- `n`: Minions [Ignite|Ignite] Enemies within a radius of {1} metres as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionLife
+- `n`: JewelMinionLife
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions [Ignite|Ignite] Enemies within a radius of {1} metres as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life","n":"Minions [Ignite|Ignite] Enemies within a radius of {1} metres as though dealt Base [Fire] Damage equal to {0}% of Minion's Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionLife","n":"JewelMinionLife","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 114. Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
-Shield per 1% Chaos Resistance they have
+### 7. JewelMinionPhysicalDamageReduction
 
-- Match score: `105`
-- `k`: Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
-Shield per 1% Chaos Resistance they have
-- `n`: Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
-Shield per 1% Chaos Resistance they have
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionPhysicalDamageReduction
+- `n`: JewelMinionPhysicalDamageReduction
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have","n":"Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionPhysicalDamageReduction","n":"JewelMinionPhysicalDamageReduction","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 115. Minions can't be Damaged for {0} second after being Summoned
+### 8. JewelMinionResistances
 
-- Match score: `105`
-- `k`: Minions can't be Damaged for {0} second after being Summoned
-- `n`: Minions can't be Damaged for {0} second after being Summoned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionResistances
+- `n`: JewelMinionResistances
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions can't be Damaged for {0} second after being Summoned","n":"Minions can't be Damaged for {0} second after being Summoned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionResistances","n":"JewelMinionResistances","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 116. Minions can't be Damaged for {0} seconds after being Summoned
+### 9. JewelMinionReviveSpeed
 
-- Match score: `105`
-- `k`: Minions can't be Damaged for {0} seconds after being Summoned
-- `n`: Minions can't be Damaged for {0} seconds after being Summoned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionReviveSpeed
+- `n`: JewelMinionReviveSpeed
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions can't be Damaged for {0} seconds after being Summoned","n":"Minions can't be Damaged for {0} seconds after being Summoned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionReviveSpeed","n":"JewelMinionReviveSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 117. Minions deal {0}% increased Damage while on Full Life
+### 10. JewelRadiusMinionChaosResistance
 
-- Match score: `105`
-- `k`: Minions deal {0}% increased Damage while on Full Life
-- `n`: Minions deal {0}% increased Damage while on Full Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionChaosResistance
+- `n`: JewelRadiusMinionChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions deal {0}% increased Damage while on Full Life","n":"Minions deal {0}% increased Damage while on Full Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionChaosResistance","n":"JewelRadiusMinionChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 118. Minions deal {0}% of your Life as additional [Cold] Damage with [Attack|Attacks]
+### 11. JewelRadiusMinionDamage
 
-- Match score: `105`
-- `k`: Minions deal {0}% of your Life as additional [Cold] Damage with [Attack|Attacks]
-- `n`: Minions deal {0}% of your Life as additional [Cold] Damage with [Attack|Attacks]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionDamage
+- `n`: JewelRadiusMinionDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions deal {0}% of your Life as additional [Cold] Damage with [Attack|Attacks]","n":"Minions deal {0}% of your Life as additional [Cold] Damage with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionDamage","n":"JewelRadiusMinionDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 119. Minions deal {0}% reduced Damage while on Full Life
+### 12. JewelRadiusMinionLife
 
-- Match score: `105`
-- `k`: Minions deal {0}% reduced Damage while on Full Life
-- `n`: Minions deal {0}% reduced Damage while on Full Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionLife
+- `n`: JewelRadiusMinionLife
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions deal {0}% reduced Damage while on Full Life","n":"Minions deal {0}% reduced Damage while on Full Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionLife","n":"JewelRadiusMinionLife","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 120. Minions Explode when reduced to [LowLife|Low Life], dealing 33% of their Life as Fire Damage to surrounding Enemies
+### 13. JewelRadiusMinionPhysicalDamageReduction
 
-- Match score: `105`
-- `k`: Minions Explode when reduced to [LowLife|Low Life], dealing 33% of their Life as Fire Damage to surrounding Enemies
-- `n`: Minions Explode when reduced to [LowLife|Low Life], dealing 33% of their Life as Fire Damage to surrounding Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionPhysicalDamageReduction
+- `n`: JewelRadiusMinionPhysicalDamageReduction
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Minions Explode when reduced to [LowLife|Low Life], dealing 33% of their Life as Fire Damage to surrounding Enemies","n":"Minions Explode when reduced to [LowLife|Low Life], dealing 33% of their Life as Fire Damage to surrounding Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionPhysicalDamageReduction","n":"JewelRadiusMinionPhysicalDamageReduction","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 14. JewelRadiusMinionResistances
+
+- Match score: `70`
+- `k`: JewelRadiusMinionResistances
+- `n`: JewelRadiusMinionResistances
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusMinionResistances","n":"JewelRadiusMinionResistances","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 15. JewelRadiusMinionReviveSpeed
+
+- Match score: `70`
+- `k`: JewelRadiusMinionReviveSpeed
+- `n`: JewelRadiusMinionReviveSpeed
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusMinionReviveSpeed","n":"JewelRadiusMinionReviveSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 16. MonsterImmuneAuraMinion2
+
+- Match score: `70`
+- `k`: MonsterImmuneAuraMinion2
+- `n`: MonsterImmuneAuraMinion2
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterImmuneAuraMinion2","n":"MonsterImmuneAuraMinion2","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 17. MonsterMinionsTakeLifeInstead1
+
+- Match score: `70`
+- `k`: MonsterMinionsTakeLifeInstead1
+- `n`: MonsterMinionsTakeLifeInstead1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterMinionsTakeLifeInstead1","n":"MonsterMinionsTakeLifeInstead1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 18. MonsterMinionsTakeLifeInsteadMinions1
+
+- Match score: `70`
+- `k`: MonsterMinionsTakeLifeInsteadMinions1
+- `n`: MonsterMinionsTakeLifeInsteadMinions1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterMinionsTakeLifeInsteadMinions1","n":"MonsterMinionsTakeLifeInsteadMinions1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 19. MonsterPhysicalDamageAura1
+
+- Match score: `70`
+- `k`: MonsterPhysicalDamageAura1
+- `n`: MonsterPhysicalDamageAura1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterPhysicalDamageAura1","n":"MonsterPhysicalDamageAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 20. MonsterResistanceAura1
+
+- Match score: `70`
+- `k`: MonsterResistanceAura1
+- `n`: MonsterResistanceAura1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterResistanceAura1","n":"MonsterResistanceAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 21. MonsterRevivesMinions1
+
+- Match score: `70`
+- `k`: MonsterRevivesMinions1
+- `n`: MonsterRevivesMinions1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterRevivesMinions1","n":"MonsterRevivesMinions1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 22. MonsterRevivesMinions2
+
+- Match score: `70`
+- `k`: MonsterRevivesMinions2
+- `n`: MonsterRevivesMinions2
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"MonsterRevivesMinions2","n":"MonsterRevivesMinions2","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 23. RallyAura
+
+- Match score: `70`
+- `k`: RallyAura
+- `n`: RallyAura
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"RallyAura","n":"RallyAura","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 24. SpiritWalkerBearAura
+
+- Match score: `70`
+- `k`: SpiritWalkerBearAura
+- `n`: SpiritWalkerBearAura
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"SpiritWalkerBearAura","n":"SpiritWalkerBearAura","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 25. Raging Spirit
+
+- Match score: `55`
+- `k`: SummonedRagingSpirit
+- `n`: Raging Spirit
+- `cat`: pob_minions
+- `src`: pob_data_poe2/Minions.json
+
+```json
+{"k":"SummonedRagingSpirit","n":"Raging Spirit","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+```
+
+### 26. Ancestral Spirit Turtle
+
+- Match score: `45`
+- `k`: AncestralSpiritTurtle
+- `n`: Ancestral Spirit Turtle
+- `cat`: pob_minions
+- `src`: pob_data_poe2/Minions.json
+
+```json
+{"k":"AncestralSpiritTurtle","n":"Ancestral Spirit Turtle","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+```
+
+### 27. Blood Mage
+
+- Match score: `45`
+- `k`: Witch2
+- `n`: Blood Mage
+- `cat`: repoe_ascendancies
+- `src`: repoe_poe2/ascendancies.json
+
+```json
+{"k":"Witch2","n":"Blood Mage","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+```
+
+### 28. Infernalist
+
+- Match score: `45`
+- `k`: Witch1
+- `n`: Infernalist
+- `cat`: repoe_ascendancies
+- `src`: repoe_poe2/ascendancies.json
+
+```json
+{"k":"Witch1","n":"Infernalist","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+```
+
+### 29. Raised Zombie
+
+- Match score: `45`
+- `k`: RaisedZombie
+- `n`: Raised Zombie
+- `cat`: pob_minions
+- `src`: pob_data_poe2/Minions.json
+
+```json
+{"k":"RaisedZombie","n":"Raised Zombie","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+```
+
+### 30. Wild Bear Spirit
+
+- Match score: `45`
+- `k`: BearCompanion
+- `n`: Wild Bear Spirit
+- `cat`: pob_minions
+- `src`: pob_data_poe2/Minions.json
+
+```json
+{"k":"BearCompanion","n":"Wild Bear Spirit","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+```
+
+### 31. Aura
+
+- Match score: `35`
+- `k`: Aura
+- `n`: Aura
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"Aura","n":"Aura","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 32. AzmeriSpirit
+
+- Match score: `35`
+- `k`: AzmeriSpirit
+- `n`: AzmeriSpirit
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"AzmeriSpirit","n":"AzmeriSpirit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 33. AzmeriSpiritPrimal
+
+- Match score: `35`
+- `k`: AzmeriSpiritPrimal
+- `n`: AzmeriSpiritPrimal
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"AzmeriSpiritPrimal","n":"AzmeriSpiritPrimal","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 34. AzmeriSpiritVivid
+
+- Match score: `35`
+- `k`: AzmeriSpiritVivid
+- `n`: AzmeriSpiritVivid
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"AzmeriSpiritVivid","n":"AzmeriSpiritVivid","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 35. AzmeriSpiritWild
+
+- Match score: `35`
+- `k`: AzmeriSpiritWild
+- `n`: AzmeriSpiritWild
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"AzmeriSpiritWild","n":"AzmeriSpiritWild","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 36. BooleanDamageRoll
+
+- Match score: `35`
+- `k`: BooleanDamageRoll
+- `n`: BooleanDamageRoll
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"BooleanDamageRoll","n":"BooleanDamageRoll","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 37. CharmGainLifeOnUse1
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse1
+- `n`: CharmGainLifeOnUse1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse1","n":"CharmGainLifeOnUse1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+```
+
+### 38. CharmGainLifeOnUse2
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse2
+- `n`: CharmGainLifeOnUse2
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse2","n":"CharmGainLifeOnUse2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+```
+
+### 39. CharmGainLifeOnUse3
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse3
+- `n`: CharmGainLifeOnUse3
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse3","n":"CharmGainLifeOnUse3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+```
+
+### 40. CharmGainLifeOnUse4
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse4
+- `n`: CharmGainLifeOnUse4
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse4","n":"CharmGainLifeOnUse4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
+```
+
+### 41. CharmGainLifeOnUse5
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse5
+- `n`: CharmGainLifeOnUse5
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse5","n":"CharmGainLifeOnUse5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+```
+
+### 42. CharmGainLifeOnUse6
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse6
+- `n`: CharmGainLifeOnUse6
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse6","n":"CharmGainLifeOnUse6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":58}
+```
+
+### 43. CharmGainLifeOnUse7
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse7
+- `n`: CharmGainLifeOnUse7
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse7","n":"CharmGainLifeOnUse7","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":67}
+```
+
+### 44. CharmGainLifeOnUse8
+
+- Match score: `35`
+- `k`: CharmGainLifeOnUse8
+- `n`: CharmGainLifeOnUse8
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
+
+```json
+{"k":"CharmGainLifeOnUse8","n":"CharmGainLifeOnUse8","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":76}
+```
+
+### 45. CitadelBossImproved
+
+- Match score: `35`
+- `k`: CitadelBossImproved
+- `n`: CitadelBossImproved
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 46. Command
+
+- Match score: `35`
+- `k`: Command
+- `n`: Command
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"Command","n":"Command","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 47. ConquerorsDamageCold
+
+- Match score: `35`
+- `k`: ConquerorsDamageCold
+- `n`: ConquerorsDamageCold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 48. ConquerorsDamageFire
+
+- Match score: `35`
+- `k`: ConquerorsDamageFire
+- `n`: ConquerorsDamageFire
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ConquerorsDamageFire","n":"ConquerorsDamageFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 49. ConquerorsDamageLightning
+
+- Match score: `35`
+- `k`: ConquerorsDamageLightning
+- `n`: ConquerorsDamageLightning
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ConquerorsDamageLightning","n":"ConquerorsDamageLightning","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 50. ContainsMapBoss
+
+- Match score: `35`
+- `k`: ContainsMapBoss
+- `n`: ContainsMapBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 51. CorruptedBoss
+
+- Match score: `35`
+- `k`: CorruptedBoss
+- `n`: CorruptedBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 52. CraftedJewelMaximumChaosResistance
+
+- Match score: `35`
+- `k`: CraftedJewelMaximumChaosResistance
+- `n`: CraftedJewelMaximumChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"CraftedJewelMaximumChaosResistance","n":"CraftedJewelMaximumChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 53. CraftedJewelRadiusChaosResistance
+
+- Match score: `35`
+- `k`: CraftedJewelRadiusChaosResistance
+- `n`: CraftedJewelRadiusChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 54. CraftedJewelRadiusColdResistance
+
+- Match score: `35`
+- `k`: CraftedJewelRadiusColdResistance
+- `n`: CraftedJewelRadiusColdResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 55. CraftedJewelRadiusFireResistance
+
+- Match score: `35`
+- `k`: CraftedJewelRadiusFireResistance
+- `n`: CraftedJewelRadiusFireResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 56. CraftedJewelRadiusLightningResistance
+
+- Match score: `35`
+- `k`: CraftedJewelRadiusLightningResistance
+- `n`: CraftedJewelRadiusLightningResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 57. CriticalDamageBonus
+
+- Match score: `35`
+- `k`: CriticalDamageBonus
+- `n`: CriticalDamageBonus
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"CriticalDamageBonus","n":"CriticalDamageBonus","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 58. Curse
+
+- Match score: `35`
+- `k`: Curse
+- `n`: Curse
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"Curse","n":"Curse","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 59. DamageAbsorption
+
+- Match score: `35`
+- `k`: DamageAbsorption
+- `n`: DamageAbsorption
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"DamageAbsorption","n":"DamageAbsorption","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 60. DamageTypes
+
+- Match score: `35`
+- `k`: DamageTypes
+- `n`: DamageTypes
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"DamageTypes","n":"DamageTypes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 61. DeadlyMapBoss
+
+- Match score: `35`
+- `k`: DeadlyMapBoss
+- `n`: DeadlyMapBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 62. DefaultAttackDamage
+
+- Match score: `35`
+- `k`: DefaultAttackDamage
+- `n`: DefaultAttackDamage
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"DefaultAttackDamage","n":"DefaultAttackDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 63. display_indexable_non_active_support
+
+- Match score: `35`
+- `k`: display_indexable_non_active_support
+- `n`: display_indexable_non_active_support
+- `cat`: repoe_stat_value_handlers
+- `src`: repoe_poe2/stat_value_handlers.json
+
+```json
+{"k":"display_indexable_non_active_support","n":"display_indexable_non_active_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
+```
+
+### 64. display_indexable_support
+
+- Match score: `35`
+- `k`: display_indexable_support
+- `n`: display_indexable_support
+- `cat`: repoe_stat_value_handlers
+- `src`: repoe_poe2/stat_value_handlers.json
+
+```json
+{"k":"display_indexable_support","n":"display_indexable_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
+```
+
+### 65. ElementalDamage
+
+- Match score: `35`
+- `k`: ElementalDamage
+- `n`: ElementalDamage
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ElementalDamage","n":"ElementalDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 66. EmpoweredMonsterMinions
+
+- Match score: `35`
+- `k`: EmpoweredMonsterMinions
+- `n`: EmpoweredMonsterMinions
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"EmpoweredMonsterMinions","n":"EmpoweredMonsterMinions","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 67. FlaskCurseImmunity1
+
+- Match score: `35`
+- `k`: FlaskCurseImmunity1
+- `n`: FlaskCurseImmunity1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskCurseImmunity1","n":"FlaskCurseImmunity1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":18}
+```
+
+### 68. FlaskExtraLifeCostsMana1
+
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana1
+- `n`: FlaskExtraLifeCostsMana1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraLifeCostsMana1","n":"FlaskExtraLifeCostsMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+```
+
+### 69. FlaskExtraLifeCostsMana2
+
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana2
+- `n`: FlaskExtraLifeCostsMana2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraLifeCostsMana2","n":"FlaskExtraLifeCostsMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+```
+
+### 70. FlaskExtraLifeCostsMana3
+
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana3
+- `n`: FlaskExtraLifeCostsMana3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraLifeCostsMana3","n":"FlaskExtraLifeCostsMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+```
+
+### 71. FlaskExtraLifeCostsMana4
+
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana4
+- `n`: FlaskExtraLifeCostsMana4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraLifeCostsMana4","n":"FlaskExtraLifeCostsMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+```
+
+### 72. FlaskExtraLifeCostsMana5_
+
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana5_
+- `n`: FlaskExtraLifeCostsMana5_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraLifeCostsMana5_","n":"FlaskExtraLifeCostsMana5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+```
+
+### 73. FlaskExtraManaCostsLife1
+
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife1
+- `n`: FlaskExtraManaCostsLife1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraManaCostsLife1","n":"FlaskExtraManaCostsLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+```
+
+### 74. FlaskExtraManaCostsLife2
+
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife2
+- `n`: FlaskExtraManaCostsLife2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraManaCostsLife2","n":"FlaskExtraManaCostsLife2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+```
+
+### 75. FlaskExtraManaCostsLife3_
+
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife3_
+- `n`: FlaskExtraManaCostsLife3_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraManaCostsLife3_","n":"FlaskExtraManaCostsLife3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+```
+
+### 76. FlaskExtraManaCostsLife4
+
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife4
+- `n`: FlaskExtraManaCostsLife4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraManaCostsLife4","n":"FlaskExtraManaCostsLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+```
+
+### 77. FlaskExtraManaCostsLife5_
+
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife5_
+- `n`: FlaskExtraManaCostsLife5_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskExtraManaCostsLife5_","n":"FlaskExtraManaCostsLife5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+```
+
+### 78. FlaskHealsMinions1
+
+- Match score: `35`
+- `k`: FlaskHealsMinions1
+- `n`: FlaskHealsMinions1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskHealsMinions1","n":"FlaskHealsMinions1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":10}
+```
+
+### 79. FlaskHealsMinions2
+
+- Match score: `35`
+- `k`: FlaskHealsMinions2
+- `n`: FlaskHealsMinions2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskHealsMinions2","n":"FlaskHealsMinions2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":28}
+```
+
+### 80. FlaskHealsMinions3
+
+- Match score: `35`
+- `k`: FlaskHealsMinions3
+- `n`: FlaskHealsMinions3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskHealsMinions3","n":"FlaskHealsMinions3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
+```
+
+### 81. FlaskHealsMinions4____
+
+- Match score: `35`
+- `k`: FlaskHealsMinions4____
+- `n`: FlaskHealsMinions4____
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskHealsMinions4____","n":"FlaskHealsMinions4____","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+```
+
+### 82. FlaskHealsMinions5
+
+- Match score: `35`
+- `k`: FlaskHealsMinions5
+- `n`: FlaskHealsMinions5
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskHealsMinions5","n":"FlaskHealsMinions5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+```
+
+### 83. FlaskIncreasedRecoveryOnLowLife1
+
+- Match score: `35`
+- `k`: FlaskIncreasedRecoveryOnLowLife1
+- `n`: FlaskIncreasedRecoveryOnLowLife1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
+```
+
+### 84. FlaskIncreasedRecoveryOnLowLife2_
+
+- Match score: `35`
+- `k`: FlaskIncreasedRecoveryOnLowLife2_
+- `n`: FlaskIncreasedRecoveryOnLowLife2_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
+```
+
+### 85. FlaskIncreasedRecoveryOnLowLife3
+
+- Match score: `35`
+- `k`: FlaskIncreasedRecoveryOnLowLife3
+- `n`: FlaskIncreasedRecoveryOnLowLife3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
+```
+
+### 86. FlaskIncreasedRecoveryOnLowLife4
+
+- Match score: `35`
+- `k`: FlaskIncreasedRecoveryOnLowLife4
+- `n`: FlaskIncreasedRecoveryOnLowLife4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+```
+
+### 87. FlaskIncreasedRecoveryOnLowLife5
+
+- Match score: `35`
+- `k`: FlaskIncreasedRecoveryOnLowLife5
+- `n`: FlaskIncreasedRecoveryOnLowLife5
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
+
+```json
+{"k":"FlaskIncreasedRecoveryOnLowLife5","n":"FlaskIncreasedRecoveryOnLowLife5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+```
+
+### 88. ForetoldProliferation
+
+- Match score: `35`
+- `k`: ForetoldProliferation
+- `n`: ForetoldProliferation
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"ForetoldProliferation","n":"ForetoldProliferation","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 89. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+- `n`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","n":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 90. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+- `n`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 91. GenesisTreeBeltDamageRemovedFromSpectresCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltDamageRemovedFromSpectresCrafted
+- `n`: GenesisTreeBeltDamageRemovedFromSpectresCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltDamageRemovedFromSpectresCrafted","n":"GenesisTreeBeltDamageRemovedFromSpectresCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 92. GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
+- `n`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 93. GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8SecondsCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8SecondsCrafted
+- `n`: GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8SecondsCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 94. GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
+- `n`: GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 95. GenesisTreeBeltMinionDurationCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltMinionDurationCrafted
+- `n`: GenesisTreeBeltMinionDurationCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltMinionDurationCrafted","n":"GenesisTreeBeltMinionDurationCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 96. GenesisTreeBeltMinionMeleeSplashCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltMinionMeleeSplashCrafted
+- `n`: GenesisTreeBeltMinionMeleeSplashCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltMinionMeleeSplashCrafted","n":"GenesisTreeBeltMinionMeleeSplashCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 97. GenesisTreeBeltMinionReservationEfficiencyCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeBeltMinionReservationEfficiencyCrafted
+- `n`: GenesisTreeBeltMinionReservationEfficiencyCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeBeltMinionReservationEfficiencyCrafted","n":"GenesisTreeBeltMinionReservationEfficiencyCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 98. GenesisTreeRingCommandSkillSpeedCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingCommandSkillSpeedCrafted
+- `n`: GenesisTreeRingCommandSkillSpeedCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingCommandSkillSpeedCrafted","n":"GenesisTreeRingCommandSkillSpeedCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 99. GenesisTreeRingMinionAdditionalProjectileChanceCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingMinionAdditionalProjectileChanceCrafted
+- `n`: GenesisTreeRingMinionAdditionalProjectileChanceCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 100. GenesisTreeRingMinionAilmentMagnitudeCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingMinionAilmentMagnitudeCrafted
+- `n`: GenesisTreeRingMinionAilmentMagnitudeCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingMinionAilmentMagnitudeCrafted","n":"GenesisTreeRingMinionAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 101. GenesisTreeRingMinionArmourBreakCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingMinionArmourBreakCrafted
+- `n`: GenesisTreeRingMinionArmourBreakCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingMinionArmourBreakCrafted","n":"GenesisTreeRingMinionArmourBreakCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 102. GenesisTreeRingMinionCooldownRecoveryCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingMinionCooldownRecoveryCrafted
+- `n`: GenesisTreeRingMinionCooldownRecoveryCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingMinionCooldownRecoveryCrafted","n":"GenesisTreeRingMinionCooldownRecoveryCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 103. GenesisTreeRingMinionPuppetMasterCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingMinionPuppetMasterCrafted
+- `n`: GenesisTreeRingMinionPuppetMasterCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingMinionPuppetMasterCrafted","n":"GenesisTreeRingMinionPuppetMasterCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 104. GenesisTreeRingSpellDamageAsExtraChaosCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
+- `n`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","n":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 105. GenesisTreeRingSpellDamageAsExtraColdCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
+- `n`: GenesisTreeRingSpellDamageAsExtraColdCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 106. GenesisTreeRingSpellDamageAsExtraFireCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingSpellDamageAsExtraFireCrafted
+- `n`: GenesisTreeRingSpellDamageAsExtraFireCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingSpellDamageAsExtraFireCrafted","n":"GenesisTreeRingSpellDamageAsExtraFireCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 107. GenesisTreeRingSpellDamageAsExtraLightningCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
+- `n`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","n":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 108. GenesisTreeRingTemporaryMinionLimitCrafted
+
+- Match score: `35`
+- `k`: GenesisTreeRingTemporaryMinionLimitCrafted
+- `n`: GenesisTreeRingTemporaryMinionLimitCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GenesisTreeRingTemporaryMinionLimitCrafted","n":"GenesisTreeRingTemporaryMinionLimitCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 109. GreaterEssenceAlly
+
+- Match score: `35`
+- `k`: GreaterEssenceAlly
+- `n`: GreaterEssenceAlly
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GreaterEssenceAlly","n":"GreaterEssenceAlly","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 110. GreaterEssenceLife
+
+- Match score: `35`
+- `k`: GreaterEssenceLife
+- `n`: GreaterEssenceLife
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"GreaterEssenceLife","n":"GreaterEssenceLife","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 111. HonourResistance
+
+- Match score: `35`
+- `k`: HonourResistance
+- `n`: HonourResistance
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"HonourResistance","n":"HonourResistance","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 112. IgnoreResistances
+
+- Match score: `35`
+- `k`: IgnoreResistances
+- `n`: IgnoreResistances
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"IgnoreResistances","n":"IgnoreResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 113. JewelAttackCriticalDamage
+
+- Match score: `35`
+- `k`: JewelAttackCriticalDamage
+- `n`: JewelAttackCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 114. JewelAttackDamage
+
+- Match score: `35`
+- `k`: JewelAttackDamage
+- `n`: JewelAttackDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelAttackDamage","n":"JewelAttackDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 115. JewelAuraEffect
+
+- Match score: `35`
+- `k`: JewelAuraEffect
+- `n`: JewelAuraEffect
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelAuraEffect","n":"JewelAuraEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 116. JewelAxeDamage
+
+- Match score: `35`
+- `k`: JewelAxeDamage
+- `n`: JewelAxeDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelAxeDamage","n":"JewelAxeDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 117. JewelBowDamage
+
+- Match score: `35`
+- `k`: JewelBowDamage
+- `n`: JewelBowDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelBowDamage","n":"JewelBowDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 118. JewelChaosDamage
+
+- Match score: `35`
+- `k`: JewelChaosDamage
+- `n`: JewelChaosDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelChaosDamage","n":"JewelChaosDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 119. JewelCharmDamageWhileUsing
+
+- Match score: `35`
+- `k`: JewelCharmDamageWhileUsing
+- `n`: JewelCharmDamageWhileUsing
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelCharmDamageWhileUsing","n":"JewelCharmDamageWhileUsing","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 120. JewelColdDamage
+
+- Match score: `35`
+- `k`: JewelColdDamage
+- `n`: JewelColdDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelColdDamage","n":"JewelColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
 ## Index match summary

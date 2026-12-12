@@ -1,6 +1,6 @@
 # Build Idea Pack — Melee Bruiser Build
 
-- Generated UTC: `2026-12-11T03:23:33+00:00`
+- Generated UTC: `2026-12-12T03:21:15+00:00`
 - Idea slug: `melee-bruiser-build`
 - Purpose: Engineer a close-range build with strong defenses, reliable recovery, and boss-capable damage.
 - Keywords: `melee, strike, slam, quarterstaff, mace, two handed, shield, attack, attack speed, stun, armour, evasion, block, life, leech, recovery, charge, rage, warcry, boss, clear, warrior, monk, mercenary`
@@ -3097,7 +3097,20 @@ _No keyword matches in this index._
 {"k":"EmptyActionAttackDeliriumPhysBossMultiSlam","n":"EmptyActionAttackDeliriumPhysBossMultiSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 17. GADemonClawBossMeleeSlamSeedsFwdBlast
+### 17. GAAmberTavakaiDreamBossBasicAttackSlam
+
+- Match score: `105`
+- `k`: GAAmberTavakaiDreamBossBasicAttackSlam
+- `n`: GAAmberTavakaiDreamBossBasicAttackSlam
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GAAmberTavakaiDreamBossBasicAttackSlam","n":"GAAmberTavakaiDreamBossBasicAttackSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 18. GADemonClawBossMeleeSlamSeedsFwdBlast
 
 - Match score: `105`
 - `k`: GADemonClawBossMeleeSlamSeedsFwdBlast
@@ -3110,7 +3123,7 @@ _No keyword matches in this index._
 {"k":"GADemonClawBossMeleeSlamSeedsFwdBlast","n":"GADemonClawBossMeleeSlamSeedsFwdBlast","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 18. GADemonClawBossMeleeSlamSeedsGroundSlam
+### 19. GADemonClawBossMeleeSlamSeedsGroundSlam
 
 - Match score: `105`
 - `k`: GADemonClawBossMeleeSlamSeedsGroundSlam
@@ -3123,7 +3136,7 @@ _No keyword matches in this index._
 {"k":"GADemonClawBossMeleeSlamSeedsGroundSlam","n":"GADemonClawBossMeleeSlamSeedsGroundSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 19. GADemonClawBossMeleeSlamSeedsStabSeed
+### 20. GADemonClawBossMeleeSlamSeedsStabSeed
 
 - Match score: `105`
 - `k`: GADemonClawBossMeleeSlamSeedsStabSeed
@@ -3136,7 +3149,7 @@ _No keyword matches in this index._
 {"k":"GADemonClawBossMeleeSlamSeedsStabSeed","n":"GADemonClawBossMeleeSlamSeedsStabSeed","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 20. GADemonClawBossMeleeSlamSeedsSwordCleave
+### 21. GADemonClawBossMeleeSlamSeedsSwordCleave
 
 - Match score: `105`
 - `k`: GADemonClawBossMeleeSlamSeedsSwordCleave
@@ -3149,7 +3162,20 @@ _No keyword matches in this index._
 {"k":"GADemonClawBossMeleeSlamSeedsSwordCleave","n":"GADemonClawBossMeleeSlamSeedsSwordCleave","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 21. GAHeistTemplarMelee2HSlamMiniboss
+### 22. GAGemlingBossMeleeSlam
+
+- Match score: `105`
+- `k`: GAGemlingBossMeleeSlam
+- `n`: GAGemlingBossMeleeSlam
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GAGemlingBossMeleeSlam","n":"GAGemlingBossMeleeSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 23. GAHeistTemplarMelee2HSlamMiniboss
 
 - Match score: `105`
 - `k`: GAHeistTemplarMelee2HSlamMiniboss
@@ -3162,7 +3188,7 @@ _No keyword matches in this index._
 {"k":"GAHeistTemplarMelee2HSlamMiniboss","n":"GAHeistTemplarMelee2HSlamMiniboss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 22. GAHeistThugMinibossGroundSlamEnraged
+### 24. GAHeistThugMinibossGroundSlamEnraged
 
 - Match score: `105`
 - `k`: GAHeistThugMinibossGroundSlamEnraged
@@ -3175,7 +3201,7 @@ _No keyword matches in this index._
 {"k":"GAHeistThugMinibossGroundSlamEnraged","n":"GAHeistThugMinibossGroundSlamEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 23. GAHeistThugMinibossGroundSlamEnragedDonut
+### 25. GAHeistThugMinibossGroundSlamEnragedDonut
 
 - Match score: `105`
 - `k`: GAHeistThugMinibossGroundSlamEnragedDonut
@@ -3188,7 +3214,7 @@ _No keyword matches in this index._
 {"k":"GAHeistThugMinibossGroundSlamEnragedDonut","n":"GAHeistThugMinibossGroundSlamEnragedDonut","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 24. GAHeistThugMinibossLeapSlamEnraged
+### 26. GAHeistThugMinibossLeapSlamEnraged
 
 - Match score: `105`
 - `k`: GAHeistThugMinibossLeapSlamEnraged
@@ -3201,7 +3227,7 @@ _No keyword matches in this index._
 {"k":"GAHeistThugMinibossLeapSlamEnraged","n":"GAHeistThugMinibossLeapSlamEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 25. GAHellscapeDemonBossMeleeMiniSlam1
+### 27. GAHellscapeDemonBossMeleeMiniSlam1
 
 - Match score: `105`
 - `k`: GAHellscapeDemonBossMeleeMiniSlam1
@@ -3214,7 +3240,7 @@ _No keyword matches in this index._
 {"k":"GAHellscapeDemonBossMeleeMiniSlam1","n":"GAHellscapeDemonBossMeleeMiniSlam1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 26. GAHellscapeDemonBossMeleeMiniSlam2
+### 28. GAHellscapeDemonBossMeleeMiniSlam2
 
 - Match score: `105`
 - `k`: GAHellscapeDemonBossMeleeMiniSlam2
@@ -3227,7 +3253,7 @@ _No keyword matches in this index._
 {"k":"GAHellscapeDemonBossMeleeMiniSlam2","n":"GAHellscapeDemonBossMeleeMiniSlam2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 27. GAKaruiCaptainBossBasicMeleeSlam
+### 29. GAKaruiCaptainBossBasicMeleeSlam
 
 - Match score: `105`
 - `k`: GAKaruiCaptainBossBasicMeleeSlam
@@ -3240,7 +3266,33 @@ _No keyword matches in this index._
 {"k":"GAKaruiCaptainBossBasicMeleeSlam","n":"GAKaruiCaptainBossBasicMeleeSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 28. GAMarakethMaceBossHeavySlam
+### 30. GALumeriusBossMeleeSlamCascade
+
+- Match score: `105`
+- `k`: GALumeriusBossMeleeSlamCascade
+- `n`: GALumeriusBossMeleeSlamCascade
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GALumeriusBossMeleeSlamCascade","n":"GALumeriusBossMeleeSlamCascade","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 31. GALumeriusBossMeleeSlamCone
+
+- Match score: `105`
+- `k`: GALumeriusBossMeleeSlamCone
+- `n`: GALumeriusBossMeleeSlamCone
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GALumeriusBossMeleeSlamCone","n":"GALumeriusBossMeleeSlamCone","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 32. GAMarakethMaceBossHeavySlam
 
 - Match score: `105`
 - `k`: GAMarakethMaceBossHeavySlam
@@ -3253,7 +3305,7 @@ _No keyword matches in this index._
 {"k":"GAMarakethMaceBossHeavySlam","n":"GAMarakethMaceBossHeavySlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 29. GAMarakethSentinalMaceBossMarkerSlamImpact
+### 33. GAMarakethSentinalMaceBossMarkerSlamImpact
 
 - Match score: `105`
 - `k`: GAMarakethSentinalMaceBossMarkerSlamImpact
@@ -3266,7 +3318,7 @@ _No keyword matches in this index._
 {"k":"GAMarakethSentinalMaceBossMarkerSlamImpact","n":"GAMarakethSentinalMaceBossMarkerSlamImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 30. GAMarakethSentinelMaceBossBasicSlam
+### 34. GAMarakethSentinelMaceBossBasicSlam
 
 - Match score: `105`
 - `k`: GAMarakethSentinelMaceBossBasicSlam
@@ -3279,7 +3331,7 @@ _No keyword matches in this index._
 {"k":"GAMarakethSentinelMaceBossBasicSlam","n":"GAMarakethSentinelMaceBossBasicSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 31. GAMarakethSentinelMaceBossFootStepSlam
+### 35. GAMarakethSentinelMaceBossFootStepSlam
 
 - Match score: `105`
 - `k`: GAMarakethSentinelMaceBossFootStepSlam
@@ -3292,7 +3344,7 @@ _No keyword matches in this index._
 {"k":"GAMarakethSentinelMaceBossFootStepSlam","n":"GAMarakethSentinelMaceBossFootStepSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 32. GAMarakethSentinelMaceBossMultiSlam
+### 36. GAMarakethSentinelMaceBossMultiSlam
 
 - Match score: `105`
 - `k`: GAMarakethSentinelMaceBossMultiSlam
@@ -3305,7 +3357,7 @@ _No keyword matches in this index._
 {"k":"GAMarakethSentinelMaceBossMultiSlam","n":"GAMarakethSentinelMaceBossMultiSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 33. GAPrimordialExpeditionBossChargedSlam
+### 37. GAPrimordialExpeditionBossChargedSlam
 
 - Match score: `105`
 - `k`: GAPrimordialExpeditionBossChargedSlam
@@ -3318,7 +3370,7 @@ _No keyword matches in this index._
 {"k":"GAPrimordialExpeditionBossChargedSlam","n":"GAPrimordialExpeditionBossChargedSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 34. GAStarfallKnightBossConjuringMaceRemoteSlam
+### 38. GAStarfallKnightBossConjuringMaceRemoteSlam
 
 - Match score: `105`
 - `k`: GAStarfallKnightBossConjuringMaceRemoteSlam
@@ -3331,7 +3383,7 @@ _No keyword matches in this index._
 {"k":"GAStarfallKnightBossConjuringMaceRemoteSlam","n":"GAStarfallKnightBossConjuringMaceRemoteSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 35. GAStarfallKnightBossConjuringMaceSlam
+### 39. GAStarfallKnightBossConjuringMaceSlam
 
 - Match score: `105`
 - `k`: GAStarfallKnightBossConjuringMaceSlam
@@ -3344,7 +3396,7 @@ _No keyword matches in this index._
 {"k":"GAStarfallKnightBossConjuringMaceSlam","n":"GAStarfallKnightBossConjuringMaceSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 36. GAStarfallKnightBossConjuringMaceSlamEcho
+### 40. GAStarfallKnightBossConjuringMaceSlamEcho
 
 - Match score: `105`
 - `k`: GAStarfallKnightBossConjuringMaceSlamEcho
@@ -3357,7 +3409,20 @@ _No keyword matches in this index._
 {"k":"GAStarfallKnightBossConjuringMaceSlamEcho","n":"GAStarfallKnightBossConjuringMaceSlamEcho","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 37. GAVaalColossusBossChargedSlam
+### 41. GATavakaiDreamBossBasicAttackSlam
+
+- Match score: `105`
+- `k`: GATavakaiDreamBossBasicAttackSlam
+- `n`: GATavakaiDreamBossBasicAttackSlam
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GATavakaiDreamBossBasicAttackSlam","n":"GATavakaiDreamBossBasicAttackSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 42. GAVaalColossusBossChargedSlam
 
 - Match score: `105`
 - `k`: GAVaalColossusBossChargedSlam
@@ -3370,7 +3435,7 @@ _No keyword matches in this index._
 {"k":"GAVaalColossusBossChargedSlam","n":"GAVaalColossusBossChargedSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 38. GTStarfallKnightBossConjuringMaceRemoteSlam
+### 43. GTStarfallKnightBossConjuringMaceRemoteSlam
 
 - Match score: `105`
 - `k`: GTStarfallKnightBossConjuringMaceRemoteSlam
@@ -3383,7 +3448,7 @@ _No keyword matches in this index._
 {"k":"GTStarfallKnightBossConjuringMaceRemoteSlam","n":"GTStarfallKnightBossConjuringMaceRemoteSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 39. HeistMilitaryMinibossShieldCharge
+### 44. HeistMilitaryMinibossShieldCharge
 
 - Match score: `105`
 - `k`: HeistMilitaryMinibossShieldCharge
@@ -3396,7 +3461,7 @@ _No keyword matches in this index._
 {"k":"HeistMilitaryMinibossShieldCharge","n":"HeistMilitaryMinibossShieldCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 40. HeistThugMinibossLeapSlamWeaponEnraged
+### 45. HeistThugMinibossLeapSlamWeaponEnraged
 
 - Match score: `105`
 - `k`: HeistThugMinibossLeapSlamWeaponEnraged
@@ -3409,7 +3474,7 @@ _No keyword matches in this index._
 {"k":"HeistThugMinibossLeapSlamWeaponEnraged","n":"HeistThugMinibossLeapSlamWeaponEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 41. Melee2HMaceRogueExileWarrior1
+### 46. Melee2HMaceRogueExileWarrior1
 
 - Match score: `105`
 - `k`: Melee2HMaceRogueExileWarrior1
@@ -3422,7 +3487,7 @@ _No keyword matches in this index._
 {"k":"Melee2HMaceRogueExileWarrior1","n":"Melee2HMaceRogueExileWarrior1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 42. MeleeAtAnimationSpeedWithDirectionalKnockbackMarakethSentinelMaceBoss
+### 47. MeleeAtAnimationSpeedWithDirectionalKnockbackMarakethSentinelMaceBoss
 
 - Match score: `105`
 - `k`: MeleeAtAnimationSpeedWithDirectionalKnockbackMarakethSentinelMaceBoss
@@ -3435,7 +3500,7 @@ _No keyword matches in this index._
 {"k":"MeleeAtAnimationSpeedWithDirectionalKnockbackMarakethSentinelMaceBoss","n":"MeleeAtAnimationSpeedWithDirectionalKnockbackMarakethSentinelMaceBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 43. MPWMarakethSentinalMaceBossMultiSlamImpact
+### 48. MPWMarakethSentinalMaceBossMultiSlamImpact
 
 - Match score: `105`
 - `k`: MPWMarakethSentinalMaceBossMultiSlamImpact
@@ -3448,7 +3513,7 @@ _No keyword matches in this index._
 {"k":"MPWMarakethSentinalMaceBossMultiSlamImpact","n":"MPWMarakethSentinalMaceBossMultiSlamImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 44. ShieldBlockRogueExileWarrior2
+### 49. ShieldBlockRogueExileWarrior2
 
 - Match score: `105`
 - `k`: ShieldBlockRogueExileWarrior2
@@ -3461,7 +3526,7 @@ _No keyword matches in this index._
 {"k":"ShieldBlockRogueExileWarrior2","n":"ShieldBlockRogueExileWarrior2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. SuperchargedSlamRogueExileWarrior1
+### 50. SuperchargedSlamRogueExileWarrior1
 
 - Match score: `105`
 - `k`: SuperchargedSlamRogueExileWarrior1
@@ -3474,7 +3539,21 @@ _No keyword matches in this index._
 {"k":"SuperchargedSlamRogueExileWarrior1","n":"SuperchargedSlamRogueExileWarrior1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 46. Mace Strike
+### 51. Metadata/Items/Gems/SkillGemShieldCharge
+
+- Match score: `100`
+- `k`: Metadata/Items/Gems/SkillGemShieldCharge
+- `n`: Metadata/Items/Gems/SkillGemShieldCharge
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["strength","grants_active_skill","active_blocking","attack","melee","area","physical","channelling","travel"]
+- `base`: {"display_name":"Shield Charge","id":"Metadata/Items/Gems/SkillGemShieldCharge","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Metadata/Items/Gems/SkillGemShieldCharge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Shield Charge","id":"Metadata/Items/Gems/SkillGemShieldCharge","release_state":"released"},"tags":["strength","grants_active_skill","active_blocking","attack","melee","area","physical","channelling","travel"]}
+```
+
+### 52. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefault1HMace
@@ -3487,7 +3566,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefault1HMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 47. Mace Strike
+### 53. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefault2HMace
@@ -3500,7 +3579,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefault2HMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 48. Mace Strike
+### 54. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace
@@ -3513,49 +3592,35 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 49. Metadata/Items/Gem/SkillGemShieldBlock
+### 55. Metadata/Items/Gem/SkillGemShieldBlock
 
 - Match score: `90`
 - `k`: Metadata/Items/Gem/SkillGemShieldBlock
 - `n`: Metadata/Items/Gem/SkillGemShieldBlock
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["grants_active_skill","attack","area","melee","physical","channelling"]
+- `tags`: ["grants_active_skill","active_blocking","attack","melee","area","physical","channelling"]
 - `base`: {"display_name":"Raise Shield","id":"Metadata/Items/Gem/SkillGemShieldBlock","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gem/SkillGemShieldBlock","n":"Metadata/Items/Gem/SkillGemShieldBlock","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Raise Shield","id":"Metadata/Items/Gem/SkillGemShieldBlock","release_state":"released"},"tags":["grants_active_skill","attack","area","melee","physical","channelling"]}
+{"k":"Metadata/Items/Gem/SkillGemShieldBlock","n":"Metadata/Items/Gem/SkillGemShieldBlock","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Raise Shield","id":"Metadata/Items/Gem/SkillGemShieldBlock","release_state":"released"},"tags":["grants_active_skill","active_blocking","attack","melee","area","physical","channelling"]}
 ```
 
-### 50. Metadata/Items/Gems/SkillGemShieldCharge
-
-- Match score: `90`
-- `k`: Metadata/Items/Gems/SkillGemShieldCharge
-- `n`: Metadata/Items/Gems/SkillGemShieldCharge
-- `cat`: repoe_skill_gems
-- `src`: repoe_poe2/skill_gems.json
-- `tags`: ["strength","grants_active_skill","attack","area","melee","physical","channelling","travel"]
-- `base`: {"display_name":"Shield Charge","id":"Metadata/Items/Gems/SkillGemShieldCharge","release_state":"released"}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Metadata/Items/Gems/SkillGemShieldCharge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Shield Charge","id":"Metadata/Items/Gems/SkillGemShieldCharge","release_state":"released"},"tags":["strength","grants_active_skill","attack","area","melee","physical","channelling","travel"]}
-```
-
-### 51. Metadata/Items/Gems/SkillGemSuperchargedSlam
+### 56. Metadata/Items/Gems/SkillGemSuperchargedSlam
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemSuperchargedSlam
 - `n`: Metadata/Items/Gems/SkillGemSuperchargedSlam
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["strength","grants_active_skill","attack","area","melee","slam","channelling","stages"]
+- `tags`: ["strength","grants_active_skill","attack","melee","slam","area","channelling","stages"]
 - `base`: {"display_name":"Supercharged Slam","id":"Metadata/Items/Gems/SkillGemSuperchargedSlam","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemSuperchargedSlam","n":"Metadata/Items/Gems/SkillGemSuperchargedSlam","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Supercharged Slam","id":"Metadata/Items/Gems/SkillGemSuperchargedSlam","release_state":"released"},"tags":["strength","grants_active_skill","attack","area","melee","slam","channelling","stages"]}
+{"k":"Metadata/Items/Gems/SkillGemSuperchargedSlam","n":"Metadata/Items/Gems/SkillGemSuperchargedSlam","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Supercharged Slam","id":"Metadata/Items/Gems/SkillGemSuperchargedSlam","release_state":"released"},"tags":["strength","grants_active_skill","attack","melee","slam","area","channelling","stages"]}
 ```
 
-### 52. Quarterstaff Strike
+### 57. Quarterstaff Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff
@@ -3568,7 +3633,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff","n":"Quarterstaff Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 53. Shield Charge
+### 58. Shield Charge
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemShieldCharge
@@ -3581,7 +3646,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Shield Charge","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}}
 ```
 
-### 54. Supercharged Slam
+### 59. Supercharged Slam
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemSuperchargedSlam
@@ -3594,7 +3659,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemSuperchargedSlam","n":"Supercharged Slam","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"slam":true,"stages":true,"strength":true}}
 ```
 
-### 55. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 60. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_cold_damage_per_15_shield_evasion
@@ -3606,7 +3671,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_cold_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 56. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 61. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_cold_damage_per_15_shield_evasion
@@ -3618,7 +3683,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_cold_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 57. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 62. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_fire_damage_per_15_shield_armour
@@ -3630,7 +3695,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_fire_damage_per_15_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 58. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 63. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_fire_damage_per_15_shield_evasion
@@ -3642,7 +3707,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_fire_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 59. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 64. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_fire_damage_per_15_shield_armour
@@ -3654,7 +3719,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_fire_damage_per_15_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 60. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 65. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_fire_damage_per_15_shield_evasion
@@ -3666,7 +3731,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_fire_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 61. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 66. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_physical_damage_per_15_shield_armour
@@ -3678,7 +3743,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_physical_damage_per_15_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 62. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 67. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_physical_damage_per_5_shield_armour
@@ -3690,7 +3755,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_physical_damage_per_5_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":5,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 63. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 68. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_maximum_added_physical_damage_per_5_shield_evasion_rating
@@ -3702,7 +3767,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_physical_damage_per_5_shield_evasion_rating","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":5,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 64. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 69. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_physical_damage_per_15_shield_armour
@@ -3714,7 +3779,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_physical_damage_per_15_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 65. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
+### 70. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_physical_damage_per_5_shield_armour
@@ -3726,7 +3791,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_physical_damage_per_5_shield_armour","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'ArmourOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":5,"stat":"ArmourOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 66. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 71. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `80`
 - `k`: off_hand_minimum_added_physical_damage_per_5_shield_evasion_rating
@@ -3738,7 +3803,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_physical_damage_per_5_shield_evasion_rating","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 5, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":5,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 67. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'chanceToTriggerCounterattackOnBlock'}, '1': {'skillType': 1, 'type': 'SkillType'}, '2': {'skillType': 31, 'type': 'SkillType'}}]
+### 72. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'chanceToTriggerCounterattackOnBlock'}, '1': {'skillType': 1, 'type': 'SkillType'}, '2': {'skillType': 31, 'type': 'SkillType'}}]
 
 - Match score: `80`
 - `k`: melee_counterattack_trigger_on_block_%
@@ -3750,7 +3815,7 @@ _No keyword matches in this index._
 {"k":"melee_counterattack_trigger_on_block_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'chanceToTriggerCounterattackOnBlock'}, '1': {'skillType': 1, 'type': 'SkillType'}, '2': {'skillType': 31, 'type': 'SkillType'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"chanceToTriggerCounterattackOnBlock"},"1":{"skillType":1,"type":"SkillType"},"2":{"skillType":31,"type":"SkillType"}}]}
 ```
 
-### 68. Life Leech I
+### 73. Life Leech I
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemLifeLeechSupport
@@ -3763,7 +3828,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemLifeLeechSupport","n":"Life Leech I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"attack":true,"physical":true,"support":true}}
 ```
 
-### 69. Life Leech II
+### 74. Life Leech II
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemLifeLeechSupportTwo
@@ -3776,7 +3841,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemLifeLeechSupportTwo","n":"Life Leech II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"attack":true,"physical":true,"support":true}}
 ```
 
-### 70. Life Leech III
+### 75. Life Leech III
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemLifeLeechSupportThree
@@ -3789,63 +3854,49 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemLifeLeechSupportThree","n":"Life Leech III","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"attack":true,"physical":true,"support":true}}
 ```
 
-### 71. SupportEnduranceChargeOnArmourBreak
-
-- Match score: `80`
-- `k`: SupportEnduranceChargeOnArmourBreak
-- `n`: SupportEnduranceChargeOnArmourBreak
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
-- `is_support`: True
-
-```json
-{"k":"SupportEnduranceChargeOnArmourBreak","n":"SupportEnduranceChargeOnArmourBreak","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
-```
-
-### 72. SupportLifeLeechPlayer
+### 76. SupportLifeLeechPlayer
 
 - Match score: `80`
 - `k`: SupportLifeLeechPlayer
 - `n`: SupportLifeLeechPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportLifeLeechPlayer","n":"SupportLifeLeechPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportLifeLeechPlayer","n":"SupportLifeLeechPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 73. SupportLifeLeechPlayerThree
+### 77. SupportLifeLeechPlayerThree
 
 - Match score: `80`
 - `k`: SupportLifeLeechPlayerThree
 - `n`: SupportLifeLeechPlayerThree
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportLifeLeechPlayerThree","n":"SupportLifeLeechPlayerThree","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportLifeLeechPlayerThree","n":"SupportLifeLeechPlayerThree","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 74. SupportLifeLeechPlayerTwo
+### 78. SupportLifeLeechPlayerTwo
 
 - Match score: `80`
 - `k`: SupportLifeLeechPlayerTwo
 - `n`: SupportLifeLeechPlayerTwo
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportLifeLeechPlayerTwo","n":"SupportLifeLeechPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportLifeLeechPlayerTwo","n":"SupportLifeLeechPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 75. [{'flags': 0, 'keywordFlags': 0, 'name': 'BarrageAttackTimePenalty', 'type': 'BASE', '1': {'skillType': 116, 'type': 'SkillType'}}]
+### 79. [{'flags': 0, 'keywordFlags': 0, 'name': 'BarrageAttackTimePenalty', 'type': 'BASE', '1': {'skillType': 116, 'type': 'SkillType'}}]
 
 - Match score: `70`
 - `k`: crossbow_barrage_attack_time_ratio_%
@@ -3857,7 +3908,7 @@ _No keyword matches in this index._
 {"k":"crossbow_barrage_attack_time_ratio_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BarrageAttackTimePenalty', 'type': 'BASE', '1': {'skillType': 116, 'type': 'SkillType'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BarrageAttackTimePenalty","type":"BASE","1":{"skillType":116,"type":"SkillType"}}]}
 ```
 
-### 76. [{'flags': 0, 'keywordFlags': 0, 'name': 'BreachFlameLifeLeech', 'type': 'BASE'}]
+### 80. [{'flags': 0, 'keywordFlags': 0, 'name': 'BreachFlameLifeLeech', 'type': 'BASE'}]
 
 - Match score: `70`
 - `k`: breach_flame_life_leech_%
@@ -3869,7 +3920,7 @@ _No keyword matches in this index._
 {"k":"breach_flame_life_leech_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BreachFlameLifeLeech', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BreachFlameLifeLeech","type":"BASE"}]}
 ```
 
-### 77. [{'flags': 0, 'keywordFlags': 0, 'name': 'CanLeechLifeOnFullLife', 'type': 'FLAG', 'value': True}]
+### 81. [{'flags': 0, 'keywordFlags': 0, 'name': 'CanLeechLifeOnFullLife', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: life_leech_does_not_stop_at_full_life
@@ -3881,7 +3932,7 @@ _No keyword matches in this index._
 {"k":"life_leech_does_not_stop_at_full_life","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CanLeechLifeOnFullLife', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CanLeechLifeOnFullLife","type":"FLAG","value":true}]}
 ```
 
-### 78. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingEnergyShield'}}]
+### 82. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingEnergyShield'}}]
 
 - Match score: `70`
 - `k`: damage_+%_while_es_leeching
@@ -3893,7 +3944,7 @@ _No keyword matches in this index._
 {"k":"damage_+%_while_es_leeching","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingEnergyShield'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"type":"Condition","var":"LeechingEnergyShield"}}]}
 ```
 
-### 79. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingLife'}}]
+### 83. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingLife'}}]
 
 - Match score: `70`
 - `k`: damage_+%_while_life_leeching
@@ -3905,7 +3956,7 @@ _No keyword matches in this index._
 {"k":"damage_+%_while_life_leeching","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LeechingLife'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"type":"Condition","var":"LeechingLife"}}]}
 ```
 
-### 80. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyStunDuration', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]
+### 84. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyStunDuration', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]
 
 - Match score: `70`
 - `k`: stun_duration_+%_vs_enemies_that_are_on_full_life
@@ -3917,7 +3968,7 @@ _No keyword matches in this index._
 {"k":"stun_duration_+%_vs_enemies_that_are_on_full_life","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyStunDuration', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyStunDuration","type":"INC","1":{"actor":"enemy","type":"ActorCondition","var":"FullLife"}}]}
 ```
 
-### 81. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]
+### 85. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_skill_buff_energy_shield_recharge_rate_+%_to_apply
@@ -3929,7 +3980,7 @@ _No keyword matches in this index._
 {"k":"base_skill_buff_energy_shield_recharge_rate_+%_to_apply","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnergyShieldRecharge","type":"INC"}]}
 ```
 
-### 82. [{'flags': 0, 'keywordFlags': 0, 'name': 'MaxEnergyShieldLeechRate', 'type': 'INC'}]
+### 86. [{'flags': 0, 'keywordFlags': 0, 'name': 'MaxEnergyShieldLeechRate', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: maximum_energy_shield_leech_amount_per_leech_+%
@@ -3941,7 +3992,7 @@ _No keyword matches in this index._
 {"k":"maximum_energy_shield_leech_amount_per_leech_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MaxEnergyShieldLeechRate', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MaxEnergyShieldLeechRate","type":"INC"}]}
 ```
 
-### 83. [{'flags': 0, 'keywordFlags': 0, 'name': 'MaxLifeLeechRate', 'type': 'INC'}]
+### 87. [{'flags': 0, 'keywordFlags': 0, 'name': 'MaxLifeLeechRate', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: maximum_life_leech_amount_per_leech_+%
@@ -3953,7 +4004,7 @@ _No keyword matches in this index._
 {"k":"maximum_life_leech_amount_per_leech_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MaxLifeLeechRate', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MaxLifeLeechRate","type":"INC"}]}
 ```
 
-### 84. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShield', 'type': 'BASE', '1': {'percent': 1, 'stat': 'Life', 'type': 'PercentStat'}}}}]
+### 88. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShield', 'type': 'BASE', '1': {'percent': 1, 'stat': 'Life', 'type': 'PercentStat'}}}}]
 
 - Match score: `70`
 - `k`: minion_maximum_life_%_to_gain_as_maximum_energy_shield
@@ -3965,7 +4016,7 @@ _No keyword matches in this index._
 {"k":"minion_maximum_life_%_to_gain_as_maximum_energy_shield","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShield', 'type': 'BASE', '1': {'percent': 1, 'stat': 'Life', 'type': 'PercentStat'}}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"EnergyShield","type":"BASE","1":{"percent":1,"stat":"Life","type":"PercentStat"}}}}]}
 ```
 
-### 85. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]
+### 89. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: cannot_recharge_energy_shield
@@ -3977,7 +4028,7 @@ _No keyword matches in this index._
 {"k":"cannot_recharge_energy_shield","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"NoEnergyShieldRecharge","type":"FLAG","value":true}]}
 ```
 
-### 86. [{'flags': 0, 'keywordFlags': 0, 'name': 'SelfDamageLifeLeech', 'type': 'BASE'}]
+### 90. [{'flags': 0, 'keywordFlags': 0, 'name': 'SelfDamageLifeLeech', 'type': 'BASE'}]
 
 - Match score: `70`
 - `k`: life_leech_on_any_damage_when_hit_permyriad
@@ -3989,7 +4040,7 @@ _No keyword matches in this index._
 {"k":"life_leech_on_any_damage_when_hit_permyriad","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SelfDamageLifeLeech', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SelfDamageLifeLeech","type":"BASE"}]}
 ```
 
-### 87. [{'flags': 0, 'keywordFlags': 0, 'name': 'StunRecovery', 'type': 'INC'}]
+### 91. [{'flags': 0, 'keywordFlags': 0, 'name': 'StunRecovery', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_stun_recovery_+%
@@ -4001,7 +4052,7 @@ _No keyword matches in this index._
 {"k":"base_stun_recovery_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'StunRecovery', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"StunRecovery","type":"INC"}]}
 ```
 
-### 88. [{'flags': {'type': 'Condition', 'var': 'Leeching'}, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE', 'value': 100}]
+### 92. [{'flags': {'type': 'Condition', 'var': 'Leeching'}, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE', 'value': 100}]
 
 - Match score: `70`
 - `k`: cannot_be_stunned_while_leeching
@@ -4013,7 +4064,7 @@ _No keyword matches in this index._
 {"k":"cannot_be_stunned_while_leeching","n":"[{'flags': {'type': 'Condition', 'var': 'Leeching'}, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE', 'value': 100}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":{"type":"Condition","var":"Leeching"},"keywordFlags":0,"name":"AvoidStun","type":"BASE","value":100}]}
 ```
 
-### 89. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
+### 93. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
 
 - Match score: `70`
 - `k`: additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
@@ -4025,7 +4076,7 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","n":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 90. ArmourBreakerRogueExileWarrior2
+### 94. ArmourBreakerRogueExileWarrior2
 
 - Match score: `70`
 - `k`: ArmourBreakerRogueExileWarrior2
@@ -4038,7 +4089,7 @@ _No keyword matches in this index._
 {"k":"ArmourBreakerRogueExileWarrior2","n":"ArmourBreakerRogueExileWarrior2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 91. attack_skill_mana_leech_from_any_damage_permyriad
+### 95. attack_skill_mana_leech_from_any_damage_permyriad
 
 - Match score: `70`
 - `k`: attack_skill_mana_leech_from_any_damage_permyriad
@@ -4050,7 +4101,7 @@ _No keyword matches in this index._
 {"k":"attack_skill_mana_leech_from_any_damage_permyriad","n":"attack_skill_mana_leech_from_any_damage_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 92. base_energy_shield_leech_from_spell_damage_permyriad
+### 96. base_energy_shield_leech_from_spell_damage_permyriad
 
 - Match score: `70`
 - `k`: base_energy_shield_leech_from_spell_damage_permyriad
@@ -4062,7 +4113,7 @@ _No keyword matches in this index._
 {"k":"base_energy_shield_leech_from_spell_damage_permyriad","n":"base_energy_shield_leech_from_spell_damage_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 93. base_life_leech_from_chaos_damage_permyriad
+### 97. base_life_leech_from_chaos_damage_permyriad
 
 - Match score: `70`
 - `k`: base_life_leech_from_chaos_damage_permyriad
@@ -4074,7 +4125,7 @@ _No keyword matches in this index._
 {"k":"base_life_leech_from_chaos_damage_permyriad","n":"base_life_leech_from_chaos_damage_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 94. base_mana_leech_from_physical_attack_damage_permyriad
+### 98. base_mana_leech_from_physical_attack_damage_permyriad
 
 - Match score: `70`
 - `k`: base_mana_leech_from_physical_attack_damage_permyriad
@@ -4086,7 +4137,7 @@ _No keyword matches in this index._
 {"k":"base_mana_leech_from_physical_attack_damage_permyriad","n":"base_mana_leech_from_physical_attack_damage_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 95. BoneCultistShieldCharge
+### 99. BoneCultistShieldCharge
 
 - Match score: `70`
 - `k`: BoneCultistShieldCharge
@@ -4099,7 +4150,7 @@ _No keyword matches in this index._
 {"k":"BoneCultistShieldCharge","n":"BoneCultistShieldCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 96. BrutusMeleeAttack
+### 100. BrutusMeleeAttack
 
 - Match score: `70`
 - `k`: BrutusMeleeAttack
@@ -4112,7 +4163,7 @@ _No keyword matches in this index._
 {"k":"BrutusMeleeAttack","n":"BrutusMeleeAttack","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 97. Cast on Melee Stun
+### 101. Cast on Melee Stun
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnMeleeStun
@@ -4125,7 +4176,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnMeleeStun","n":"Cast on Melee Stun","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"grants_active_skill":true,"meta":true,"persistent":true,"strength":true,"trigger":true}}
 ```
 
-### 98. CGEArchitectBossRepulseSlamSlowZone
+### 102. CGEArchitectBossRepulseSlamSlowZone
 
 - Match score: `70`
 - `k`: CGEArchitectBossRepulseSlamSlowZone
@@ -4138,7 +4189,7 @@ _No keyword matches in this index._
 {"k":"CGEArchitectBossRepulseSlamSlowZone","n":"CGEArchitectBossRepulseSlamSlowZone","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 99. CGEFallenGodBossChaosChargeFire
+### 103. CGEFallenGodBossChaosChargeFire
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFire
@@ -4151,7 +4202,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFire","n":"CGEFallenGodBossChaosChargeFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 100. CGEFallenGodBossChaosChargeFireSanctified
+### 104. CGEFallenGodBossChaosChargeFireSanctified
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFireSanctified
@@ -4164,7 +4215,20 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFireSanctified","n":"CGEFallenGodBossChaosChargeFireSanctified","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 101. CGERitualWendigoBossHeadSlamDarkness
+### 105. CGEHarborBossChargeBurningGround
+
+- Match score: `70`
+- `k`: CGEHarborBossChargeBurningGround
+- `n`: CGEHarborBossChargeBurningGround
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"CGEHarborBossChargeBurningGround","n":"CGEHarborBossChargeBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 106. CGERitualWendigoBossHeadSlamDarkness
 
 - Match score: `70`
 - `k`: CGERitualWendigoBossHeadSlamDarkness
@@ -4177,7 +4241,7 @@ _No keyword matches in this index._
 {"k":"CGERitualWendigoBossHeadSlamDarkness","n":"CGERitualWendigoBossHeadSlamDarkness","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 102. ChangeToStance4HeistThugMinibossEnrage
+### 107. ChangeToStance4HeistThugMinibossEnrage
 
 - Match score: `70`
 - `k`: ChangeToStance4HeistThugMinibossEnrage
@@ -4190,7 +4254,7 @@ _No keyword matches in this index._
 {"k":"ChangeToStance4HeistThugMinibossEnrage","n":"ChangeToStance4HeistThugMinibossEnrage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 103. CrowbellDoubleSlamEAAEnraged
+### 108. CrowbellDoubleSlamEAAEnraged
 
 - Match score: `70`
 - `k`: CrowbellDoubleSlamEAAEnraged
@@ -4203,7 +4267,7 @@ _No keyword matches in this index._
 {"k":"CrowbellDoubleSlamEAAEnraged","n":"CrowbellDoubleSlamEAAEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 104. CrowbellDoubleSlamTriggerGA1Enraged
+### 109. CrowbellDoubleSlamTriggerGA1Enraged
 
 - Match score: `70`
 - `k`: CrowbellDoubleSlamTriggerGA1Enraged
@@ -4216,7 +4280,7 @@ _No keyword matches in this index._
 {"k":"CrowbellDoubleSlamTriggerGA1Enraged","n":"CrowbellDoubleSlamTriggerGA1Enraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 105. CrowbellDoubleSlamTriggerGA2Enraged
+### 110. CrowbellDoubleSlamTriggerGA2Enraged
 
 - Match score: `70`
 - `k`: CrowbellDoubleSlamTriggerGA2Enraged
@@ -4229,7 +4293,7 @@ _No keyword matches in this index._
 {"k":"CrowbellDoubleSlamTriggerGA2Enraged","n":"CrowbellDoubleSlamTriggerGA2Enraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 106. CrowbellLeapSlamEnraged
+### 111. CrowbellLeapSlamEnraged
 
 - Match score: `70`
 - `k`: CrowbellLeapSlamEnraged
@@ -4242,7 +4306,7 @@ _No keyword matches in this index._
 {"k":"CrowbellLeapSlamEnraged","n":"CrowbellLeapSlamEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 107. CrowbellMeleeComboEnraged
+### 112. CrowbellMeleeComboEnraged
 
 - Match score: `70`
 - `k`: CrowbellMeleeComboEnraged
@@ -4255,7 +4319,7 @@ _No keyword matches in this index._
 {"k":"CrowbellMeleeComboEnraged","n":"CrowbellMeleeComboEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 108. CrowbellMeleeSlashEnraged
+### 113. CrowbellMeleeSlashEnraged
 
 - Match score: `70`
 - `k`: CrowbellMeleeSlashEnraged
@@ -4268,7 +4332,7 @@ _No keyword matches in this index._
 {"k":"CrowbellMeleeSlashEnraged","n":"CrowbellMeleeSlashEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 109. CrowbellMeleeSwipeEnraged
+### 114. CrowbellMeleeSwipeEnraged
 
 - Match score: `70`
 - `k`: CrowbellMeleeSwipeEnraged
@@ -4281,147 +4345,82 @@ _No keyword matches in this index._
 {"k":"CrowbellMeleeSwipeEnraged","n":"CrowbellMeleeSwipeEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 110. DeliriumBossPhysLeapSlam
+### 115. CyclopsBossMeleeFire
 
 - Match score: `70`
-- `k`: DeliriumBossPhysLeapSlam
-- `n`: DeliriumBossPhysLeapSlam
+- `k`: CyclopsBossMeleeFire
+- `n`: CyclopsBossMeleeFire
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DeliriumBossPhysLeapSlam","n":"DeliriumBossPhysLeapSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeFire","n":"CyclopsBossMeleeFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 111. DeliriumMonsterChargedBlastUnique
+### 116. CyclopsBossMeleeFireDistance20
 
 - Match score: `70`
-- `k`: DeliriumMonsterChargedBlastUnique
-- `n`: DeliriumMonsterChargedBlastUnique
+- `k`: CyclopsBossMeleeFireDistance20
+- `n`: CyclopsBossMeleeFireDistance20
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DeliriumMonsterChargedBlastUnique","n":"DeliriumMonsterChargedBlastUnique","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeFireDistance20","n":"CyclopsBossMeleeFireDistance20","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 112. DeliriumPhysBossGeometryAttackSweepCleave1
+### 117. CyclopsBossMeleeL180
 
 - Match score: `70`
-- `k`: DeliriumPhysBossGeometryAttackSweepCleave1
-- `n`: DeliriumPhysBossGeometryAttackSweepCleave1
+- `k`: CyclopsBossMeleeL180
+- `n`: CyclopsBossMeleeL180
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DeliriumPhysBossGeometryAttackSweepCleave1","n":"DeliriumPhysBossGeometryAttackSweepCleave1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeL180","n":"CyclopsBossMeleeL180","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 113. DTTChainedBeastBossLeapSlam
+### 118. CyclopsBossMeleeL180Fire
 
 - Match score: `70`
-- `k`: DTTChainedBeastBossLeapSlam
-- `n`: DTTChainedBeastBossLeapSlam
+- `k`: CyclopsBossMeleeL180Fire
+- `n`: CyclopsBossMeleeL180Fire
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DTTChainedBeastBossLeapSlam","n":"DTTChainedBeastBossLeapSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeL180Fire","n":"CyclopsBossMeleeL180Fire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 114. DTTCrowbellLeapSlamEnraged
+### 119. CyclopsBossMeleeL90
 
 - Match score: `70`
-- `k`: DTTCrowbellLeapSlamEnraged
-- `n`: DTTCrowbellLeapSlamEnraged
+- `k`: CyclopsBossMeleeL90
+- `n`: CyclopsBossMeleeL90
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DTTCrowbellLeapSlamEnraged","n":"DTTCrowbellLeapSlamEnraged","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeL90","n":"CyclopsBossMeleeL90","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 115. DTTDeliriumWarriorLeapSlam
+### 120. CyclopsBossMeleeL90Fire
 
 - Match score: `70`
-- `k`: DTTDeliriumWarriorLeapSlam
-- `n`: DTTDeliriumWarriorLeapSlam
+- `k`: CyclopsBossMeleeL90Fire
+- `n`: CyclopsBossMeleeL90Fire
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
 - `is_support`: False
 
 ```json
-{"k":"DTTDeliriumWarriorLeapSlam","n":"DTTDeliriumWarriorLeapSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 116. DTTKaruiCaptainBossLeapSlam
-
-- Match score: `70`
-- `k`: DTTKaruiCaptainBossLeapSlam
-- `n`: DTTKaruiCaptainBossLeapSlam
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"DTTKaruiCaptainBossLeapSlam","n":"DTTKaruiCaptainBossLeapSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 117. DTTWildBreachBossLeapSlam
-
-- Match score: `70`
-- `k`: DTTWildBreachBossLeapSlam
-- `n`: DTTWildBreachBossLeapSlam
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"DTTWildBreachBossLeapSlam","n":"DTTWildBreachBossLeapSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 118. DuneLurkerShieldCharge
-
-- Match score: `70`
-- `k`: DuneLurkerShieldCharge
-- `n`: DuneLurkerShieldCharge
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"DuneLurkerShieldCharge","n":"DuneLurkerShieldCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 119. EAABreachBossHandSlamPuppeteer
-
-- Match score: `70`
-- `k`: EAABreachBossHandSlamPuppeteer
-- `n`: EAABreachBossHandSlamPuppeteer
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"EAABreachBossHandSlamPuppeteer","n":"EAABreachBossHandSlamPuppeteer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 120. EAAChainedBeastBossMultiSlam
-
-- Match score: `70`
-- `k`: EAAChainedBeastBossMultiSlam
-- `n`: EAAChainedBeastBossMultiSlam
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"EAAChainedBeastBossMultiSlam","n":"EAAChainedBeastBossMultiSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+{"k":"CyclopsBossMeleeL90Fire","n":"CyclopsBossMeleeL90Fire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ## Item bases/classes
@@ -4632,12 +4631,12 @@ _No keyword matches in this index._
 - `n`: Mercenary Targe
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_dex_armour","str_dex_shield","shield","armour","default"]
+- `tags`: ["str_dex_armour","str_dex_shield","targe","shield","armour","default"]
 - `req`: {"dexterity":40,"intelligence":0,"level":51,"strength":40}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel","n":"Mercenary Targe","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_dex_armour","str_dex_shield","shield","armour","default"],"req":{"dexterity":40,"intelligence":0,"level":51,"strength":40},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel","n":"Mercenary Targe","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Targe","tags":["str_dex_armour","str_dex_shield","targe","shield","armour","default"],"req":{"dexterity":40,"intelligence":0,"level":51,"strength":40},"domain":"item"}
 ```
 
 ### 16. Aged Tower Shield
@@ -4652,7 +4651,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr2Cruel","n":"Aged Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr2Cruel","n":"Aged Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
 ```
 
 ### 17. Ancestor Tower Shield
@@ -4667,7 +4666,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr10","n":"Ancestor Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr10","n":"Ancestor Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
 ```
 
 ### 18. Barricade Tower Shield
@@ -4682,7 +4681,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr4","n":"Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":16,"strength":25},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr4","n":"Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":16,"strength":25},"domain":"item"}
 ```
 
 ### 19. Blacksteel Crest Shield
@@ -4692,12 +4691,12 @@ _No keyword matches in this index._
 - `n`: Blacksteel Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","karui_basetype","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","karui_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":63,"level":80,"strength":63}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame","n":"Blacksteel Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","karui_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":63,"level":80,"strength":63},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame","n":"Blacksteel Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","karui_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":63,"level":80,"strength":63},"domain":"item"}
 ```
 
 ### 20. Blacksteel Tower Shield
@@ -4707,12 +4706,12 @@ _No keyword matches in this index._
 - `n`: Blacksteel Tower Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_armour","str_shield","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":0,"level":65,"strength":91}
+- `tags`: ["str_armour","str_shield","thebeast_basetype","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":0,"level":61,"strength":86}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr13","n":"Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr13","n":"Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","thebeast_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
 ```
 
 ### 21. Blazon Crest Shield
@@ -4722,12 +4721,12 @@ _No keyword matches in this index._
 - `n`: Blazon Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":0,"level":1,"strength":0}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1","n":"Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1","n":"Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
 ```
 
 ### 22. Braced Tower Shield
@@ -4742,7 +4741,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3","n":"Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":12,"strength":19},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3","n":"Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":12,"strength":19},"domain":"item"}
 ```
 
 ### 23. Bulwark Tower Shield
@@ -4757,7 +4756,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Cruel","n":"Bulwark Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Cruel","n":"Bulwark Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
 ```
 
 ### 24. Crucible Tower Shield
@@ -4772,7 +4771,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9","n":"Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9","n":"Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
 ```
 
 ### 25. Cultist Tower Shield
@@ -4787,7 +4786,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr5Cruel","n":"Cultist Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":51,"strength":73},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr5Cruel","n":"Cultist Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":51,"strength":73},"domain":"item"}
 ```
 
 ### 26. Defiant Tower Shield
@@ -4797,12 +4796,12 @@ _No keyword matches in this index._
 - `n`: Defiant Tower Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_armour","str_shield","shield","armour","default"]
+- `tags`: ["str_armour","str_shield","oriath_basetype","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":0,"level":58,"strength":82}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr12","n":"Defiant Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":58,"strength":82},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr12","n":"Defiant Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","oriath_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":58,"strength":82},"domain":"item"}
 ```
 
 ### 27. Deified Crest Shield
@@ -4812,12 +4811,12 @@ _No keyword matches in this index._
 - `n`: Deified Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
+- `tags`: ["str_int_armour","str_int_shield","thebeast_basetype","crest","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":48,"level":61,"strength":48}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11","n":"Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11","n":"Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","thebeast_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":61,"strength":48},"domain":"item"}
 ```
 
 ### 28. Dekharan Crest Shield
@@ -4827,12 +4826,12 @@ _No keyword matches in this index._
 - `n`: Dekharan Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":42,"level":54,"strength":42}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel","n":"Dekharan Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":42,"level":54,"strength":42},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel","n":"Dekharan Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":42,"level":54,"strength":42},"domain":"item"}
 ```
 
 ### 29. Descry Crest Shield
@@ -4842,12 +4841,12 @@ _No keyword matches in this index._
 - `n`: Descry Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":40,"level":51,"strength":40}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel","n":"Descry Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":40,"level":51,"strength":40},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel","n":"Descry Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":40,"level":51,"strength":40},"domain":"item"}
 ```
 
 ### 30. Effigial Tower Shield
@@ -4862,7 +4861,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr5","n":"Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":21,"strength":32},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr5","n":"Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":21,"strength":32},"domain":"item"}
 ```
 
 ### 31. Emblem Crest Shield
@@ -4872,12 +4871,12 @@ _No keyword matches in this index._
 - `n`: Emblem Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":15,"level":16,"strength":15}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3","n":"Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":15,"level":16,"strength":15},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3","n":"Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":15,"level":16,"strength":15},"domain":"item"}
 ```
 
 ### 32. Embossed Boots
@@ -4902,12 +4901,12 @@ _No keyword matches in this index._
 - `n`: Empyreal Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","oriath_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":45,"level":57,"strength":45}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt10","n":"Empyreal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":45,"level":57,"strength":45},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt10","n":"Empyreal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","oriath_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":45,"level":57,"strength":45},"domain":"item"}
 ```
 
 ### 34. Engraved Crest Shield
@@ -4917,12 +4916,12 @@ _No keyword matches in this index._
 - `n`: Engraved Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":38,"level":48,"strength":38}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel","n":"Engraved Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel","n":"Engraved Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
 ```
 
 ### 35. Fortress Tower Shield
@@ -4937,7 +4936,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Endgame","n":"Fortress Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":70,"strength":99},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Endgame","n":"Fortress Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":70,"strength":99},"domain":"item"}
 ```
 
 ### 36. Glowering Crest Shield
@@ -4947,12 +4946,12 @@ _No keyword matches in this index._
 - `n`: Glowering Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":48,"level":62,"strength":48}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel","n":"Glowering Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":62,"strength":48},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel","n":"Glowering Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":62,"strength":48},"domain":"item"}
 ```
 
 ### 37. Golden Shield
@@ -4967,7 +4966,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldDemigod","n":"Golden Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldDemigod","n":"Golden Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
 ```
 
 ### 38. Goldworked Tower Shield
@@ -4982,7 +4981,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr8Cruel","n":"Goldworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr8Cruel","n":"Goldworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
 ```
 
 ### 39. Heraldric Tower Shield
@@ -4997,7 +4996,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr7","n":"Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","vaal_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":33,"strength":48},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr7","n":"Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":33,"strength":48},"domain":"item"}
 ```
 
 ### 40. Intricate Crest Shield
@@ -5007,12 +5006,12 @@ _No keyword matches in this index._
 - `n`: Intricate Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame","n":"Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame","n":"Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
 ```
 
 ### 41. Jingling Crest Shield
@@ -5022,12 +5021,12 @@ _No keyword matches in this index._
 - `n`: Jingling Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":23,"level":28,"strength":23}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4","n":"Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":23,"level":28,"strength":23},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4","n":"Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":23,"level":28,"strength":23},"domain":"item"}
 ```
 
 ### 42. Mercenary Greathelm
@@ -5057,7 +5056,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Cruel","n":"Metalworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":48,"strength":69},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Cruel","n":"Metalworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":48,"strength":69},"domain":"item"}
 ```
 
 ### 44. Noble Tower Shield
@@ -5072,7 +5071,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr7Cruel","n":"Noble Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":59,"strength":83},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr7Cruel","n":"Noble Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":59,"strength":83},"domain":"item"}
 ```
 
 ### 45. Omen Crest Shield
@@ -5082,12 +5081,12 @@ _No keyword matches in this index._
 - `n`: Omen Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":30,"level":36,"strength":30}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6","n":"Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","vaal_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":30,"level":36,"strength":30},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6","n":"Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":30,"level":36,"strength":30},"domain":"item"}
 ```
 
 ### 46. Painted Crest Shield
@@ -5097,12 +5096,12 @@ _No keyword matches in this index._
 - `n`: Painted Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":36,"level":45,"strength":36}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel","n":"Painted Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":36,"level":45,"strength":36},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel","n":"Painted Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":36,"level":45,"strength":36},"domain":"item"}
 ```
 
 ### 47. Painted Tower Shield
@@ -5117,7 +5116,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr2","n":"Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":6,"strength":11},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr2","n":"Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":6,"strength":11},"domain":"item"}
 ```
 
 ### 48. Phalanx Tower Shield
@@ -5127,12 +5126,12 @@ _No keyword matches in this index._
 - `n`: Phalanx Tower Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_armour","str_shield","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":0,"level":52,"strength":74}
+- `tags`: ["str_armour","str_shield","oriath_basetype","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":0,"level":54,"strength":77}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr11","n":"Phalanx Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":52,"strength":74},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr11","n":"Phalanx Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","oriath_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
 ```
 
 ### 49. Quartered Crest Shield
@@ -5142,12 +5141,12 @@ _No keyword matches in this index._
 - `n`: Quartered Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":46,"level":59,"strength":46}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel","n":"Quartered Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":46,"level":59,"strength":46},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel","n":"Quartered Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":46,"level":59,"strength":46},"domain":"item"}
 ```
 
 ### 50. Raise Shield
@@ -5176,7 +5175,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6","n":"Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":28,"strength":42},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6","n":"Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":28,"strength":42},"domain":"item"}
 ```
 
 ### 52. Random Shield
@@ -5233,7 +5232,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Endgame","n":"Royal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Endgame","n":"Royal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 56. Runeforged Ancestor Tower Shield
@@ -5248,7 +5247,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr10Verisium","n":"Runeforged Ancestor Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr10Verisium","n":"Runeforged Ancestor Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
 ```
 
 ### 57. Runeforged Barricade Tower Shield
@@ -5263,7 +5262,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr4Verisium","n":"Runeforged Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":16,"strength":25},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr4Verisium","n":"Runeforged Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":16,"strength":25},"domain":"item"}
 ```
 
 ### 58. Runeforged Blacksteel Crest Shield
@@ -5273,12 +5272,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Blacksteel Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":63,"level":80,"strength":63}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium","n":"Runeforged Blacksteel Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":63,"level":80,"strength":63},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium","n":"Runeforged Blacksteel Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":63,"level":80,"strength":63},"domain":"item"}
 ```
 
 ### 59. Runeforged Blacksteel Tower Shield
@@ -5289,11 +5288,11 @@ _No keyword matches in this index._
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["str_armour","str_shield","runeforged","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":0,"level":65,"strength":91}
+- `req`: {"dexterity":0,"intelligence":0,"level":61,"strength":86}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr13Verisium","n":"Runeforged Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr13Verisium","n":"Runeforged Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
 ```
 
 ### 60. Runeforged Blazon Crest Shield
@@ -5303,12 +5302,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Blazon Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":0,"level":1,"strength":0}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium","n":"Runeforged Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium","n":"Runeforged Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
 ```
 
 ### 61. Runeforged Braced Tower Shield
@@ -5323,7 +5322,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Verisium","n":"Runeforged Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":12,"strength":19},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3Verisium","n":"Runeforged Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":12,"strength":19},"domain":"item"}
 ```
 
 ### 62. Runeforged Bulwark Tower Shield
@@ -5338,7 +5337,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium","n":"Runeforged Bulwark Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium","n":"Runeforged Bulwark Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
 ```
 
 ### 63. Runeforged Crucible Tower Shield
@@ -5353,7 +5352,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9Verisium","n":"Runeforged Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9Verisium","n":"Runeforged Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":45,"strength":64},"domain":"item"}
 ```
 
 ### 64. Runeforged Defiant Tower Shield
@@ -5368,7 +5367,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr12Verisium","n":"Runeforged Defiant Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":58,"strength":82},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr12Verisium","n":"Runeforged Defiant Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":58,"strength":82},"domain":"item"}
 ```
 
 ### 65. Runeforged Deified Crest Shield
@@ -5378,12 +5377,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Deified Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":48,"level":61,"strength":48}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium","n":"Runeforged Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium","n":"Runeforged Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":61,"strength":48},"domain":"item"}
 ```
 
 ### 66. Runeforged Dekharan Crest Shield
@@ -5393,12 +5392,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Dekharan Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":42,"level":54,"strength":42}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium","n":"Runeforged Dekharan Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":42,"level":54,"strength":42},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium","n":"Runeforged Dekharan Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":42,"level":54,"strength":42},"domain":"item"}
 ```
 
 ### 67. Runeforged Effigial Tower Shield
@@ -5413,7 +5412,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr5Verisium","n":"Runeforged Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":21,"strength":32},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr5Verisium","n":"Runeforged Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":21,"strength":32},"domain":"item"}
 ```
 
 ### 68. Runeforged Emblem Crest Shield
@@ -5423,12 +5422,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Emblem Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":15,"level":16,"strength":15}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium","n":"Runeforged Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":15,"level":16,"strength":15},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium","n":"Runeforged Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":15,"level":16,"strength":15},"domain":"item"}
 ```
 
 ### 69. Runeforged Embossed Boots
@@ -5453,12 +5452,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Empyreal Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":45,"level":57,"strength":45}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium","n":"Runeforged Empyreal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":45,"level":57,"strength":45},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium","n":"Runeforged Empyreal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":45,"level":57,"strength":45},"domain":"item"}
 ```
 
 ### 71. Runeforged Fortress Tower Shield
@@ -5473,7 +5472,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium","n":"Runeforged Fortress Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":70,"strength":99},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium","n":"Runeforged Fortress Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":70,"strength":99},"domain":"item"}
 ```
 
 ### 72. Runeforged Glowering Crest Shield
@@ -5483,12 +5482,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Glowering Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":48,"level":62,"strength":48}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium","n":"Runeforged Glowering Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":62,"strength":48},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium","n":"Runeforged Glowering Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":48,"level":62,"strength":48},"domain":"item"}
 ```
 
 ### 73. Runeforged Goldworked Tower Shield
@@ -5503,7 +5502,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium","n":"Runeforged Goldworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium","n":"Runeforged Goldworked Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":61,"strength":86},"domain":"item"}
 ```
 
 ### 74. Runeforged Heraldric Tower Shield
@@ -5518,7 +5517,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr7Verisium","n":"Runeforged Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":33,"strength":48},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr7Verisium","n":"Runeforged Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":33,"strength":48},"domain":"item"}
 ```
 
 ### 75. Runeforged Intricate Crest Shield
@@ -5528,12 +5527,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Intricate Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium","n":"Runeforged Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium","n":"Runeforged Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
 ```
 
 ### 76. Runeforged Jingling Crest Shield
@@ -5543,12 +5542,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Jingling Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":23,"level":28,"strength":23}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium","n":"Runeforged Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":23,"level":28,"strength":23},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium","n":"Runeforged Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":23,"level":28,"strength":23},"domain":"item"}
 ```
 
 ### 77. Runeforged Noble Tower Shield
@@ -5563,7 +5562,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium","n":"Runeforged Noble Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":59,"strength":83},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium","n":"Runeforged Noble Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":59,"strength":83},"domain":"item"}
 ```
 
 ### 78. Runeforged Omen Crest Shield
@@ -5573,12 +5572,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Omen Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":30,"level":36,"strength":30}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium","n":"Runeforged Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":30,"level":36,"strength":30},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium","n":"Runeforged Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":30,"level":36,"strength":30},"domain":"item"}
 ```
 
 ### 79. Runeforged Painted Tower Shield
@@ -5593,7 +5592,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr2Verisium","n":"Runeforged Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":6,"strength":11},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr2Verisium","n":"Runeforged Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":6,"strength":11},"domain":"item"}
 ```
 
 ### 80. Runeforged Phalanx Tower Shield
@@ -5604,11 +5603,11 @@ _No keyword matches in this index._
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["str_armour","str_shield","runeforged","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":0,"level":52,"strength":74}
+- `req`: {"dexterity":0,"intelligence":0,"level":54,"strength":77}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr11Verisium","n":"Runeforged Phalanx Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":52,"strength":74},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr11Verisium","n":"Runeforged Phalanx Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":54,"strength":77},"domain":"item"}
 ```
 
 ### 81. Runeforged Quartered Crest Shield
@@ -5618,12 +5617,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Quartered Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":46,"level":59,"strength":46}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium","n":"Runeforged Quartered Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":46,"level":59,"strength":46},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium","n":"Runeforged Quartered Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":46,"level":59,"strength":46},"domain":"item"}
 ```
 
 ### 82. Runeforged Rampart Tower Shield
@@ -5638,7 +5637,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Verisium","n":"Runeforged Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":28,"strength":42},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6Verisium","n":"Runeforged Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":28,"strength":42},"domain":"item"}
 ```
 
 ### 83. Runeforged Royal Tower Shield
@@ -5653,7 +5652,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium","n":"Runeforged Royal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium","n":"Runeforged Royal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 84. Runeforged Sectarian Crest Shield
@@ -5663,12 +5662,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Sectarian Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":27,"level":33,"strength":27}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium","n":"Runeforged Sectarian Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":27,"level":33,"strength":27},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium","n":"Runeforged Sectarian Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":27,"level":33,"strength":27},"domain":"item"}
 ```
 
 ### 85. Runeforged Seer Crest Shield
@@ -5678,12 +5677,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Seer Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":39,"level":50,"strength":39}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium","n":"Runeforged Seer Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":39,"level":50,"strength":39},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium","n":"Runeforged Seer Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":39,"level":50,"strength":39},"domain":"item"}
 ```
 
 ### 86. Runeforged Sekheman Crest Shield
@@ -5693,12 +5692,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Sekheman Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":54,"level":70,"strength":54}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium","n":"Runeforged Sekheman Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":54,"level":70,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium","n":"Runeforged Sekheman Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":54,"level":70,"strength":54},"domain":"item"}
 ```
 
 ### 87. Runeforged Shielded Helm
@@ -5723,12 +5722,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Sigil Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":8,"level":7,"strength":8}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium","n":"Runeforged Sigil Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":8,"level":7,"strength":8},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium","n":"Runeforged Sigil Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":8,"level":7,"strength":8},"domain":"item"}
 ```
 
 ### 89. Runeforged Slipstrike Vest
@@ -5758,7 +5757,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr1Verisium","n":"Runeforged Splintered Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr1Verisium","n":"Runeforged Splintered Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
 ```
 
 ### 91. Runeforged Stoic Crest Shield
@@ -5768,12 +5767,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Stoic Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
-- `req`: {"dexterity":0,"intelligence":41,"level":52,"strength":41}
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":42,"level":54,"strength":42}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium","n":"Runeforged Stoic Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":41,"level":52,"strength":41},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium","n":"Runeforged Stoic Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":42,"level":54,"strength":42},"domain":"item"}
 ```
 
 ### 92. Runeforged Stone Tower Shield
@@ -5788,7 +5787,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr8Verisium","n":"Runeforged Stone Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":36,"strength":52},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr8Verisium","n":"Runeforged Stone Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":36,"strength":52},"domain":"item"}
 ```
 
 ### 93. Runeforged Tawhoan Tower Shield
@@ -5803,7 +5802,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium","n":"Runeforged Tawhoan Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":80,"strength":115},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium","n":"Runeforged Tawhoan Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":80,"strength":115},"domain":"item"}
 ```
 
 ### 94. Runeforged Vaal Crest Shield
@@ -5813,12 +5812,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Vaal Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":59,"level":75,"strength":59}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium","n":"Runeforged Vaal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":59,"level":75,"strength":59},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium","n":"Runeforged Vaal Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":59,"level":75,"strength":59},"domain":"item"}
 ```
 
 ### 95. Runeforged Vaal Tower Shield
@@ -5833,7 +5832,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium","n":"Runeforged Vaal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":75,"strength":107},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium","n":"Runeforged Vaal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":75,"strength":107},"domain":"item"}
 ```
 
 ### 96. Runeforged Warrior Greathelm
@@ -5858,12 +5857,12 @@ _No keyword matches in this index._
 - `n`: Runeforged Wayward Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":36,"level":45,"strength":36}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium","n":"Runeforged Wayward Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":36,"level":45,"strength":36},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium","n":"Runeforged Wayward Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","karui_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":36,"level":45,"strength":36},"domain":"item"}
 ```
 
 ### 98. Runemastered Barricade Tower Shield
@@ -5878,7 +5877,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1","n":"Runemastered Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1","n":"Runemastered Barricade Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
 ### 99. Runemastered Blacksteel Tower Shield
@@ -5893,7 +5892,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1","n":"Runemastered Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1","n":"Runemastered Blacksteel Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 100. Runemastered Blazon Crest Shield
@@ -5903,12 +5902,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Blazon Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":32,"level":40,"strength":32}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1","n":"Runemastered Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":32,"level":40,"strength":32},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1","n":"Runemastered Blazon Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":32,"level":40,"strength":32},"domain":"item"}
 ```
 
 ### 101. Runemastered Braced Tower Shield
@@ -5923,7 +5922,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1","n":"Runemastered Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1","n":"Runemastered Braced Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
 ### 102. Runemastered Crucible Tower Shield
@@ -5938,7 +5937,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 103. Runemastered Crucible Tower Shield
@@ -5953,7 +5952,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 104. Runemastered Crucible Tower Shield
@@ -5968,7 +5967,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":91,"intelligence":0,"level":65,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":91,"intelligence":0,"level":65,"strength":0},"domain":"item"}
 ```
 
 ### 105. Runemastered Crucible Tower Shield
@@ -5983,7 +5982,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
 ### 106. Runemastered Effigial Tower Shield
@@ -5998,7 +5997,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1","n":"Runemastered Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1","n":"Runemastered Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
 ### 107. Runemastered Emblem Crest Shield
@@ -6008,12 +6007,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Emblem Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":31,"level":38,"strength":31}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1","n":"Runemastered Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1","n":"Runemastered Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
 ### 108. Runemastered Embossed Boots
@@ -6043,7 +6042,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1","n":"Runemastered Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1","n":"Runemastered Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
 ```
 
 ### 110. Runemastered Intricate Crest Shield
@@ -6053,12 +6052,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Intricate Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1","n":"Runemastered Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1","n":"Runemastered Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
 ```
 
 ### 111. Runemastered Jingling Crest Shield
@@ -6068,12 +6067,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Jingling Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":31,"level":38,"strength":31}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1","n":"Runemastered Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1","n":"Runemastered Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
 ### 112. Runemastered Omen Crest Shield
@@ -6083,12 +6082,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Omen Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":38,"level":48,"strength":38}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1","n":"Runemastered Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1","n":"Runemastered Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
 ```
 
 ### 113. Runemastered Painted Tower Shield
@@ -6103,7 +6102,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1","n":"Runemastered Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1","n":"Runemastered Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
 ### 114. Runemastered Rampart Tower Shield
@@ -6118,7 +6117,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1","n":"Runemastered Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":40,"strength":58},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1","n":"Runemastered Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":40,"strength":58},"domain":"item"}
 ```
 
 ### 115. Runemastered Shielded Helm
@@ -6143,12 +6142,12 @@ _No keyword matches in this index._
 - `n`: Runemastered Sigil Crest Shield
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
-- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"]
+- `tags`: ["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"]
 - `req`: {"dexterity":0,"intelligence":32,"level":40,"strength":32}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1","n":"Runemastered Sigil Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":32,"level":40,"strength":32},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1","n":"Runemastered Sigil Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":32,"level":40,"strength":32},"domain":"item"}
 ```
 
 ### 117. Runemastered Splintered Tower Shield
@@ -6163,7 +6162,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1","n":"Runemastered Splintered Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1","n":"Runemastered Splintered Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
 ### 118. Runemastered Vaal Tower Shield
@@ -6178,7 +6177,7 @@ _No keyword matches in this index._
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1","n":"Runemastered Vaal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Shield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":75,"strength":107},"domain":"item"}
+{"k":"Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1","n":"Runemastered Vaal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":75,"strength":107},"domain":"item"}
 ```
 
 ### 119. Runemastered Warrior Greathelm
@@ -6273,10 +6272,10 @@ _No keyword matches in this index._
 - `lvl`: 1
 - `gen`: unique
 - `domain`: monster
-- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}]
+- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":25000,"min":25000}]
 
 ```json
-{"k":"GemlingBossLifeLeechAgainstBleedingEnemies","n":"GemlingBossLifeLeechAgainstBleedingEnemies","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"GemlingBossLifeLeechAgainstBleedingEnemies","n":"GemlingBossLifeLeechAgainstBleedingEnemies","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":25000,"min":25000}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
 ### 5. HandWrapsUniqueLeechEnergyShieldInsteadofLife1
@@ -7767,106 +7766,104 @@ _No keyword matches in this index._
 {"k":"UniqueLocalArmourAndEvasionAndEnergyShield4","n":"UniqueLocalArmourAndEvasionAndEnergyShield4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_armour_and_evasion_and_energy_shield_+%","max":250,"min":200}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 116. <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
+### 116. UniqueRecoverEnergyShieldPercentOfArmourOnBlock1
+
+- Match score: `105`
+- `k`: UniqueRecoverEnergyShieldPercentOfArmourOnBlock1
+- `n`: UniqueRecoverEnergyShieldPercentOfArmourOnBlock1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"recover_energy_shield_equal_to_%_of_armour_rating_over_4_seconds_on_block","max":2,"min":2}]
+
+```json
+{"k":"UniqueRecoverEnergyShieldPercentOfArmourOnBlock1","n":"UniqueRecoverEnergyShieldPercentOfArmourOnBlock1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"recover_energy_shield_equal_to_%_of_armour_rating_over_4_seconds_on_block","max":2,"min":2}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 117. UniqueRecoverXPercentMaxLifePerRageWarcryMaxRage1
+
+- Match score: `105`
+- `k`: UniqueRecoverXPercentMaxLifePerRageWarcryMaxRage1
+- `n`: UniqueRecoverXPercentMaxLifePerRageWarcryMaxRage1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"recover_x%_of_max_life_per_max_rage_over_4_seconds_when_you_warcry_at_max_rage","max":1,"min":1}]
+
+```json
+{"k":"UniqueRecoverXPercentMaxLifePerRageWarcryMaxRage1","n":"UniqueRecoverXPercentMaxLifePerRageWarcryMaxRage1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"recover_x%_of_max_life_per_max_rage_over_4_seconds_when_you_warcry_at_max_rage","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 118. <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Life Leech}
 <rgb(135,134,253)>{Cannot have Life Leeched from}
-<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}
+<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}
 
-- Match score: `100`
+- Match score: `90`
 - `k`: ExpeditionMonsterModRuneBloodletting
 - `n`: <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Life Leech}
 <rgb(135,134,253)>{Cannot have Life Leeched from}
-<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}
+<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
 - `gen`: unique
 - `domain`: monster
-- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"corrupted_blood_on_hit_%_average_damage_to_deal_per_minute_per_stack","max":15,"min":15},{"id":"corrupted_blood_on_hit_duration","max":4000,"min":4000},{"id":"corrupted_blood_on_hit_num_stacks","max":1,"min":1},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1}]
+- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":40,"min":40}]
 
 ```json
-{"k":"ExpeditionMonsterModRuneBloodletting","n":"<<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Life Leech}\r\n<rgb(135,134,253)>{Cannot have Life Leeched from}\r\n<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"corrupted_blood_on_hit_%_average_damage_to_deal_per_minute_per_stack","max":15,"min":15},{"id":"corrupted_blood_on_hit_duration","max":4000,"min":4000},{"id":"corrupted_blood_on_hit_num_stacks","max":1,"min":1},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRuneBloodletting","n":"<<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Life Leech}\r\n<rgb(135,134,253)>{Cannot have Life Leeched from}\r\n<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":40,"min":40}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 117. <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
+### 119. <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Life Leech}
 <rgb(135,134,253)>{Cannot have Life Leeched from}
-<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}
+<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}
 
-- Match score: `100`
+- Match score: `90`
 - `k`: ExpeditionMonsterModRuneBloodlettingPower
 - `n`: <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Life Leech}
 <rgb(135,134,253)>{Cannot have Life Leeched from}
-<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}
+<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
 - `gen`: unique
 - `domain`: monster
-- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":26000,"min":26000},{"id":"corrupted_blood_on_hit_%_average_damage_to_deal_per_minute_per_stack","max":30,"min":30},{"id":"corrupted_blood_on_hit_duration","max":4000,"min":4000},{"id":"corrupted_blood_on_hit_num_stacks","max":1,"min":1},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1}]
+- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":26000,"min":26000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":40,"min":40}]
 
 ```json
-{"k":"ExpeditionMonsterModRuneBloodlettingPower","n":"<<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Life Leech}\r\n<rgb(135,134,253)>{Cannot have Life Leeched from}\r\n<rgb(135,134,253)>{Inflicts Corrupted Blood on Hit}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":26000,"min":26000},{"id":"corrupted_blood_on_hit_%_average_damage_to_deal_per_minute_per_stack","max":30,"min":30},{"id":"corrupted_blood_on_hit_duration","max":4000,"min":4000},{"id":"corrupted_blood_on_hit_num_stacks","max":1,"min":1},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRuneBloodlettingPower","n":"<<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Life Leech}\r\n<rgb(135,134,253)>{Cannot have Life Leeched from}\r\n<rgb(135,134,253)>{Inflicts [CorruptedBlood|Corrupted Blood] on Hit}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":26000,"min":26000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":40,"min":40}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 118. MaceImplicitWarcryExert1
+### 120. <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
+<rgb(135,134,253)>{Life Leech}
+<rgb(135,134,253)>{Cannot have Life Leeched from}
 
 - Match score: `90`
-- `k`: MaceImplicitWarcryExert1
-- `n`: MaceImplicitWarcryExert1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"warcry_empowers_next_x_melee_attacks","max":1,"min":1}]
-
-```json
-{"k":"MaceImplicitWarcryExert1","n":"MaceImplicitWarcryExert1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"warcry_empowers_next_x_melee_attacks","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 119. UniqueBowDamageFromLifeFlaskCharges1
-
-- Match score: `90`
-- `k`: UniqueBowDamageFromLifeFlaskCharges1
-- `n`: UniqueBowDamageFromLifeFlaskCharges1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"consume_%_of_maximum_life_flask_charges_on_bow_attack","max":10,"min":10},{"id":"bow_attacks_deal_added_physical_damage_equal_to_x%_of_life_flask_recovery_amount","max":10,"min":5}]
-
-```json
-{"k":"UniqueBowDamageFromLifeFlaskCharges1","n":"UniqueBowDamageFromLifeFlaskCharges1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"consume_%_of_maximum_life_flask_charges_on_bow_attack","max":10,"min":10},{"id":"bow_attacks_deal_added_physical_damage_equal_to_x%_of_life_flask_recovery_amount","max":10,"min":5}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 120. <<ExpedRuneArcane>><rgb(219,217,206)>{Arcane Rune}
-<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
-<rgb(135,134,253)>{Extra Energy Shield}
-<rgb(135,134,253)>{Trigger a Stunning nova when Energy Shield is depleted}
-
-- Match score: `80`
-- `k`: ExpeditionMonsterModRuneArcane
-- `n`: <<ExpedRuneArcane>><rgb(219,217,206)>{Arcane Rune}
-<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
-<rgb(135,134,253)>{Extra Energy Shield}
-<rgb(135,134,253)>{Trigger a Stunning nova when Energy Shield is depleted}
+- `k`: PlayerExpeditionMonsterModRuneBloodletting
+- `n`: <<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}
+<rgb(135,134,253)>{Life Leech}
+<rgb(135,134,253)>{Cannot have Life Leeched from}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
 - `gen`: unique
 - `domain`: monster
-- `stats`: [{"id":"base_maximum_life_%_to_gain_as_total_energy_shield","max":30,"min":30}]
+- `stats`: [{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":0,"min":0}]
 
 ```json
-{"k":"ExpeditionMonsterModRuneArcane","n":"<<ExpedRuneArcane>><rgb(219,217,206)>{Arcane Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Extra Energy Shield}\r\n<rgb(135,134,253)>{Trigger a Stunning nova when Energy Shield is depleted}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_life_%_to_gain_as_total_energy_shield","max":30,"min":30}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"PlayerExpeditionMonsterModRuneBloodletting","n":"<<ExpedRuneBloodletting>><rgb(219,217,206)>{Bloodletting Rune}\r\n<rgb(135,134,253)>{Life Leech}\r\n<rgb(135,134,253)>{Cannot have Life Leeched from}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad","max":19000,"min":19000},{"id":"base_cannot_have_life_leeched_from","max":1,"min":1},{"id":"base_cannot_have_energy_shield_leeched_from","max":1,"min":1},{"id":"inflict_%_of_damage_as_corrupted_blood_on_hit","max":0,"min":0}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
 ## Rune mods
@@ -7915,20 +7912,7 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/unique_index.json`
 - Matches included: `120`
 
-### 1. The Dancing Mirage
-
-- Match score: `45`
-- `id`: The Dancing Mirage
-- `k`: 40
-- `n`: The Dancing Mirage
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"40","n":"The Dancing Mirage","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Dancing Mirage","item_class":"Body Armour"}
-```
-
-### 2. The Road Warrior
+### 1. The Road Warrior
 
 - Match score: `45`
 - `id`: The Immortan
@@ -7941,7 +7925,7 @@ _No keyword matches in this index._
 {"k":"3","n":"The Road Warrior","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Immortan","item_class":"Body Armour"}
 ```
 
-### 3. Blood of the Warrior
+### 2. Blood of the Warrior
 
 - Match score: `35`
 - `id`: Blood of the Warrior
@@ -7954,7 +7938,7 @@ _No keyword matches in this index._
 {"k":"384","n":"Blood of the Warrior","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Blood of the Warrior","item_class":"Flask"}
 ```
 
-### 4. Enezun's Charge
+### 3. Enezun's Charge
 
 - Match score: `35`
 - `id`: Enezun's Charge
@@ -7967,7 +7951,7 @@ _No keyword matches in this index._
 {"k":"209","n":"Enezun's Charge","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Enezun's Charge","item_class":"Wand"}
 ```
 
-### 5. Heroic Tragedy
+### 4. Heroic Tragedy
 
 - Match score: `35`
 - `id`: Heroic Tragedy
@@ -7980,7 +7964,7 @@ _No keyword matches in this index._
 {"k":"262","n":"Heroic Tragedy","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Heroic Tragedy","item_class":"Jewel"}
 ```
 
-### 6. Lifesprig
+### 5. Lifesprig
 
 - Match score: `35`
 - `id`: Lifesprig
@@ -7993,7 +7977,33 @@ _No keyword matches in this index._
 {"k":"208","n":"Lifesprig","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Lifesprig","item_class":"Wand"}
 ```
 
-### 7. Alkem Eira
+### 6. Vow of Naoma
+
+- Match score: `20`
+- `id`: The Dancing Mirage
+- `k`: 40
+- `n`: Vow of Naoma
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"40","n":"Vow of Naoma","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Dancing Mirage","item_class":"Body Armour"}
+```
+
+### 7. Aegis Aurora
+
+- Match score: `10`
+- `id`: Aegis Aurora
+- `k`: 501
+- `n`: Aegis Aurora
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"501","n":"Aegis Aurora","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Aegis Aurora","item_class":"Shield"}
+```
+
+### 8. Alkem Eira
 
 - Match score: `10`
 - `id`: Alkem Eira
@@ -8006,7 +8016,7 @@ _No keyword matches in this index._
 {"k":"128","n":"Alkem Eira","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Alkem Eira","item_class":"Shield"}
 ```
 
-### 8. Apron of Emiran
+### 9. Apron of Emiran
 
 - Match score: `10`
 - `id`: Apron of Emiran
@@ -8019,7 +8029,7 @@ _No keyword matches in this index._
 {"k":"37","n":"Apron of Emiran","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Apron of Emiran","item_class":"Body Armour"}
 ```
 
-### 9. Arvil's Wheel
+### 10. Arvil's Wheel
 
 - Match score: `10`
 - `id`: Arvil's Wheel
@@ -8032,7 +8042,7 @@ _No keyword matches in this index._
 {"k":"125","n":"Arvil's Wheel","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Arvil's Wheel","item_class":"Shield"}
 ```
 
-### 10. Ashrend
+### 11. Ashrend
 
 - Match score: `10`
 - `id`: Ashrend
@@ -8045,7 +8055,7 @@ _No keyword matches in this index._
 {"k":"12","n":"Ashrend","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Ashrend","item_class":"Body Armour"}
 ```
 
-### 11. Atziri's Splendour
+### 12. Atziri's Splendour
 
 - Match score: `10`
 - `id`: Atziri's Splendour
@@ -8058,7 +8068,7 @@ _No keyword matches in this index._
 {"k":"396","n":"Atziri's Splendour","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Atziri's Splendour","item_class":"Body Armour"}
 ```
 
-### 12. Belly of the Beast
+### 13. Belly of the Beast
 
 - Match score: `10`
 - `id`: Belly of the Beast
@@ -8071,7 +8081,7 @@ _No keyword matches in this index._
 {"k":"30","n":"Belly of the Beast","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Belly of the Beast","item_class":"Body Armour"}
 ```
 
-### 13. Bitterbloom
+### 14. Bitterbloom
 
 - Match score: `10`
 - `id`: Bitterbloom
@@ -8084,7 +8094,7 @@ _No keyword matches in this index._
 {"k":"19","n":"Bitterbloom","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Bitterbloom","item_class":"Body Armour"}
 ```
 
-### 14. Blackbraid
+### 15. Blackbraid
 
 - Match score: `10`
 - `id`: Blackbraid
@@ -8097,7 +8107,7 @@ _No keyword matches in this index._
 {"k":"1","n":"Blackbraid","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Blackbraid","item_class":"Body Armour"}
 ```
 
-### 15. Bloodbarrier
+### 16. Bloodbarrier
 
 - Match score: `10`
 - `id`: Bloodbarrier
@@ -8110,7 +8120,7 @@ _No keyword matches in this index._
 {"k":"322","n":"Bloodbarrier","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Bloodbarrier","item_class":"Shield"}
 ```
 
-### 16. Brain Rattler
+### 17. Brain Rattler
 
 - Match score: `10`
 - `id`: Brain Rattler
@@ -8123,7 +8133,7 @@ _No keyword matches in this index._
 {"k":"199","n":"Brain Rattler","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Brain Rattler","item_class":"Mace"}
 ```
 
-### 17. Bramblejack
+### 18. Bramblejack
 
 - Match score: `10`
 - `id`: Bramblejack
@@ -8136,7 +8146,7 @@ _No keyword matches in this index._
 {"k":"0","n":"Bramblejack","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Bramblejack","item_class":"Body Armour"}
 ```
 
-### 18. Briskwrap
+### 19. Briskwrap
 
 - Match score: `10`
 - `id`: Briskwrap
@@ -8149,7 +8159,7 @@ _No keyword matches in this index._
 {"k":"13","n":"Briskwrap","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Briskwrap","item_class":"Body Armour"}
 ```
 
-### 19. Bristleboar
+### 20. Bristleboar
 
 - Match score: `10`
 - `id`: Bristleboar
@@ -8162,7 +8172,7 @@ _No keyword matches in this index._
 {"k":"10","n":"Bristleboar","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Bristleboar","item_class":"Body Armour"}
 ```
 
-### 20. Brutus' Lead Sprinkler
+### 21. Brutus' Lead Sprinkler
 
 - Match score: `10`
 - `id`: Brutus' Lead Sprinkler
@@ -8175,7 +8185,7 @@ _No keyword matches in this index._
 {"k":"431","n":"Brutus' Lead Sprinkler","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Brutus' Lead Sprinkler","item_class":"Mace"}
 ```
 
-### 21. Brynhand's Mark
+### 22. Brynhand's Mark
 
 - Match score: `10`
 - `id`: Brynhand's Mark
@@ -8188,7 +8198,7 @@ _No keyword matches in this index._
 {"k":"191","n":"Brynhand's Mark","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Brynhand's Mark","item_class":"Mace"}
 ```
 
-### 22. Calgyra's Arc
+### 23. Calgyra's Arc
 
 - Match score: `10`
 - `id`: Calgyra's Arc
@@ -8201,7 +8211,7 @@ _No keyword matches in this index._
 {"k":"324","n":"Calgyra's Arc","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Calgyra's Arc","item_class":"Shield"}
 ```
 
-### 23. Chernobog's Pillar
+### 24. Chernobog's Pillar
 
 - Match score: `10`
 - `id`: Chernobog's Pillar
@@ -8214,7 +8224,7 @@ _No keyword matches in this index._
 {"k":"318","n":"Chernobog's Pillar","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Chernobog's Pillar","item_class":"Shield"}
 ```
 
-### 24. Chober Chaber
+### 25. Chober Chaber
 
 - Match score: `10`
 - `id`: Chober Chaber
@@ -8227,7 +8237,7 @@ _No keyword matches in this index._
 {"k":"200","n":"Chober Chaber","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Chober Chaber","item_class":"Mace"}
 ```
 
-### 25. Cloak of Defiance
+### 26. Cloak of Defiance
 
 - Match score: `10`
 - `id`: Cloak of Defiance
@@ -8240,7 +8250,7 @@ _No keyword matches in this index._
 {"k":"290","n":"Cloak of Defiance","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Cloak of Defiance","item_class":"Body Armour"}
 ```
 
-### 26. Cloak of Flame
+### 27. Cloak of Flame
 
 - Match score: `10`
 - `id`: Cloak of Flame
@@ -8253,7 +8263,7 @@ _No keyword matches in this index._
 {"k":"22","n":"Cloak of Flame","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Cloak of Flame","item_class":"Body Armour"}
 ```
 
-### 27. Coat of Red
+### 28. Coat of Red
 
 - Match score: `10`
 - `id`: Coat of Red
@@ -8266,7 +8276,7 @@ _No keyword matches in this index._
 {"k":"26","n":"Coat of Red","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Coat of Red","item_class":"Body Armour"}
 ```
 
-### 28. Cospri's Will
+### 29. Cospri's Will
 
 - Match score: `10`
 - `id`: Cospri's Will
@@ -8279,7 +8289,7 @@ _No keyword matches in this index._
 {"k":"377","n":"Cospri's Will","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Cospri's Will","item_class":"Body Armour"}
 ```
 
-### 29. Couture of Crimson
+### 30. Couture of Crimson
 
 - Match score: `10`
 - `id`: Couture of Crimson
@@ -8292,7 +8302,7 @@ _No keyword matches in this index._
 {"k":"36","n":"Couture of Crimson","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Couture of Crimson","item_class":"Body Armour"}
 ```
 
-### 30. Crest of Ardura
+### 31. Crest of Ardura
 
 - Match score: `10`
 - `id`: Crest of Ardura
@@ -8305,7 +8315,20 @@ _No keyword matches in this index._
 {"k":"131","n":"Crest of Ardura","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Crest of Ardura","item_class":"Shield"}
 ```
 
-### 31. Decree of Loyalty
+### 32. Daresso's Defiance
+
+- Match score: `10`
+- `id`: Daresso's Defiance
+- `k`: 477
+- `n`: Daresso's Defiance
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"477","n":"Daresso's Defiance","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Daresso's Defiance","item_class":"Body Armour"}
+```
+
+### 33. Decree of Loyalty
 
 - Match score: `10`
 - `id`: Decree of Loyalty
@@ -8318,7 +8341,7 @@ _No keyword matches in this index._
 {"k":"412","n":"Decree of Loyalty","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Decree of Loyalty","item_class":"Body Armour"}
 ```
 
-### 32. Dionadair
+### 34. Dionadair
 
 - Match score: `10`
 - `id`: Dionadair
@@ -8331,7 +8354,7 @@ _No keyword matches in this index._
 {"k":"119","n":"Dionadair","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Dionadair","item_class":"Shield"}
 ```
 
-### 33. Doomgate
+### 35. Doomgate
 
 - Match score: `10`
 - `id`: Doomgate
@@ -8344,7 +8367,7 @@ _No keyword matches in this index._
 {"k":"121","n":"Doomgate","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Doomgate","item_class":"Shield"}
 ```
 
-### 34. Doryani's Prototype
+### 36. Doryani's Prototype
 
 - Match score: `10`
 - `id`: Doryani's Prototype
@@ -8357,7 +8380,7 @@ _No keyword matches in this index._
 {"k":"31","n":"Doryani's Prototype","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Doryani's Prototype","item_class":"Body Armour"}
 ```
 
-### 35. Dunkelhalt
+### 37. Dunkelhalt
 
 - Match score: `10`
 - `id`: Dunkelhalt
@@ -8370,7 +8393,7 @@ _No keyword matches in this index._
 {"k":"319","n":"Dunkelhalt","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Dunkelhalt","item_class":"Shield"}
 ```
 
-### 36. Dustbloom
+### 38. Dustbloom
 
 - Match score: `10`
 - `id`: Dustbloom
@@ -8383,7 +8406,7 @@ _No keyword matches in this index._
 {"k":"14","n":"Dustbloom","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Dustbloom","item_class":"Body Armour"}
 ```
 
-### 37. Edyrn's Tusks
+### 39. Edyrn's Tusks
 
 - Match score: `10`
 - `id`: Edyrn's Tusks
@@ -8396,7 +8419,7 @@ _No keyword matches in this index._
 {"k":"2","n":"Edyrn's Tusks","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Edyrn's Tusks","item_class":"Body Armour"}
 ```
 
-### 38. Enfolding Dawn
+### 40. Enfolding Dawn
 
 - Match score: `10`
 - `id`: Enfolding Dawn
@@ -8409,7 +8432,7 @@ _No keyword matches in this index._
 {"k":"32","n":"Enfolding Dawn","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Enfolding Dawn","item_class":"Body Armour"}
 ```
 
-### 39. Eyes of the Runefather
+### 41. Eyes of the Runefather
 
 - Match score: `10`
 - `id`: Eyes of the Runefather
@@ -8422,7 +8445,7 @@ _No keyword matches in this index._
 {"k":"420","n":"Eyes of the Runefather","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Eyes of the Runefather","item_class":"Shield"}
 ```
 
-### 40. Feathered Fortress
+### 42. Feathered Fortress
 
 - Match score: `10`
 - `id`: Feathered Fortress
@@ -8435,7 +8458,7 @@ _No keyword matches in this index._
 {"k":"127","n":"Feathered Fortress","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Feathered Fortress","item_class":"Shield"}
 ```
 
-### 41. Forgotten Warden
+### 43. Forgotten Warden
 
 - Match score: `10`
 - `id`: Forgotten Warden
@@ -8448,7 +8471,7 @@ _No keyword matches in this index._
 {"k":"413","n":"Forgotten Warden","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Forgotten Warden","item_class":"Body Armour"}
 ```
 
-### 42. Foxshade
+### 44. Foxshade
 
 - Match score: `10`
 - `id`: Foxshade
@@ -8461,7 +8484,7 @@ _No keyword matches in this index._
 {"k":"11","n":"Foxshade","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Foxshade","item_class":"Body Armour"}
 ```
 
-### 43. Frostbreath
+### 45. Frostbreath
 
 - Match score: `10`
 - `id`: Frostbreath
@@ -8474,7 +8497,7 @@ _No keyword matches in this index._
 {"k":"193","n":"Frostbreath","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Frostbreath","item_class":"Mace"}
 ```
 
-### 44. Geofri's Sanctuary
+### 46. Geofri's Sanctuary
 
 - Match score: `10`
 - `id`: Geofri's Sanctuary
@@ -8487,7 +8510,7 @@ _No keyword matches in this index._
 {"k":"409","n":"Geofri's Sanctuary","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Geofri's Sanctuary","item_class":"Body Armour"}
 ```
 
-### 45. Ghostwrithe
+### 47. Ghostwrithe
 
 - Match score: `10`
 - `id`: Ghostwrithe
@@ -8500,7 +8523,7 @@ _No keyword matches in this index._
 {"k":"18","n":"Ghostwrithe","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Ghostwrithe","item_class":"Body Armour"}
 ```
 
-### 46. Gloamgown
+### 48. Gloamgown
 
 - Match score: `10`
 - `id`: Gloamgown
@@ -8513,7 +8536,7 @@ _No keyword matches in this index._
 {"k":"288","n":"Gloamgown","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Gloamgown","item_class":"Body Armour"}
 ```
 
-### 47. Gloomform
+### 49. Gloomform
 
 - Match score: `10`
 - `id`: Gloomform
@@ -8526,7 +8549,7 @@ _No keyword matches in this index._
 {"k":"38","n":"Gloomform","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Gloomform","item_class":"Body Armour"}
 ```
 
-### 48. Greed's Embrace
+### 50. Greed's Embrace
 
 - Match score: `10`
 - `id`: Greed's Embrace
@@ -8539,7 +8562,7 @@ _No keyword matches in this index._
 {"k":"7","n":"Greed's Embrace","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Greed's Embrace","item_class":"Body Armour"}
 ```
 
-### 49. Hoghunt
+### 51. Hoghunt
 
 - Match score: `10`
 - `id`: Hoghunt
@@ -8552,7 +8575,7 @@ _No keyword matches in this index._
 {"k":"196","n":"Hoghunt","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Hoghunt","item_class":"Mace"}
 ```
 
-### 50. Hrimnor's Hymn
+### 52. Hrimnor's Hymn
 
 - Match score: `10`
 - `id`: Hrimnor's Hymn
@@ -8565,7 +8588,7 @@ _No keyword matches in this index._
 {"k":"197","n":"Hrimnor's Hymn","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Hrimnor's Hymn","item_class":"Mace"}
 ```
 
-### 51. Hyrri's Ire
+### 53. Hyrri's Ire
 
 - Match score: `10`
 - `id`: Hyrri's Ire
@@ -8578,7 +8601,7 @@ _No keyword matches in this index._
 {"k":"291","n":"Hyrri's Ire","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Hyrri's Ire","item_class":"Body Armour"}
 ```
 
-### 52. Icetomb
+### 54. Icetomb
 
 - Match score: `10`
 - `id`: Icetomb
@@ -8591,7 +8614,7 @@ _No keyword matches in this index._
 {"k":"33","n":"Icetomb","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Icetomb","item_class":"Body Armour"}
 ```
 
-### 53. Irongrasp
+### 55. Irongrasp
 
 - Match score: `10`
 - `id`: Irongrasp
@@ -8604,7 +8627,7 @@ _No keyword matches in this index._
 {"k":"28","n":"Irongrasp","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Irongrasp","item_class":"Body Armour"}
 ```
 
-### 54. Kaltenhalt
+### 56. Kaltenhalt
 
 - Match score: `10`
 - `id`: Kaltenhalt
@@ -8617,7 +8640,7 @@ _No keyword matches in this index._
 {"k":"380","n":"Kaltenhalt","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Kaltenhalt","item_class":"Shield"}
 ```
 
-### 55. Kaom's Heart
+### 57. Kaom's Heart
 
 - Match score: `10`
 - `id`: Kaom's Heart
@@ -8630,20 +8653,7 @@ _No keyword matches in this index._
 {"k":"9","n":"Kaom's Heart","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Kaom's Heart","item_class":"Body Armour"}
 ```
 
-### 56. Kingsguard
-
-- Match score: `10`
-- `id`: Kingsguard
-- `k`: 6
-- `n`: Kingsguard
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"6","n":"Kingsguard","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Kingsguard","item_class":"Body Armour"}
-```
-
-### 57. Lightning Coil
+### 58. Lightning Coil
 
 - Match score: `10`
 - `id`: Lightning Coil
@@ -8656,7 +8666,7 @@ _No keyword matches in this index._
 {"k":"376","n":"Lightning Coil","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Lightning Coil","item_class":"Body Armour"}
 ```
 
-### 58. Loreweave
+### 59. Loreweave
 
 - Match score: `10`
 - `id`: Loreweave
@@ -8669,7 +8679,7 @@ _No keyword matches in this index._
 {"k":"410","n":"Loreweave","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Loreweave","item_class":"Body Armour"}
 ```
 
-### 59. Lycosidae
+### 60. Lycosidae
 
 - Match score: `10`
 - `id`: Lycosidae
@@ -8682,7 +8692,7 @@ _No keyword matches in this index._
 {"k":"123","n":"Lycosidae","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Lycosidae","item_class":"Shield"}
 ```
 
-### 60. Mahuxotl's Machination
+### 61. Mahuxotl's Machination
 
 - Match score: `10`
 - `id`: Mahuxotl's Machination
@@ -8695,7 +8705,7 @@ _No keyword matches in this index._
 {"k":"238","n":"Mahuxotl's Machination","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Mahuxotl's Machination","item_class":"Shield"}
 ```
 
-### 61. Marohi Erqi
+### 62. Marohi Erqi
 
 - Match score: `10`
 - `id`: Marohi Erqi
@@ -8708,7 +8718,7 @@ _No keyword matches in this index._
 {"k":"385","n":"Marohi Erqi","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Marohi Erqi","item_class":"Mace"}
 ```
 
-### 62. Merit of Service
+### 63. Merit of Service
 
 - Match score: `10`
 - `id`: Merit of Service
@@ -8721,7 +8731,7 @@ _No keyword matches in this index._
 {"k":"126","n":"Merit of Service","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Merit of Service","item_class":"Shield"}
 ```
 
-### 63. Mjölner
+### 64. Mjölner
 
 - Match score: `10`
 - `id`: Mjölner
@@ -8734,7 +8744,7 @@ _No keyword matches in this index._
 {"k":"331","n":"Mjölner","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Mjölner","item_class":"Mace"}
 ```
 
-### 64. Morior Invictus
+### 65. Morior Invictus
 
 - Match score: `10`
 - `id`: Morior Invictus
@@ -8747,7 +8757,7 @@ _No keyword matches in this index._
 {"k":"225","n":"Morior Invictus","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Morior Invictus","item_class":"Body Armour"}
 ```
 
-### 65. Nebuloch
+### 66. Nebuloch
 
 - Match score: `10`
 - `id`: Nebuloch
@@ -8760,7 +8770,7 @@ _No keyword matches in this index._
 {"k":"330","n":"Nebuloch","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Nebuloch","item_class":"Mace"}
 ```
 
-### 66. Necromantle
+### 67. Necromantle
 
 - Match score: `10`
 - `id`: Necromantle
@@ -8773,7 +8783,7 @@ _No keyword matches in this index._
 {"k":"21","n":"Necromantle","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Necromantle","item_class":"Body Armour"}
 ```
 
-### 67. Nightfall
+### 68. Nightfall
 
 - Match score: `10`
 - `id`: Nightfall
@@ -8786,7 +8796,7 @@ _No keyword matches in this index._
 {"k":"419","n":"Nightfall","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Nightfall","item_class":"Shield"}
 ```
 
-### 68. Nocturne
+### 69. Nocturne
 
 - Match score: `10`
 - `id`: Nocturne
@@ -8799,7 +8809,7 @@ _No keyword matches in this index._
 {"k":"320","n":"Nocturne","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Nocturne","item_class":"Shield"}
 ```
 
-### 69. Oaksworn
+### 70. Oaksworn
 
 - Match score: `10`
 - `id`: Oaksworn
@@ -8812,7 +8822,7 @@ _No keyword matches in this index._
 {"k":"129","n":"Oaksworn","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Oaksworn","item_class":"Shield"}
 ```
 
-### 70. Olrovasara
+### 71. Olrovasara
 
 - Match score: `10`
 - `id`: Olrovasara
@@ -8825,7 +8835,7 @@ _No keyword matches in this index._
 {"k":"243","n":"Olrovasara","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Olrovasara","item_class":"Mace"}
 ```
 
-### 71. Pariah's Embrace
+### 72. Pariah's Embrace
 
 - Match score: `10`
 - `id`: Pariah's Embrace
@@ -8838,7 +8848,7 @@ _No keyword matches in this index._
 {"k":"29","n":"Pariah's Embrace","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Pariah's Embrace","item_class":"Body Armour"}
 ```
 
-### 72. Perfidy
+### 73. Perfidy
 
 - Match score: `10`
 - `id`: Perfidy
@@ -8851,7 +8861,7 @@ _No keyword matches in this index._
 {"k":"245","n":"Perfidy","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Perfidy","item_class":"Body Armour"}
 ```
 
-### 73. Pragmatism
+### 74. Pragmatism
 
 - Match score: `10`
 - `id`: Pragmatism
@@ -8864,7 +8874,7 @@ _No keyword matches in this index._
 {"k":"251","n":"Pragmatism","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Pragmatism","item_class":"Body Armour"}
 ```
 
-### 74. Prayers for Rain
+### 75. Prayers for Rain
 
 - Match score: `10`
 - `id`: Prayers for Rain
@@ -8877,7 +8887,7 @@ _No keyword matches in this index._
 {"k":"23","n":"Prayers for Rain","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Prayers for Rain","item_class":"Body Armour"}
 ```
 
-### 75. Prism Guardian
+### 76. Prism Guardian
 
 - Match score: `10`
 - `id`: Prism Guardian
@@ -8890,7 +8900,7 @@ _No keyword matches in this index._
 {"k":"315","n":"Prism Guardian","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Prism Guardian","item_class":"Shield"}
 ```
 
-### 76. Quatl's Molt
+### 77. Quatl's Molt
 
 - Match score: `10`
 - `id`: Quatl's Molt
@@ -8903,7 +8913,7 @@ _No keyword matches in this index._
 {"k":"16","n":"Quatl's Molt","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Quatl's Molt","item_class":"Body Armour"}
 ```
 
-### 77. Quecholli
+### 78. Quecholli
 
 - Match score: `10`
 - `id`: Quecholli
@@ -8916,7 +8926,7 @@ _No keyword matches in this index._
 {"k":"201","n":"Quecholli","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Quecholli","item_class":"Mace"}
 ```
 
-### 78. Queen of the Forest
+### 79. Queen of the Forest
 
 - Match score: `10`
 - `id`: Queen of the Forest
@@ -8929,7 +8939,7 @@ _No keyword matches in this index._
 {"k":"17","n":"Queen of the Forest","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Queen of the Forest","item_class":"Body Armour"}
 ```
 
-### 79. Redblade Banner
+### 80. Redblade Banner
 
 - Match score: `10`
 - `id`: Redblade Banner
@@ -8942,7 +8952,7 @@ _No keyword matches in this index._
 {"k":"317","n":"Redblade Banner","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Redblade Banner","item_class":"Shield"}
 ```
 
-### 80. Redflare Conduit
+### 81. Redflare Conduit
 
 - Match score: `10`
 - `id`: Redflare Conduit
@@ -8955,7 +8965,7 @@ _No keyword matches in this index._
 {"k":"41","n":"Redflare Conduit","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Redflare Conduit","item_class":"Body Armour"}
 ```
 
-### 81. Reverie
+### 82. Reverie
 
 - Match score: `10`
 - `id`: Husk of Dreams
@@ -8968,7 +8978,7 @@ _No keyword matches in this index._
 {"k":"34","n":"Reverie","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Husk of Dreams","item_class":"Body Armour"}
 ```
 
-### 82. Rise of the Phoenix
+### 83. Rise of the Phoenix
 
 - Match score: `10`
 - `id`: Rise of the Phoenix
@@ -8981,7 +8991,7 @@ _No keyword matches in this index._
 {"k":"132","n":"Rise of the Phoenix","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Rise of the Phoenix","item_class":"Shield"}
 ```
 
-### 83. Rondel de Ezo
+### 84. Rondel de Ezo
 
 - Match score: `10`
 - `id`: Rondel de Ezo
@@ -8994,7 +9004,7 @@ _No keyword matches in this index._
 {"k":"321","n":"Rondel de Ezo","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Rondel de Ezo","item_class":"Shield"}
 ```
 
-### 84. Sacrosanctum
+### 85. Sacrosanctum
 
 - Match score: `10`
 - `id`: Sacrosanctum
@@ -9007,7 +9017,7 @@ _No keyword matches in this index._
 {"k":"289","n":"Sacrosanctum","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sacrosanctum","item_class":"Body Armour"}
 ```
 
-### 85. Sadist's Mercy
+### 86. Sadist's Mercy
 
 - Match score: `10`
 - `id`: Sadist's Mercy
@@ -9020,7 +9030,7 @@ _No keyword matches in this index._
 {"k":"432","n":"Sadist's Mercy","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sadist's Mercy","item_class":"Mace"}
 ```
 
-### 86. Saffell's Frame
+### 87. Saffell's Frame
 
 - Match score: `10`
 - `id`: Saffell's Frame
@@ -9033,7 +9043,7 @@ _No keyword matches in this index._
 {"k":"130","n":"Saffell's Frame","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Saffell's Frame","item_class":"Shield"}
 ```
 
-### 87. Sands of Silk
+### 88. Sands of Silk
 
 - Match score: `10`
 - `id`: Sands of Silk
@@ -9046,7 +9056,7 @@ _No keyword matches in this index._
 {"k":"280","n":"Sands of Silk","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sands of Silk","item_class":"Body Armour"}
 ```
 
-### 88. Sculpted Suffering
+### 89. Sculpted Suffering
 
 - Match score: `10`
 - `id`: Sculpted Suffering
@@ -9059,7 +9069,7 @@ _No keyword matches in this index._
 {"k":"329","n":"Sculpted Suffering","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sculpted Suffering","item_class":"Mace"}
 ```
 
-### 89. Seeing Stars
+### 90. Seeing Stars
 
 - Match score: `10`
 - `id`: Seeing Stars
@@ -9072,7 +9082,7 @@ _No keyword matches in this index._
 {"k":"195","n":"Seeing Stars","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Seeing Stars","item_class":"Mace"}
 ```
 
-### 90. Serle's Grit
+### 91. Serle's Grit
 
 - Match score: `10`
 - `id`: Serle's Grit
@@ -9085,7 +9095,7 @@ _No keyword matches in this index._
 {"k":"433","n":"Serle's Grit","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Serle's Grit","item_class":"Mace"}
 ```
 
-### 91. Shyaba
+### 92. Shyaba
 
 - Match score: `10`
 - `id`: Shyaba
@@ -9098,7 +9108,7 @@ _No keyword matches in this index._
 {"k":"333","n":"Shyaba","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Shyaba","item_class":"Mace"}
 ```
 
-### 92. Sierran Inheritance
+### 93. Sierran Inheritance
 
 - Match score: `10`
 - `id`: Sierran Inheritance
@@ -9111,7 +9121,7 @@ _No keyword matches in this index._
 {"k":"39","n":"Sierran Inheritance","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sierran Inheritance","item_class":"Body Armour"}
 ```
 
-### 93. Silks of Veneration
+### 94. Silks of Veneration
 
 - Match score: `10`
 - `id`: Silks of Veneration
@@ -9124,7 +9134,7 @@ _No keyword matches in this index._
 {"k":"294","n":"Silks of Veneration","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Silks of Veneration","item_class":"Body Armour"}
 ```
 
-### 94. Silverthorne
+### 95. Silverthorne
 
 - Match score: `10`
 - `id`: Silverthorne
@@ -9137,7 +9147,7 @@ _No keyword matches in this index._
 {"k":"323","n":"Silverthorne","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Silverthorne","item_class":"Shield"}
 ```
 
-### 95. Skin of the Loyal
+### 96. Skin of the Loyal
 
 - Match score: `10`
 - `id`: Skin of the Loyal
@@ -9150,7 +9160,20 @@ _No keyword matches in this index._
 {"k":"252","n":"Skin of the Loyal","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Skin of the Loyal","item_class":"Body Armour"}
 ```
 
-### 96. Soul Mantle
+### 97. Sorrowshroud
+
+- Match score: `10`
+- `id`: Sorrowshroud
+- `k`: 495
+- `n`: Sorrowshroud
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"495","n":"Sorrowshroud","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sorrowshroud","item_class":"Body Armour"}
+```
+
+### 98. Soul Mantle
 
 - Match score: `10`
 - `id`: Soul Mantle
@@ -9163,7 +9186,20 @@ _No keyword matches in this index._
 {"k":"281","n":"Soul Mantle","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Soul Mantle","item_class":"Body Armour"}
 ```
 
-### 97. Sunsplinter
+### 99. Stalwart Ode
+
+- Match score: `10`
+- `id`: Stalwart Ode
+- `k`: 480
+- `n`: Stalwart Ode
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"480","n":"Stalwart Ode","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Stalwart Ode","item_class":"Shield"}
+```
+
+### 100. Sunsplinter
 
 - Match score: `10`
 - `id`: Sunsplinter
@@ -9176,7 +9212,7 @@ _No keyword matches in this index._
 {"k":"325","n":"Sunsplinter","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Sunsplinter","item_class":"Shield"}
 ```
 
-### 98. Svalinn
+### 101. Svalinn
 
 - Match score: `10`
 - `id`: Svalinn
@@ -9189,7 +9225,7 @@ _No keyword matches in this index._
 {"k":"240","n":"Svalinn","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Svalinn","item_class":"Shield"}
 ```
 
-### 99. Tabula Rasa
+### 102. Tabula Rasa
 
 - Match score: `10`
 - `id`: Tabula Rasa
@@ -9202,7 +9238,7 @@ _No keyword matches in this index._
 {"k":"292","n":"Tabula Rasa","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Tabula Rasa","item_class":"Body Armour"}
 ```
 
-### 100. Temporalis
+### 103. Temporalis
 
 - Match score: `10`
 - `id`: Temporalis
@@ -9215,7 +9251,7 @@ _No keyword matches in this index._
 {"k":"230","n":"Temporalis","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Temporalis","item_class":"Body Armour"}
 ```
 
-### 101. Tetzlapokal's Desire
+### 104. Tetzlapokal's Desire
 
 - Match score: `10`
 - `id`: Tetzlapokal's Desire
@@ -9228,7 +9264,7 @@ _No keyword matches in this index._
 {"k":"24","n":"Tetzlapokal's Desire","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Tetzlapokal's Desire","item_class":"Body Armour"}
 ```
 
-### 102. The Auspex
+### 105. The Auspex
 
 - Match score: `10`
 - `id`: The Auspex
@@ -9241,7 +9277,7 @@ _No keyword matches in this index._
 {"k":"407","n":"The Auspex","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Auspex","item_class":"Body Armour"}
 ```
 
-### 103. The Barrow Dweller
+### 106. The Barrow Dweller
 
 - Match score: `10`
 - `id`: The Barrow Dweller
@@ -9254,7 +9290,20 @@ _No keyword matches in this index._
 {"k":"27","n":"The Barrow Dweller","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Barrow Dweller","item_class":"Body Armour"}
 ```
 
-### 104. The Black Doubt
+### 107. The Biting Gale
+
+- Match score: `10`
+- `id`: Kingsguard
+- `k`: 6
+- `n`: The Biting Gale
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"6","n":"The Biting Gale","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Kingsguard","item_class":"Body Armour"}
+```
+
+### 108. The Black Doubt
 
 - Match score: `10`
 - `id`: The Black Doubt
@@ -9267,7 +9316,7 @@ _No keyword matches in this index._
 {"k":"20","n":"The Black Doubt","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Black Doubt","item_class":"Body Armour"}
 ```
 
-### 105. The Brass Dome
+### 109. The Brass Dome
 
 - Match score: `10`
 - `id`: The Brass Dome
@@ -9280,7 +9329,7 @@ _No keyword matches in this index._
 {"k":"8","n":"The Brass Dome","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Brass Dome","item_class":"Body Armour"}
 ```
 
-### 106. The Coming Calamity
+### 110. The Coming Calamity
 
 - Match score: `10`
 - `id`: The Coming Calamity
@@ -9293,7 +9342,7 @@ _No keyword matches in this index._
 {"k":"285","n":"The Coming Calamity","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Coming Calamity","item_class":"Body Armour"}
 ```
 
-### 107. The Covenant
+### 111. The Covenant
 
 - Match score: `10`
 - `id`: The Covenant
@@ -9306,7 +9355,7 @@ _No keyword matches in this index._
 {"k":"25","n":"The Covenant","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Covenant","item_class":"Body Armour"}
 ```
 
-### 108. The Empty Roar
+### 112. The Empty Roar
 
 - Match score: `10`
 - `id`: The Empty Roar
@@ -9319,7 +9368,7 @@ _No keyword matches in this index._
 {"k":"332","n":"The Empty Roar","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Empty Roar","item_class":"Mace"}
 ```
 
-### 109. The Fallen Formation
+### 113. The Fallen Formation
 
 - Match score: `10`
 - `id`: The Fallen Formation
@@ -9332,7 +9381,7 @@ _No keyword matches in this index._
 {"k":"284","n":"The Fallen Formation","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Fallen Formation","item_class":"Body Armour"}
 ```
 
-### 110. The Hammer of Faith
+### 114. The Hammer of Faith
 
 - Match score: `10`
 - `id`: The Hammer of Faith
@@ -9345,7 +9394,20 @@ _No keyword matches in this index._
 {"k":"335","n":"The Hammer of Faith","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Hammer of Faith","item_class":"Mace"}
 ```
 
-### 111. The Mutable Star
+### 115. The Leviathan
+
+- Match score: `10`
+- `id`: The Leviathan
+- `k`: 481
+- `n`: The Leviathan
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"481","n":"The Leviathan","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Leviathan","item_class":"Body Armour"}
+```
+
+### 116. The Mutable Star
 
 - Match score: `10`
 - `id`: The Mutable Star
@@ -9358,7 +9420,7 @@ _No keyword matches in this index._
 {"k":"287","n":"The Mutable Star","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Mutable Star","item_class":"Body Armour"}
 ```
 
-### 112. The Rat Cage
+### 117. The Rat Cage
 
 - Match score: `10`
 - `id`: The Rat Cage
@@ -9371,7 +9433,7 @@ _No keyword matches in this index._
 {"k":"15","n":"The Rat Cage","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Rat Cage","item_class":"Body Armour"}
 ```
 
-### 113. The Sunken Vessel
+### 118. The Sunken Vessel
 
 - Match score: `10`
 - `id`: The Sunken Vessel
@@ -9384,7 +9446,7 @@ _No keyword matches in this index._
 {"k":"408","n":"The Sunken Vessel","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Sunken Vessel","item_class":"Body Armour"}
 ```
 
-### 114. The Surrender
+### 119. The Surrender
 
 - Match score: `10`
 - `id`: The Surrender
@@ -9397,7 +9459,7 @@ _No keyword matches in this index._
 {"k":"124","n":"The Surrender","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Surrender","item_class":"Shield"}
 ```
 
-### 115. The Unleashed
+### 120. The Unleashed
 
 - Match score: `10`
 - `id`: The Unleashed
@@ -9410,1562 +9472,1450 @@ _No keyword matches in this index._
 {"k":"411","n":"The Unleashed","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Unleashed","item_class":"Body Armour"}
 ```
 
-### 116. The Wailing Wall
-
-- Match score: `10`
-- `id`: The Wailing Wall
-- `k`: 122
-- `n`: The Wailing Wall
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"122","n":"The Wailing Wall","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Wailing Wall","item_class":"Shield"}
-```
-
-### 117. Tidebreaker
-
-- Match score: `10`
-- `id`: Tidebreaker
-- `k`: 334
-- `n`: Tidebreaker
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"334","n":"Tidebreaker","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Tidebreaker","item_class":"Mace"}
-```
-
-### 118. Titanrot Cataphract
-
-- Match score: `10`
-- `id`: Titanrot Cataphract
-- `k`: 4
-- `n`: Titanrot Cataphract
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"4","n":"Titanrot Cataphract","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Titanrot Cataphract","item_class":"Body Armour"}
-```
-
-### 119. Trenchtimbre
-
-- Match score: `10`
-- `id`: Trenchtimbre
-- `k`: 194
-- `n`: Trenchtimbre
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"194","n":"Trenchtimbre","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Trenchtimbre","item_class":"Mace"}
-```
-
-### 120. Trephina
-
-- Match score: `10`
-- `id`: Trephina
-- `k`: 198
-- `n`: Trephina
-- `cat`: repoe_uniques
-- `src`: repoe_poe2/uniques.json
-
-```json
-{"k":"198","n":"Trephina","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Trephina","item_class":"Mace"}
-```
-
 ## Misc
 
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
-[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
-• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
-• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
-• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+### 1. ArmouredShield
 
-- Match score: `175`
-- `k`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
-[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
-• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
-• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
-• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
-- `n`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
-[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
-• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
-• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
-• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: ArmouredShield
+- `n`: ArmouredShield
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
+{"k":"ArmouredShield","n":"ArmouredShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 2. [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
+### 2. EnergyShieldLeech
 
-- Match score: `140`
-- `k`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
-- `n`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: EnergyShieldLeech
+- `n`: EnergyShieldLeech
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","n":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"EnergyShieldLeech","n":"EnergyShieldLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 3. [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
+### 3. FlaskIncreasedRecoveryOnLowLife1
 
-- Match score: `140`
-- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
-- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
-Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskIncreasedRecoveryOnLowLife1
+- `n`: FlaskIncreasedRecoveryOnLowLife1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 32,000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
 ```
 
-### 4. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 4. FlaskIncreasedRecoveryOnLowLife2_
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskIncreasedRecoveryOnLowLife2_
+- `n`: FlaskIncreasedRecoveryOnLowLife2_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
 ```
 
-### 5. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 5. FlaskIncreasedRecoveryOnLowLife3
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskIncreasedRecoveryOnLowLife3
+- `n`: FlaskIncreasedRecoveryOnLowLife3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
 ```
 
-### 6. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 6. FlaskIncreasedRecoveryOnLowLife4
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskIncreasedRecoveryOnLowLife4
+- `n`: FlaskIncreasedRecoveryOnLowLife4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
 ```
 
-### 7. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 7. FlaskIncreasedRecoveryOnLowLife5
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskIncreasedRecoveryOnLowLife5
+- `n`: FlaskIncreasedRecoveryOnLowLife5
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskIncreasedRecoveryOnLowLife5","n":"FlaskIncreasedRecoveryOnLowLife5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
 ```
 
-### 8. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 8. JewelEnergyShieldRecharge
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelEnergyShieldRecharge
+- `n`: JewelEnergyShieldRecharge
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelEnergyShieldRecharge","n":"JewelEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 9. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 9. JewelLifeFlaskChargeGen
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelLifeFlaskChargeGen
+- `n`: JewelLifeFlaskChargeGen
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelLifeFlaskChargeGen","n":"JewelLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 10. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 10. JewelLifeFlaskRecovery
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelLifeFlaskRecovery
+- `n`: JewelLifeFlaskRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelLifeFlaskRecovery","n":"JewelLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 11. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 11. JewelLifeLeech
 
-- Match score: `140`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelLifeLeech
+- `n`: JewelLifeLeech
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelLifeLeech","n":"JewelLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 12. [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
+### 12. JewelMaceStun
 
-- Match score: `140`
-- `k`: [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
-- `n`: [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMaceStun
+- `n`: JewelMaceStun
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%","n":"[Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMaceStun","n":"JewelMaceStun","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 13. Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
+### 13. JewelRadiusEnergyShieldRecharge
 
-- Match score: `140`
-- `k`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
-- `n`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusEnergyShieldRecharge
+- `n`: JewelRadiusEnergyShieldRecharge
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","n":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusEnergyShieldRecharge","n":"JewelRadiusEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 14. Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
-[EnergyShield|Energy Shield] does not Recharge
+### 14. JewelRadiusLifeFlaskChargeGen
 
-- Match score: `140`
-- `k`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
-[EnergyShield|Energy Shield] does not Recharge
-- `n`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
-[EnergyShield|Energy Shield] does not Recharge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusLifeFlaskChargeGen
+- `n`: JewelRadiusLifeFlaskChargeGen
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","n":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusLifeFlaskChargeGen","n":"JewelRadiusLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 15. Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
+### 15. JewelRadiusLifeFlaskRecovery
 
-- Match score: `140`
-- `k`: Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
-- `n`: Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusLifeFlaskRecovery
+- `n`: JewelRadiusLifeFlaskRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]","n":"Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusLifeFlaskRecovery","n":"JewelRadiusLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 16. Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
-50% less Life Recovery from [Flask|Flasks]
+### 16. JewelRadiusLifeLeech
 
-- Match score: `140`
-- `k`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
-50% less Life Recovery from [Flask|Flasks]
-- `n`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
-50% less Life Recovery from [Flask|Flasks]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusLifeLeech
+- `n`: JewelRadiusLifeLeech
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","n":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusLifeLeech","n":"JewelRadiusLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 17. More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
+### 17. JewelRadiusMaceStun
 
-- Match score: `140`
-- `k`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
-- `n`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMaceStun
+- `n`: JewelRadiusMaceStun
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%","n":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMaceStun","n":"JewelRadiusMaceStun","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 18. {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
+### 18. JewelRadiusStunThresholdfromEnergyShield
 
-- Match score: `140`
-- `k`: {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
-- `n`: {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusStunThresholdfromEnergyShield
+- `n`: JewelRadiusStunThresholdfromEnergyShield
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"{0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage","n":"{0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusStunThresholdfromEnergyShield","n":"JewelRadiusStunThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 19. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+### 19. JewelStunThresholdfromEnergyShield
 
-- Match score: `140`
-- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
-- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelStunThresholdfromEnergyShield
+- `n`: JewelStunThresholdfromEnergyShield
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelStunThresholdfromEnergyShield","n":"JewelStunThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 20. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+### 20. LifeLeech
 
-- Match score: `140`
-- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
-- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: LifeLeech
+- `n`: LifeLeech
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"LifeLeech","n":"LifeLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 21. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+### 21. LifeRecharge
 
-- Match score: `140`
-- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
-- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: LifeRecharge
+- `n`: LifeRecharge
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"LifeRecharge","n":"LifeRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 22. {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+### 22. RageLeech
 
-- Match score: `140`
-- `k`: {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
-- `n`: {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: RageLeech
+- `n`: RageLeech
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","n":"{0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"RageLeech","n":"RageLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 23. {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+### 23. StunRecovery
 
-- Match score: `140`
-- `k`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
-- `n`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: StunRecovery
+- `n`: StunRecovery
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"StunRecovery","n":"StunRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 24. {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+### 24. Monk
 
-- Match score: `140`
-- `k`: {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
-- `n`: {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `45`
+- `k`: 10
+- `n`: Monk
+- `cat`: repoe_characters
+- `src`: repoe_poe2/characters.json
+- `desc`: My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!
 
 ```json
-{"k":"{0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","n":"{0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"10","n":"Monk","cat":"repoe_characters","src":"repoe_poe2/characters.json","desc":"My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!"}
 ```
 
-### 25. {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+### 25. ActiveBlocking
 
-- Match score: `140`
-- `k`: {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
-- `n`: {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ActiveBlocking
+- `n`: ActiveBlocking
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","n":"{0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ActiveBlocking","n":"ActiveBlocking","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 26. {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+### 26. AddedAttackCastTime
 
-- Match score: `140`
-- `k`: {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
-- `n`: {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AddedAttackCastTime
+- `n`: AddedAttackCastTime
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","n":"{0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AddedAttackCastTime","n":"AddedAttackCastTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 27. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+### 27. AddedAttackTime
 
-- Match score: `140`
-- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
-- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AddedAttackTime
+- `n`: AddedAttackTime
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AddedAttackTime","n":"AddedAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 28. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+### 28. Armour
 
-- Match score: `140`
-- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
-- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Armour
+- `n`: Armour
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Armour","n":"Armour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 29. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+### 29. ArmourBreak
 
-- Match score: `140`
-- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
-- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ArmourBreak
+- `n`: ArmourBreak
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ArmourBreak","n":"ArmourBreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 30. {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+### 30. ArmourOverbreak
 
-- Match score: `140`
-- `k`: {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
-- `n`: {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ArmourOverbreak
+- `n`: ArmourOverbreak
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","n":"{0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ArmourOverbreak","n":"ArmourOverbreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 31. {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+### 31. ArmourPenalties
 
-- Match score: `140`
-- `k`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
-- `n`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ArmourPenalties
+- `n`: ArmourPenalties
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ArmourPenalties","n":"ArmourPenalties","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 32. {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+### 32. Attack
 
-- Match score: `140`
-- `k`: {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
-- `n`: {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Attack
+- `n`: Attack
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","n":"{0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Attack","n":"Attack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 33. +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
+### 33. BaseSkillAttackTime
 
-- Match score: `105`
-- `k`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
-- `n`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: BaseSkillAttackTime
+- `n`: BaseSkillAttackTime
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","n":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"BaseSkillAttackTime","n":"BaseSkillAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 34. +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
+### 34. Block
 
-- Match score: `105`
-- `k`: +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
-- `n`: +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Block
+- `n`: Block
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"+{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]","n":"+{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Block","n":"Block","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 35. +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
+### 35. ChanceToBlock
 
-- Match score: `105`
-- `k`: +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
-- `n`: +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ChanceToBlock
+- `n`: ChanceToBlock
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"+{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield","n":"+{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ChanceToBlock","n":"ChanceToBlock","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 36. 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
+### 36. ChargeCycle
 
-- Match score: `105`
-- `k`: 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
-- `n`: 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ChargeCycle
+- `n`: ChargeCycle
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating","n":"1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ChargeCycle","n":"ChargeCycle","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 37. 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per enemy [Power]
-[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
-You cannot Recover [EnergyShield|Energy Shield] from Regeneration
-You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+### 37. ChargedSparks
 
-- Match score: `105`
-- `k`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per enemy [Power]
-[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
-You cannot Recover [EnergyShield|Energy Shield] from Regeneration
-You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
-- `n`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per enemy [Power]
-[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
-You cannot Recover [EnergyShield|Energy Shield] from Regeneration
-You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ChargedSparks
+- `n`: ChargedSparks
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per enemy [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","n":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per enemy [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ChargedSparks","n":"ChargedSparks","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 38. [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
+### 38. Charges
 
-- Match score: `105`
-- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
-- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Charges
+- `n`: Charges
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Charges","n":"Charges","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 39. [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
-have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+### 39. CharmGainLifeOnUse1
 
-- Match score: `105`
-- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
-have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
-- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
-have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse1
+- `n`: CharmGainLifeOnUse1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse1","n":"CharmGainLifeOnUse1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 40. [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
+### 40. CharmGainLifeOnUse2
 
-- Match score: `105`
-- `k`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
-- `n`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse2
+- `n`: CharmGainLifeOnUse2
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","n":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse2","n":"CharmGainLifeOnUse2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
 ```
 
-### 41. [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+### 41. CharmGainLifeOnUse3
 
-- Match score: `105`
-- `k`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
-- `n`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse3
+- `n`: CharmGainLifeOnUse3
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse3","n":"CharmGainLifeOnUse3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
 ```
 
-### 42. [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+### 42. CharmGainLifeOnUse4
 
-- Match score: `105`
-- `k`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
-- `n`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse4
+- `n`: CharmGainLifeOnUse4
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse4","n":"CharmGainLifeOnUse4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
 ```
 
-### 43. [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 43. CharmGainLifeOnUse5
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse5
+- `n`: CharmGainLifeOnUse5
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse5","n":"CharmGainLifeOnUse5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
 ```
 
-### 44. [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 44. CharmGainLifeOnUse6
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse6
+- `n`: CharmGainLifeOnUse6
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse6","n":"CharmGainLifeOnUse6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":58}
 ```
 
-### 45. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
+### 45. CharmGainLifeOnUse7
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
-- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse7
+- `n`: CharmGainLifeOnUse7
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse7","n":"CharmGainLifeOnUse7","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":67}
 ```
 
-### 46. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
+### 46. CharmGainLifeOnUse8
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
-- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CharmGainLifeOnUse8
+- `n`: CharmGainLifeOnUse8
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CharmGainLifeOnUse8","n":"CharmGainLifeOnUse8","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":76}
 ```
 
-### 47. [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+### 47. CitadelBossImproved
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CitadelBossImproved
+- `n`: CitadelBossImproved
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 48. [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+### 48. ContainsMapBoss
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ContainsMapBoss
+- `n`: ContainsMapBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 49. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
+### 49. CooldownRecovery
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CooldownRecovery
+- `n`: CooldownRecovery
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 50. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
+### 50. CorruptedBoss
 
-- Match score: `105`
-- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
-- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CorruptedBoss
+- `n`: CorruptedBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 51. [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
+### 51. CrestShield
 
-- Match score: `105`
-- `k`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
-- `n`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CrestShield
+- `n`: CrestShield
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","n":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CrestShield","n":"CrestShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 52. [ESRecharge|Energy Shield Recharge] starts when you are Stunned
+### 52. CullingStrike
 
-- Match score: `105`
-- `k`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
-- `n`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CullingStrike
+- `n`: CullingStrike
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","n":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CullingStrike","n":"CullingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 53. [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
+### 53. DeadlyMapBoss
 
-- Match score: `105`
-- `k`: [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
-- `n`: [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DeadlyMapBoss
+- `n`: DeadlyMapBoss
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt","n":"[FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 54. [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+### 54. DecimatingStrike
 
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
-- `n`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DecimatingStrike
+- `n`: DecimatingStrike
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","n":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DecimatingStrike","n":"DecimatingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 55. [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
+### 55. DefaultAttack
 
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
-- `n`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DefaultAttack
+- `n`: DefaultAttack
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances","n":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DefaultAttack","n":"DefaultAttack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 56. [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
+### 56. DefaultAttackDamage
 
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
-- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DefaultAttackDamage
+- `n`: DefaultAttackDamage
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DefaultAttackDamage","n":"DefaultAttackDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 57. [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
+### 57. DivineStrikes
 
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
-- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DivineStrikes
+- `n`: DivineStrikes
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DivineStrikes","n":"DivineStrikes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 58. [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
+### 58. EnemyStunThreshold
 
-- Match score: `105`
-- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
-- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: EnemyStunThreshold
+- `n`: EnemyStunThreshold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"EnemyStunThreshold","n":"EnemyStunThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 59. [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+### 59. EnergyShield
 
-- Match score: `105`
-- `k`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
-- `n`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: EnergyShield
+- `n`: EnergyShield
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","n":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"EnergyShield","n":"EnergyShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 60. [Melee] Skills that don't raise a Shield deal {0}% more Damage if you've [Block|Blocked] while using Supported Skills [Recently]
+### 60. Enraged
 
-- Match score: `105`
-- `k`: [Melee] Skills that don't raise a Shield deal {0}% more Damage if you've [Block|Blocked] while using Supported Skills [Recently]
-- `n`: [Melee] Skills that don't raise a Shield deal {0}% more Damage if you've [Block|Blocked] while using Supported Skills [Recently]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Enraged
+- `n`: Enraged
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Melee] Skills that don't raise a Shield deal {0}% more Damage if you've [Block|Blocked] while using Supported Skills [Recently]","n":"[Melee] Skills that don't raise a Shield deal {0}% more Damage if you've [Block|Blocked] while using Supported Skills [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Enraged","n":"Enraged","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 61. [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
+### 61. EquipArmour
 
-- Match score: `105`
-- `k`: [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
-- `n`: [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: EquipArmour
+- `n`: EquipArmour
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets","n":"[Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"EquipArmour","n":"EquipArmour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 62. [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+### 62. ESRecharge
 
-- Match score: `105`
-- `k`: [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
-- `n`: [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ESRecharge
+- `n`: ESRecharge
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","n":"[Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ESRecharge","n":"ESRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 63. [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+### 63. ESRechargeRate
 
-- Match score: `105`
-- `k`: [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
-- `n`: [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ESRechargeRate
+- `n`: ESRechargeRate
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","n":"[Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ESRechargeRate","n":"ESRechargeRate","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 64. [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
+### 64. Evasion
 
-- Match score: `105`
-- `k`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
-- `n`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Evasion
+- `n`: Evasion
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Evasion","n":"Evasion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 65. [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
+### 65. FasterESRechargeStart
 
-- Match score: `105`
-- `k`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
-- `n`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FasterESRechargeStart
+- `n`: FasterESRechargeStart
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FasterESRechargeStart","n":"FasterESRechargeStart","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 66. Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
+### 66. FinalStrike
 
-- Match score: `105`
-- `k`: Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
-- `n`: Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FinalStrike
+- `n`: FinalStrike
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]","n":"Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FinalStrike","n":"FinalStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 67. Attribute Passive Skills can instead grant 5% increased Damage
-Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
-Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
+### 67. FlaskChanceRechargeOnKill1
 
-- Match score: `105`
-- `k`: Attribute Passive Skills can instead grant 5% increased Damage
-Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
-Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
-- `n`: Attribute Passive Skills can instead grant 5% increased Damage
-Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
-Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill1
+- `n`: FlaskChanceRechargeOnKill1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","n":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
 ```
 
-### 68. Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
+### 68. FlaskChanceRechargeOnKill1
 
-- Match score: `105`
-- `k`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
-- `n`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill1
+- `n`: FlaskChanceRechargeOnKill1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","n":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
 ```
 
-### 69. Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
+### 69. FlaskChanceRechargeOnKill2
 
-- Match score: `105`
-- `k`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
-- `n`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill2
+- `n`: FlaskChanceRechargeOnKill2
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","n":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
 ```
 
-### 70. Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
+### 70. FlaskChanceRechargeOnKill2
 
-- Match score: `105`
-- `k`: Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
-- `n`: Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill2
+- `n`: FlaskChanceRechargeOnKill2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]","n":"Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
 ```
 
-### 71. Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
+### 71. FlaskChanceRechargeOnKill3
 
-- Match score: `105`
-- `k`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
-- `n`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill3
+- `n`: FlaskChanceRechargeOnKill3
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","n":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
 ```
 
-### 72. Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
+### 72. FlaskChanceRechargeOnKill3
 
-- Match score: `105`
-- `k`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
-- `n`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChanceRechargeOnKill3
+- `n`: FlaskChanceRechargeOnKill3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","n":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
 ```
 
-### 73. Every [Rage] also grants you {0}% increased Minion Attack Speed
+### 73. FlaskChargesAddedIncreasePercent1
 
-- Match score: `105`
-- `k`: Every [Rage] also grants you {0}% increased Minion Attack Speed
-- `n`: Every [Rage] also grants you {0}% increased Minion Attack Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent1
+- `n`: FlaskChargesAddedIncreasePercent1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Every [Rage] also grants you {0}% increased Minion Attack Speed","n":"Every [Rage] also grants you {0}% increased Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 74. Every [Rage] also grants you {0}% reduced Minion Attack Speed
+### 74. FlaskChargesAddedIncreasePercent1
 
-- Match score: `105`
-- `k`: Every [Rage] also grants you {0}% reduced Minion Attack Speed
-- `n`: Every [Rage] also grants you {0}% reduced Minion Attack Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent1
+- `n`: FlaskChargesAddedIncreasePercent1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Every [Rage] also grants you {0}% reduced Minion Attack Speed","n":"Every [Rage] also grants you {0}% reduced Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 75. Every five [Rage] also grants you {0}% increased Minion Attack Speed
+### 75. FlaskChargesAddedIncreasePercent2_
 
-- Match score: `105`
-- `k`: Every five [Rage] also grants you {0}% increased Minion Attack Speed
-- `n`: Every five [Rage] also grants you {0}% increased Minion Attack Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent2_
+- `n`: FlaskChargesAddedIncreasePercent2_
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Every five [Rage] also grants you {0}% increased Minion Attack Speed","n":"Every five [Rage] also grants you {0}% increased Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":13}
 ```
 
-### 76. Every five [Rage] also grants you {0}% reduced Minion Attack Speed
+### 76. FlaskChargesAddedIncreasePercent2_
 
-- Match score: `105`
-- `k`: Every five [Rage] also grants you {0}% reduced Minion Attack Speed
-- `n`: Every five [Rage] also grants you {0}% reduced Minion Attack Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent2_
+- `n`: FlaskChargesAddedIncreasePercent2_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Every five [Rage] also grants you {0}% reduced Minion Attack Speed","n":"Every five [Rage] also grants you {0}% reduced Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
 ```
 
-### 77. Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
+### 77. FlaskChargesAddedIncreasePercent3_
 
-- Match score: `105`
-- `k`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
-- `n`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent3_
+- `n`: FlaskChargesAddedIncreasePercent3_
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","n":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":33}
 ```
 
-### 78. Gain a Frenzy Charge when you Block [Attack] Damage
+### 78. FlaskChargesAddedIncreasePercent3_
 
-- Match score: `105`
-- `k`: Gain a Frenzy Charge when you Block [Attack] Damage
-- `n`: Gain a Frenzy Charge when you Block [Attack] Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent3_
+- `n`: FlaskChargesAddedIncreasePercent3_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Gain a Frenzy Charge when you Block [Attack] Damage","n":"Gain a Frenzy Charge when you Block [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":33}
 ```
 
-### 79. Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
+### 79. FlaskChargesAddedIncreasePercent4_
 
-- Match score: `105`
-- `k`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
-- `n`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent4_
+- `n`: FlaskChargesAddedIncreasePercent4_
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","n":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
 ```
 
-### 80. Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
+### 80. FlaskChargesAddedIncreasePercent4_
 
-- Match score: `105`
-- `k`: Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
-- `n`: Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent4_
+- `n`: FlaskChargesAddedIncreasePercent4_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit","n":"Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":48}
 ```
 
-### 81. Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
+### 81. FlaskChargesAddedIncreasePercent5__
 
-- Match score: `105`
-- `k`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
-- `n`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent5__
+- `n`: FlaskChargesAddedIncreasePercent5__
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit","n":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":63}
 ```
 
-### 82. Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
+### 82. FlaskChargesAddedIncreasePercent5__
 
-- Match score: `105`
-- `k`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
-- `n`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent5__
+- `n`: FlaskChargesAddedIncreasePercent5__
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills","n":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
 ```
 
-### 83. Ground Slam grants an Endurance Charge on Stun
+### 83. FlaskChargesAddedIncreasePercent6
 
-- Match score: `105`
-- `k`: Ground Slam grants an Endurance Charge on Stun
-- `n`: Ground Slam grants an Endurance Charge on Stun
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent6
+- `n`: FlaskChargesAddedIncreasePercent6
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Ground Slam grants an Endurance Charge on Stun","n":"Ground Slam grants an Endurance Charge on Stun","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":82}
 ```
 
-### 84. Ground Slam has a {0}% chance to grant an Endurance Charge when
-you Stun an Enemy
+### 84. FlaskChargesAddedIncreasePercent6
 
-- Match score: `105`
-- `k`: Ground Slam has a {0}% chance to grant an Endurance Charge when
-you Stun an Enemy
-- `n`: Ground Slam has a {0}% chance to grant an Endurance Charge when
-you Stun an Enemy
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesAddedIncreasePercent6
+- `n`: FlaskChargesAddedIncreasePercent6
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Ground Slam has a {0}% chance to grant an Endurance Charge when\nyou Stun an Enemy","n":"Ground Slam has a {0}% chance to grant an Endurance Charge when\nyou Stun an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
 ```
 
-### 85. Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
-[ESRechargeRate|Recharge Rate] at {0}% of their value
+### 85. FlaskChargesUsed1
 
-- Match score: `105`
-- `k`: Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
-[ESRechargeRate|Recharge Rate] at {0}% of their value
-- `n`: Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
-[ESRechargeRate|Recharge Rate] at {0}% of their value
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed1
+- `n`: FlaskChargesUsed1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]\n[ESRechargeRate|Recharge Rate] at {0}% of their value","n":"Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]\n[ESRechargeRate|Recharge Rate] at {0}% of their value","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 86. Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
+### 86. FlaskChargesUsed1
 
-- Match score: `105`
-- `k`: Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
-- `n`: Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed1
+- `n`: FlaskChargesUsed1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]","n":"Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 87. Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
+### 87. FlaskChargesUsed2
 
-- Match score: `105`
-- `k`: Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
-- `n`: Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed2
+- `n`: FlaskChargesUsed2
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant","n":"Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
 ```
 
-### 88. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
+### 88. FlaskChargesUsed2
 
-- Match score: `105`
-- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
-- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed2
+- `n`: FlaskChargesUsed2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":14}
 ```
 
-### 89. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
+### 89. FlaskChargesUsed3__
 
-- Match score: `105`
-- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
-- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed3__
+- `n`: FlaskChargesUsed3__
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":34}
 ```
 
-### 90. Life Recovery from [Flask|Flasks] also applies to Energy Shield
-30% less Life Recovery from [Flask|Flasks]
+### 90. FlaskChargesUsed3__
 
-- Match score: `105`
-- `k`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
-30% less Life Recovery from [Flask|Flasks]
-- `n`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
-30% less Life Recovery from [Flask|Flasks]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed3__
+- `n`: FlaskChargesUsed3__
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","n":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
 ```
 
-### 91. Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 91. FlaskChargesUsed4__
 
-- Match score: `105`
-- `k`: Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `n`: Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed4__
+- `n`: FlaskChargesUsed4__
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":49}
 ```
 
-### 92. Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 92. FlaskChargesUsed4__
 
-- Match score: `105`
-- `k`: Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `n`: Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed4__
+- `n`: FlaskChargesUsed4__
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":49}
 ```
 
-### 93. More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
+### 93. FlaskChargesUsed5
 
-- Match score: `105`
-- `k`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
-- `n`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed5
+- `n`: FlaskChargesUsed5
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","n":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":64}
 ```
 
-### 94. Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+### 94. FlaskChargesUsed5
 
-- Match score: `105`
-- `k`: Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
-- `n`: Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed5
+- `n`: FlaskChargesUsed5
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 95. Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+### 95. FlaskChargesUsed6
 
-- Match score: `105`
-- `k`: Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
-- `n`: Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed6
+- `n`: FlaskChargesUsed6
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":83}
 ```
 
-### 96. Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 96. FlaskChargesUsed6
 
-- Match score: `105`
-- `k`: Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskChargesUsed6
+- `n`: FlaskChargesUsed6
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
 ```
 
-### 97. Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
+### 97. FlaskExtraCharges1
 
-- Match score: `105`
-- `k`: Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges1
+- `n`: FlaskExtraCharges1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 98. Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+### 98. FlaskExtraCharges1
 
-- Match score: `105`
-- `k`: Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges1
+- `n`: FlaskExtraCharges1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 99. Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 99. FlaskExtraCharges2__
 
-- Match score: `105`
-- `k`: Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges2__
+- `n`: FlaskExtraCharges2__
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":12}
 ```
 
-### 100. Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
+### 100. FlaskExtraCharges2__
 
-- Match score: `105`
-- `k`: Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges2__
+- `n`: FlaskExtraCharges2__
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":12}
 ```
 
-### 101. Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+### 101. FlaskExtraCharges3_
 
-- Match score: `105`
-- `k`: Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
-- `n`: Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges3_
+- `n`: FlaskExtraCharges3_
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":32}
 ```
 
-### 102. Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
+### 102. FlaskExtraCharges3_
 
-- Match score: `105`
-- `k`: Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
-- `n`: Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges3_
+- `n`: FlaskExtraCharges3_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","n":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":32}
 ```
 
-### 103. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
+### 103. FlaskExtraCharges4__
 
-- Match score: `105`
-- `k`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
-- `n`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges4__
+- `n`: FlaskExtraCharges4__
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","n":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
 ```
 
-### 104. Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
+### 104. FlaskExtraCharges4__
 
-- Match score: `105`
-- `k`: Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
-- `n`: Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges4__
+- `n`: FlaskExtraCharges4__
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","n":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
 ```
 
-### 105. Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
+### 105. FlaskExtraCharges5
 
-- Match score: `105`
-- `k`: Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
-- `n`: Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges5
+- `n`: FlaskExtraCharges5
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","n":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":62}
 ```
 
-### 106. Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+### 106. FlaskExtraCharges5
 
-- Match score: `105`
-- `k`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
-- `n`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges5
+- `n`: FlaskExtraCharges5
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","n":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":62}
 ```
 
-### 107. Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
+### 107. FlaskExtraCharges6
 
-- Match score: `105`
-- `k`: Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
-- `n`: Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges6
+- `n`: FlaskExtraCharges6
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":81}
 ```
 
-### 108. Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
+### 108. FlaskExtraCharges6
 
-- Match score: `105`
-- `k`: Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
-- `n`: Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraCharges6
+- `n`: FlaskExtraCharges6
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
 ```
 
-### 109. Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
+### 109. FlaskExtraLifeCostsMana1
 
-- Match score: `105`
-- `k`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
-- `n`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana1
+- `n`: FlaskExtraLifeCostsMana1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","n":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraLifeCostsMana1","n":"FlaskExtraLifeCostsMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
 ```
 
-### 110. Socketed Gems are Supported by Level {0} Endurance Charge on [Melee] Stun
+### 110. FlaskExtraLifeCostsMana2
 
-- Match score: `105`
-- `k`: Socketed Gems are Supported by Level {0} Endurance Charge on [Melee] Stun
-- `n`: Socketed Gems are Supported by Level {0} Endurance Charge on [Melee] Stun
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana2
+- `n`: FlaskExtraLifeCostsMana2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Socketed Gems are Supported by Level {0} Endurance Charge on [Melee] Stun","n":"Socketed Gems are Supported by Level {0} Endurance Charge on [Melee] Stun","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraLifeCostsMana2","n":"FlaskExtraLifeCostsMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
 ```
 
-### 111. Supported [Warcry|Warcries] consume up to {0} [Rage], causing [Attack|Attacks] [Empowered] by them to deal {1}% more damage
+### 111. FlaskExtraLifeCostsMana3
 
-- Match score: `105`
-- `k`: Supported [Warcry|Warcries] consume up to {0} [Rage], causing [Attack|Attacks] [Empowered] by them to deal {1}% more damage
-- `n`: Supported [Warcry|Warcries] consume up to {0} [Rage], causing [Attack|Attacks] [Empowered] by them to deal {1}% more damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana3
+- `n`: FlaskExtraLifeCostsMana3
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Supported [Warcry|Warcries] consume up to {0} [Rage], causing [Attack|Attacks] [Empowered] by them to deal {1}% more damage","n":"Supported [Warcry|Warcries] consume up to {0} [Rage], causing [Attack|Attacks] [Empowered] by them to deal {1}% more damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraLifeCostsMana3","n":"FlaskExtraLifeCostsMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
 ```
 
-### 112. Supported [Warcry|Warcries] spend {0} [Rage] to bypass their Cooldown, instead of an [Charges|Endurance Charge]
+### 112. FlaskExtraLifeCostsMana4
 
-- Match score: `105`
-- `k`: Supported [Warcry|Warcries] spend {0} [Rage] to bypass their Cooldown, instead of an [Charges|Endurance Charge]
-- `n`: Supported [Warcry|Warcries] spend {0} [Rage] to bypass their Cooldown, instead of an [Charges|Endurance Charge]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana4
+- `n`: FlaskExtraLifeCostsMana4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Supported [Warcry|Warcries] spend {0} [Rage] to bypass their Cooldown, instead of an [Charges|Endurance Charge]","n":"Supported [Warcry|Warcries] spend {0} [Rage] to bypass their Cooldown, instead of an [Charges|Endurance Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraLifeCostsMana4","n":"FlaskExtraLifeCostsMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 113. Supported Skills have {0}% increased Attack Speed per 5 [Rage]
+### 113. FlaskExtraLifeCostsMana5_
 
-- Match score: `105`
-- `k`: Supported Skills have {0}% increased Attack Speed per 5 [Rage]
-- `n`: Supported Skills have {0}% increased Attack Speed per 5 [Rage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraLifeCostsMana5_
+- `n`: FlaskExtraLifeCostsMana5_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Supported Skills have {0}% increased Attack Speed per 5 [Rage]","n":"Supported Skills have {0}% increased Attack Speed per 5 [Rage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraLifeCostsMana5_","n":"FlaskExtraLifeCostsMana5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
 ```
 
-### 114. Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 450 [Armour]
+### 114. FlaskExtraManaCostsLife1
 
-- Match score: `105`
-- `k`: Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 450 [Armour]
-- `n`: Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 450 [Armour]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife1
+- `n`: FlaskExtraManaCostsLife1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 450 [Armour]","n":"Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 450 [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraManaCostsLife1","n":"FlaskExtraManaCostsLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
 ```
 
-### 115. Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 700 [Armour]
+### 115. FlaskExtraManaCostsLife2
 
-- Match score: `105`
-- `k`: Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 700 [Armour]
-- `n`: Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 700 [Armour]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife2
+- `n`: FlaskExtraManaCostsLife2
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 700 [Armour]","n":"Tectonic Slam and Infernal Blow deal {0}% increased [Attack] Damage per 700 [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraManaCostsLife2","n":"FlaskExtraManaCostsLife2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
 ```
 
-### 116. Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with 285% more [Attack] Speed
+### 116. FlaskExtraManaCostsLife3_
 
-- Match score: `105`
-- `k`: Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with 285% more [Attack] Speed
-- `n`: Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with 285% more [Attack] Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife3_
+- `n`: FlaskExtraManaCostsLife3_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with 285% more [Attack] Speed","n":"Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with 285% more [Attack] Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraManaCostsLife3_","n":"FlaskExtraManaCostsLife3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
 ```
 
-### 117. Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with 285% more [Attack] Speed
+### 117. FlaskExtraManaCostsLife4
 
-- Match score: `105`
-- `k`: Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with 285% more [Attack] Speed
-- `n`: Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with 285% more [Attack] Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife4
+- `n`: FlaskExtraManaCostsLife4
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with 285% more [Attack] Speed","n":"Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with 285% more [Attack] Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraManaCostsLife4","n":"FlaskExtraManaCostsLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 118. Trigger Level {0} Tawhoa's Chosen when you [Attack] with a Non-Vaal Slam or Strike Skill near an Enemy
+### 118. FlaskExtraManaCostsLife5_
 
-- Match score: `105`
-- `k`: Trigger Level {0} Tawhoa's Chosen when you [Attack] with a Non-Vaal Slam or Strike Skill near an Enemy
-- `n`: Trigger Level {0} Tawhoa's Chosen when you [Attack] with a Non-Vaal Slam or Strike Skill near an Enemy
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskExtraManaCostsLife5_
+- `n`: FlaskExtraManaCostsLife5_
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Trigger Level {0} Tawhoa's Chosen when you [Attack] with a Non-Vaal Slam or Strike Skill near an Enemy","n":"Trigger Level {0} Tawhoa's Chosen when you [Attack] with a Non-Vaal Slam or Strike Skill near an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskExtraManaCostsLife5_","n":"FlaskExtraManaCostsLife5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
 ```
 
-### 119. Uninterrupted [ESRecharge|Energy Shield Recharge] when [Stun|Stunned]@{0}s
+### 119. FlaskFillChargesPerMinute1
 
-- Match score: `105`
-- `k`: Uninterrupted [ESRecharge|Energy Shield Recharge] when [Stun|Stunned]@{0}s
-- `n`: Uninterrupted [ESRecharge|Energy Shield Recharge] when [Stun|Stunned]@{0}s
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskFillChargesPerMinute1
+- `n`: FlaskFillChargesPerMinute1
+- `cat`: pob_mod_charm
+- `src`: pob_data_poe2/ModCharm.json
 
 ```json
-{"k":"Uninterrupted [ESRecharge|Energy Shield Recharge] when [Stun|Stunned]@{0}s","n":"Uninterrupted [ESRecharge|Energy Shield Recharge] when [Stun|Stunned]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
 ```
 
-### 120. Viper Strike and Pestilent Strike deal {0}% increased [Attack] Damage per Frenzy Charge
+### 120. FlaskFillChargesPerMinute1
 
-- Match score: `105`
-- `k`: Viper Strike and Pestilent Strike deal {0}% increased [Attack] Damage per Frenzy Charge
-- `n`: Viper Strike and Pestilent Strike deal {0}% increased [Attack] Damage per Frenzy Charge
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FlaskFillChargesPerMinute1
+- `n`: FlaskFillChargesPerMinute1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"Viper Strike and Pestilent Strike deal {0}% increased [Attack] Damage per Frenzy Charge","n":"Viper Strike and Pestilent Strike deal {0}% increased [Attack] Damage per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
 ```
 
 ## Index match summary

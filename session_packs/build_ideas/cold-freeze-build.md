@@ -1,11 +1,11 @@
 # Build Idea Pack — Cold Freeze Build
 
-- Generated UTC: `2026-12-11T03:23:35+00:00`
+- Generated UTC: `2026-12-12T03:21:17+00:00`
 - Idea slug: `cold-freeze-build`
 - Purpose: Engineer a cold/freeze/shatter build for safe clear and controlled bossing.
 - Keywords: `cold, freeze, frozen, chill, chilled, shatter, ice, glacial, frost, exposure, penetration, ailment, elemental, critical, crit, herald, spirit, support, resistance, monk, sorceress`
 - Max matched records per index: `120`
-- Total included matches: `741`
+- Total included matches: `743`
 
 
 ## Claude usage rules
@@ -2942,7 +2942,35 @@ _No keyword matches in this index._
 {"k":"CGESpiritTurtleChilledGround","n":"CGESpiritTurtleChilledGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 3. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
+### 3. Metadata/Items/Gems/SupportGemColdPenetration
+
+- Match score: `115`
+- `k`: Metadata/Items/Gems/SupportGemColdPenetration
+- `n`: Metadata/Items/Gems/SupportGemColdPenetration
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["support","lightning","cold","fire"]
+- `base`: {"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemColdPenetration","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemColdPenetration","n":"Metadata/Items/Gems/SupportGemColdPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemColdPenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
+```
+
+### 4. Metadata/Items/Gems/SupportGemElementalPenetration
+
+- Match score: `115`
+- `k`: Metadata/Items/Gems/SupportGemElementalPenetration
+- `n`: Metadata/Items/Gems/SupportGemElementalPenetration
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["support","lightning","cold","fire"]
+- `base`: {"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemElementalPenetration","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemElementalPenetration","n":"Metadata/Items/Gems/SupportGemElementalPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemElementalPenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
+```
+
+### 5. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
 
 - Match score: `105`
 - `k`: maximum_added_cold_damage_vs_chilled_enemies
@@ -2954,7 +2982,7 @@ _No keyword matches in this index._
 {"k":"maximum_added_cold_damage_vs_chilled_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMax","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
 ```
 
-### 4. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
+### 6. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
 
 - Match score: `105`
 - `k`: minimum_added_cold_damage_vs_chilled_enemies
@@ -2966,7 +2994,7 @@ _No keyword matches in this index._
 {"k":"minimum_added_cold_damage_vs_chilled_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMin","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
 ```
 
-### 5. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
+### 7. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
 
 - Match score: `105`
 - `k`: inflict_exposure_for_x_ms_on_cold_crit
@@ -2978,7 +3006,7 @@ _No keyword matches in this index._
 {"k":"inflict_exposure_for_x_ms_on_cold_crit","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ExposureDuration","type":"BASE","1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}},{"flags":0,"keywordFlags":0,"name":"InflictExposure","type":"FLAG","value":true,"1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}}]}
 ```
 
-### 6. [{'flags': 4, 'keywordFlags': 0, 'name': 'EnemyFreezeChance', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
+### 8. [{'flags': 4, 'keywordFlags': 0, 'name': 'EnemyFreezeChance', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
 
 - Match score: `105`
 - `k`: additional_chance_to_freeze_chilled_enemies_%
@@ -2990,7 +3018,7 @@ _No keyword matches in this index._
 {"k":"additional_chance_to_freeze_chilled_enemies_%","n":"[{'flags': 4, 'keywordFlags': 0, 'name': 'EnemyFreezeChance', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":4,"keywordFlags":0,"name":"EnemyFreezeChance","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
 ```
 
-### 7. Metadata/Items/Gems/SupportGemBlazingCritical
+### 9. Metadata/Items/Gems/SupportGemBlazingCritical
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemBlazingCritical
@@ -3004,7 +3032,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBlazingCritical","n":"Metadata/Items/Gems/SupportGemBlazingCritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Blazing Critical","id":"Metadata/Items/Gems/SupportGemBlazingCritical","release_state":"released"},"tags":["support","attack","fire","duration"]}
 ```
 
-### 8. Metadata/Items/Gems/SupportGemColdExposure
+### 10. Metadata/Items/Gems/SupportGemColdExposure
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemColdExposure
@@ -3018,21 +3046,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemColdExposure","n":"Metadata/Items/Gems/SupportGemColdExposure","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Cold Exposure","id":"Metadata/Items/Gems/SupportGemColdExposure","release_state":"released"},"tags":["support","cold","duration"]}
 ```
 
-### 9. Metadata/Items/Gems/SupportGemColdPenetration
-
-- Match score: `105`
-- `k`: Metadata/Items/Gems/SupportGemColdPenetration
-- `n`: Metadata/Items/Gems/SupportGemColdPenetration
-- `cat`: repoe_skill_gems
-- `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","cold"]
-- `base`: {"display_name":"Cold Penetration","id":"Metadata/Items/Gems/SupportGemColdPenetration","release_state":"released"}
-
-```json
-{"k":"Metadata/Items/Gems/SupportGemColdPenetration","n":"Metadata/Items/Gems/SupportGemColdPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Cold Penetration","id":"Metadata/Items/Gems/SupportGemColdPenetration","release_state":"released"},"tags":["support","cold"]}
-```
-
-### 10. Metadata/Items/Gems/SupportGemInevitableCritical
+### 11. Metadata/Items/Gems/SupportGemInevitableCritical
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemInevitableCritical
@@ -3040,13 +3054,13 @@ _No keyword matches in this index._
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
 - `tags`: ["support"]
-- `base`: {"display_name":"Inexorable Critical I","id":"Metadata/Items/Gems/SupportGemInevitableCritical","release_state":"released"}
+- `base`: {"display_name":"Inexorable Critical","id":"Metadata/Items/Gems/SupportGemInevitableCritical","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemInevitableCritical","n":"Metadata/Items/Gems/SupportGemInevitableCritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Inexorable Critical I","id":"Metadata/Items/Gems/SupportGemInevitableCritical","release_state":"released"},"tags":["support"]}
+{"k":"Metadata/Items/Gems/SupportGemInevitableCritical","n":"Metadata/Items/Gems/SupportGemInevitableCritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Inexorable Critical","id":"Metadata/Items/Gems/SupportGemInevitableCritical","release_state":"released"},"tags":["support"]}
 ```
 
-### 11. Metadata/Items/Gems/SupportGemInevitableCriticalTwo
+### 12. Metadata/Items/Gems/SupportGemInevitableCriticalTwo
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemInevitableCriticalTwo
@@ -3054,13 +3068,13 @@ _No keyword matches in this index._
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
 - `tags`: ["support"]
-- `base`: {"display_name":"Inexorable Critical II","id":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","release_state":"released"}
+- `base`: {"display_name":"Avowed Inexorable Critical","id":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","n":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Inexorable Critical II","id":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","release_state":"released"},"tags":["support"]}
+{"k":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","n":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Avowed Inexorable Critical","id":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","release_state":"released"},"tags":["support"]}
 ```
 
-### 12. Metadata/Items/Gems/SupportGemPinpointCritical
+### 13. Metadata/Items/Gems/SupportGemPinpointCritical
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemPinpointCritical
@@ -3074,7 +3088,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemPinpointCritical","n":"Metadata/Items/Gems/SupportGemPinpointCritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Pinpoint Critical","id":"Metadata/Items/Gems/SupportGemPinpointCritical","release_state":"released"},"tags":["support"]}
 ```
 
-### 13. Metadata/Items/Gems/SupportGemSupercritical
+### 14. Metadata/Items/Gems/SupportGemSupercritical
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemSupercritical
@@ -3088,105 +3102,119 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSupercritical","n":"Metadata/Items/Gems/SupportGemSupercritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Supercritical","id":"Metadata/Items/Gems/SupportGemSupercritical","release_state":"released"},"tags":["support"]}
 ```
 
-### 14. SupportBlazingCriticalPlayer
+### 15. SupportBlazingCriticalPlayer
 
 - Match score: `105`
 - `k`: SupportBlazingCriticalPlayer
 - `n`: SupportBlazingCriticalPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportBlazingCriticalPlayer","n":"SupportBlazingCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportBlazingCriticalPlayer","n":"SupportBlazingCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 15. SupportChillingIcePlayer
+### 16. SupportChillingIcePlayer
 
 - Match score: `105`
 - `k`: SupportChillingIcePlayer
 - `n`: SupportChillingIcePlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["CreatesGroundEffect"],"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["CreatesGroundEffect"],"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportChillingIcePlayer","n":"SupportChillingIcePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["CreatesGroundEffect"],"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportChillingIcePlayer","n":"SupportChillingIcePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["CreatesGroundEffect"],"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 16. SupportColdExposurePlayer
+### 17. SupportColdExposurePlayer
 
 - Match score: `105`
 - `k`: SupportColdExposurePlayer
 - `n`: SupportColdExposurePlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportColdExposurePlayer","n":"SupportColdExposurePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportColdExposurePlayer","n":"SupportColdExposurePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 17. SupportColdPenetrationPlayer
+### 18. SupportColdPenetrationPlayer
 
 - Match score: `105`
 - `k`: SupportColdPenetrationPlayer
 - `n`: SupportColdPenetrationPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportColdPenetrationPlayer","n":"SupportColdPenetrationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportColdPenetrationPlayer","n":"SupportColdPenetrationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 18. SupportIncreasedCriticalDamagePlayer
+### 19. SupportElementalPenetrationPlayer
+
+- Match score: `105`
+- `k`: SupportElementalPenetrationPlayer
+- `n`: SupportElementalPenetrationPlayer
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `is_support`: True
+
+```json
+{"k":"SupportElementalPenetrationPlayer","n":"SupportElementalPenetrationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+```
+
+### 20. SupportIncreasedCriticalDamagePlayer
 
 - Match score: `105`
 - `k`: SupportIncreasedCriticalDamagePlayer
 - `n`: SupportIncreasedCriticalDamagePlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportIncreasedCriticalDamagePlayer","n":"SupportIncreasedCriticalDamagePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportIncreasedCriticalDamagePlayer","n":"SupportIncreasedCriticalDamagePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 19. SupportInevitableCriticalsPlayer
+### 21. SupportInevitableCriticalsPlayer
 
 - Match score: `105`
 - `k`: SupportInevitableCriticalsPlayer
 - `n`: SupportInevitableCriticalsPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportInevitableCriticalsPlayer","n":"SupportInevitableCriticalsPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportInevitableCriticalsPlayer","n":"SupportInevitableCriticalsPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 20. SupportInevitableCriticalsPlayerTwo
+### 22. SupportInevitableCriticalsPlayerTwo
 
 - Match score: `105`
 - `k`: SupportInevitableCriticalsPlayerTwo
 - `n`: SupportInevitableCriticalsPlayerTwo
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportInevitableCriticalsPlayerTwo","n":"SupportInevitableCriticalsPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportInevitableCriticalsPlayerTwo","n":"SupportInevitableCriticalsPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 21. SupportMetaCastOnElementalAilmentPlayer
+### 23. SupportMetaCastOnElementalAilmentPlayer
 
 - Match score: `105`
 - `k`: SupportMetaCastOnElementalAilmentPlayer
@@ -3200,21 +3228,21 @@ _No keyword matches in this index._
 {"k":"SupportMetaCastOnElementalAilmentPlayer","n":"SupportMetaCastOnElementalAilmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Triggered"],"allowed_types":["Spell","Triggerable","AND"],"excluded_types":["InbuiltTrigger"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 22. SupportPinpointCriticalPlayer
+### 24. SupportPinpointCriticalPlayer
 
 - Match score: `105`
 - `k`: SupportPinpointCriticalPlayer
 - `n`: SupportPinpointCriticalPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportPinpointCriticalPlayer","n":"SupportPinpointCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Damage","Attack","CrossbowAmmoSkill"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportPinpointCriticalPlayer","n":"SupportPinpointCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 23. TriggeredSupportFrozenSpiteIceFragmentPlayer
+### 25. TriggeredSupportFrozenSpiteIceFragmentPlayer
 
 - Match score: `105`
 - `k`: TriggeredSupportFrozenSpiteIceFragmentPlayer
@@ -3227,7 +3255,7 @@ _No keyword matches in this index._
 {"k":"TriggeredSupportFrozenSpiteIceFragmentPlayer","n":"TriggeredSupportFrozenSpiteIceFragmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 24. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotElectrocute', 'type': 'FLAG', 'value': True}]
+### 26. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotElectrocute', 'type': 'FLAG', 'value': True}]
 
 - Match score: `90`
 - `k`: cannot_inflict_elemental_ailments
@@ -3239,7 +3267,7 @@ _No keyword matches in this index._
 {"k":"cannot_inflict_elemental_ailments","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotElectrocute', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CannotShock","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotChill","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotFreeze","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotIgnite","type":"FLAG","value":true},{"flags":0,"keywordFlags":0...[trimmed]
 ```
 
-### 25. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]
+### 27. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]
 
 - Match score: `90`
 - `k`: cold_ailment_duration_+%
@@ -3251,7 +3279,7 @@ _No keyword matches in this index._
 {"k":"cold_ailment_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyChillDuration","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyFreezeDuration","type":"INC"}]}
 ```
 
-### 26. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
+### 28. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
 
 - Match score: `90`
 - `k`: cold_ailment_effect_+%
@@ -3263,7 +3291,7 @@ _No keyword matches in this index._
 {"k":"cold_ailment_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyChillMagnitude","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyFreezeBuildup","type":"INC"}]}
 ```
 
-### 27. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 29. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `90`
 - `k`: skill_base_oil_exposure_-_to_total_elemental_resistance
@@ -3275,21 +3303,63 @@ _No keyword matches in this index._
 {"k":"skill_base_oil_exposure_-_to_total_elemental_resistance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 28. SupportHoarfrostPlayer
+### 30. Metadata/Items/Gems/SupportGemFirePenetration
+
+- Match score: `90`
+- `k`: Metadata/Items/Gems/SupportGemFirePenetration
+- `n`: Metadata/Items/Gems/SupportGemFirePenetration
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["support","lightning","cold","fire"]
+- `base`: {"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemFirePenetration","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemFirePenetration","n":"Metadata/Items/Gems/SupportGemFirePenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemFirePenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
+```
+
+### 31. Metadata/Items/Gems/SupportGemLightningPenetration
+
+- Match score: `90`
+- `k`: Metadata/Items/Gems/SupportGemLightningPenetration
+- `n`: Metadata/Items/Gems/SupportGemLightningPenetration
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["support","lightning","cold","fire"]
+- `base`: {"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemLightningPenetration","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemLightningPenetration","n":"Metadata/Items/Gems/SupportGemLightningPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemLightningPenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
+```
+
+### 32. SupportHoarfrostPlayer
 
 - Match score: `90`
 - `k`: SupportHoarfrostPlayer
 - `n`: SupportHoarfrostPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["Duration","Damage","Cold","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":null,"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["Duration","Hit","Cold","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":null,"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportHoarfrostPlayer","n":"SupportHoarfrostPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration","Damage","Cold","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportHoarfrostPlayer","n":"SupportHoarfrostPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration","Hit","Cold","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 29. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}]
+### 33. SupportSevirasMalicePlayer
+
+- Match score: `90`
+- `k`: SupportSevirasMalicePlayer
+- `n`: SupportSevirasMalicePlayer
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false}
+- `is_support`: True
+
+```json
+{"k":"SupportSevirasMalicePlayer","n":"SupportSevirasMalicePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+```
+
+### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}]
 
 - Match score: `80`
 - `k`: cannot_inflict_status_ailments
@@ -3301,7 +3371,7 @@ _No keyword matches in this index._
 {"k":"cannot_inflict_status_ailments","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CannotShock","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotChill","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotFreeze","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotIgnite","type":"FLAG","value":true}]}
 ```
 
-### 30. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]
+### 35. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: base_reduce_enemy_cold_resistance_%
@@ -3313,7 +3383,7 @@ _No keyword matches in this index._
 {"k":"base_reduce_enemy_cold_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdPenetration","type":"BASE"}]}
 ```
 
-### 31. [{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
+### 36. [{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
 
 - Match score: `80`
 - `k`: critical_ailment_dot_multiplier_+
@@ -3325,7 +3395,7 @@ _No keyword matches in this index._
 {"k":"critical_ailment_dot_multiplier_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DotMultiplier","type":"BASE","1":{"type":"Condition","var":"CriticalStrike"}}]}
 ```
 
-### 32. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
+### 37. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: base_penetrate_elemental_resistances_%
@@ -3337,7 +3407,7 @@ _No keyword matches in this index._
 {"k":"base_penetrate_elemental_resistances_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ElementalPenetration","type":"BASE"}]}
 ```
 
-### 33. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
+### 38. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: reduce_enemy_elemental_resistance_%
@@ -3349,7 +3419,7 @@ _No keyword matches in this index._
 {"k":"reduce_enemy_elemental_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ElementalPenetration","type":"BASE"}]}
 ```
 
-### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
+### 39. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
 
 - Match score: `80`
 - `k`: non_damaging_ailment_effect_+%
@@ -3361,7 +3431,7 @@ _No keyword matches in this index._
 {"k":"non_damaging_ailment_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyChillMagnitude","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyShockMagnitude","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyFreezeBuildup","type":"INC"}]}
 ```
 
-### 35. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 40. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `80`
 - `k`: active_skill_all_elemental_exposure_magnitude
@@ -3373,7 +3443,7 @@ _No keyword matches in this index._
 {"k":"active_skill_all_elemental_exposure_magnitude","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 36. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]
+### 41. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]
 
 - Match score: `80`
 - `k`: supported_elemental_skill_gem_level_+
@@ -3385,7 +3455,7 @@ _No keyword matches in this index._
 {"k":"supported_elemental_skill_gem_level_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SupportedGemProperty","type":"LIST","value":{"key":"level","keyword":"grants_active_skill"},"1":{"gemTagList":["Lightning","Cold","Fire"],"type":"GemTag"}}]}
 ```
 
-### 37. Blazing Critical
+### 42. Blazing Critical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemBlazingCriticalSupport
@@ -3398,7 +3468,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemBlazingCriticalSupport","n":"Blazing Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"attack":true,"duration":true,"fire":true,"support":true}}
 ```
 
-### 38. Cast on Elemental Ailment
+### 43. Cast on Elemental Ailment
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemCastOnElementalAilment
@@ -3411,7 +3481,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","n":"Cast on Elemental Ailment","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"cold":true,"fire":true,"grants_active_skill":true,"intelligence":true,"lightning":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 39. CGEIceWendigoColdBreath
+### 44. CGEIceWendigoColdBreath
 
 - Match score: `80`
 - `k`: CGEIceWendigoColdBreath
@@ -3424,7 +3494,7 @@ _No keyword matches in this index._
 {"k":"CGEIceWendigoColdBreath","n":"CGEIceWendigoColdBreath","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 40. ChilledGroundBurstWaterDjinn
+### 45. ChilledGroundBurstWaterDjinn
 
 - Match score: `80`
 - `k`: ChilledGroundBurstWaterDjinn
@@ -3437,7 +3507,7 @@ _No keyword matches in this index._
 {"k":"ChilledGroundBurstWaterDjinn","n":"ChilledGroundBurstWaterDjinn","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 41. ChilledGroundOasisConvertWaterDjinn
+### 46. ChilledGroundOasisConvertWaterDjinn
 
 - Match score: `80`
 - `k`: ChilledGroundOasisConvertWaterDjinn
@@ -3450,7 +3520,7 @@ _No keyword matches in this index._
 {"k":"ChilledGroundOasisConvertWaterDjinn","n":"ChilledGroundOasisConvertWaterDjinn","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 42. Cold Exposure
+### 47. Cold Exposure
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemColdExposureSupport
@@ -3463,7 +3533,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemColdExposureSupport","n":"Cold Exposure","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"duration":true,"support":true}}
 ```
 
-### 43. Cold Penetration
+### 48. Cold Penetration
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemColdPenetrationSupport
@@ -3476,7 +3546,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemColdPenetrationSupport","n":"Cold Penetration","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"support":true}}
 ```
 
-### 44. DeliriumDemonColdIceGround
+### 49. DeliriumDemonColdIceGround
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceGround
@@ -3489,7 +3559,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceGround","n":"DeliriumDemonColdIceGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. DeliriumDemonColdIceGroundUnique
+### 50. DeliriumDemonColdIceGroundUnique
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceGroundUnique
@@ -3502,7 +3572,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceGroundUnique","n":"DeliriumDemonColdIceGroundUnique","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 46. DeliriumDemonColdIceSpikes
+### 51. DeliriumDemonColdIceSpikes
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceSpikes
@@ -3515,7 +3585,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceSpikes","n":"DeliriumDemonColdIceSpikes","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 47. DeliriumDemonColdIceSpikeShards
+### 52. DeliriumDemonColdIceSpikeShards
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceSpikeShards
@@ -3528,7 +3598,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceSpikeShards","n":"DeliriumDemonColdIceSpikeShards","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 48. DeliriumDemonColdIceSpikeShardsUnique
+### 53. DeliriumDemonColdIceSpikeShardsUnique
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceSpikeShardsUnique
@@ -3541,7 +3611,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceSpikeShardsUnique","n":"DeliriumDemonColdIceSpikeShardsUnique","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 49. DeliriumDemonColdIceSpikesUnique
+### 54. DeliriumDemonColdIceSpikesUnique
 
 - Match score: `80`
 - `k`: DeliriumDemonColdIceSpikesUnique
@@ -3554,7 +3624,7 @@ _No keyword matches in this index._
 {"k":"DeliriumDemonColdIceSpikesUnique","n":"DeliriumDemonColdIceSpikesUnique","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 50. EASIceWendigoColdBreath
+### 55. EASIceWendigoColdBreath
 
 - Match score: `80`
 - `k`: EASIceWendigoColdBreath
@@ -3567,7 +3637,7 @@ _No keyword matches in this index._
 {"k":"EASIceWendigoColdBreath","n":"EASIceWendigoColdBreath","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 51. EASIceWendigoColdHyperNova
+### 56. EASIceWendigoColdHyperNova
 
 - Match score: `80`
 - `k`: EASIceWendigoColdHyperNova
@@ -3580,7 +3650,7 @@ _No keyword matches in this index._
 {"k":"EASIceWendigoColdHyperNova","n":"EASIceWendigoColdHyperNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 52. EASTwilightOfficerFrozenLegion
+### 57. EASTwilightOfficerFrozenLegion
 
 - Match score: `80`
 - `k`: EASTwilightOfficerFrozenLegion
@@ -3593,7 +3663,7 @@ _No keyword matches in this index._
 {"k":"EASTwilightOfficerFrozenLegion","n":"EASTwilightOfficerFrozenLegion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 53. EASTwilightOfficerWarCryCold
+### 58. EASTwilightOfficerWarCryCold
 
 - Match score: `80`
 - `k`: EASTwilightOfficerWarCryCold
@@ -3606,7 +3676,7 @@ _No keyword matches in this index._
 {"k":"EASTwilightOfficerWarCryCold","n":"EASTwilightOfficerWarCryCold","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 54. EASVoodooKingCritterSacrifice
+### 59. EASVoodooKingCritterSacrifice
 
 - Match score: `80`
 - `k`: EASVoodooKingCritterSacrifice
@@ -3619,7 +3689,7 @@ _No keyword matches in this index._
 {"k":"EASVoodooKingCritterSacrifice","n":"EASVoodooKingCritterSacrifice","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 55. FrostboltRogueExileSorceress2
+### 60. FrostboltRogueExileSorceress2
 
 - Match score: `80`
 - `k`: FrostboltRogueExileSorceress2
@@ -3632,7 +3702,7 @@ _No keyword matches in this index._
 {"k":"FrostboltRogueExileSorceress2","n":"FrostboltRogueExileSorceress2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 56. FrostBombExileMonk2
+### 61. FrostBombExileMonk2
 
 - Match score: `80`
 - `k`: FrostBombExileMonk2
@@ -3645,7 +3715,7 @@ _No keyword matches in this index._
 {"k":"FrostBombExileMonk2","n":"FrostBombExileMonk2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 57. GAScientist4IceWallShatter
+### 62. GAScientist4IceWallShatter
 
 - Match score: `80`
 - `k`: GAScientist4IceWallShatter
@@ -3658,7 +3728,7 @@ _No keyword matches in this index._
 {"k":"GAScientist4IceWallShatter","n":"GAScientist4IceWallShatter","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 58. GATwilightOfficerFrozenLegionTriggered
+### 63. GATwilightOfficerFrozenLegionTriggered
 
 - Match score: `80`
 - `k`: GATwilightOfficerFrozenLegionTriggered
@@ -3671,7 +3741,7 @@ _No keyword matches in this index._
 {"k":"GATwilightOfficerFrozenLegionTriggered","n":"GATwilightOfficerFrozenLegionTriggered","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 59. GlacialCascadeExileMonk1
+### 64. GlacialCascadeExileMonk1
 
 - Match score: `80`
 - `k`: GlacialCascadeExileMonk1
@@ -3684,7 +3754,7 @@ _No keyword matches in this index._
 {"k":"GlacialCascadeExileMonk1","n":"GlacialCascadeExileMonk1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 60. GSFrozenOneIceSpikeExplode
+### 65. GSFrozenOneIceSpikeExplode
 
 - Match score: `80`
 - `k`: GSFrozenOneIceSpikeExplode
@@ -3697,7 +3767,7 @@ _No keyword matches in this index._
 {"k":"GSFrozenOneIceSpikeExplode","n":"GSFrozenOneIceSpikeExplode","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 61. GSIceOwlBossSnowballColdSnap
+### 66. GSIceOwlBossSnowballColdSnap
 
 - Match score: `80`
 - `k`: GSIceOwlBossSnowballColdSnap
@@ -3710,7 +3780,7 @@ _No keyword matches in this index._
 {"k":"GSIceOwlBossSnowballColdSnap","n":"GSIceOwlBossSnowballColdSnap","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 62. GSIceWendigoColdBreath
+### 67. GSIceWendigoColdBreath
 
 - Match score: `80`
 - `k`: GSIceWendigoColdBreath
@@ -3723,7 +3793,7 @@ _No keyword matches in this index._
 {"k":"GSIceWendigoColdBreath","n":"GSIceWendigoColdBreath","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 63. GTSummonKaruiSpirits
+### 68. GTSummonKaruiSpirits
 
 - Match score: `80`
 - `k`: GTSummonKaruiSpirits
@@ -3736,7 +3806,7 @@ _No keyword matches in this index._
 {"k":"GTSummonKaruiSpirits","n":"GTSummonKaruiSpirits","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 64. HarvestRhoaCastGroundEffectChilledFootstep
+### 69. HarvestRhoaCastGroundEffectChilledFootstep
 
 - Match score: `80`
 - `k`: HarvestRhoaCastGroundEffectChilledFootstep
@@ -3749,7 +3819,7 @@ _No keyword matches in this index._
 {"k":"HarvestRhoaCastGroundEffectChilledFootstep","n":"HarvestRhoaCastGroundEffectChilledFootstep","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 65. Herald of Ice
+### 70. Herald of Ice
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemHeraldOfIce
@@ -3762,7 +3832,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemHeraldOfIce","n":"Herald of Ice","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"buff":true,"cold":true,"dexterity":true,"grants_active_skill":true,"herald":true,"intelligence":true,"payoff":true,"persistent":true}}
 ```
 
-### 66. HeraldOfIcePlayer
+### 71. HeraldOfIcePlayer
 
 - Match score: `80`
 - `k`: HeraldOfIcePlayer
@@ -3775,7 +3845,7 @@ _No keyword matches in this index._
 {"k":"HeraldOfIcePlayer","n":"HeraldOfIcePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 67. IceNovaRogueExileSorceress2
+### 72. IceNovaRogueExileSorceress2
 
 - Match score: `80`
 - `k`: IceNovaRogueExileSorceress2
@@ -3788,7 +3858,7 @@ _No keyword matches in this index._
 {"k":"IceNovaRogueExileSorceress2","n":"IceNovaRogueExileSorceress2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 68. IceNovaWaterElementalHellscape
+### 73. IceNovaWaterElementalHellscape
 
 - Match score: `80`
 - `k`: IceNovaWaterElementalHellscape
@@ -3801,7 +3871,7 @@ _No keyword matches in this index._
 {"k":"IceNovaWaterElementalHellscape","n":"IceNovaWaterElementalHellscape","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 69. Inexorable Critical I
+### 74. Inexorable Critical I
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupport
@@ -3814,7 +3884,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupport","n":"Inexorable Critical I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 70. Inexorable Critical II
+### 75. Inexorable Critical II
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
@@ -3827,7 +3897,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Inexorable Critical II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 71. MetaCastOnElementalAilmentPlayer
+### 76. MetaCastOnElementalAilmentPlayer
 
 - Match score: `80`
 - `k`: MetaCastOnElementalAilmentPlayer
@@ -3840,49 +3910,63 @@ _No keyword matches in this index._
 {"k":"MetaCastOnElementalAilmentPlayer","n":"MetaCastOnElementalAilmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 72. Metadata/Items/Gem/SupportGemFreezefork
+### 77. Metadata/Items/Gem/SupportGemFreezefork
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemFreezefork
 - `n`: Metadata/Items/Gem/SupportGemFreezefork
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","projectile","cold"]
-- `base`: {"display_name":"Freezefork","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"}
+- `tags`: ["support","lineage","projectile","cold"]
+- `base`: {"display_name":"Sin's Lament","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gem/SupportGemFreezefork","n":"Metadata/Items/Gem/SupportGemFreezefork","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Freezefork","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"},"tags":["support","projectile","cold"]}
+{"k":"Metadata/Items/Gem/SupportGemFreezefork","n":"Metadata/Items/Gem/SupportGemFreezefork","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Sin's Lament","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"},"tags":["support","lineage","projectile","cold"]}
 ```
 
-### 73. Metadata/Items/Gem/SupportGemFrozenSpite
+### 78. Metadata/Items/Gem/SupportGemFrozenSpite
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemFrozenSpite
 - `n`: Metadata/Items/Gem/SupportGemFrozenSpite
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","grants_active_skill","area","projectile","trigger","cold"]
+- `tags`: ["support","grants_active_skill","trigger","projectile","area","cold","fragment"]
 - `base`: {"display_name":"Frozen Spite","id":"Metadata/Items/Gem/SupportGemFrozenSpite","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gem/SupportGemFrozenSpite","n":"Metadata/Items/Gem/SupportGemFrozenSpite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frozen Spite","id":"Metadata/Items/Gem/SupportGemFrozenSpite","release_state":"released"},"tags":["support","grants_active_skill","area","projectile","trigger","cold"]}
+{"k":"Metadata/Items/Gem/SupportGemFrozenSpite","n":"Metadata/Items/Gem/SupportGemFrozenSpite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frozen Spite","id":"Metadata/Items/Gem/SupportGemFrozenSpite","release_state":"released"},"tags":["support","grants_active_skill","trigger","projectile","area","cold","fragment"]}
 ```
 
-### 74. Metadata/Items/Gem/SupportGemHoarfrost
+### 79. Metadata/Items/Gem/SupportGemHoarfrost
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemHoarfrost
 - `n`: Metadata/Items/Gem/SupportGemHoarfrost
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","grants_active_skill","spell","area","trigger","cold","duration"]
+- `tags`: ["support","grants_active_skill","spell","trigger","area","cold","duration"]
 - `base`: {"display_name":"Hoarfrost","id":"Metadata/Items/Gem/SupportGemHoarfrost","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gem/SupportGemHoarfrost","n":"Metadata/Items/Gem/SupportGemHoarfrost","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Hoarfrost","id":"Metadata/Items/Gem/SupportGemHoarfrost","release_state":"released"},"tags":["support","grants_active_skill","spell","area","trigger","cold","duration"]}
+{"k":"Metadata/Items/Gem/SupportGemHoarfrost","n":"Metadata/Items/Gem/SupportGemHoarfrost","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Hoarfrost","id":"Metadata/Items/Gem/SupportGemHoarfrost","release_state":"released"},"tags":["support","grants_active_skill","spell","trigger","area","cold","duration"]}
 ```
 
-### 75. Metadata/Items/Gems/SkillGemCastOnElementalAilment
+### 80. Metadata/Items/Gem/SupportGemSplinteringIce
+
+- Match score: `80`
+- `k`: Metadata/Items/Gem/SupportGemSplinteringIce
+- `n`: Metadata/Items/Gem/SupportGemSplinteringIce
+- `cat`: repoe_skill_gems
+- `src`: repoe_poe2/skill_gems.json
+- `tags`: ["support","grants_active_skill","spell","attack","trigger","projectile","area","cold","fragment"]
+- `base`: {"display_name":"Splintering Ice","id":"Metadata/Items/Gem/SupportGemSplinteringIce","release_state":"released"}
+
+```json
+{"k":"Metadata/Items/Gem/SupportGemSplinteringIce","n":"Metadata/Items/Gem/SupportGemSplinteringIce","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Splintering Ice","id":"Metadata/Items/Gem/SupportGemSplinteringIce","release_state":"released"},"tags":["support","grants_active_skill","spell","attack","trigger","projectile","area","cold","fragment"]}
+```
+
+### 81. Metadata/Items/Gems/SkillGemCastOnElementalAilment
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemCastOnElementalAilment
@@ -3896,7 +3980,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","n":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Cast on Elemental Ailment","id":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","release_state":"released"},"tags":["intelligence","grants_active_skill","buff","persistent","trigger","lightning","cold","fire","meta"]}
 ```
 
-### 76. Metadata/Items/Gems/SkillGemHeraldOfIce
+### 82. Metadata/Items/Gems/SkillGemHeraldOfIce
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemHeraldOfIce
@@ -3910,7 +3994,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemHeraldOfIce","n":"Metadata/Items/Gems/SkillGemHeraldOfIce","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Herald of Ice","id":"Metadata/Items/Gems/SkillGemHeraldOfIce","release_state":"released"},"tags":["buff","dexterity","intelligence","grants_active_skill","attack","persistent","area","cold","herald","payoff"]}
 ```
 
-### 77. Metadata/Items/Gems/SupportGemBitingFrost
+### 83. Metadata/Items/Gems/SupportGemBitingFrost
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemBitingFrost
@@ -3924,7 +4008,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBitingFrost","n":"Metadata/Items/Gems/SupportGemBitingFrost","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Biting Frost I","id":"Metadata/Items/Gems/SupportGemBitingFrost","release_state":"released"},"tags":["support","cold","payoff"]}
 ```
 
-### 78. Metadata/Items/Gems/SupportGemBitingFrostTwo
+### 84. Metadata/Items/Gems/SupportGemBitingFrostTwo
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemBitingFrostTwo
@@ -3938,21 +4022,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBitingFrostTwo","n":"Metadata/Items/Gems/SupportGemBitingFrostTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Biting Frost II","id":"Metadata/Items/Gems/SupportGemBitingFrostTwo","release_state":"released"},"tags":["support","cold","payoff"]}
 ```
 
-### 79. Metadata/Items/Gems/SupportGemCreepingChill
+### 85. Metadata/Items/Gems/SupportGemCreepingChill
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemCreepingChill
 - `n`: Metadata/Items/Gems/SupportGemCreepingChill
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","grants_active_skill","area","trigger","cold"]
+- `tags`: ["support","grants_active_skill","trigger","area","cold","duration"]
 - `base`: {"display_name":"Creeping Chill","id":"Metadata/Items/Gems/SupportGemCreepingChill","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemCreepingChill","n":"Metadata/Items/Gems/SupportGemCreepingChill","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Creeping Chill","id":"Metadata/Items/Gems/SupportGemCreepingChill","release_state":"released"},"tags":["support","grants_active_skill","area","trigger","cold"]}
+{"k":"Metadata/Items/Gems/SupportGemCreepingChill","n":"Metadata/Items/Gems/SupportGemCreepingChill","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Creeping Chill","id":"Metadata/Items/Gems/SupportGemCreepingChill","release_state":"released"},"tags":["support","grants_active_skill","trigger","area","cold","duration"]}
 ```
 
-### 80. Metadata/Items/Gems/SupportGemDeepFreeze
+### 86. Metadata/Items/Gems/SupportGemDeepFreeze
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemDeepFreeze
@@ -3966,21 +4050,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemDeepFreeze","n":"Metadata/Items/Gems/SupportGemDeepFreeze","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Deep Freeze","id":"Metadata/Items/Gems/SupportGemDeepFreeze","release_state":"released"},"tags":["support","cold"]}
 ```
 
-### 81. Metadata/Items/Gems/SupportGemElementalDischarge
+### 87. Metadata/Items/Gems/SupportGemElementalDischarge
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemElementalDischarge
 - `n`: Metadata/Items/Gems/SupportGemElementalDischarge
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","grants_active_skill","spell","area","trigger","lightning","cold","fire","payoff"]
+- `tags`: ["support","grants_active_skill","spell","trigger","area","lightning","cold","fire","payoff"]
 - `base`: {"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SupportGemElementalDischarge","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemElementalDischarge","n":"Metadata/Items/Gems/SupportGemElementalDischarge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SupportGemElementalDischarge","release_state":"released"},"tags":["support","grants_active_skill","spell","area","trigger","lightning","cold","fire","payoff"]}
+{"k":"Metadata/Items/Gems/SupportGemElementalDischarge","n":"Metadata/Items/Gems/SupportGemElementalDischarge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SupportGemElementalDischarge","release_state":"released"},"tags":["support","grants_active_skill","spell","trigger","area","lightning","cold","fire","payoff"]}
 ```
 
-### 82. Metadata/Items/Gems/SupportGemFrostfire
+### 88. Metadata/Items/Gems/SupportGemFrostfire
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemFrostfire
@@ -3994,7 +4078,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFrostfire","n":"Metadata/Items/Gems/SupportGemFrostfire","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frostfire","id":"Metadata/Items/Gems/SupportGemFrostfire","release_state":"released"},"tags":["support","cold","fire","payoff"]}
 ```
 
-### 83. Metadata/Items/Gems/SupportGemFrostNexus
+### 89. Metadata/Items/Gems/SupportGemFrostNexus
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemFrostNexus
@@ -4008,49 +4092,49 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFrostNexus","n":"Metadata/Items/Gems/SupportGemFrostNexus","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frost Nexus","id":"Metadata/Items/Gems/SupportGemFrostNexus","release_state":"released"},"tags":["support","area","cold"]}
 ```
 
-### 84. Metadata/Items/Gems/SupportGemFrozenVortex
+### 90. Metadata/Items/Gems/SupportGemFrozenVortex
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemFrozenVortex
 - `n`: Metadata/Items/Gems/SupportGemFrozenVortex
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","grants_active_skill","area","trigger","cold","duration"]
+- `tags`: ["support","grants_active_skill","trigger","area","cold","duration"]
 - `base`: {"display_name":"Frozen Vortex","id":"Metadata/Items/Gems/SupportGemFrozenVortex","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemFrozenVortex","n":"Metadata/Items/Gems/SupportGemFrozenVortex","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frozen Vortex","id":"Metadata/Items/Gems/SupportGemFrozenVortex","release_state":"released"},"tags":["support","grants_active_skill","area","trigger","cold","duration"]}
+{"k":"Metadata/Items/Gems/SupportGemFrozenVortex","n":"Metadata/Items/Gems/SupportGemFrozenVortex","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Frozen Vortex","id":"Metadata/Items/Gems/SupportGemFrozenVortex","release_state":"released"},"tags":["support","grants_active_skill","trigger","area","cold","duration"]}
 ```
 
-### 85. Metadata/Items/Gems/SupportGemIceBite
+### 91. Metadata/Items/Gems/SupportGemIceBite
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemIceBite
 - `n`: Metadata/Items/Gems/SupportGemIceBite
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","warcry","cold","duration"]
+- `tags`: ["support","warcry","buff","cold","duration"]
 - `base`: {"display_name":"Ice Bite I","id":"Metadata/Items/Gems/SupportGemIceBite","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemIceBite","n":"Metadata/Items/Gems/SupportGemIceBite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ice Bite I","id":"Metadata/Items/Gems/SupportGemIceBite","release_state":"released"},"tags":["support","warcry","cold","duration"]}
+{"k":"Metadata/Items/Gems/SupportGemIceBite","n":"Metadata/Items/Gems/SupportGemIceBite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ice Bite I","id":"Metadata/Items/Gems/SupportGemIceBite","release_state":"released"},"tags":["support","warcry","buff","cold","duration"]}
 ```
 
-### 86. Metadata/Items/Gems/SupportGemIceBiteTwo
+### 92. Metadata/Items/Gems/SupportGemIceBiteTwo
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemIceBiteTwo
 - `n`: Metadata/Items/Gems/SupportGemIceBiteTwo
 - `cat`: repoe_skill_gems
 - `src`: repoe_poe2/skill_gems.json
-- `tags`: ["support","warcry","cold","duration"]
+- `tags`: ["support","warcry","buff","cold","duration"]
 - `base`: {"display_name":"Ice Bite II","id":"Metadata/Items/Gems/SupportGemIceBiteTwo","release_state":"released"}
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemIceBiteTwo","n":"Metadata/Items/Gems/SupportGemIceBiteTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ice Bite II","id":"Metadata/Items/Gems/SupportGemIceBiteTwo","release_state":"released"},"tags":["support","warcry","cold","duration"]}
+{"k":"Metadata/Items/Gems/SupportGemIceBiteTwo","n":"Metadata/Items/Gems/SupportGemIceBiteTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ice Bite II","id":"Metadata/Items/Gems/SupportGemIceBiteTwo","release_state":"released"},"tags":["support","warcry","buff","cold","duration"]}
 ```
 
-### 87. Metadata/Items/Gems/SupportGemSpreadingFrost
+### 93. Metadata/Items/Gems/SupportGemSpreadingFrost
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemSpreadingFrost
@@ -4064,7 +4148,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSpreadingFrost","n":"Metadata/Items/Gems/SupportGemSpreadingFrost","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Spreading Frost","id":"Metadata/Items/Gems/SupportGemSpreadingFrost","release_state":"released"},"tags":["support","cold"]}
 ```
 
-### 88. Metadata/Items/Gems/UniqueSkillGemHeraldOfIce
+### 94. Metadata/Items/Gems/UniqueSkillGemHeraldOfIce
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/UniqueSkillGemHeraldOfIce
@@ -4078,7 +4162,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/UniqueSkillGemHeraldOfIce","n":"Metadata/Items/Gems/UniqueSkillGemHeraldOfIce","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Herald of Ice","id":"Metadata/Items/Gems/UniqueSkillGemHeraldOfIce","release_state":"released"},"tags":["buff","grants_active_skill","attack","persistent","area","cold","herald","payoff"]}
 ```
 
-### 89. MPSAbyssHulkIceShatter
+### 95. MPSAbyssHulkIceShatter
 
 - Match score: `80`
 - `k`: MPSAbyssHulkIceShatter
@@ -4091,7 +4175,7 @@ _No keyword matches in this index._
 {"k":"MPSAbyssHulkIceShatter","n":"MPSAbyssHulkIceShatter","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 90. MPSIceWendigoColdHyperNova
+### 96. MPSIceWendigoColdHyperNova
 
 - Match score: `80`
 - `k`: MPSIceWendigoColdHyperNova
@@ -4104,7 +4188,7 @@ _No keyword matches in this index._
 {"k":"MPSIceWendigoColdHyperNova","n":"MPSIceWendigoColdHyperNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 91. Pinpoint Critical
+### 97. Pinpoint Critical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemPinpointCritical
@@ -4117,7 +4201,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPinpointCritical","n":"Pinpoint Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 92. RagingSpiritsRogueExileSorceress1
+### 98. RagingSpiritsRogueExileSorceress1
 
 - Match score: `80`
 - `k`: RagingSpiritsRogueExileSorceress1
@@ -4130,7 +4214,7 @@ _No keyword matches in this index._
 {"k":"RagingSpiritsRogueExileSorceress1","n":"RagingSpiritsRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 93. ShatteringPalmExplosionRogueExileMonk2
+### 99. ShatteringPalmExplosionRogueExileMonk2
 
 - Match score: `80`
 - `k`: ShatteringPalmExplosionRogueExileMonk2
@@ -4143,7 +4227,7 @@ _No keyword matches in this index._
 {"k":"ShatteringPalmExplosionRogueExileMonk2","n":"ShatteringPalmExplosionRogueExileMonk2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 94. ShatteringPalmRogueExileMonk2
+### 100. ShatteringPalmRogueExileMonk2
 
 - Match score: `80`
 - `k`: ShatteringPalmRogueExileMonk2
@@ -4156,7 +4240,7 @@ _No keyword matches in this index._
 {"k":"ShatteringPalmRogueExileMonk2","n":"ShatteringPalmRogueExileMonk2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 95. Supercritical
+### 101. Supercritical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport
@@ -4169,49 +4253,49 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport","n":"Supercritical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 96. SupportBitingFrostPlayer
+### 102. SupportBitingFrostPlayer
 
 - Match score: `80`
 - `k`: SupportBitingFrostPlayer
 - `n`: SupportBitingFrostPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportBitingFrostPlayer","n":"SupportBitingFrostPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportBitingFrostPlayer","n":"SupportBitingFrostPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 97. SupportBitingFrostPlayerTwo
+### 103. SupportBitingFrostPlayerTwo
 
 - Match score: `80`
 - `k`: SupportBitingFrostPlayerTwo
 - `n`: SupportBitingFrostPlayerTwo
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportBitingFrostPlayerTwo","n":"SupportBitingFrostPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportBitingFrostPlayerTwo","n":"SupportBitingFrostPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByBitingFrost"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesFreeze","SupportedByBitingFrost","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 98. SupportCreepingChillPlayer
+### 104. SupportCreepingChillPlayer
 
 - Match score: `80`
 - `k`: SupportCreepingChillPlayer
 - `n`: SupportCreepingChillPlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["ConsumesCharges","SkillConsumesPowerChargesOnUse","SupportedByCreepingChill"],"allowed_types":["IceCrystal"],"excluded_types":["SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","NOT","AND"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["ConsumesCharges","SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":["SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","NOT","AND"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportCreepingChillPlayer","n":"SupportCreepingChillPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["ConsumesCharges","SkillConsumesPowerChargesOnUse","SupportedByCreepingChill"],"allowed_types":["IceCrystal"],"excluded_types":["SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportCreepingChillPlayer","n":"SupportCreepingChillPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["ConsumesCharges","SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","DamageOverTime"],"allowed_types":["IceCrystal"],"excluded_types":["SkillConsumesPowerChargesOnUse","SupportedByCreepingChill","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 99. SupportDrainedAilmentPlayer
+### 105. SupportDrainedAilmentPlayer
 
 - Match score: `80`
 - `k`: SupportDrainedAilmentPlayer
@@ -4225,35 +4309,49 @@ _No keyword matches in this index._
 {"k":"SupportDrainedAilmentPlayer","n":"SupportDrainedAilmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SkillConsumesBleeding","SkillConsumesPoison","SupportedByDrainedAilment"],"allowed_types":["Spell","DamageOverTime","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SkillConsumesBleeding","OR","SkillConsumesPoison","OR","SupportedByDrainedAilment","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 100. SupportElementalDischargePlayer
+### 106. SupportElementalDischargePlayer
 
 - Match score: `80`
 - `k`: SupportElementalDischargePlayer
 - `n`: SupportElementalDischargePlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Damage","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Hit","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportElementalDischargePlayer","n":"SupportElementalDischargePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Damage","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportElementalDischargePlayer","n":"SupportElementalDischargePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Hit","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 101. SupportFrostfirePlayer
+### 107. SupportFrostfirePlayer
 
 - Match score: `80`
 - `k`: SupportFrostfirePlayer
 - `n`: SupportFrostfirePlayer
 - `cat`: repoe_skills
 - `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByFrostfire"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesIgnite","SkillConsumesFreeze","SupportedByFrostfire","NOT","AND"],"letter":"","supports_gems_only":false}
+- `support`: {"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByFrostfire"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesIgnite","SkillConsumesFreeze","SupportedByFrostfire","NOT","AND"],"letter":"","supports_gems_only":false}
 - `is_support`: True
 
 ```json
-{"k":"SupportFrostfirePlayer","n":"SupportFrostfirePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByFrostfire"],"allowed_types":["Attack","Damage","CrossbowAmmoSkill"],"excluded_types":["SkillConsumesIgnite","SkillConsumesFreeze","SupportedByFrostfire","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+{"k":"SupportFrostfirePlayer","n":"SupportFrostfirePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByFrostfire"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesIgnite","SkillConsumesFreeze","SupportedByFrostfire","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 102. UniqueHeraldOfIcePlayer
+### 108. SupportFrozenSpitePlayer
+
+- Match score: `80`
+- `k`: SupportFrozenSpitePlayer
+- `n`: SupportFrozenSpitePlayer
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `support`: {"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["IceFragment","UsedByTotem"],"letter":"","supports_gems_only":false}
+- `is_support`: True
+
+```json
+{"k":"SupportFrozenSpitePlayer","n":"SupportFrozenSpitePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["IceFragment","UsedByTotem"],"letter":"","supports_gems_only":false},"is_support":true}
+```
+
+### 109. UniqueHeraldOfIcePlayer
 
 - Match score: `80`
 - `k`: UniqueHeraldOfIcePlayer
@@ -4266,7 +4364,7 @@ _No keyword matches in this index._
 {"k":"UniqueHeraldOfIcePlayer","n":"UniqueHeraldOfIcePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 103. Frost Nexus
+### 110. Frost Nexus
 
 - Match score: `75`
 - `k`: Metadata/Items/Gems/SkillGemChillingIceSupport
@@ -4279,7 +4377,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemChillingIceSupport","n":"Frost Nexus","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"cold":true,"support":true}}
 ```
 
-### 104. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}]
+### 111. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: never_freeze_or_chill
@@ -4291,7 +4389,7 @@ _No keyword matches in this index._
 {"k":"never_freeze_or_chill","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotChill', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CannotFreeze","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"CannotChill","type":"FLAG","value":true}]}
 ```
 
-### 105. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]
+### 112. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]
 
 - Match score: `70`
 - `k`: base_inflict_cold_exposure_on_hit_%_chance
@@ -4303,7 +4401,7 @@ _No keyword matches in this index._
 {"k":"base_inflict_cold_exposure_on_hit_%_chance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdExposureChance","type":"BASE"}]}
 ```
 
-### 106. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]
+### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: chill_and_freeze_duration_+%
@@ -4315,7 +4413,7 @@ _No keyword matches in this index._
 {"k":"chill_and_freeze_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillDuration', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyChillDuration","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyFreezeDuration","type":"INC"}]}
 ```
 
-### 107. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]
+### 114. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_elemental_status_ailment_duration_+%
@@ -4327,7 +4425,7 @@ _No keyword matches in this index._
 {"k":"base_elemental_status_ailment_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyElementalAilmentDuration","type":"INC"}]}
 ```
 
-### 108. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 115. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `70`
 - `k`: all_exposure_on_hit_magnitude
@@ -4339,7 +4437,7 @@ _No keyword matches in this index._
 {"k":"all_exposure_on_hit_magnitude","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 109. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]
+### 116. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: exposure_effect_+%
@@ -4351,7 +4449,7 @@ _No keyword matches in this index._
 {"k":"exposure_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposureEffect","type":"INC"},{"flags":0,"keywordFlags":0,"name":"ColdExposureEffect","type":"INC"},{"flags":0,"keywordFlags":0,"name":"LightningExposureEffect","type":"INC"}]}
 ```
 
-### 110. [{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]
+### 117. [{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: hits_ignore_enemy_cold_resistance
@@ -4363,7 +4461,7 @@ _No keyword matches in this index._
 {"k":"hits_ignore_enemy_cold_resistance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"IgnoreColdResistance","type":"FLAG","value":true}]}
 ```
 
-### 111. [{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]
+### 118. [{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]
 
 - Match score: `70`
 - `k`: inflict_exposure_on_hit_%_chance
@@ -4375,7 +4473,7 @@ _No keyword matches in this index._
 {"k":"inflict_exposure_on_hit_%_chance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"LightningExposureChance","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"ColdExposureChance","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"FireExposureChance","type":"BASE"}]}
 ```
 
-### 112. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
+### 119. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: all_damage_can_ignite_freeze_shock
@@ -4387,7 +4485,7 @@ _No keyword matches in this index._
 {"k":"all_damage_can_ignite_freeze_shock","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags':...[trimmed]
 ```
 
-### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTag': 'Cold', 'type': 'GemTag'}}]
+### 120. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTag': 'Cold', 'type': 'GemTag'}}]
 
 - Match score: `70`
 - `k`: supported_cold_skill_gem_level_+
@@ -4399,96 +4497,40 @@ _No keyword matches in this index._
 {"k":"supported_cold_skill_gem_level_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTag': 'Cold', 'type': 'GemTag'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SupportedGemProperty","type":"LIST","value":{"key":"level","keyword":"grants_active_skill"},"1":{"gemTag":"Cold","type":"GemTag"}}]}
 ```
 
-### 114. [{'flags': 0, 'keywordFlags': 2097152, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
-
-- Match score: `70`
-- `k`: critical_poison_dot_multiplier_+
-- `n`: [{'flags': 0, 'keywordFlags': 2097152, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"critical_poison_dot_multiplier_+","n":"[{'flags': 0, 'keywordFlags': 2097152, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":2097152,"name":"DotMultiplier","type":"BASE","1":{"type":"Condition","var":"CriticalStrike"}}]}
-```
-
-### 115. [{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
-
-- Match score: `70`
-- `k`: spell_impale_on_crit_%_chance
-- `n`: [{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"spell_impale_on_crit_%_chance","n":"[{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":2,"keywordFlags":0,"name":"ImpaleChance","type":"BASE","1":{"type":"Condition","var":"CriticalStrike"}}]}
-```
-
-### 116. [{'flags': 4, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
-
-- Match score: `70`
-- `k`: active_skill_damage_+%_final_vs_chilled_enemies
-- `n`: [{'flags': 4, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"active_skill_damage_+%_final_vs_chilled_enemies","n":"[{'flags': 4, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":4,"keywordFlags":0,"name":"Damage","type":"MORE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
-```
-
-### 117. additional_base_critical_strike_chance
-
-- Match score: `70`
-- `k`: additional_base_critical_strike_chance
-- `n`: additional_base_critical_strike_chance
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"additional_base_critical_strike_chance","n":"additional_base_critical_strike_chance","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
-```
-
-### 118. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
-
-- Match score: `70`
-- `k`: additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
-- `n`: additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","n":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
-```
-
-### 119. additional_critical_strike_chance_permyriad_while_affected_by_elusive
-
-- Match score: `70`
-- `k`: additional_critical_strike_chance_permyriad_while_affected_by_elusive
-- `n`: additional_critical_strike_chance_permyriad_while_affected_by_elusive
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","n":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
-```
-
-### 120. base_self_critical_strike_multiplier_-%
-
-- Match score: `70`
-- `k`: base_self_critical_strike_multiplier_-%
-- `n`: base_self_critical_strike_multiplier_-%
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"base_self_critical_strike_multiplier_-%","n":"base_self_critical_strike_multiplier_-%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
-```
-
 ## Item bases/classes
 
 - Source: `build_knowledge/compact/item_base_index.json`
 - Matches included: `120`
 
-### 1. Blazing Critical
+### 1. Elemental Penetration
+
+- Match score: `90`
+- `k`: Metadata/Items/Gems/SupportGemColdPenetration
+- `n`: Elemental Penetration
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemColdPenetration","n":"Elemental Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 2. Avowed Inexorable Critical
+
+- Match score: `80`
+- `k`: Metadata/Items/Gems/SupportGemInevitableCriticalTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","n":"Avowed Inexorable Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 3. Blazing Critical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemBlazingCritical
@@ -4502,7 +4544,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBlazingCritical","n":"Blazing Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 2. Cold Exposure
+### 4. Cold Exposure
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemColdExposure
@@ -4516,49 +4558,63 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemColdExposure","n":"Cold Exposure","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 3. Cold Penetration
+### 5. Elemental Penetration
 
 - Match score: `80`
-- `k`: Metadata/Items/Gems/SupportGemColdPenetration
-- `n`: Cold Penetration
+- `k`: Metadata/Items/Gems/SupportGemElementalPenetration
+- `n`: Elemental Penetration
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["support_gem","gem","default"]
 - `domain`: undefined
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemColdPenetration","n":"Cold Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+{"k":"Metadata/Items/Gems/SupportGemElementalPenetration","n":"Elemental Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 4. Inexorable Critical I
+### 6. Elemental Penetration
+
+- Match score: `80`
+- `k`: Metadata/Items/Gems/SupportGemFirePenetration
+- `n`: Elemental Penetration
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemFirePenetration","n":"Elemental Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 7. Elemental Penetration
+
+- Match score: `80`
+- `k`: Metadata/Items/Gems/SupportGemLightningPenetration
+- `n`: Elemental Penetration
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemLightningPenetration","n":"Elemental Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 8. Inexorable Critical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemInevitableCritical
-- `n`: Inexorable Critical I
+- `n`: Inexorable Critical
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["support_gem","gem","default"]
 - `domain`: undefined
 
 ```json
-{"k":"Metadata/Items/Gems/SupportGemInevitableCritical","n":"Inexorable Critical I","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+{"k":"Metadata/Items/Gems/SupportGemInevitableCritical","n":"Inexorable Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 5. Inexorable Critical II
-
-- Match score: `80`
-- `k`: Metadata/Items/Gems/SupportGemInevitableCriticalTwo
-- `n`: Inexorable Critical II
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["support_gem","gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","n":"Inexorable Critical II","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
-```
-
-### 6. Pinpoint Critical
+### 9. Pinpoint Critical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemPinpointCritical
@@ -4572,7 +4628,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemPinpointCritical","n":"Pinpoint Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 7. Supercritical
+### 10. Supercritical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemSupercritical
@@ -4586,7 +4642,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSupercritical","n":"Supercritical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 8. Cast on Critical
+### 11. Cast on Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnCritical
@@ -4600,7 +4656,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnCritical","n":"Cast on Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 9. Cast on Elemental Ailment
+### 12. Cast on Elemental Ailment
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnElementalAilment
@@ -4614,7 +4670,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","n":"Cast on Elemental Ailment","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 10. caster_critical
+### 13. caster_critical
 
 - Match score: `70`
 - `k`: caster_critical
@@ -4626,19 +4682,19 @@ _No keyword matches in this index._
 {"k":"caster_critical","n":"caster_critical","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 11. caster_critical
+### 14. caster_critical
 
 - Match score: `70`
-- `k`: 1300
+- `k`: 1308
 - `n`: caster_critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1300","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
+{"k":"1308","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
 ```
 
-### 12. cold_resistance
+### 15. cold_resistance
 
 - Match score: `70`
 - `k`: cold_resistance
@@ -4650,19 +4706,19 @@ _No keyword matches in this index._
 {"k":"cold_resistance","n":"cold_resistance","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 13. cold_resistance
+### 16. cold_resistance
 
 - Match score: `70`
-- `k`: 1266
+- `k`: 1274
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1266","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
-### 14. Critical
+### 17. Critical
 
 - Match score: `70`
 - `k`: critical
@@ -4674,7 +4730,7 @@ _No keyword matches in this index._
 {"k":"critical","n":"Critical","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 15. critical
+### 18. critical
 
 - Match score: `70`
 - `k`: 575
@@ -4686,7 +4742,7 @@ _No keyword matches in this index._
 {"k":"575","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
 ```
 
-### 16. Critical Wand
+### 19. Critical Wand
 
 - Match score: `70`
 - `k`: Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11
@@ -4694,14 +4750,14 @@ _No keyword matches in this index._
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["wand","onehand","default"]
-- `req`: {"dexterity":0,"intelligence":92,"level":52,"strength":0}
+- `req`: {"dexterity":0,"intelligence":96,"level":54,"strength":0}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11","n":"Critical Wand","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Wand","tags":["wand","onehand","default"],"req":{"dexterity":0,"intelligence":92,"level":52,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11","n":"Critical Wand","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Wand","tags":["wand","onehand","default"],"req":{"dexterity":0,"intelligence":96,"level":54,"strength":0},"domain":"item"}
 ```
 
-### 17. critical_utility_flask
+### 20. critical_utility_flask
 
 - Match score: `70`
 - `k`: critical_utility_flask
@@ -4713,7 +4769,7 @@ _No keyword matches in this index._
 {"k":"critical_utility_flask","n":"critical_utility_flask","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 18. critical_utility_flask
+### 21. critical_utility_flask
 
 - Match score: `70`
 - `k`: 47
@@ -4725,7 +4781,7 @@ _No keyword matches in this index._
 {"k":"47","n":"critical_utility_flask","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical_utility_flask"}
 ```
 
-### 19. elemental_resistance
+### 22. elemental_resistance
 
 - Match score: `70`
 - `k`: elemental_resistance
@@ -4737,19 +4793,19 @@ _No keyword matches in this index._
 {"k":"elemental_resistance","n":"elemental_resistance","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 20. elemental_resistance
+### 23. elemental_resistance
 
 - Match score: `70`
-- `k`: 1264
+- `k`: 1272
 - `n`: elemental_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1264","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
+{"k":"1272","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
 ```
 
-### 21. grants_crit_chance_support
+### 24. grants_crit_chance_support
 
 - Match score: `70`
 - `k`: grants_crit_chance_support
@@ -4761,7 +4817,7 @@ _No keyword matches in this index._
 {"k":"grants_crit_chance_support","n":"grants_crit_chance_support","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 22. grants_crit_chance_support
+### 25. grants_crit_chance_support
 
 - Match score: `70`
 - `k`: 291
@@ -4773,7 +4829,7 @@ _No keyword matches in this index._
 {"k":"291","n":"grants_crit_chance_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_crit_chance_support"}
 ```
 
-### 23. Herald of Ice
+### 26. Herald of Ice
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemHeraldOfIce
@@ -4787,7 +4843,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemHeraldOfIce","n":"Herald of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 24. Herald of Ice
+### 27. Herald of Ice
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/UniqueSkillGemHeraldOfIce
@@ -4801,7 +4857,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/UniqueSkillGemHeraldOfIce","n":"Herald of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 25. Biting Frost I
+### 28. Biting Frost I
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemBitingFrost
@@ -4815,7 +4871,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBitingFrost","n":"Biting Frost I","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 26. Biting Frost II
+### 29. Biting Frost II
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemBitingFrostTwo
@@ -4829,7 +4885,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBitingFrostTwo","n":"Biting Frost II","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 27. Chance to Freeze
+### 30. Chance to Freeze
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemChanceToFreeze
@@ -4843,7 +4899,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemChanceToFreeze","n":"Chance to Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 28. Chaotic Freeze
+### 31. Chaotic Freeze
 
 - Match score: `45`
 - `k`: Metadata/Items/Gem/SupportGemChaoticFreeze
@@ -4857,7 +4913,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemChaoticFreeze","n":"Chaotic Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 29. Chilling Flux
+### 32. Chilling Flux
 
 - Match score: `45`
 - `k`: Metadata/Items/Currency/CurrencyArcaneFluxCold
@@ -4871,7 +4927,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyArcaneFluxCold","n":"Chilling Flux","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["currency","default"],"domain":"undefined"}
 ```
 
-### 30. Cold Attunement
+### 33. Cold Attunement
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemColdInfusion
@@ -4885,7 +4941,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemColdInfusion","n":"Cold Attunement","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 31. Cold Mastery
+### 34. Cold Inhibitor
+
+- Match score: `45`
+- `k`: Metadata/Items/Gem/SupportGemColdInhibitor
+- `n`: Cold Inhibitor
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gem/SupportGemColdInhibitor","n":"Cold Inhibitor","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 35. Cold Mastery
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemColdMastery
@@ -4899,7 +4969,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemColdMastery","n":"Cold Mastery","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 32. Creeping Chill
+### 36. Creeping Chill
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemCreepingChill
@@ -4913,7 +4983,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemCreepingChill","n":"Creeping Chill","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 33. Deadly Herald
+### 37. Deadly Herald
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemDeadlyHeralds
@@ -4927,7 +4997,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemDeadlyHeralds","n":"Deadly Herald","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 34. Deep Freeze
+### 38. Deep Freeze
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemDeepFreeze
@@ -4941,7 +5011,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemDeepFreeze","n":"Deep Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 35. Drain Ailments
+### 39. Drain Ailments
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemDrainAilments
@@ -4955,7 +5025,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemDrainAilments","n":"Drain Ailments","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 36. Elemental Armament I
+### 40. Elemental Armament I
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemPrimalArmament
@@ -4969,7 +5039,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemPrimalArmament","n":"Elemental Armament I","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 37. Elemental Armament II
+### 41. Elemental Armament II
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemPrimalArmamentTwo
@@ -4983,21 +5053,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemPrimalArmamentTwo","n":"Elemental Armament II","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 38. Elemental Armament III
-
-- Match score: `45`
-- `k`: Metadata/Items/Gems/SupportGemPrimalArmamentThree
-- `n`: Elemental Armament III
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["support_gem","gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gems/SupportGemPrimalArmamentThree","n":"Elemental Armament III","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
-```
-
-### 39. Elemental Army
+### 42. Elemental Army
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemElementalArmy
@@ -5011,7 +5067,21 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemElementalArmy","n":"Elemental Army","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 40. Elemental Discharge
+### 43. Elemental Confluence
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SupportGemPrimalArmamentThree
+- `n`: Elemental Confluence
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemPrimalArmamentThree","n":"Elemental Confluence","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 44. Elemental Discharge
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemElementalDischarge
@@ -5025,7 +5095,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemElementalDischarge","n":"Elemental Discharge","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 41. Elemental Focus
+### 45. Elemental Focus
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemElementalFocus
@@ -5039,7 +5109,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemElementalFocus","n":"Elemental Focus","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 42. Essence of Ice
+### 46. Essence of Ice
 
 - Match score: `45`
 - `k`: Metadata/Items/Currency/CurrencyEssenceCold
@@ -5053,7 +5123,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyEssenceCold","n":"Essence of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["essence","currency","default"],"domain":"undefined"}
 ```
 
-### 43. Fire Exposure
+### 47. Fire Exposure
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemFireExposure
@@ -5067,21 +5137,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFireExposure","n":"Fire Exposure","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 44. Fire Penetration I
-
-- Match score: `45`
-- `k`: Metadata/Items/Gems/SupportGemFirePenetration
-- `n`: Fire Penetration I
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["support_gem","gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gems/SupportGemFirePenetration","n":"Fire Penetration I","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
-```
-
-### 45. Fire Penetration II
+### 48. Fire Penetration II
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemFirePenetrationTwo
@@ -5095,7 +5151,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFirePenetrationTwo","n":"Fire Penetration II","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 46. Freeze
+### 49. Freeze
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemGlaciation
@@ -5109,21 +5165,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemGlaciation","n":"Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 47. Freezefork
-
-- Match score: `45`
-- `k`: Metadata/Items/Gem/SupportGemFreezefork
-- `n`: Freezefork
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["support_gem","gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SupportGemFreezefork","n":"Freezefork","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
-```
-
-### 48. Frost Nexus
+### 50. Frost Nexus
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemFrostNexus
@@ -5137,7 +5179,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFrostNexus","n":"Frost Nexus","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 49. Frostfire
+### 51. Frostfire
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemFrostfire
@@ -5151,7 +5193,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFrostfire","n":"Frostfire","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 50. Frozen Spite
+### 52. Frozen Spite
 
 - Match score: `45`
 - `k`: Metadata/Items/Gem/SupportGemFrozenSpite
@@ -5165,7 +5207,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemFrozenSpite","n":"Frozen Spite","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 51. Frozen Vortex
+### 53. Frozen Vortex
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemFrozenVortex
@@ -5179,7 +5221,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFrozenVortex","n":"Frozen Vortex","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 52. Glacial Rune
+### 54. Glacial Rune
 
 - Match score: `45`
 - `k`: Metadata/Items/SoulCores/RuneCold
@@ -5193,7 +5235,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneCold","n":"Glacial Rune","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","rune_normal","default"],"domain":"undefined"}
 ```
 
-### 53. Greater Essence of Ice
+### 55. Greater Essence of Ice
 
 - Match score: `45`
 - `k`: Metadata/Items/Currency/CurrencyGreaterEssenceCold
@@ -5207,7 +5249,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyGreaterEssenceCold","n":"Greater Essence of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["essence","currency","default"],"domain":"undefined"}
 ```
 
-### 54. Greater Glacial Rune
+### 56. Greater Glacial Rune
 
 - Match score: `45`
 - `k`: Metadata/Items/SoulCores/RuneColdGreater
@@ -5221,7 +5263,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneColdGreater","n":"Greater Glacial Rune","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","rune_greater","default"],"domain":"undefined"}
 ```
 
-### 55. Hoarfrost
+### 57. Hoarfrost
 
 - Match score: `45`
 - `k`: Metadata/Items/Gem/SupportGemHoarfrost
@@ -5235,7 +5277,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemHoarfrost","n":"Hoarfrost","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 56. Ice Bite I
+### 58. Ice Bite I
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemIceBite
@@ -5249,7 +5291,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemIceBite","n":"Ice Bite I","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 57. Ice Bite II
+### 59. Ice Bite II
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemIceBiteTwo
@@ -5263,7 +5305,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemIceBiteTwo","n":"Ice Bite II","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 58. Lesser Essence of Ice
+### 60. Lesser Essence of Ice
 
 - Match score: `45`
 - `k`: Metadata/Items/Currency/CurrencyLesserEssenceCold
@@ -5277,7 +5319,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyLesserEssenceCold","n":"Lesser Essence of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["essence","currency","default"],"domain":"undefined"}
 ```
 
-### 59. Lesser Glacial Rune
+### 61. Lesser Glacial Rune
 
 - Match score: `45`
 - `k`: Metadata/Items/SoulCores/RuneColdLesser
@@ -5291,7 +5333,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneColdLesser","n":"Lesser Glacial Rune","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","rune_lesser","default"],"domain":"undefined"}
 ```
 
-### 60. Lightning Exposure
+### 62. Lightning Exposure
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemLightningExposure
@@ -5305,21 +5347,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemLightningExposure","n":"Lightning Exposure","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 61. Lightning Penetration
-
-- Match score: `45`
-- `k`: Metadata/Items/Gems/SupportGemLightningPenetration
-- `n`: Lightning Penetration
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["support_gem","gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gems/SupportGemLightningPenetration","n":"Lightning Penetration","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
-```
-
-### 62. Perfect Essence of Ice
+### 63. Perfect Essence of Ice
 
 - Match score: `45`
 - `k`: Metadata/Items/Currency/CurrencyPerfectEssenceCold
@@ -5333,7 +5361,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyPerfectEssenceCold","n":"Perfect Essence of Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["essence","currency","default"],"domain":"undefined"}
 ```
 
-### 63. Perfect Glacial Rune
+### 64. Perfect Glacial Rune
 
 - Match score: `45`
 - `k`: Metadata/Items/SoulCores/RuneColdPerfect
@@ -5347,7 +5375,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneColdPerfect","n":"Perfect Glacial Rune","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","rune_perfect","default"],"domain":"undefined"}
 ```
 
-### 64. Potent Exposure
+### 65. Potent Exposure
 
 - Match score: `45`
 - `k`: Metadata/Items/Gem/SupportGemStripAway
@@ -5361,7 +5389,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemStripAway","n":"Potent Exposure","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 65. Practiced Combo
+### 66. Practiced Combo
 
 - Match score: `45`
 - `k`: Metadata/Items/Gem/SupportGemPracticedCombo
@@ -5375,7 +5403,49 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemPracticedCombo","n":"Practiced Combo","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 66. Spreading Frost
+### 67. Sevira's Malice
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SupportGemSevirasMalice
+- `n`: Sevira's Malice
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemSevirasMalice","n":"Sevira's Malice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 68. Shattering Parry
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SupportGemShatteringParry
+- `n`: Shattering Parry
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemShatteringParry","n":"Shattering Parry","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 69. Splintering Ice
+
+- Match score: `45`
+- `k`: Metadata/Items/Gem/SupportGemSplinteringIce
+- `n`: Splintering Ice
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gem/SupportGemSplinteringIce","n":"Splintering Ice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 70. Spreading Frost
 
 - Match score: `45`
 - `k`: Metadata/Items/Gems/SupportGemSpreadingFrost
@@ -5389,7 +5459,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSpreadingFrost","n":"Spreading Frost","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 67. [DNT-UNUSED] Flame Slice
+### 71. [DNT-UNUSED] Flame Slice
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemFlameSlice
@@ -5403,21 +5473,91 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemFlameSlice","n":"[DNT-UNUSED] Flame Slice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 68. [DNT] Meta Ranged Attack on Freeze
+### 72. [DNT-UNUSED] Maelstrom Of Blades Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemMaelstromOfBlades
+- `n`: [DNT-UNUSED] Maelstrom Of Blades Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemMaelstromOfBlades","n":"[DNT-UNUSED] Maelstrom Of Blades Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 73. [DNT-UNUSED] Meta Ranged Attack on Freeze
 
 - Match score: `35`
 - `k`: Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnFreeze
-- `n`: [DNT] Meta Ranged Attack on Freeze
+- `n`: [DNT-UNUSED] Meta Ranged Attack on Freeze
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["gem","default"]
 - `domain`: undefined
 
 ```json
-{"k":"Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnFreeze","n":"[DNT] Meta Ranged Attack on Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
+{"k":"Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnFreeze","n":"[DNT-UNUSED] Meta Ranged Attack on Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 69. Ailment
+### 74. [DNT-UNUSED] Spirit of the Fox
+
+- Match score: `35`
+- `k`: Metadata/Items/Gem/SkillGemSpiritOfTheFox
+- `n`: [DNT-UNUSED] Spirit of the Fox
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gem/SkillGemSpiritOfTheFox","n":"[DNT-UNUSED] Spirit of the Fox","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 75. [DNT] Additional Maximum Stage Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemAdditionalMaximumStage
+- `n`: [DNT] Additional Maximum Stage Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemAdditionalMaximumStage","n":"[DNT] Additional Maximum Stage Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 76. [DNT] Empower For Blades Support
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SupportGemEmpowerForBlades
+- `n`: [DNT] Empower For Blades Support
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["support_gem","gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SupportGemEmpowerForBlades","n":"[DNT] Empower For Blades Support","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
+```
+
+### 77. [DNT] Spiritrealm Infusions
+
+- Match score: `35`
+- `k`: Metadata/Items/Gems/SkillGemSpiritrealmInfusions
+- `n`: [DNT] Spiritrealm Infusions
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemSpiritrealmInfusions","n":"[DNT] Spiritrealm Infusions","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 78. Ailment
 
 - Match score: `35`
 - `k`: ailment
@@ -5429,7 +5569,7 @@ _No keyword matches in this index._
 {"k":"ailment","n":"Ailment","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 70. ailment
+### 79. ailment
 
 - Match score: `35`
 - `k`: 589
@@ -5441,7 +5581,7 @@ _No keyword matches in this index._
 {"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
-### 71. Alchemical Chalice
+### 80. Alchemical Chalice
 
 - Match score: `35`
 - `k`: Metadata/Items/Heist/HeistFinalObjective9
@@ -5455,7 +5595,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistFinalObjective9","n":"Alchemical Chalice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistObjective","tags":["default"],"domain":"undefined"}
 ```
 
-### 72. Ancestral Spirits
+### 81. Ancestral Spirits
 
 - Match score: `35`
 - `k`: Metadata/Items/Gem/SkillGemAscendancyAncestralSpirits
@@ -5469,7 +5609,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemAscendancyAncestralSpirits","n":"Ancestral Spirits","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 73. Ancient Rune of Shattering
+### 82. Ancient Rune of Shattering
 
 - Match score: `35`
 - `k`: Metadata/Items/SoulCores/RuneOfTheAncients4
@@ -5483,7 +5623,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneOfTheAncients4","n":"Ancient Rune of Shattering","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","default"],"domain":"undefined"}
 ```
 
-### 74. Apprentice Cartographer's Seal
+### 83. Apprentice Cartographer's Seal
 
 - Match score: `35`
 - `k`: Metadata/Items/Currency/CurrencySealMapLow
@@ -5497,7 +5637,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencySealMapLow","n":"Apprentice Cartographer's Seal","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["currency","default"],"domain":"undefined"}
 ```
 
-### 75. Artificer's Orb
+### 84. Artificer's Orb
 
 - Match score: `35`
 - `k`: Metadata/Items/Currency/CurrencyAddEquipmentSocket
@@ -5511,7 +5651,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyAddEquipmentSocket","n":"Artificer's Orb","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["socket_currency","currency","default"],"domain":"undefined"}
 ```
 
-### 76. Artificer's Shard
+### 85. Artificer's Shard
 
 - Match score: `35`
 - `k`: Metadata/Items/Currency/CurrencyAddEquipmentSocketShard
@@ -5525,7 +5665,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Currency/CurrencyAddEquipmentSocketShard","n":"Artificer's Shard","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["currency_shard","currency","default"],"domain":"undefined"}
 ```
 
-### 77. Atziri's Soul Core of Alacrity
+### 86. Atziri's Soul Core of Alacrity
 
 - Match score: `35`
 - `k`: Metadata/Items/SoulCores/SoulCoreSpecial31
@@ -5539,7 +5679,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/SoulCoreSpecial31","n":"Atziri's Soul Core of Alacrity","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["soul_core","soul_core_tier4","default"],"domain":"undefined"}
 ```
 
-### 78. bestiary_spirit_boss
+### 87. bestiary_spirit_boss
 
 - Match score: `35`
 - `k`: bestiary_spirit_boss
@@ -5551,7 +5691,7 @@ _No keyword matches in this index._
 {"k":"bestiary_spirit_boss","n":"bestiary_spirit_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 79. bestiary_spirit_boss
+### 88. bestiary_spirit_boss
 
 - Match score: `35`
 - `k`: 833
@@ -5563,7 +5703,7 @@ _No keyword matches in this index._
 {"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
-### 80. blight_death_cold
+### 89. blight_death_cold
 
 - Match score: `35`
 - `k`: blight_death_cold
@@ -5575,7 +5715,7 @@ _No keyword matches in this index._
 {"k":"blight_death_cold","n":"blight_death_cold","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 81. blight_death_cold
+### 90. blight_death_cold
 
 - Match score: `35`
 - `k`: 465
@@ -5587,7 +5727,21 @@ _No keyword matches in this index._
 {"k":"465","n":"blight_death_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_cold"}
 ```
 
-### 82. Blueprint: Records Office
+### 91. Blood Sacrifice
+
+- Match score: `35`
+- `k`: Metadata/Items/Gem/SkillGemBloodSacrifice
+- `n`: Blood Sacrifice
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["gem","default"]
+- `domain`: undefined
+
+```json
+{"k":"Metadata/Items/Gem/SkillGemBloodSacrifice","n":"Blood Sacrifice","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
+```
+
+### 92. Blueprint: Records Office
 
 - Match score: `35`
 - `k`: Metadata/Items/Heist/HeistBlueprintCourts
@@ -5601,7 +5755,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistBlueprintCourts","n":"Blueprint: Records Office","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistBlueprint","tags":["heist_blueprint","default"],"domain":"heist_area"}
 ```
 
-### 83. Boneshatter
+### 93. Boneshatter
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemBoneshatter
@@ -5615,7 +5769,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemBoneshatter","n":"Boneshatter","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 84. breach_monster_cold
+### 94. breach_monster_cold
 
 - Match score: `35`
 - `k`: breach_monster_cold
@@ -5627,7 +5781,7 @@ _No keyword matches in this index._
 {"k":"breach_monster_cold","n":"breach_monster_cold","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 85. breach_monster_cold
+### 95. breach_monster_cold
 
 - Match score: `35`
 - `k`: 998
@@ -5639,7 +5793,7 @@ _No keyword matches in this index._
 {"k":"998","n":"breach_monster_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_cold"}
 ```
 
-### 86. Cast on Freeze
+### 96. Cast on Freeze
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemCastOnFreeze
@@ -5653,7 +5807,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnFreeze","n":"Cast on Freeze","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 87. chaos_resistance
+### 97. chaos_resistance
 
 - Match score: `35`
 - `k`: chaos_resistance
@@ -5665,19 +5819,19 @@ _No keyword matches in this index._
 {"k":"chaos_resistance","n":"chaos_resistance","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 88. chaos_resistance
+### 98. chaos_resistance
 
 - Match score: `35`
-- `k`: 1295
+- `k`: 1303
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1295","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
-### 89. Cold
+### 99. Cold
 
 - Match score: `35`
 - `k`: cold
@@ -5689,7 +5843,7 @@ _No keyword matches in this index._
 {"k":"cold","n":"Cold","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 90. cold
+### 100. cold
 
 - Match score: `35`
 - `k`: 312
@@ -5701,7 +5855,7 @@ _No keyword matches in this index._
 {"k":"312","n":"cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold"}
 ```
 
-### 91. Cold Tattoo of Tasalio
+### 101. Cold Tattoo of Tasalio
 
 - Match score: `35`
 - `k`: Metadata/Items/QuestItems/Gallows/Act4/Tattoo2_2
@@ -5715,7 +5869,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/QuestItems/Gallows/Act4/Tattoo2_2","n":"Cold Tattoo of Tasalio","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"QuestItem","tags":["quest_item","quest_item","default"],"domain":"undefined"}
 ```
 
-### 92. cold_affinity
+### 102. cold_affinity
 
 - Match score: `35`
 - `k`: cold_affinity
@@ -5727,7 +5881,7 @@ _No keyword matches in this index._
 {"k":"cold_affinity","n":"cold_affinity","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 93. cold_affinity
+### 103. cold_affinity
 
 - Match score: `35`
 - `k`: 721
@@ -5739,7 +5893,7 @@ _No keyword matches in this index._
 {"k":"721","n":"cold_affinity","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_affinity"}
 ```
 
-### 94. cold_catalyst
+### 104. cold_catalyst
 
 - Match score: `35`
 - `k`: cold_catalyst
@@ -5751,19 +5905,19 @@ _No keyword matches in this index._
 {"k":"cold_catalyst","n":"cold_catalyst","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 95. cold_catalyst
+### 105. cold_catalyst
 
 - Match score: `35`
-- `k`: 1310
+- `k`: 1318
 - `n`: cold_catalyst
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1310","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
+{"k":"1318","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
 ```
 
-### 96. cold_crafting_option
+### 106. cold_crafting_option
 
 - Match score: `35`
 - `k`: cold_crafting_option
@@ -5775,19 +5929,19 @@ _No keyword matches in this index._
 {"k":"cold_crafting_option","n":"cold_crafting_option","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 97. cold_crafting_option
+### 107. cold_crafting_option
 
 - Match score: `35`
-- `k`: 1127
+- `k`: 1129
 - `n`: cold_crafting_option
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1127","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
+{"k":"1129","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
 ```
 
-### 98. cold_implicit_skill
+### 108. cold_implicit_skill
 
 - Match score: `35`
 - `k`: cold_implicit_skill
@@ -5799,19 +5953,19 @@ _No keyword matches in this index._
 {"k":"cold_implicit_skill","n":"cold_implicit_skill","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 99. cold_implicit_skill
+### 109. cold_implicit_skill
 
 - Match score: `35`
-- `k`: 1330
+- `k`: 1338
 - `n`: cold_implicit_skill
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1330","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
+{"k":"1338","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
 ```
 
-### 100. Contract: Records Office
+### 110. Contract: Records Office
 
 - Match score: `35`
 - `k`: Metadata/Items/Heist/HeistContractCourts
@@ -5825,7 +5979,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistContractCourts","n":"Contract: Records Office","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistContract","tags":["heist_contract","default"],"domain":"heist_area"}
 ```
 
-### 101. Craiceann's Rune of Recovery
+### 111. Craiceann's Rune of Recovery
 
 - Match score: `35`
 - `k`: Metadata/Items/SoulCores/RuneSpecial14
@@ -5839,7 +5993,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneSpecial14","n":"Craiceann's Rune of Recovery","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","default"],"domain":"undefined"}
 ```
 
-### 102. Craiceann's Rune of Warding
+### 112. Craiceann's Rune of Warding
 
 - Match score: `35`
 - `k`: Metadata/Items/SoulCores/RuneSpecial10
@@ -5853,7 +6007,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/SoulCores/RuneSpecial10","n":"Craiceann's Rune of Warding","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"SoulCore","tags":["rune","default"],"domain":"undefined"}
 ```
 
-### 103. earth_elemental
+### 113. earth_elemental
 
 - Match score: `35`
 - `k`: earth_elemental
@@ -5865,7 +6019,7 @@ _No keyword matches in this index._
 {"k":"earth_elemental","n":"earth_elemental","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 104. earth_elemental
+### 114. earth_elemental
 
 - Match score: `35`
 - `k`: 54
@@ -5877,7 +6031,7 @@ _No keyword matches in this index._
 {"k":"54","n":"earth_elemental","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"earth_elemental"}
 ```
 
-### 105. Earthshatter
+### 115. Earthshatter
 
 - Match score: `35`
 - `k`: Metadata/Items/Gems/SkillGemEarthshatter
@@ -5891,7 +6045,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemEarthshatter","n":"Earthshatter","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 106. einharmonkey
+### 116. einharmonkey
 
 - Match score: `35`
 - `k`: einharmonkey
@@ -5903,7 +6057,7 @@ _No keyword matches in this index._
 {"k":"einharmonkey","n":"einharmonkey","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 107. einharmonkey
+### 117. einharmonkey
 
 - Match score: `35`
 - `k`: 329
@@ -5915,7 +6069,7 @@ _No keyword matches in this index._
 {"k":"329","n":"einharmonkey","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"einharmonkey"}
 ```
 
-### 108. Elemental
+### 118. Elemental
 
 - Match score: `35`
 - `k`: elemental
@@ -5927,7 +6081,7 @@ _No keyword matches in this index._
 {"k":"elemental","n":"Elemental","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 109. elemental
+### 119. elemental
 
 - Match score: `35`
 - `k`: 320
@@ -5939,7 +6093,7 @@ _No keyword matches in this index._
 {"k":"320","n":"elemental","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental"}
 ```
 
-### 110. Elemental Conflux
+### 120. Elemental Conflux
 
 - Match score: `35`
 - `k`: Metadata/Items/Gem/SkillGemElementalConflux
@@ -5951,140 +6105,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Gem/SkillGemElementalConflux","n":"Elemental Conflux","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 111. Elemental Expression
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemAscendancyElementalExpression
-- `n`: Elemental Expression
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemAscendancyElementalExpression","n":"Elemental Expression","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 112. Elemental Invocation
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemElementalInvocation
-- `n`: Elemental Invocation
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemElementalInvocation","n":"Elemental Invocation","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 113. Elemental Siphon
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemElementalSiphon
-- `n`: Elemental Siphon
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemElementalSiphon","n":"Elemental Siphon","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 114. Elemental Storm
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemAscendancyElementalStorm
-- `n`: Elemental Storm
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemAscendancyElementalStorm","n":"Elemental Storm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 115. Elemental Sundering
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemElementalSundering
-- `n`: Elemental Sundering
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemElementalSundering","n":"Elemental Sundering","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 116. Elemental Surge
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemAscendancyInfuseWeapon
-- `n`: Elemental Surge
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemAscendancyInfuseWeapon","n":"Elemental Surge","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 117. Elemental Weakness
-
-- Match score: `35`
-- `k`: Metadata/Items/Gem/SkillGemElementalWeakness
-- `n`: Elemental Weakness
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["gem","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Gem/SkillGemElementalWeakness","n":"Elemental Weakness","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
-```
-
-### 118. elemental_damage
-
-- Match score: `35`
-- `k`: elemental_damage
-- `n`: elemental_damage
-- `cat`: repoe_tag_details
-- `src`: repoe_poe2/tag_details.json
-
-```json
-{"k":"elemental_damage","n":"elemental_damage","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
-```
-
-### 119. elemental_damage
-
-- Match score: `35`
-- `k`: 611
-- `n`: elemental_damage
-- `cat`: repoe_tags
-- `src`: repoe_poe2/tags.json
-
-```json
-{"k":"611","n":"elemental_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_damage"}
-```
-
-### 120. Elemental_onhit_audio
-
-- Match score: `35`
-- `k`: Elemental_onhit_audio
-- `n`: Elemental_onhit_audio
-- `cat`: repoe_tag_details
-- `src`: repoe_poe2/tag_details.json
-
-```json
-{"k":"Elemental_onhit_audio","n":"Elemental_onhit_audio","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
 ## Mods and affixes
@@ -6177,7 +6197,7 @@ _No keyword matches in this index._
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 
 - Match score: `105`
 - `k`: ExpeditionMonsterModRunePrismatic
@@ -6186,7 +6206,7 @@ _No keyword matches in this index._
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
@@ -6195,24 +6215,24 @@ _No keyword matches in this index._
 - `stats`: [{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
 
 ```json
-{"k":"ExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{All Elemental Resistance}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
 ### 7. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
-<rgb(135,134,253)>{Damage gained as a Random Element}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 
 - Match score: `105`
 - `k`: ExpeditionMonsterModRunePrismaticPower
 - `n`: <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
-<rgb(135,134,253)>{All Elemental Resistance}
-<rgb(135,134,253)>{Damage gained as a Random Element}
+<rgb(135,134,253)>{Increased Elemental Resistances}
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
 - `lvl`: 1
@@ -6221,10 +6241,34 @@ _No keyword matches in this index._
 - `stats`: [{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
 
 ```json
-{"k":"ExpeditionMonsterModRunePrismaticPower","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{All Elemental Resistance}\r\n<rgb(135,134,253)>{Damage gained as a Random Element}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+{"k":"ExpeditionMonsterModRunePrismaticPower","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 8. CannotBeFrozenOrChilledUnique__1
+### 8. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<rgb(135,134,253)>{All Damage can Shock}
+<rgb(135,134,253)>{All Damage can Chill}
+<rgb(135,134,253)>{All Damage can Ignite}
+<rgb(135,134,253)>{Increased Elemental Resistances}
+
+- Match score: `105`
+- `k`: PlayerExpeditionMonsterModRunePrismatic
+- `n`: <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+<rgb(135,134,253)>{All Damage can Shock}
+<rgb(135,134,253)>{All Damage can Chill}
+<rgb(135,134,253)>{All Damage can Ignite}
+<rgb(135,134,253)>{Increased Elemental Resistances}
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: monster
+- `stats`: [{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}]
+
+```json
+{"k":"PlayerExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+```
+
+### 9. CannotBeFrozenOrChilledUnique__1
 
 - Match score: `105`
 - `k`: CannotBeFrozenOrChilledUnique__1
@@ -6240,7 +6284,7 @@ _No keyword matches in this index._
 {"k":"CannotBeFrozenOrChilledUnique__1","n":"CannotBeFrozenOrChilledUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cannot_be_chilled_or_frozen","max":1,"min":1}],"domain":"item","gen":"unique","lvl":31}
 ```
 
-### 9. CannotBeFrozenOrChilledUnique__2
+### 10. CannotBeFrozenOrChilledUnique__2
 
 - Match score: `105`
 - `k`: CannotBeFrozenOrChilledUnique__2
@@ -6256,7 +6300,7 @@ _No keyword matches in this index._
 {"k":"CannotBeFrozenOrChilledUnique__2","n":"CannotBeFrozenOrChilledUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cannot_be_chilled_or_frozen","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 10. CastSocketedColdSkillsOnCriticalStrikeUnique__1
+### 11. CastSocketedColdSkillsOnCriticalStrikeUnique__1
 
 - Match score: `105`
 - `k`: CastSocketedColdSkillsOnCriticalStrikeUnique__1
@@ -6272,7 +6316,7 @@ _No keyword matches in this index._
 {"k":"CastSocketedColdSkillsOnCriticalStrikeUnique__1","n":"CastSocketedColdSkillsOnCriticalStrikeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_unique_cast_socketed_cold_skills_on_melee_critical_strike","max":1,"min":1}],"domain":"item","gen":"unique","adds_tags":["caster_unique_weapon"],"lvl":1}
 ```
 
-### 11. ColdResistancePenetrationEssence1
+### 12. ColdResistancePenetrationEssence1
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence1
@@ -6284,7 +6328,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence1","n":"ColdResistancePenetrationEssence1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
 ```
 
-### 12. ColdResistancePenetrationEssence2
+### 13. ColdResistancePenetrationEssence2
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence2
@@ -6296,7 +6340,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence2","n":"ColdResistancePenetrationEssence2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":26}
 ```
 
-### 13. ColdResistancePenetrationEssence3
+### 14. ColdResistancePenetrationEssence3
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence3
@@ -6308,7 +6352,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence3","n":"ColdResistancePenetrationEssence3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":42}
 ```
 
-### 14. ColdResistancePenetrationEssence4_
+### 15. ColdResistancePenetrationEssence4_
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence4_
@@ -6320,7 +6364,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence4_","n":"ColdResistancePenetrationEssence4_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":58}
 ```
 
-### 15. ColdResistancePenetrationEssence5
+### 16. ColdResistancePenetrationEssence5
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence5
@@ -6332,7 +6376,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence5","n":"ColdResistancePenetrationEssence5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 16. ColdResistancePenetrationEssence6_
+### 17. ColdResistancePenetrationEssence6_
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationEssence6_
@@ -6344,7 +6388,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationEssence6_","n":"ColdResistancePenetrationEssence6_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":82}
 ```
 
-### 17. ColdResistancePenetrationTwoHandEssence1
+### 18. ColdResistancePenetrationTwoHandEssence1
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence1
@@ -6356,7 +6400,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence1","n":"ColdResistancePenetrationTwoHandEssence1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
 ```
 
-### 18. ColdResistancePenetrationTwoHandEssence2
+### 19. ColdResistancePenetrationTwoHandEssence2
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence2
@@ -6368,7 +6412,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence2","n":"ColdResistancePenetrationTwoHandEssence2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":26}
 ```
 
-### 19. ColdResistancePenetrationTwoHandEssence3
+### 20. ColdResistancePenetrationTwoHandEssence3
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence3
@@ -6380,7 +6424,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence3","n":"ColdResistancePenetrationTwoHandEssence3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":42}
 ```
 
-### 20. ColdResistancePenetrationTwoHandEssence4
+### 21. ColdResistancePenetrationTwoHandEssence4
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence4
@@ -6392,7 +6436,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence4","n":"ColdResistancePenetrationTwoHandEssence4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":58}
 ```
 
-### 21. ColdResistancePenetrationTwoHandEssence5
+### 22. ColdResistancePenetrationTwoHandEssence5
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence5
@@ -6404,7 +6448,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence5","n":"ColdResistancePenetrationTwoHandEssence5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 22. ColdResistancePenetrationTwoHandEssence6__
+### 23. ColdResistancePenetrationTwoHandEssence6__
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationTwoHandEssence6__
@@ -6416,7 +6460,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationTwoHandEssence6__","n":"ColdResistancePenetrationTwoHandEssence6__","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":82}
 ```
 
-### 23. ColdResistancePenetrationWarbands
+### 24. ColdResistancePenetrationWarbands
 
 - Match score: `105`
 - `k`: ColdResistancePenetrationWarbands
@@ -6428,7 +6472,7 @@ _No keyword matches in this index._
 {"k":"ColdResistancePenetrationWarbands","n":"ColdResistancePenetrationWarbands","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":60}
 ```
 
-### 24. CriticalChanceIncreasedByUncappedLightningResistanceUnique__1
+### 25. CriticalChanceIncreasedByUncappedLightningResistanceUnique__1
 
 - Match score: `105`
 - `k`: CriticalChanceIncreasedByUncappedLightningResistanceUnique__1
@@ -6444,7 +6488,7 @@ _No keyword matches in this index._
 {"k":"CriticalChanceIncreasedByUncappedLightningResistanceUnique__1","n":"CriticalChanceIncreasedByUncappedLightningResistanceUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_increased_by_overcapped_lightning_resistance","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 25. CriticalStrikesDoNotFreezeUnique___1
+### 26. CriticalStrikesDoNotFreezeUnique___1
 
 - Match score: `105`
 - `k`: CriticalStrikesDoNotFreezeUnique___1
@@ -6460,7 +6504,7 @@ _No keyword matches in this index._
 {"k":"CriticalStrikesDoNotFreezeUnique___1","n":"CriticalStrikesDoNotFreezeUnique___1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 26. DisplaySupportedByColdPenetrationUnique__1
+### 27. DisplaySupportedByColdPenetrationUnique__1
 
 - Match score: `105`
 - `k`: DisplaySupportedByColdPenetrationUnique__1
@@ -6476,7 +6520,7 @@ _No keyword matches in this index._
 {"k":"DisplaySupportedByColdPenetrationUnique__1","n":"DisplaySupportedByColdPenetrationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_socketed_gems_supported_by_x_cold_penetration","max":15,"min":15}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 27. DisplaySupportedByElementalPenetrationUnique__1
+### 28. DisplaySupportedByElementalPenetrationUnique__1
 
 - Match score: `105`
 - `k`: DisplaySupportedByElementalPenetrationUnique__1
@@ -6492,7 +6536,7 @@ _No keyword matches in this index._
 {"k":"DisplaySupportedByElementalPenetrationUnique__1","n":"DisplaySupportedByElementalPenetrationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_socketed_gems_supported_by_level_x_elemental_penetration","max":25,"min":25}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 28. DisplaySupportedByElementalPenetrationUnique__2
+### 29. DisplaySupportedByElementalPenetrationUnique__2
 
 - Match score: `105`
 - `k`: DisplaySupportedByElementalPenetrationUnique__2
@@ -6508,7 +6552,7 @@ _No keyword matches in this index._
 {"k":"DisplaySupportedByElementalPenetrationUnique__2","n":"DisplaySupportedByElementalPenetrationUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_display_socketed_gems_supported_by_level_x_elemental_penetration","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 29. HeraldBonusIceColdDamage
+### 30. HeraldBonusIceColdDamage
 
 - Match score: `105`
 - `k`: HeraldBonusIceColdDamage
@@ -6524,7 +6568,7 @@ _No keyword matches in this index._
 {"k":"HeraldBonusIceColdDamage","n":"HeraldBonusIceColdDamage","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"cold_damage_+%_while_affected_by_herald_of_ice","max":60,"min":40}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 30. IncreasedArmourWhileChilledOrFrozenUnique__1
+### 31. IncreasedArmourWhileChilledOrFrozenUnique__1
 
 - Match score: `105`
 - `k`: IncreasedArmourWhileChilledOrFrozenUnique__1
@@ -6540,7 +6584,7 @@ _No keyword matches in this index._
 {"k":"IncreasedArmourWhileChilledOrFrozenUnique__1","n":"IncreasedArmourWhileChilledOrFrozenUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"physical_damage_reduction_rating_+%_while_chilled_or_frozen","max":300,"min":300}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 31. SpreadChilledGroundOnFreezeUnique__1
+### 32. SpreadChilledGroundOnFreezeUnique__1
 
 - Match score: `105`
 - `k`: SpreadChilledGroundOnFreezeUnique__1
@@ -6556,7 +6600,7 @@ _No keyword matches in this index._
 {"k":"SpreadChilledGroundOnFreezeUnique__1","n":"SpreadChilledGroundOnFreezeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"chilled_ground_on_freeze_%_chance_for_3_seconds","max":15,"min":15}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 32. UniqueCannotBeChilledOrFrozen1
+### 33. UniqueCannotBeChilledOrFrozen1
 
 - Match score: `105`
 - `k`: UniqueCannotBeChilledOrFrozen1
@@ -6572,7 +6616,7 @@ _No keyword matches in this index._
 {"k":"UniqueCannotBeChilledOrFrozen1","n":"UniqueCannotBeChilledOrFrozen1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cannot_be_chilled_or_frozen","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 33. UniqueColdAddedAsFireChilledEnemy1
+### 34. UniqueColdAddedAsFireChilledEnemy1
 
 - Match score: `105`
 - `k`: UniqueColdAddedAsFireChilledEnemy1
@@ -6588,7 +6632,23 @@ _No keyword matches in this index._
 {"k":"UniqueColdAddedAsFireChilledEnemy1","n":"UniqueColdAddedAsFireChilledEnemy1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"non_skill_cold_damage_%_to_gain_as_fire_per_1%_chill_effect_on_enemy","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 34. UniqueColdResistancePenetration1
+### 35. UniqueColdPenetrationVsFrozen1
+
+- Match score: `105`
+- `k`: UniqueColdPenetrationVsFrozen1
+- `n`: UniqueColdPenetrationVsFrozen1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"local_cold_penetration_%_vs_frozen_enemies","max":50,"min":50}]
+
+```json
+{"k":"UniqueColdPenetrationVsFrozen1","n":"UniqueColdPenetrationVsFrozen1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_cold_penetration_%_vs_frozen_enemies","max":50,"min":50}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 36. UniqueColdResistancePenetration1
 
 - Match score: `105`
 - `k`: UniqueColdResistancePenetration1
@@ -6604,7 +6664,7 @@ _No keyword matches in this index._
 {"k":"UniqueColdResistancePenetration1","n":"UniqueColdResistancePenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_reduce_enemy_cold_resistance_%","max":75,"min":75}],"domain":"item","gen":"unique","lvl":66}
 ```
 
-### 35. UniqueCriticalStrikesIgnoreLightningResistance1
+### 37. UniqueCriticalStrikesIgnoreLightningResistance1
 
 - Match score: `105`
 - `k`: UniqueCriticalStrikesIgnoreLightningResistance1
@@ -6620,7 +6680,7 @@ _No keyword matches in this index._
 {"k":"UniqueCriticalStrikesIgnoreLightningResistance1","n":"UniqueCriticalStrikesIgnoreLightningResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strikes_ignore_lightning_resistance","max":1,"min":1}],"domain":"item","gen":"unique","lvl":69}
 ```
 
-### 36. UniqueRollCriticalChanceTwice1
+### 38. UniqueRollCriticalChanceTwice1
 
 - Match score: `105`
 - `k`: UniqueRollCriticalChanceTwice1
@@ -6636,7 +6696,23 @@ _No keyword matches in this index._
 {"k":"UniqueRollCriticalChanceTwice1","n":"UniqueRollCriticalChanceTwice1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_weapon_roll_crits_twice","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 37. HeraldBonusColdResist
+### 39. UniqueShatterChilledEnemies1
+
+- Match score: `105`
+- `k`: UniqueShatterChilledEnemies1
+- `n`: UniqueShatterChilledEnemies1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"shatter_on_kill_vs_bleeding_enemies","max":1,"min":1}]
+
+```json
+{"k":"UniqueShatterChilledEnemies1","n":"UniqueShatterChilledEnemies1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"shatter_on_kill_vs_bleeding_enemies","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
+```
+
+### 40. HeraldBonusColdResist
 
 - Match score: `90`
 - `k`: HeraldBonusColdResist
@@ -6652,7 +6728,7 @@ _No keyword matches in this index._
 {"k":"HeraldBonusColdResist","n":"HeraldBonusColdResist","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"cold_damage_resistance_%_while_affected_by_herald_of_ice","max":60,"min":50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 38. HeraldBonusMaxColdResist__
+### 41. HeraldBonusMaxColdResist__
 
 - Match score: `90`
 - `k`: HeraldBonusMaxColdResist__
@@ -6668,7 +6744,7 @@ _No keyword matches in this index._
 {"k":"HeraldBonusMaxColdResist__","n":"HeraldBonusMaxColdResist__","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"maximum_cold_damage_resistance_%_while_affected_by_herald_of_ice","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 39. MapSimulacrumInflictAilmentsAndPenetration1_
+### 42. MapSimulacrumInflictAilmentsAndPenetration1_
 
 - Match score: `90`
 - `k`: MapSimulacrumInflictAilmentsAndPenetration1_
@@ -6684,7 +6760,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumInflictAilmentsAndPenetration1_","n":"MapSimulacrumInflictAilmentsAndPenetration1_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_chance_to_inflict_status_ailments","max":15,"min":15},{"id":"map_monsters_penetrate_elemental_resistances_%","max":5,"min":5}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 40. MapSimulacrumInflictAilmentsAndPenetration2
+### 43. MapSimulacrumInflictAilmentsAndPenetration2
 
 - Match score: `90`
 - `k`: MapSimulacrumInflictAilmentsAndPenetration2
@@ -6700,7 +6776,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumInflictAilmentsAndPenetration2","n":"MapSimulacrumInflictAilmentsAndPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_chance_to_inflict_status_ailments","max":20,"min":20},{"id":"map_monsters_penetrate_elemental_resistances_%","max":7,"min":7}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 41. MapSimulacrumInflictAilmentsAndPenetration3
+### 44. MapSimulacrumInflictAilmentsAndPenetration3
 
 - Match score: `90`
 - `k`: MapSimulacrumInflictAilmentsAndPenetration3
@@ -6716,7 +6792,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumInflictAilmentsAndPenetration3","n":"MapSimulacrumInflictAilmentsAndPenetration3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_chance_to_inflict_status_ailments","max":30,"min":30},{"id":"map_monsters_penetrate_elemental_resistances_%","max":10,"min":10}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 42. UniqueElementalDamageFromHitsContributesToCoreEleAilments1
+### 45. UniqueElementalDamageFromHitsContributesToCoreEleAilments1
 
 - Match score: `90`
 - `k`: UniqueElementalDamageFromHitsContributesToCoreEleAilments1
@@ -6732,7 +6808,39 @@ _No keyword matches in this index._
 {"k":"UniqueElementalDamageFromHitsContributesToCoreEleAilments1","n":"UniqueElementalDamageFromHitsContributesToCoreEleAilments1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"elemental_damage_also_contributes_to_flammability_ignite_chill_freeze_and_shock","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 43. ChanceToAvoidChilledUnique__1
+### 46. AssassinCoinPrefixElementalPenetration1
+
+- Match score: `80`
+- `k`: AssassinCoinPrefixElementalPenetration1
+- `n`: AssassinCoinPrefixElementalPenetration1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}]
+
+```json
+{"k":"AssassinCoinPrefixElementalPenetration1","n":"AssassinCoinPrefixElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 47. AssassinCoinPrefixElementalPenetration2
+
+- Match score: `80`
+- `k`: AssassinCoinPrefixElementalPenetration2
+- `n`: AssassinCoinPrefixElementalPenetration2
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}]
+
+```json
+{"k":"AssassinCoinPrefixElementalPenetration2","n":"AssassinCoinPrefixElementalPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 48. ChanceToAvoidChilledUnique__1
 
 - Match score: `80`
 - `k`: ChanceToAvoidChilledUnique__1
@@ -6748,7 +6856,7 @@ _No keyword matches in this index._
 {"k":"ChanceToAvoidChilledUnique__1","n":"ChanceToAvoidChilledUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_avoid_chill_%","max":50,"min":50},{"id":"base_avoid_freeze_%","max":0,"min":0}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 44. Chilled
+### 49. Chilled
 
 - Match score: `80`
 - `k`: AddedColdDamage2
@@ -6764,7 +6872,7 @@ _No keyword matches in this index._
 {"k":"AddedColdDamage2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_minimum_added_cold_damage","max":4,"min":3},{"id":"attack_maximum_added_cold_damage","max":8,"min":5}],"domain":"item","gen":"prefix","weights":[{"tag":"ring","weight":1},{"tag":"gloves","weight":1},{"tag":"quiver","weight":1},{"tag":"default","weight":0}],"lvl":8}
 ```
 
-### 45. Chilled
+### 50. Chilled
 
 - Match score: `80`
 - `k`: HandWrapsAddedColdDamage2
@@ -6780,7 +6888,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsAddedColdDamage2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"non_skill_base_all_damage_%_to_gain_as_cold_with_attacks","max":11,"min":11}],"domain":"item","gen":"prefix","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 46. Chilled
+### 51. Chilled
 
 - Match score: `80`
 - `k`: HeistNPCGlobalAddedColdDamage2___
@@ -6796,7 +6904,7 @@ _No keyword matches in this index._
 {"k":"HeistNPCGlobalAddedColdDamage2___","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"player_and_minion_global_minimum_added_cold_damage","max":20,"min":16},{"id":"player_and_minion_global_maximum_added_cold_damage","max":25,"min":22}],"domain":"heist_npc","gen":"prefix","weights":[{"tag":"heist_equipment_weapon","weight":1},{"tag":"default","weight":0}],"lvl":45}
 ```
 
-### 47. Chilled
+### 52. Chilled
 
 - Match score: `80`
 - `k`: LocalAddedColdDamage2
@@ -6812,7 +6920,7 @@ _No keyword matches in this index._
 {"k":"LocalAddedColdDamage2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_minimum_added_cold_damage","max":5,"min":3},{"id":"local_maximum_added_cold_damage","max":9,"min":6}],"domain":"item","gen":"prefix","weights":[{"tag":"bow","weight":1},{"tag":"two_hand_weapon","weight":0},{"tag":"sword","weight":1},{"tag":"axe","weight":1},{"tag":"mace","weight":1},{"tag":"spear","weight":1},{"tag":"claw","weight":1},{"tag":"dagger","weight":1},{"tag":"flail","weight":1},{"tag":"default","weight":0}],"lvl":8}
 ```
 
-### 48. Chilled
+### 53. Chilled
 
 - Match score: `80`
 - `k`: LocalAddedColdDamageTwoHand2
@@ -6822,13 +6930,13 @@ _No keyword matches in this index._
 - `lvl`: 8
 - `gen`: prefix
 - `domain`: item
-- `stats`: [{"id":"local_minimum_added_cold_damage","max":8,"min":5},{"id":"local_maximum_added_cold_damage","max":14,"min":9}]
+- `stats`: [{"id":"local_minimum_added_cold_damage","max":8,"min":5},{"id":"local_maximum_added_cold_damage","max":13,"min":8}]
 
 ```json
-{"k":"LocalAddedColdDamageTwoHand2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_minimum_added_cold_damage","max":8,"min":5},{"id":"local_maximum_added_cold_damage","max":14,"min":9}],"domain":"item","gen":"prefix","weights":[{"tag":"one_hand_weapon","weight":0},{"tag":"crossbow","weight":1},{"tag":"sword","weight":1},{"tag":"axe","weight":1},{"tag":"mace","weight":1},{"tag":"warstaff","weight":1},{"tag":"talisman","weight":1},{"tag":"default","weight":0}],"lvl":8}
+{"k":"LocalAddedColdDamageTwoHand2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_minimum_added_cold_damage","max":8,"min":5},{"id":"local_maximum_added_cold_damage","max":13,"min":8}],"domain":"item","gen":"prefix","weights":[{"tag":"one_hand_weapon","weight":0},{"tag":"crossbow","weight":1},{"tag":"sword","weight":1},{"tag":"axe","weight":1},{"tag":"mace","weight":1},{"tag":"warstaff","weight":1},{"tag":"talisman","weight":1},{"tag":"trap","weight":1},{"tag":"default","weight":0}],"lvl":8}
 ```
 
-### 49. Chilled
+### 54. Chilled
 
 - Match score: `80`
 - `k`: NearbyAlliesAddedColdDamage2
@@ -6844,7 +6952,7 @@ _No keyword matches in this index._
 {"k":"NearbyAlliesAddedColdDamage2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"allies_in_presence_attack_minimum_added_cold_damage","max":4,"min":3},{"id":"allies_in_presence_attack_maximum_added_cold_damage","max":8,"min":5}],"domain":"item","gen":"prefix","weights":[{"tag":"sceptre","weight":1},{"tag":"default","weight":0}],"lvl":8}
 ```
 
-### 50. Chilled
+### 55. Chilled
 
 - Match score: `80`
 - `k`: SpellAddedColdDamage2
@@ -6860,7 +6968,7 @@ _No keyword matches in this index._
 {"k":"SpellAddedColdDamage2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"spell_minimum_added_cold_damage","max":7,"min":5},{"id":"spell_maximum_added_cold_damage","max":12,"min":10}],"domain":"item","gen":"prefix","weights":[{"tag":"default","weight":0}],"lvl":11}
 ```
 
-### 51. Chilled
+### 56. Chilled
 
 - Match score: `80`
 - `k`: SpellAddedColdDamageTwoHand2
@@ -6876,7 +6984,7 @@ _No keyword matches in this index._
 {"k":"SpellAddedColdDamageTwoHand2","n":"Chilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"spell_minimum_added_cold_damage","max":10,"min":8},{"id":"spell_maximum_added_cold_damage","max":18,"min":15}],"domain":"item","gen":"prefix","weights":[{"tag":"default","weight":0}],"lvl":11}
 ```
 
-### 52. CorruptionColdPenetration1
+### 57. CorruptionColdPenetration1
 
 - Match score: `80`
 - `k`: CorruptionColdPenetration1
@@ -6892,7 +7000,7 @@ _No keyword matches in this index._
 {"k":"CorruptionColdPenetration1","n":"CorruptionColdPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_reduce_enemy_cold_resistance_%","max":15,"min":10}],"domain":"item","gen":"corrupted","weights":[{"tag":"gloves","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 53. CorruptionUpgradeColdPenetration1
+### 58. CorruptionUpgradeColdPenetration1
 
 - Match score: `80`
 - `k`: CorruptionUpgradeColdPenetration1
@@ -6908,7 +7016,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeColdPenetration1","n":"CorruptionUpgradeColdPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_reduce_enemy_cold_resistance_%","max":40,"min":25}],"domain":"item","gen":"unique","weights":[{"tag":"gloves","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 54. ElementalPenetrationMarakethSceptreImplicit1
+### 59. ElementalPenetrationMarakethSceptreImplicit1
 
 - Match score: `80`
 - `k`: ElementalPenetrationMarakethSceptreImplicit1
@@ -6924,7 +7032,7 @@ _No keyword matches in this index._
 {"k":"ElementalPenetrationMarakethSceptreImplicit1","n":"ElementalPenetrationMarakethSceptreImplicit1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":4,"min":4}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 55. ElementalPenetrationMarakethSceptreImplicit2
+### 60. ElementalPenetrationMarakethSceptreImplicit2
 
 - Match score: `80`
 - `k`: ElementalPenetrationMarakethSceptreImplicit2
@@ -6940,7 +7048,7 @@ _No keyword matches in this index._
 {"k":"ElementalPenetrationMarakethSceptreImplicit2","n":"ElementalPenetrationMarakethSceptreImplicit2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":6,"min":6}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 56. ElementalPenetrationPerFrenzyChargeUniqueGlovesStrDex6
+### 61. ElementalPenetrationPerFrenzyChargeUniqueGlovesStrDex6
 
 - Match score: `80`
 - `k`: ElementalPenetrationPerFrenzyChargeUniqueGlovesStrDex6
@@ -6956,7 +7064,7 @@ _No keyword matches in this index._
 {"k":"ElementalPenetrationPerFrenzyChargeUniqueGlovesStrDex6","n":"ElementalPenetrationPerFrenzyChargeUniqueGlovesStrDex6","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"penetrate_elemental_resistance_per_frenzy_charge_%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 57. ExpeditionRelicDownsideColdPenetration
+### 62. ExpeditionRelicDownsideColdPenetration
 
 - Match score: `80`
 - `k`: ExpeditionRelicDownsideColdPenetration
@@ -6972,7 +7080,7 @@ _No keyword matches in this index._
 {"k":"ExpeditionRelicDownsideColdPenetration","n":"ExpeditionRelicDownsideColdPenetration","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_reduce_enemy_cold_resistance_%","max":30,"min":30}],"domain":"expedition_relic","gen":"prefix","weights":[{"tag":"expedition_atoll_remnant_logbook","weight":1},{"tag":"expedition_tundra_remnant_logbook","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 58. ExpeditionRelicDownsideElementalAilmentChance
+### 63. ExpeditionRelicDownsideElementalAilmentChance
 
 - Match score: `80`
 - `k`: ExpeditionRelicDownsideElementalAilmentChance
@@ -6988,7 +7096,7 @@ _No keyword matches in this index._
 {"k":"ExpeditionRelicDownsideElementalAilmentChance","n":"ExpeditionRelicDownsideElementalAilmentChance","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"ignite_chance_+%","max":100,"min":100},{"id":"hit_damage_freeze_multiplier_+%","max":100,"min":100},{"id":"shock_chance_+%","max":100,"min":100}],"domain":"expedition_relic","gen":"prefix","weights":[{"tag":"expedition_atoll_remnant_logbook","weight":1},{"tag":"expedition_tundra_remnant_logbook","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 59. FlaskElementalPenetrationOfHighestResistUnique__1
+### 64. FlaskElementalPenetrationOfHighestResistUnique__1
 
 - Match score: `80`
 - `k`: FlaskElementalPenetrationOfHighestResistUnique__1
@@ -7004,7 +7112,7 @@ _No keyword matches in this index._
 {"k":"FlaskElementalPenetrationOfHighestResistUnique__1","n":"FlaskElementalPenetrationOfHighestResistUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_unique_flask_elemental_penetration_%_of_highest_uncapped_resistance_type","max":8,"min":5}],"domain":"flask","gen":"unique","lvl":1}
 ```
 
-### 60. HandWrapsUniqueElementalPenetrationBelowZero1
+### 65. HandWrapsUniqueElementalPenetrationBelowZero1
 
 - Match score: `80`
 - `k`: HandWrapsUniqueElementalPenetrationBelowZero1
@@ -7020,7 +7128,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsUniqueElementalPenetrationBelowZero1","n":"HandWrapsUniqueElementalPenetrationBelowZero1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"elemental_damage_resisted_by_lowest_elemental_resistance","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 61. MapChilledGround
+### 66. MapChilledGround
 
 - Match score: `80`
 - `k`: MapChilledGround
@@ -7036,7 +7144,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGround","n":"MapChilledGround","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":0,"min":0},{"id":"map_ground_ice_base_magnitude","max":10,"min":10},{"id":"map_ground_effect_patches_per_100_tiles","max":20,"min":20},{"id":"map_ground_effect_radius","max":14,"min":14}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 62. MapChilledGroundDelve
+### 67. MapChilledGroundDelve
 
 - Match score: `80`
 - `k`: MapChilledGroundDelve
@@ -7052,7 +7160,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundDelve","n":"MapChilledGroundDelve","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":10,"min":10},{"id":"map_ground_effect_patches_per_100_tiles","max":20,"min":20},{"id":"map_ground_effect_radius","max":14,"min":14}],"domain":"delve_area","gen":"delve_area","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 63. MapChilledGroundDelve2
+### 68. MapChilledGroundDelve2
 
 - Match score: `80`
 - `k`: MapChilledGroundDelve2
@@ -7068,7 +7176,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundDelve2","n":"MapChilledGroundDelve2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":20,"min":20},{"id":"map_ground_effect_patches_per_100_tiles","max":24,"min":24},{"id":"map_ground_effect_radius","max":16,"min":16}],"domain":"delve_area","gen":"delve_area","weights":[{"tag":"default","weight":1}],"lvl":52}
 ```
 
-### 64. MapChilledGroundDelve3
+### 69. MapChilledGroundDelve3
 
 - Match score: `80`
 - `k`: MapChilledGroundDelve3
@@ -7084,7 +7192,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundDelve3","n":"MapChilledGroundDelve3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":30,"min":30},{"id":"map_ground_effect_patches_per_100_tiles","max":28,"min":28},{"id":"map_ground_effect_radius","max":18,"min":18}],"domain":"delve_area","gen":"delve_area","weights":[{"tag":"default","weight":1}],"lvl":173}
 ```
 
-### 65. MapChilledGroundDescent2
+### 70. MapChilledGroundDescent2
 
 - Match score: `80`
 - `k`: MapChilledGroundDescent2
@@ -7100,7 +7208,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundDescent2","n":"MapChilledGroundDescent2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":0,"min":0},{"id":"map_ground_ice_base_magnitude","max":1,"min":1},{"id":"map_ground_effect_patches_per_100_tiles","max":24,"min":24},{"id":"map_ground_effect_radius","max":16,"min":16}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 66. MapChilledGroundProphecySignature
+### 71. MapChilledGroundProphecySignature
 
 - Match score: `80`
 - `k`: MapChilledGroundProphecySignature
@@ -7116,7 +7224,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundProphecySignature","n":"MapChilledGroundProphecySignature","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":0,"min":0},{"id":"map_ground_ice_base_magnitude","max":10,"min":10},{"id":"map_ground_effect_patches_per_100_tiles","max":18,"min":18},{"id":"map_ground_effect_radius","max":18,"min":18}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 67. MapChilledGroundStrDexIntMission
+### 72. MapChilledGroundStrDexIntMission
 
 - Match score: `80`
 - `k`: MapChilledGroundStrDexIntMission
@@ -7132,7 +7240,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundStrDexIntMission","n":"MapChilledGroundStrDexIntMission","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":40,"min":30},{"id":"map_item_drop_rarity_+%","max":40,"min":30},{"id":"map_ground_ice","max":1,"min":1},{"id":"map_ground_effect_patches_per_100_tiles","max":20,"min":20},{"id":"map_ground_effect_radius","max":14,"min":14}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 68. MapChilledGroundSynthesis
+### 73. MapChilledGroundSynthesis
 
 - Match score: `80`
 - `k`: MapChilledGroundSynthesis
@@ -7148,7 +7256,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundSynthesis","n":"MapChilledGroundSynthesis","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":10,"min":10},{"id":"map_ground_effect_patches_per_100_tiles","max":20,"min":20},{"id":"map_ground_effect_radius","max":14,"min":14}],"domain":"synthesis_a","gen":"synthesis_a","weights":[{"tag":"default","weight":1}],"lvl":50}
 ```
 
-### 69. MapChilledGroundSynthesis2
+### 74. MapChilledGroundSynthesis2
 
 - Match score: `80`
 - `k`: MapChilledGroundSynthesis2
@@ -7164,7 +7272,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundSynthesis2","n":"MapChilledGroundSynthesis2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":20,"min":20},{"id":"map_ground_effect_patches_per_100_tiles","max":24,"min":24},{"id":"map_ground_effect_radius","max":16,"min":16}],"domain":"synthesis_a","gen":"synthesis_a","weights":[{"tag":"default","weight":1}],"lvl":68}
 ```
 
-### 70. MapChilledGroundSynthesis3
+### 75. MapChilledGroundSynthesis3
 
 - Match score: `80`
 - `k`: MapChilledGroundSynthesis3
@@ -7180,7 +7288,7 @@ _No keyword matches in this index._
 {"k":"MapChilledGroundSynthesis3","n":"MapChilledGroundSynthesis3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_item_drop_quantity_+%","max":10,"min":10},{"id":"map_item_drop_rarity_+%","max":6,"min":6},{"id":"map_pack_size_+%","max":4,"min":4},{"id":"map_ground_ice_base_magnitude","max":30,"min":30},{"id":"map_ground_effect_patches_per_100_tiles","max":28,"min":28},{"id":"map_ground_effect_radius","max":18,"min":18}],"domain":"synthesis_a","gen":"synthesis_a","weights":[{"tag":"default","weight":1}],"lvl":79}
 ```
 
-### 71. MapSimulacrumElementalPenetration
+### 76. MapSimulacrumElementalPenetration
 
 - Match score: `80`
 - `k`: MapSimulacrumElementalPenetration
@@ -7196,7 +7304,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumElementalPenetration","n":"MapSimulacrumElementalPenetration","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_penetrate_elemental_resistances_%","max":25,"min":15}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 72. MapSimulacrumExtraColdAndPenetration1
+### 77. MapSimulacrumExtraColdAndPenetration1
 
 - Match score: `80`
 - `k`: MapSimulacrumExtraColdAndPenetration1
@@ -7212,7 +7320,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumExtraColdAndPenetration1","n":"MapSimulacrumExtraColdAndPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_physical_damage_to_gain_as_cold","max":69,"min":60},{"id":"map_monsters_reduce_enemy_cold_resistance_%","max":5,"min":5}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 73. MapSimulacrumExtraColdAndPenetration2_
+### 78. MapSimulacrumExtraColdAndPenetration2_
 
 - Match score: `80`
 - `k`: MapSimulacrumExtraColdAndPenetration2_
@@ -7228,7 +7336,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumExtraColdAndPenetration2_","n":"MapSimulacrumExtraColdAndPenetration2_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_physical_damage_to_gain_as_cold","max":79,"min":70},{"id":"map_monsters_reduce_enemy_cold_resistance_%","max":7,"min":7}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 74. MapSimulacrumExtraColdAndPenetration3__
+### 79. MapSimulacrumExtraColdAndPenetration3__
 
 - Match score: `80`
 - `k`: MapSimulacrumExtraColdAndPenetration3__
@@ -7244,7 +7352,7 @@ _No keyword matches in this index._
 {"k":"MapSimulacrumExtraColdAndPenetration3__","n":"MapSimulacrumExtraColdAndPenetration3__","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"map_monsters_%_physical_damage_to_gain_as_cold","max":100,"min":80},{"id":"map_monsters_reduce_enemy_cold_resistance_%","max":10,"min":10}],"domain":"area","gen":"unique","lvl":1}
 ```
 
-### 75. MonsterCannotBeChilled
+### 80. MonsterCannotBeChilled
 
 - Match score: `80`
 - `k`: MonsterCannotBeChilled
@@ -7260,7 +7368,7 @@ _No keyword matches in this index._
 {"k":"MonsterCannotBeChilled","n":"MonsterCannotBeChilled","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_avoid_chill_%","max":100,"min":100},{"id":"base_avoid_freeze_%","max":100,"min":100}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 76. UniqueColdExposureMagnitude1UNUSED
+### 81. UniqueColdExposureMagnitude1UNUSED
 
 - Match score: `80`
 - `k`: UniqueColdExposureMagnitude1UNUSED
@@ -7276,7 +7384,7 @@ _No keyword matches in this index._
 {"k":"UniqueColdExposureMagnitude1UNUSED","n":"UniqueColdExposureMagnitude1UNUSED","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"cold_exposure_you_inflict_lowers_cold_resistance_by_extra_%","max":30,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 77. UniqueCrystalLifePerColdResistance
+### 82. UniqueCrystalLifePerColdResistance
 
 - Match score: `80`
 - `k`: UniqueCrystalLifePerColdResistance
@@ -7292,7 +7400,7 @@ _No keyword matches in this index._
 {"k":"UniqueCrystalLifePerColdResistance","n":"UniqueCrystalLifePerColdResistance","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"ice_crystal_maximum_life_+%_per_5%_cold_resistance","max":3,"min":-3}],"domain":"item","gen":"unique","lvl":69}
 ```
 
-### 78. UniqueElementalAilmentDuration1
+### 83. UniqueElementalAilmentDuration1
 
 - Match score: `80`
 - `k`: UniqueElementalAilmentDuration1
@@ -7308,7 +7416,7 @@ _No keyword matches in this index._
 {"k":"UniqueElementalAilmentDuration1","n":"UniqueElementalAilmentDuration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"ignite_shock_chill_duration_+%","max":-30,"min":-40}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 79. UniqueElementalPenetration1
+### 84. UniqueElementalPenetration1
 
 - Match score: `80`
 - `k`: UniqueElementalPenetration1
@@ -7324,7 +7432,7 @@ _No keyword matches in this index._
 {"k":"UniqueElementalPenetration1","n":"UniqueElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 80. UniqueMaximumElementalResistances1
+### 85. UniqueMaximumElementalResistances1
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances1
@@ -7340,7 +7448,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances1","n":"UniqueMaximumElementalResistances1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":1,"min":1},{"id":"base_maximum_cold_damage_resistance_%","max":2,"min":2},{"id":"base_maximum_lightning_damage_resistance_%","max":3,"min":3}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 81. UniqueMaximumElementalResistances2
+### 86. UniqueMaximumElementalResistances2
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances2
@@ -7356,7 +7464,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances2","n":"UniqueMaximumElementalResistances2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":1,"min":1},{"id":"base_maximum_cold_damage_resistance_%","max":3,"min":3},{"id":"base_maximum_lightning_damage_resistance_%","max":2,"min":2}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 82. UniqueMaximumElementalResistances3
+### 87. UniqueMaximumElementalResistances3
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances3
@@ -7372,7 +7480,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances3","n":"UniqueMaximumElementalResistances3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":2,"min":2},{"id":"base_maximum_cold_damage_resistance_%","max":1,"min":1},{"id":"base_maximum_lightning_damage_resistance_%","max":3,"min":3}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 83. UniqueMaximumElementalResistances4
+### 88. UniqueMaximumElementalResistances4
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances4
@@ -7388,7 +7496,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances4","n":"UniqueMaximumElementalResistances4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":2,"min":2},{"id":"base_maximum_cold_damage_resistance_%","max":3,"min":3},{"id":"base_maximum_lightning_damage_resistance_%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 84. UniqueMaximumElementalResistances5
+### 89. UniqueMaximumElementalResistances5
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances5
@@ -7404,7 +7512,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances5","n":"UniqueMaximumElementalResistances5","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":3,"min":3},{"id":"base_maximum_cold_damage_resistance_%","max":1,"min":1},{"id":"base_maximum_lightning_damage_resistance_%","max":2,"min":2}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 85. UniqueMaximumElementalResistances6
+### 90. UniqueMaximumElementalResistances6
 
 - Match score: `80`
 - `k`: UniqueMaximumElementalResistances6
@@ -7420,7 +7528,7 @@ _No keyword matches in this index._
 {"k":"UniqueMaximumElementalResistances6","n":"UniqueMaximumElementalResistances6","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_maximum_fire_damage_resistance_%","max":3,"min":3},{"id":"base_maximum_cold_damage_resistance_%","max":2,"min":2},{"id":"base_maximum_lightning_damage_resistance_%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 86. <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
+### 91. <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Cannot be Shocked or Chilled}
 <rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}
@@ -7442,7 +7550,7 @@ _No keyword matches in this index._
 {"k":"ExpeditionMonsterModRuneTempest","n":"<<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Cannot be Shocked or Chilled}\r\n<rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"base_cannot_be_shocked","max":0,"min":0},{"id":"base_cannot_be_chilled","max":0,"min":0},{"id":"base_avoid_shock_%","max":60,"min":60},{"id":"base_avoid_chill_%","max":60,"min":60},{"id":"active_skill_shock_chance_+%_final","max":0,"min":0},{"id":"active_skill_chill_as_though_damage_+%_final","max":0,"min":0}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 87. <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
+### 92. <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{Cannot be Shocked or Chilled}
 <rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}
@@ -7464,7 +7572,27 @@ _No keyword matches in this index._
 {"k":"ExpeditionMonsterModRuneTempestPower","n":"<<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{Cannot be Shocked or Chilled}\r\n<rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"base_cannot_be_shocked","max":1,"min":1},{"id":"base_cannot_be_chilled","max":1,"min":1},{"id":"base_avoid_shock_%","max":60,"min":60},{"id":"base_avoid_chill_%","max":60,"min":60},{"id":"active_skill_shock_chance_+%_final","max":100,"min":100},{"id":"active_skill_chill_as_though_damage_+%_final","max":100,"min":100}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 88. AdditionalCriticalStrikeChancePerPowerChargeUnique__1
+### 93. <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
+<rgb(135,134,253)>{Cannot be Shocked or Chilled}
+<rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}
+
+- Match score: `70`
+- `k`: PlayerExpeditionMonsterModRuneTempest
+- `n`: <<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}
+<rgb(135,134,253)>{Cannot be Shocked or Chilled}
+<rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: monster
+- `stats`: [{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"base_cannot_be_shocked","max":0,"min":0},{"id":"base_cannot_be_chilled","max":0,"min":0},{"id":"base_avoid_shock_%","max":60,"min":60},{"id":"base_avoid_chill_%","max":60,"min":60},{"id":"active_skill_shock_chance_+%_final","max":0,"min":0},{"id":"active_skill_chill_as_though_damage_+%_final","max":0,"min":0}]
+
+```json
+{"k":"PlayerExpeditionMonsterModRuneTempest","n":"<<ExpedRuneTempest>><rgb(219,217,206)>{Tempest Rune}\r\n<rgb(135,134,253)>{Cannot be Shocked or Chilled}\r\n<rgb(135,134,253)>{[DamageTypes|All Damage] [Contributes|contributes] to chance to [Shock] and [Chill] Magnitude}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"base_cannot_be_shocked","max":0,"min":0},{"id":"base_cannot_be_chilled","max":0,"min":0},{"id":"base_avoid_shock_%","max":60,"min":60},{"id":"base_avoid_chill_%","max":60,"min":60},{"id":"active_skill_shock_chance_+%_final","max":0,"min":0},{"id":"active_skill_chill_as_though_damage_+%_final","max":0,"min":0}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
+```
+
+### 94. AdditionalCriticalStrikeChancePerPowerChargeUnique__1
 
 - Match score: `70`
 - `k`: AdditionalCriticalStrikeChancePerPowerChargeUnique__1
@@ -7480,7 +7608,7 @@ _No keyword matches in this index._
 {"k":"AdditionalCriticalStrikeChancePerPowerChargeUnique__1","n":"AdditionalCriticalStrikeChancePerPowerChargeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"additional_critical_strike_chance_per_power_charge_permyriad","max":30,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 89. AlloyElementalPenetration1
+### 95. AlloyElementalPenetration1
 
 - Match score: `70`
 - `k`: AlloyElementalPenetration1
@@ -7492,7 +7620,7 @@ _No keyword matches in this index._
 {"k":"AlloyElementalPenetration1","n":"AlloyElementalPenetration1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":45}
 ```
 
-### 90. AmuletImplicitAllElementalResistances
+### 96. AmuletImplicitAllElementalResistances
 
 - Match score: `70`
 - `k`: AmuletImplicitAllElementalResistances
@@ -7508,7 +7636,103 @@ _No keyword matches in this index._
 {"k":"AmuletImplicitAllElementalResistances","n":"AmuletImplicitAllElementalResistances","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":10,"min":7}],"domain":"item","gen":"unique","lvl":38}
 ```
 
-### 91. AttackCriticalStrikeChance1
+### 97. AssassinCoinPrefixColdResistance1
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixColdResistance1
+- `n`: AssassinCoinPrefixColdResistance1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"base_cold_damage_resistance_%","max":10,"min":6}]
+
+```json
+{"k":"AssassinCoinPrefixColdResistance1","n":"AssassinCoinPrefixColdResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 98. AssassinCoinPrefixColdResistance2
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixColdResistance2
+- `n`: AssassinCoinPrefixColdResistance2
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"base_cold_damage_resistance_%","max":15,"min":8}]
+
+```json
+{"k":"AssassinCoinPrefixColdResistance2","n":"AssassinCoinPrefixColdResistance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":15,"min":8}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 99. AssassinCoinPrefixCriticalStrikeChance1
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixCriticalStrikeChance1
+- `n`: AssassinCoinPrefixCriticalStrikeChance1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"critical_strike_chance_+%","max":12,"min":6}]
+
+```json
+{"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 100. AssassinCoinPrefixCriticalStrikeChance2
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixCriticalStrikeChance2
+- `n`: AssassinCoinPrefixCriticalStrikeChance2
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"critical_strike_chance_+%","max":20,"min":10}]
+
+```json
+{"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 101. AssassinCoinPrefixCriticalStrikeMultiplier1
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixCriticalStrikeMultiplier1
+- `n`: AssassinCoinPrefixCriticalStrikeMultiplier1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"base_critical_strike_multiplier_+","max":20,"min":12}]
+
+```json
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 102. AssassinCoinPrefixCriticalStrikeMultiplier2
+
+- Match score: `70`
+- `k`: AssassinCoinPrefixCriticalStrikeMultiplier2
+- `n`: AssassinCoinPrefixCriticalStrikeMultiplier2
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 0
+- `gen`: prefix
+- `domain`: assassin_coin
+- `stats`: [{"id":"base_critical_strike_multiplier_+","max":28,"min":18}]
+
+```json
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+```
+
+### 103. AttackCriticalStrikeChance1
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance1
@@ -7520,7 +7744,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance1","n":"AttackCriticalStrikeChance1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":5}
 ```
 
-### 92. AttackCriticalStrikeChance2
+### 104. AttackCriticalStrikeChance2
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance2
@@ -7532,7 +7756,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance2","n":"AttackCriticalStrikeChance2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":20}
 ```
 
-### 93. AttackCriticalStrikeChance3
+### 105. AttackCriticalStrikeChance3
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance3
@@ -7544,7 +7768,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance3","n":"AttackCriticalStrikeChance3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":30}
 ```
 
-### 94. AttackCriticalStrikeChance4
+### 106. AttackCriticalStrikeChance4
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance4
@@ -7556,7 +7780,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance4","n":"AttackCriticalStrikeChance4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":44}
 ```
 
-### 95. AttackCriticalStrikeChance5
+### 107. AttackCriticalStrikeChance5
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance5
@@ -7568,7 +7792,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance5","n":"AttackCriticalStrikeChance5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":58}
 ```
 
-### 96. AttackCriticalStrikeChance6
+### 108. AttackCriticalStrikeChance6
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeChance6
@@ -7580,7 +7804,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeChance6","n":"AttackCriticalStrikeChance6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":72}
 ```
 
-### 97. AttackCriticalStrikeMultiplier1
+### 109. AttackCriticalStrikeMultiplier1
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier1
@@ -7592,7 +7816,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier1","n":"AttackCriticalStrikeMultiplier1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":8}
 ```
 
-### 98. AttackCriticalStrikeMultiplier2
+### 110. AttackCriticalStrikeMultiplier2
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier2
@@ -7604,7 +7828,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier2","n":"AttackCriticalStrikeMultiplier2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":21}
 ```
 
-### 99. AttackCriticalStrikeMultiplier3
+### 111. AttackCriticalStrikeMultiplier3
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier3
@@ -7616,7 +7840,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier3","n":"AttackCriticalStrikeMultiplier3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":31}
 ```
 
-### 100. AttackCriticalStrikeMultiplier4
+### 112. AttackCriticalStrikeMultiplier4
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier4
@@ -7628,7 +7852,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier4","n":"AttackCriticalStrikeMultiplier4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":45}
 ```
 
-### 101. AttackCriticalStrikeMultiplier5
+### 113. AttackCriticalStrikeMultiplier5
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier5
@@ -7640,7 +7864,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier5","n":"AttackCriticalStrikeMultiplier5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":59}
 ```
 
-### 102. AttackCriticalStrikeMultiplier6
+### 114. AttackCriticalStrikeMultiplier6
 
 - Match score: `70`
 - `k`: AttackCriticalStrikeMultiplier6
@@ -7652,7 +7876,7 @@ _No keyword matches in this index._
 {"k":"AttackCriticalStrikeMultiplier6","n":"AttackCriticalStrikeMultiplier6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 103. AvoidElementalAilmentsPerStackableJewelUnique__1
+### 115. AvoidElementalAilmentsPerStackableJewelUnique__1
 
 - Match score: `70`
 - `k`: AvoidElementalAilmentsPerStackableJewelUnique__1
@@ -7668,7 +7892,7 @@ _No keyword matches in this index._
 {"k":"AvoidElementalAilmentsPerStackableJewelUnique__1","n":"AvoidElementalAilmentsPerStackableJewelUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"avoid_all_elemental_status_%_per_stackable_unique_jewel","max":12,"min":12},{"id":"number_of_stackable_unique_jewels","max":1,"min":1}],"domain":"misc","gen":"unique","lvl":1}
 ```
 
-### 104. AvoidElementalAilmentsUnique__1_
+### 116. AvoidElementalAilmentsUnique__1_
 
 - Match score: `70`
 - `k`: AvoidElementalAilmentsUnique__1_
@@ -7684,7 +7908,7 @@ _No keyword matches in this index._
 {"k":"AvoidElementalAilmentsUnique__1_","n":"AvoidElementalAilmentsUnique__1_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"avoid_all_elemental_status_%","max":30,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 105. AvoidElementalAilmentsUnique__2
+### 117. AvoidElementalAilmentsUnique__2
 
 - Match score: `70`
 - `k`: AvoidElementalAilmentsUnique__2
@@ -7700,7 +7924,7 @@ _No keyword matches in this index._
 {"k":"AvoidElementalAilmentsUnique__2","n":"AvoidElementalAilmentsUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"avoid_all_elemental_status_%","max":25,"min":20}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 106. BaseUnarmedCriticalStrikeChanceUnique__1
+### 118. BaseUnarmedCriticalStrikeChanceUnique__1
 
 - Match score: `70`
 - `k`: BaseUnarmedCriticalStrikeChanceUnique__1
@@ -7716,7 +7940,7 @@ _No keyword matches in this index._
 {"k":"BaseUnarmedCriticalStrikeChanceUnique__1","n":"BaseUnarmedCriticalStrikeChanceUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_melee_critical_strike_chance_while_unarmed_%","max":700,"min":700}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 107. BaseUnarmedCriticalStrikeChanceUnique__2
+### 119. BaseUnarmedCriticalStrikeChanceUnique__2
 
 - Match score: `70`
 - `k`: BaseUnarmedCriticalStrikeChanceUnique__2
@@ -7732,7 +7956,7 @@ _No keyword matches in this index._
 {"k":"BaseUnarmedCriticalStrikeChanceUnique__2","n":"BaseUnarmedCriticalStrikeChanceUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_melee_critical_strike_chance_while_unarmed_%","max":110,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 108. BetrayalUpgradeMonsterColdDamageAndChill
+### 120. BetrayalUpgradeMonsterColdDamageAndChill
 
 - Match score: `70`
 - `k`: BetrayalUpgradeMonsterColdDamageAndChill
@@ -7746,194 +7970,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"BetrayalUpgradeMonsterColdDamageAndChill","n":"BetrayalUpgradeMonsterColdDamageAndChill","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"non_skill_base_physical_damage_%_to_gain_as_cold","max":50,"min":50},{"id":"all_damage_can_chill","max":1,"min":1}],"domain":"monster","gen":"unique","lvl":1}
-```
-
-### 109. BetrayalUpgradeMonsterColdResistance
-
-- Match score: `70`
-- `k`: BetrayalUpgradeMonsterColdResistance
-- `n`: BetrayalUpgradeMonsterColdResistance
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: monster
-- `stats`: [{"id":"base_cold_damage_resistance_%","max":30,"min":30},{"id":"base_maximum_cold_damage_resistance_%","max":0,"min":0}]
-
-```json
-{"k":"BetrayalUpgradeMonsterColdResistance","n":"BetrayalUpgradeMonsterColdResistance","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":30,"min":30},{"id":"base_maximum_cold_damage_resistance_%","max":0,"min":0}],"domain":"monster","gen":"unique","lvl":1}
-```
-
-### 110. BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
-
-- Match score: `70`
-- `k`: BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
-- `n`: BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: monster
-- `stats`: [{"id":"critical_strike_chance_+%","max":300,"min":300},{"id":"base_critical_strike_multiplier_+","max":25,"min":25},{"id":"accuracy_rating_+%","max":40,"min":40}]
-
-```json
-{"k":"BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy","n":"BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":300,"min":300},{"id":"base_critical_strike_multiplier_+","max":25,"min":25},{"id":"accuracy_rating_+%","max":40,"min":40}],"domain":"monster","gen":"unique","lvl":1}
-```
-
-### 111. BleedOnMeleeCriticalStrikeUnique__1
-
-- Match score: `70`
-- `k`: BleedOnMeleeCriticalStrikeUnique__1
-- `n`: BleedOnMeleeCriticalStrikeUnique__1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"local_chance_to_bleed_on_crit_50%","max":1,"min":1}]
-
-```json
-{"k":"BleedOnMeleeCriticalStrikeUnique__1","n":"BleedOnMeleeCriticalStrikeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_chance_to_bleed_on_crit_50%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 112. BodyArmourImplicitColdResistance1
-
-- Match score: `70`
-- `k`: BodyArmourImplicitColdResistance1
-- `n`: BodyArmourImplicitColdResistance1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"base_cold_damage_resistance_%","max":25,"min":20}]
-
-```json
-{"k":"BodyArmourImplicitColdResistance1","n":"BodyArmourImplicitColdResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":25,"min":20}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 113. BodyArmourImplicitMaximumElementalResistance1
-
-- Match score: `70`
-- `k`: BodyArmourImplicitMaximumElementalResistance1
-- `n`: BodyArmourImplicitMaximumElementalResistance1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"additional_maximum_all_elemental_resistances_%","max":1,"min":1}]
-
-```json
-{"k":"BodyArmourImplicitMaximumElementalResistance1","n":"BodyArmourImplicitMaximumElementalResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"additional_maximum_all_elemental_resistances_%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 114. BodyArmourImplicitReducedCriticalStrikeDamageTaken1
-
-- Match score: `70`
-- `k`: BodyArmourImplicitReducedCriticalStrikeDamageTaken1
-- `n`: BodyArmourImplicitReducedCriticalStrikeDamageTaken1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"base_self_critical_strike_multiplier_-%","max":25,"min":15}]
-
-```json
-{"k":"BodyArmourImplicitReducedCriticalStrikeDamageTaken1","n":"BodyArmourImplicitReducedCriticalStrikeDamageTaken1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_self_critical_strike_multiplier_-%","max":25,"min":15}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 115. BurningDamageToChilledEnemiesUniqueOneHandAxe2
-
-- Match score: `70`
-- `k`: BurningDamageToChilledEnemiesUniqueOneHandAxe2
-- `n`: BurningDamageToChilledEnemiesUniqueOneHandAxe2
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"dummy_stat_display_nothing","max":100,"min":100}]
-
-```json
-{"k":"BurningDamageToChilledEnemiesUniqueOneHandAxe2","n":"BurningDamageToChilledEnemiesUniqueOneHandAxe2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 116. CannotBeChilledUnique__1
-
-- Match score: `70`
-- `k`: CannotBeChilledUnique__1
-- `n`: CannotBeChilledUnique__1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"base_cannot_be_chilled","max":100,"min":100}]
-
-```json
-{"k":"CannotBeChilledUnique__1","n":"CannotBeChilledUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cannot_be_chilled","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 117. CannotBeChilledUniqueBodyStrInt3
-
-- Match score: `70`
-- `k`: CannotBeChilledUniqueBodyStrInt3
-- `n`: CannotBeChilledUniqueBodyStrInt3
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"base_cannot_be_chilled","max":1,"min":1}]
-
-```json
-{"k":"CannotBeChilledUniqueBodyStrInt3","n":"CannotBeChilledUniqueBodyStrInt3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cannot_be_chilled","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 118. CannotBeChilledWhenOnslaughtUniqueOneHandAxe6
-
-- Match score: `70`
-- `k`: CannotBeChilledWhenOnslaughtUniqueOneHandAxe6
-- `n`: CannotBeChilledWhenOnslaughtUniqueOneHandAxe6
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"base_avoid_chill_%_while_have_onslaught","max":100,"min":100}]
-
-```json
-{"k":"CannotBeChilledWhenOnslaughtUniqueOneHandAxe6","n":"CannotBeChilledWhenOnslaughtUniqueOneHandAxe6","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_avoid_chill_%_while_have_onslaught","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 119. CannotLeechFromCriticalStrikesUnique___1
-
-- Match score: `70`
-- `k`: CannotLeechFromCriticalStrikesUnique___1
-- `n`: CannotLeechFromCriticalStrikesUnique___1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"cannot_leech_life_from_critical_strikes","max":1,"min":1}]
-
-```json
-{"k":"CannotLeechFromCriticalStrikesUnique___1","n":"CannotLeechFromCriticalStrikesUnique___1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"cannot_leech_life_from_critical_strikes","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 120. ChanceToAvoidElementalStatusAilments1
-
-- Match score: `70`
-- `k`: ChanceToAvoidElementalStatusAilments1
-- `n`: ChanceToAvoidElementalStatusAilments1
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-
-```json
-{"k":"ChanceToAvoidElementalStatusAilments1","n":"ChanceToAvoidElementalStatusAilments1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":23}
 ```
 
 ## Rune mods
@@ -8052,7 +8088,7 @@ _No keyword matches in this index._
 ## Uniques
 
 - Source: `build_knowledge/compact/unique_index.json`
-- Matches included: `12`
+- Matches included: `14`
 
 ### 1. Blood Price
 
@@ -8132,7 +8168,20 @@ _No keyword matches in this index._
 {"k":"126","n":"Merit of Service","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Merit of Service","item_class":"Shield"}
 ```
 
-### 7. Scold's Bridle
+### 7. Oro's Sacrifice
+
+- Match score: `35`
+- `id`: Oro's Sacrifice
+- `k`: 449
+- `n`: Oro's Sacrifice
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"449","n":"Oro's Sacrifice","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Oro's Sacrifice","item_class":"Sword"}
+```
+
+### 8. Scold's Bridle
 
 - Match score: `35`
 - `id`: Scold's Bridle
@@ -8145,7 +8194,20 @@ _No keyword matches in this index._
 {"k":"297","n":"Scold's Bridle","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Scold's Bridle","item_class":"Helmet"}
 ```
 
-### 8. The Whispering Ice
+### 9. Shattered Moon
+
+- Match score: `35`
+- `id`: Shattered Moon
+- `k`: 467
+- `n`: Shattered Moon
+- `cat`: repoe_uniques
+- `src`: repoe_poe2/uniques.json
+
+```json
+{"k":"467","n":"Shattered Moon","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Shattered Moon","item_class":"Wand"}
+```
+
+### 10. The Whispering Ice
 
 - Match score: `35`
 - `id`: The Whispering Ice
@@ -8158,7 +8220,7 @@ _No keyword matches in this index._
 {"k":"372","n":"The Whispering Ice","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"The Whispering Ice","item_class":"Staff"}
 ```
 
-### 9. Uhtred's Chalice
+### 11. Uhtred's Chalice
 
 - Match score: `35`
 - `id`: Uhtred's Chalice
@@ -8171,7 +8233,7 @@ _No keyword matches in this index._
 {"k":"430","n":"Uhtred's Chalice","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Uhtred's Chalice","item_class":"Flask"}
 ```
 
-### 10. Valako's Vice
+### 12. Valako's Vice
 
 - Match score: `35`
 - `id`: Valako's Vice
@@ -8184,7 +8246,7 @@ _No keyword matches in this index._
 {"k":"308","n":"Valako's Vice","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Valako's Vice","item_class":"Gloves"}
 ```
 
-### 11. Voices
+### 13. Voices
 
 - Match score: `35`
 - `id`: Voices
@@ -8197,7 +8259,7 @@ _No keyword matches in this index._
 {"k":"447","n":"Voices","cat":"repoe_uniques","src":"repoe_poe2/uniques.json","id":"Voices","item_class":"Jewel"}
 ```
 
-### 12. Eshtera's Path
+### 14. Eshtera's Path
 
 - Match score: `10`
 - `id`: Sekhema's Resolve Cold
@@ -8215,1507 +8277,1446 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. Enemies Frozen by Ice Crash or Glacial Hammer become Covered in Frost for 4 seconds as they Unfreeze
+### 1. JewelCriticalAilmentEffect
 
-- Match score: `175`
-- `k`: Enemies Frozen by Ice Crash or Glacial Hammer become Covered in Frost for 4 seconds as they Unfreeze
-- `n`: Enemies Frozen by Ice Crash or Glacial Hammer become Covered in Frost for 4 seconds as they Unfreeze
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `105`
+- `k`: JewelCriticalAilmentEffect
+- `n`: JewelCriticalAilmentEffect
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Frozen by Ice Crash or Glacial Hammer become Covered in Frost for 4 seconds as they Unfreeze","n":"Enemies Frozen by Ice Crash or Glacial Hammer become Covered in Frost for 4 seconds as they Unfreeze","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelCriticalAilmentEffect","n":"JewelCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 2. Supported Skills inflict [Cold] [Exposure] when they [Chill], lowering Total Cold Resistance by {0}%
+### 2. JewelRadiusCriticalAilmentEffect
 
-- Match score: `175`
-- `k`: Supported Skills inflict [Cold] [Exposure] when they [Chill], lowering Total Cold Resistance by {0}%
-- `n`: Supported Skills inflict [Cold] [Exposure] when they [Chill], lowering Total Cold Resistance by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `105`
+- `k`: JewelRadiusCriticalAilmentEffect
+- `n`: JewelRadiusCriticalAilmentEffect
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills inflict [Cold] [Exposure] when they [Chill], lowering Total Cold Resistance by {0}%","n":"Supported Skills inflict [Cold] [Exposure] when they [Chill], lowering Total Cold Resistance by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusCriticalAilmentEffect","n":"JewelRadiusCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 3. Supported Skills inflict [Cold] [Exposure] when they [Freeze], lowering Total [Cold] [Resistances|Resistance] by {0}%
+### 3. ChilledGround
 
-- Match score: `175`
-- `k`: Supported Skills inflict [Cold] [Exposure] when they [Freeze], lowering Total [Cold] [Resistances|Resistance] by {0}%
-- `n`: Supported Skills inflict [Cold] [Exposure] when they [Freeze], lowering Total [Cold] [Resistances|Resistance] by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: ChilledGround
+- `n`: ChilledGround
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Supported Skills inflict [Cold] [Exposure] when they [Freeze], lowering Total [Cold] [Resistances|Resistance] by {0}%","n":"Supported Skills inflict [Cold] [Exposure] when they [Freeze], lowering Total [Cold] [Resistances|Resistance] by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ChilledGround","n":"ChilledGround","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 4. Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
+### 4. CraftedJewelRadiusColdResistance
 
-- Match score: `175`
-- `k`: Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
-- `n`: Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: CraftedJewelRadiusColdResistance
+- `n`: CraftedJewelRadiusColdResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]","n":"Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 5. Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
+### 5. Critical
 
-- Match score: `175`
-- `k`: Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
-- `n`: Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: Critical
+- `n`: Critical
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]","n":"Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Critical","n":"Critical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 6. [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
+### 6. CriticalDamageBonus
 
-- Match score: `140`
-- `k`: [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
-- `n`: [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: CriticalDamageBonus
+- `n`: CriticalDamageBonus
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","n":"[Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CriticalDamageBonus","n":"CriticalDamageBonus","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 7. [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
+### 7. CriticalWeakness
 
-- Match score: `140`
-- `k`: [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
-- `n`: [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: CriticalWeakness
+- `n`: CriticalWeakness
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","n":"[Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CriticalWeakness","n":"CriticalWeakness","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 8. [Critical|Critical Hits] ignore non-negative Enemy Monster [Resistances|Elemental Resistances]
+### 8. ElementalAilments
 
-- Match score: `140`
-- `k`: [Critical|Critical Hits] ignore non-negative Enemy Monster [Resistances|Elemental Resistances]
-- `n`: [Critical|Critical Hits] ignore non-negative Enemy Monster [Resistances|Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: ElementalAilments
+- `n`: ElementalAilments
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Critical|Critical Hits] ignore non-negative Enemy Monster [Resistances|Elemental Resistances]","n":"[Critical|Critical Hits] ignore non-negative Enemy Monster [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalAilments","n":"ElementalAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 9. [Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances while affected by Zealotry
+### 9. FlaskChillFreezeImmunity1
 
-- Match score: `140`
-- `k`: [Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances while affected by Zealotry
-- `n`: [Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances while affected by Zealotry
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskChillFreezeImmunity1
+- `n`: FlaskChillFreezeImmunity1
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances while affected by Zealotry","n":"[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances while affected by Zealotry","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskChillFreezeImmunity1","n":"FlaskChillFreezeImmunity1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":4}
 ```
 
-### 10. [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
+### 10. FlaskFreezeAndChillImmunityDuringEffect
 
-- Match score: `140`
-- `k`: [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
-- `n`: [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: FlaskFreezeAndChillImmunityDuringEffect
+- `n`: FlaskFreezeAndChillImmunityDuringEffect
+- `cat`: pob_mod_flask
+- `src`: pob_data_poe2/ModFlask.json
 
 ```json
-{"k":"[Exposure] on [Cold] [Critical|Critical Hit]@{0}s","n":"[Exposure] on [Cold] [Critical|Critical Hit]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FlaskFreezeAndChillImmunityDuringEffect","n":"FlaskFreezeAndChillImmunityDuringEffect","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":4}
 ```
 
-### 11. [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% less Damage
+### 11. GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
 
-- Match score: `140`
-- `k`: [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% less Damage
-- `n`: [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% less Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
+- `n`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% less Damage","n":"[Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","n":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 12. [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% more Damage
+### 12. GenesisTreeFireSpellBaseCriticalChanceCrafted
 
-- Match score: `140`
-- `k`: [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% more Damage
-- `n`: [Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% more Damage
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: GenesisTreeFireSpellBaseCriticalChanceCrafted
+- `n`: GenesisTreeFireSpellBaseCriticalChanceCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% more Damage","n":"[Hit|Hits] against Enemies in [ChilledGround|Chilled Ground] created by Supported Skills build up [Freeze] as though dealing {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeFireSpellBaseCriticalChanceCrafted","n":"GenesisTreeFireSpellBaseCriticalChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 13. [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance] while you are [Chill|Chilled]
+### 13. GreaterEssenceCritical
 
-- Match score: `140`
-- `k`: [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance] while you are [Chill|Chilled]
-- `n`: [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance] while you are [Chill|Chilled]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: GreaterEssenceCritical
+- `n`: GreaterEssenceCritical
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance] while you are [Chill|Chilled]","n":"[Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance] while you are [Chill|Chilled]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GreaterEssenceCritical","n":"GreaterEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 14. [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance] while you are [Chill|Chilled]
+### 14. IceCrystalShatter
 
-- Match score: `140`
-- `k`: [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance] while you are [Chill|Chilled]
-- `n`: [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance] while you are [Chill|Chilled]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: IceCrystalShatter
+- `n`: IceCrystalShatter
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance] while you are [Chill|Chilled]","n":"[Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance] while you are [Chill|Chilled]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"IceCrystalShatter","n":"IceCrystalShatter","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 15. Adds {0} to {1} Cold Damage against Chilled or Frozen Enemies
+### 15. InevitableCriticalHits
 
-- Match score: `140`
-- `k`: Adds {0} to {1} Cold Damage against Chilled or Frozen Enemies
-- `n`: Adds {0} to {1} Cold Damage against Chilled or Frozen Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: InevitableCriticalHits
+- `n`: InevitableCriticalHits
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Adds {0} to {1} Cold Damage against Chilled or Frozen Enemies","n":"Adds {0} to {1} Cold Damage against Chilled or Frozen Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"InevitableCriticalHits","n":"InevitableCriticalHits","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 16. Cannot Ignite, Chill, Freeze or Shock
-[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
+### 16. JewelAttackCriticalChance
 
-- Match score: `140`
-- `k`: Cannot Ignite, Chill, Freeze or Shock
-[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
-- `n`: Cannot Ignite, Chill, Freeze or Shock
-[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelAttackCriticalChance
+- `n`: JewelAttackCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Cannot Ignite, Chill, Freeze or Shock\n[Critical|Critical Hits] inflict Scorch, Brittle and Sapped","n":"Cannot Ignite, Chill, Freeze or Shock\n[Critical|Critical Hits] inflict Scorch, Brittle and Sapped","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAttackCriticalChance","n":"JewelAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 17. Damage Penetrates {0}% Cold Resistance against Chilled Enemies
+### 17. JewelAttackCriticalDamage
 
-- Match score: `140`
-- `k`: Damage Penetrates {0}% Cold Resistance against Chilled Enemies
-- `n`: Damage Penetrates {0}% Cold Resistance against Chilled Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelAttackCriticalDamage
+- `n`: JewelAttackCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage Penetrates {0}% Cold Resistance against Chilled Enemies","n":"Damage Penetrates {0}% Cold Resistance against Chilled Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 18. Damage penetrates {0}% Cold Resistance while affected by Herald of Ice
+### 18. JewelColdPenetration
 
-- Match score: `140`
-- `k`: Damage penetrates {0}% Cold Resistance while affected by Herald of Ice
-- `n`: Damage penetrates {0}% Cold Resistance while affected by Herald of Ice
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelColdPenetration
+- `n`: JewelColdPenetration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage penetrates {0}% Cold Resistance while affected by Herald of Ice","n":"Damage penetrates {0}% Cold Resistance while affected by Herald of Ice","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelColdPenetration","n":"JewelColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 19. Damage Penetrates {0}% Elemental Resistances against Chilled Enemies
+### 19. JewelCriticalChance
 
-- Match score: `140`
-- `k`: Damage Penetrates {0}% Elemental Resistances against Chilled Enemies
-- `n`: Damage Penetrates {0}% Elemental Resistances against Chilled Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelCriticalChance
+- `n`: JewelCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage Penetrates {0}% Elemental Resistances against Chilled Enemies","n":"Damage Penetrates {0}% Elemental Resistances against Chilled Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelCriticalChance","n":"JewelCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 20. Damage Penetrates {0}% Elemental Resistances while you are Chilled
+### 20. JewelCriticalDamage
 
-- Match score: `140`
-- `k`: Damage Penetrates {0}% Elemental Resistances while you are Chilled
-- `n`: Damage Penetrates {0}% Elemental Resistances while you are Chilled
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelCriticalDamage
+- `n`: JewelCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage Penetrates {0}% Elemental Resistances while you are Chilled","n":"Damage Penetrates {0}% Elemental Resistances while you are Chilled","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelCriticalDamage","n":"JewelCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 21. Enemies [Chill|Chilled] by your [Hit|Hits] can be [Shatter|Shattered] as though [Frozen]
+### 21. JewelDaggerCriticalChance
 
-- Match score: `140`
-- `k`: Enemies [Chill|Chilled] by your [Hit|Hits] can be [Shatter|Shattered] as though [Frozen]
-- `n`: Enemies [Chill|Chilled] by your [Hit|Hits] can be [Shatter|Shattered] as though [Frozen]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelDaggerCriticalChance
+- `n`: JewelDaggerCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies [Chill|Chilled] by your [Hit|Hits] can be [Shatter|Shattered] as though [Frozen]","n":"Enemies [Chill|Chilled] by your [Hit|Hits] can be [Shatter|Shattered] as though [Frozen]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelDaggerCriticalChance","n":"JewelDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 22. Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance
+### 22. JewelElementalAilmentDuration
 
-- Match score: `140`
-- `k`: Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance
-- `n`: Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelElementalAilmentDuration
+- `n`: JewelElementalAilmentDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance","n":"Enemies [Freeze|Frozen] by you have {0}% to Cold Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelElementalAilmentDuration","n":"JewelElementalAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 23. Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
+### 23. JewelFlailCriticalChance
 
-- Match score: `140`
-- `k`: Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
-- `n`: Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelFlailCriticalChance
+- `n`: JewelFlailCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","n":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelFlailCriticalChance","n":"JewelFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 24. Enemies Chilled by you have no Elemental Resistances
+### 24. JewelMaximumColdResistance
 
-- Match score: `140`
-- `k`: Enemies Chilled by you have no Elemental Resistances
-- `n`: Enemies Chilled by you have no Elemental Resistances
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMaximumColdResistance
+- `n`: JewelMaximumColdResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Chilled by you have no Elemental Resistances","n":"Enemies Chilled by you have no Elemental Resistances","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMaximumColdResistance","n":"JewelMaximumColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 25. Enemies Frozen by Supported Skills have {0}% to Cold Resistance
+### 25. JewelMinionCriticalChance
 
-- Match score: `140`
-- `k`: Enemies Frozen by Supported Skills have {0}% to Cold Resistance
-- `n`: Enemies Frozen by Supported Skills have {0}% to Cold Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionCriticalChance
+- `n`: JewelMinionCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Frozen by Supported Skills have {0}% to Cold Resistance","n":"Enemies Frozen by Supported Skills have {0}% to Cold Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionCriticalChance","n":"JewelMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 26. Freeze Mine causes Enemies to lose an additional {0}% Cold Resistance while Frozen
+### 26. JewelMinionCriticalMultiplier
 
-- Match score: `140`
-- `k`: Freeze Mine causes Enemies to lose an additional {0}% Cold Resistance while Frozen
-- `n`: Freeze Mine causes Enemies to lose an additional {0}% Cold Resistance while Frozen
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelMinionCriticalMultiplier
+- `n`: JewelMinionCriticalMultiplier
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Freeze Mine causes Enemies to lose an additional {0}% Cold Resistance while Frozen","n":"Freeze Mine causes Enemies to lose an additional {0}% Cold Resistance while Frozen","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionCriticalMultiplier","n":"JewelMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 27. Grants Immunity to Chill for 4 seconds if used while Chilled
-Grants Immunity to Freeze for 4 seconds if used while Frozen
+### 27. JewelRadiusAttackCriticalChance
 
-- Match score: `140`
-- `k`: Grants Immunity to Chill for 4 seconds if used while Chilled
-Grants Immunity to Freeze for 4 seconds if used while Frozen
-- `n`: Grants Immunity to Chill for 4 seconds if used while Chilled
-Grants Immunity to Freeze for 4 seconds if used while Frozen
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusAttackCriticalChance
+- `n`: JewelRadiusAttackCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Grants Immunity to Chill for 4 seconds if used while Chilled\nGrants Immunity to Freeze for 4 seconds if used while Frozen","n":"Grants Immunity to Chill for 4 seconds if used while Chilled\nGrants Immunity to Freeze for 4 seconds if used while Frozen","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAttackCriticalChance","n":"JewelRadiusAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 28. Grants Immunity to Chill for {0} seconds if used while Chilled
-Grants Immunity to Freeze for {0} seconds if used while Frozen
+### 28. JewelRadiusAttackCriticalDamage
 
-- Match score: `140`
-- `k`: Grants Immunity to Chill for {0} seconds if used while Chilled
-Grants Immunity to Freeze for {0} seconds if used while Frozen
-- `n`: Grants Immunity to Chill for {0} seconds if used while Chilled
-Grants Immunity to Freeze for {0} seconds if used while Frozen
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusAttackCriticalDamage
+- `n`: JewelRadiusAttackCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Grants Immunity to Chill for {0} seconds if used while Chilled\nGrants Immunity to Freeze for {0} seconds if used while Frozen","n":"Grants Immunity to Chill for {0} seconds if used while Chilled\nGrants Immunity to Freeze for {0} seconds if used while Frozen","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAttackCriticalDamage","n":"JewelRadiusAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 29. Inflicts Cold Exposure when inflicting Chill, lowering Total Cold Resistance by {0}%
+### 29. JewelRadiusColdPenetration
 
-- Match score: `140`
-- `k`: Inflicts Cold Exposure when inflicting Chill, lowering Total Cold Resistance by {0}%
-- `n`: Inflicts Cold Exposure when inflicting Chill, lowering Total Cold Resistance by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusColdPenetration
+- `n`: JewelRadiusColdPenetration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Inflicts Cold Exposure when inflicting Chill, lowering Total Cold Resistance by {0}%","n":"Inflicts Cold Exposure when inflicting Chill, lowering Total Cold Resistance by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusColdPenetration","n":"JewelRadiusColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 30. Inflicts Cold Exposure when inflicting Freeze, lowering Total Cold Resistance by {0}%
+### 30. JewelRadiusCriticalChance
 
-- Match score: `140`
-- `k`: Inflicts Cold Exposure when inflicting Freeze, lowering Total Cold Resistance by {0}%
-- `n`: Inflicts Cold Exposure when inflicting Freeze, lowering Total Cold Resistance by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusCriticalChance
+- `n`: JewelRadiusCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Inflicts Cold Exposure when inflicting Freeze, lowering Total Cold Resistance by {0}%","n":"Inflicts Cold Exposure when inflicting Freeze, lowering Total Cold Resistance by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusCriticalChance","n":"JewelRadiusCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 31. Nearby Enemies have Cold Exposure while you are affected by Herald of Ice
+### 31. JewelRadiusCriticalDamage
 
-- Match score: `140`
-- `k`: Nearby Enemies have Cold Exposure while you are affected by Herald of Ice
-- `n`: Nearby Enemies have Cold Exposure while you are affected by Herald of Ice
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusCriticalDamage
+- `n`: JewelRadiusCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Nearby Enemies have Cold Exposure while you are affected by Herald of Ice","n":"Nearby Enemies have Cold Exposure while you are affected by Herald of Ice","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusCriticalDamage","n":"JewelRadiusCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 32. Non-[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances
+### 32. JewelRadiusDaggerCriticalChance
 
-- Match score: `140`
-- `k`: Non-[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances
-- `n`: Non-[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusDaggerCriticalChance
+- `n`: JewelRadiusDaggerCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Non-[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances","n":"Non-[Critical|Critical Hits] Penetrate {0}% of Enemy Elemental Resistances","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusDaggerCriticalChance","n":"JewelRadiusDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 33. Spawn a [Remnant] on [Critical|Critically Hitting] a target affected by an [ElementalAilments|Elemental Ailment], no more than once every {0} seconds
+### 33. JewelRadiusElementalAilmentDuration
 
-- Match score: `140`
-- `k`: Spawn a [Remnant] on [Critical|Critically Hitting] a target affected by an [ElementalAilments|Elemental Ailment], no more than once every {0} seconds
-- `n`: Spawn a [Remnant] on [Critical|Critically Hitting] a target affected by an [ElementalAilments|Elemental Ailment], no more than once every {0} seconds
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusElementalAilmentDuration
+- `n`: JewelRadiusElementalAilmentDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Spawn a [Remnant] on [Critical|Critically Hitting] a target affected by an [ElementalAilments|Elemental Ailment], no more than once every {0} seconds","n":"Spawn a [Remnant] on [Critical|Critically Hitting] a target affected by an [ElementalAilments|Elemental Ailment], no more than once every {0} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusElementalAilmentDuration","n":"JewelRadiusElementalAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 34. Spawn a [Remnant] on [Critical|Critically Hitting] target affected by an [ElementalAilments|Elemental Ailment], no more than once per second
+### 34. JewelRadiusFlailCriticalChance
 
-- Match score: `140`
-- `k`: Spawn a [Remnant] on [Critical|Critically Hitting] target affected by an [ElementalAilments|Elemental Ailment], no more than once per second
-- `n`: Spawn a [Remnant] on [Critical|Critically Hitting] target affected by an [ElementalAilments|Elemental Ailment], no more than once per second
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusFlailCriticalChance
+- `n`: JewelRadiusFlailCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Spawn a [Remnant] on [Critical|Critically Hitting] target affected by an [ElementalAilments|Elemental Ailment], no more than once per second","n":"Spawn a [Remnant] on [Critical|Critically Hitting] target affected by an [ElementalAilments|Elemental Ailment], no more than once per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusFlailCriticalChance","n":"JewelRadiusFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 35. Supported Skills  have {0}% more [Freeze] buildup against [Chill|Chilled Enemies]
+### 35. JewelRadiusMinionCriticalChance
 
-- Match score: `140`
-- `k`: Supported Skills  have {0}% more [Freeze] buildup against [Chill|Chilled Enemies]
-- `n`: Supported Skills  have {0}% more [Freeze] buildup against [Chill|Chilled Enemies]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionCriticalChance
+- `n`: JewelRadiusMinionCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills  have {0}% more [Freeze] buildup against [Chill|Chilled Enemies]","n":"Supported Skills  have {0}% more [Freeze] buildup against [Chill|Chilled Enemies]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionCriticalChance","n":"JewelRadiusMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 36. Supported Skills [Consume|Consume] Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
+### 36. JewelRadiusMinionCriticalMultiplier
 
-- Match score: `140`
-- `k`: Supported Skills [Consume|Consume] Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
-- `n`: Supported Skills [Consume|Consume] Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusMinionCriticalMultiplier
+- `n`: JewelRadiusMinionCriticalMultiplier
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills [Consume|Consume] Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","n":"Supported Skills [Consume|Consume] Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusMinionCriticalMultiplier","n":"JewelRadiusMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 37. Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
+### 37. JewelRadiusSpearCriticalDamage
 
-- Match score: `140`
-- `k`: Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
-- `n`: Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusSpearCriticalDamage
+- `n`: JewelRadiusSpearCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]","n":"Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusSpearCriticalDamage","n":"JewelRadiusSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 38. Supported Skills [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]
+### 38. JewelRadiusSpellCriticalChance
 
-- Match score: `140`
-- `k`: Supported Skills [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]
-- `n`: Supported Skills [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusSpellCriticalChance
+- `n`: JewelRadiusSpellCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]","n":"Supported Skills [Penetration|Penetrate] {0}% [Resistances|Cold Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusSpellCriticalChance","n":"JewelRadiusSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 39. Supported Skills create [ChilledGround|Chilled Ground] for {0} seconds when they [Freeze|Freeze] an Enemy
+### 39. JewelRadiusSpellCriticalDamage
 
-- Match score: `140`
-- `k`: Supported Skills create [ChilledGround|Chilled Ground] for {0} seconds when they [Freeze|Freeze] an Enemy
-- `n`: Supported Skills create [ChilledGround|Chilled Ground] for {0} seconds when they [Freeze|Freeze] an Enemy
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelRadiusSpellCriticalDamage
+- `n`: JewelRadiusSpellCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Supported Skills create [ChilledGround|Chilled Ground] for {0} seconds when they [Freeze|Freeze] an Enemy","n":"Supported Skills create [ChilledGround|Chilled Ground] for {0} seconds when they [Freeze|Freeze] an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusSpellCriticalDamage","n":"JewelRadiusSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 40. You cannot be Chilled or Frozen while you have an Ice Golem Summoned
+### 40. JewelSpearCriticalDamage
 
-- Match score: `140`
-- `k`: You cannot be Chilled or Frozen while you have an Ice Golem Summoned
-- `n`: You cannot be Chilled or Frozen while you have an Ice Golem Summoned
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelSpearCriticalDamage
+- `n`: JewelSpearCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"You cannot be Chilled or Frozen while you have an Ice Golem Summoned","n":"You cannot be Chilled or Frozen while you have an Ice Golem Summoned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelSpearCriticalDamage","n":"JewelSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 41. {0}% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
+### 41. JewelSpellCriticalChance
 
-- Match score: `140`
-- `k`: {0}% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
-- `n`: {0}% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelSpellCriticalChance
+- `n`: JewelSpellCriticalChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"{0}% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills","n":"{0}% increased [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelSpellCriticalChance","n":"JewelSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 42. {0}% increased [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
+### 42. JewelSpellCriticalDamage
 
-- Match score: `140`
-- `k`: {0}% increased [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
-- `n`: {0}% increased [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: JewelSpellCriticalDamage
+- `n`: JewelSpellCriticalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"{0}% increased [Critical|Critical Hit Chance] against Enemies that are affected\nby no Elemental [Ailments]","n":"{0}% increased [Critical|Critical Hit Chance] against Enemies that are affected\nby no Elemental [Ailments]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelSpellCriticalDamage","n":"JewelSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 43. {0}% increased [Critical|Critical Hit] Chance against Chilled Enemies
+### 43. MonsterColdResistance1
 
-- Match score: `140`
-- `k`: {0}% increased [Critical|Critical Hit] Chance against Chilled Enemies
-- `n`: {0}% increased [Critical|Critical Hit] Chance against Chilled Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: MonsterColdResistance1
+- `n`: MonsterColdResistance1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased [Critical|Critical Hit] Chance against Chilled Enemies","n":"{0}% increased [Critical|Critical Hit] Chance against Chilled Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"MonsterColdResistance1","n":"MonsterColdResistance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 44. {0}% increased [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
+### 44. MonsterCriticalStrikeChance1
 
-- Match score: `140`
-- `k`: {0}% increased [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
-- `n`: {0}% increased [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: MonsterCriticalStrikeChance1
+- `n`: MonsterCriticalStrikeChance1
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% increased [Critical|Critical Hit] Chance against Enemies affected\nby Elemental Ailments","n":"{0}% increased [Critical|Critical Hit] Chance against Enemies affected\nby Elemental Ailments","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"MonsterCriticalStrikeChance1","n":"MonsterCriticalStrikeChance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 45. {0}% reduced [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
+### 45. PerfectEssenceCritical
 
-- Match score: `140`
-- `k`: {0}% reduced [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
-- `n`: {0}% reduced [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `70`
+- `k`: PerfectEssenceCritical
+- `n`: PerfectEssenceCritical
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills","n":"{0}% reduced [BuffMagnitude|Magnitude] of [DamagingAilments|Damaging Ailments] from [Critical|Critical Hits] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"PerfectEssenceCritical","n":"PerfectEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 46. {0}% reduced [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
+### 46. Sorceress
 
-- Match score: `140`
-- `k`: {0}% reduced [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
-- `n`: {0}% reduced [Critical|Critical Hit Chance] against Enemies that are affected
-by no Elemental [Ailments]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `55`
+- `k`: 7
+- `n`: Sorceress
+- `cat`: repoe_characters
+- `src`: repoe_poe2/characters.json
+- `desc`: I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run.
 
 ```json
-{"k":"{0}% reduced [Critical|Critical Hit Chance] against Enemies that are affected\nby no Elemental [Ailments]","n":"{0}% reduced [Critical|Critical Hit Chance] against Enemies that are affected\nby no Elemental [Ailments]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"7","n":"Sorceress","cat":"repoe_characters","src":"repoe_poe2/characters.json","desc":"I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run."}
 ```
 
-### 47. {0}% reduced [Critical|Critical Hit] Chance against Chilled Enemies
+### 47. AilmentApplication
 
-- Match score: `140`
-- `k`: {0}% reduced [Critical|Critical Hit] Chance against Chilled Enemies
-- `n`: {0}% reduced [Critical|Critical Hit] Chance against Chilled Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AilmentApplication
+- `n`: AilmentApplication
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Critical|Critical Hit] Chance against Chilled Enemies","n":"{0}% reduced [Critical|Critical Hit] Chance against Chilled Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AilmentApplication","n":"AilmentApplication","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 48. {0}% reduced [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
+### 48. Ailments
 
-- Match score: `140`
-- `k`: {0}% reduced [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
-- `n`: {0}% reduced [Critical|Critical Hit] Chance against Enemies affected
-by Elemental Ailments
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Ailments
+- `n`: Ailments
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% reduced [Critical|Critical Hit] Chance against Enemies affected\nby Elemental Ailments","n":"{0}% reduced [Critical|Critical Hit] Chance against Enemies affected\nby Elemental Ailments","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Ailments","n":"Ailments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 49. {0}% to [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are affected
-by Elemental Ailments
+### 49. AilmentSpread
 
-- Match score: `140`
-- `k`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are affected
-by Elemental Ailments
-- `n`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are affected
-by Elemental Ailments
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AilmentSpread
+- `n`: AilmentSpread
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are affected\nby Elemental Ailments","n":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] against Enemies that are affected\nby Elemental Ailments","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AilmentSpread","n":"AilmentSpread","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 50. {0}% to Cold Resistance while affected by Herald of Ice
+### 50. AilmentThreshold
 
-- Match score: `140`
-- `k`: {0}% to Cold Resistance while affected by Herald of Ice
-- `n`: {0}% to Cold Resistance while affected by Herald of Ice
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AilmentThreshold
+- `n`: AilmentThreshold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"{0}% to Cold Resistance while affected by Herald of Ice","n":"{0}% to Cold Resistance while affected by Herald of Ice","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AilmentThreshold","n":"AilmentThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 51. {0}% to maximum Cold Resistance while affected by Herald of Ice
+### 51. Ancestral Spirit Turtle
 
-- Match score: `140`
-- `k`: {0}% to maximum Cold Resistance while affected by Herald of Ice
-- `n`: {0}% to maximum Cold Resistance while affected by Herald of Ice
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AncestralSpiritTurtle
+- `n`: Ancestral Spirit Turtle
+- `cat`: pob_minions
+- `src`: pob_data_poe2/Minions.json
 
 ```json
-{"k":"{0}% to maximum Cold Resistance while affected by Herald of Ice","n":"{0}% to maximum Cold Resistance while affected by Herald of Ice","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AncestralSpiritTurtle","n":"Ancestral Spirit Turtle","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
 ```
 
-### 52. +1% to [MaximumResistances|Maximum Cold Resistance] per Blue [SupportGem|Support Gem] Socketed
+### 52. ArtificersOrb
 
-- Match score: `105`
-- `k`: +1% to [MaximumResistances|Maximum Cold Resistance] per Blue [SupportGem|Support Gem] Socketed
-- `n`: +1% to [MaximumResistances|Maximum Cold Resistance] per Blue [SupportGem|Support Gem] Socketed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ArtificersOrb
+- `n`: ArtificersOrb
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"+1% to [MaximumResistances|Maximum Cold Resistance] per Blue [SupportGem|Support Gem] Socketed","n":"+1% to [MaximumResistances|Maximum Cold Resistance] per Blue [SupportGem|Support Gem] Socketed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ArtificersOrb","n":"ArtificersOrb","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 53. +1% to [MaximumResistances|Maximum Cold Resistance] per {0} Blue [SupportGem|Support Gems] Socketed
+### 53. AzmeriSpirit
 
-- Match score: `105`
-- `k`: +1% to [MaximumResistances|Maximum Cold Resistance] per {0} Blue [SupportGem|Support Gems] Socketed
-- `n`: +1% to [MaximumResistances|Maximum Cold Resistance] per {0} Blue [SupportGem|Support Gems] Socketed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AzmeriSpirit
+- `n`: AzmeriSpirit
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"+1% to [MaximumResistances|Maximum Cold Resistance] per {0} Blue [SupportGem|Support Gems] Socketed","n":"+1% to [MaximumResistances|Maximum Cold Resistance] per {0} Blue [SupportGem|Support Gems] Socketed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AzmeriSpirit","n":"AzmeriSpirit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 54. 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
-100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
-100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
+### 54. AzmeriSpiritPrimal
 
-- Match score: `105`
-- `k`: 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
-100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
-100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
-- `n`: 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
-100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
-100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AzmeriSpiritPrimal
+- `n`: AzmeriSpiritPrimal
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments\n100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped\n100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle","n":"100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments\n100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped\n100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AzmeriSpiritPrimal","n":"AzmeriSpiritPrimal","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 55. [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
+### 55. AzmeriSpiritVivid
 
-- Match score: `105`
-- `k`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
-- `n`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AzmeriSpiritVivid
+- `n`: AzmeriSpiritVivid
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","n":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AzmeriSpiritVivid","n":"AzmeriSpiritVivid","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 56. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
+### 56. AzmeriSpiritWild
 
-- Match score: `105`
-- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
-- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: AzmeriSpiritWild
+- `n`: AzmeriSpiritWild
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"AzmeriSpiritWild","n":"AzmeriSpiritWild","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 57. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
+### 57. BreachHiveSacrificeForPowerSkill
 
-- Match score: `105`
-- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
-- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: BreachHiveSacrificeForPowerSkill
+- `n`: BreachHiveSacrificeForPowerSkill
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"BreachHiveSacrificeForPowerSkill","n":"BreachHiveSacrificeForPowerSkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 58. [ChilledGround|Chilled Ground] created by Supported Skills has {0}% less duration
+### 58. BreachHiveSacrificeForRaritySkill
 
-- Match score: `105`
-- `k`: [ChilledGround|Chilled Ground] created by Supported Skills has {0}% less duration
-- `n`: [ChilledGround|Chilled Ground] created by Supported Skills has {0}% less duration
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: BreachHiveSacrificeForRaritySkill
+- `n`: BreachHiveSacrificeForRaritySkill
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[ChilledGround|Chilled Ground] created by Supported Skills has {0}% less duration","n":"[ChilledGround|Chilled Ground] created by Supported Skills has {0}% less duration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"BreachHiveSacrificeForRaritySkill","n":"BreachHiveSacrificeForRaritySkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 59. [ChilledGround|Chilled Ground] created by Supported Skills has {0}% more duration
+### 59. Chill
 
-- Match score: `105`
-- `k`: [ChilledGround|Chilled Ground] created by Supported Skills has {0}% more duration
-- `n`: [ChilledGround|Chilled Ground] created by Supported Skills has {0}% more duration
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Chill
+- `n`: Chill
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[ChilledGround|Chilled Ground] created by Supported Skills has {0}% more duration","n":"[ChilledGround|Chilled Ground] created by Supported Skills has {0}% more duration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Chill","n":"Chill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 60. [ChilledGround|Chilled Ground] duration on [Freeze|Freeze]@{0}s
+### 60. Cold
 
-- Match score: `105`
-- `k`: [ChilledGround|Chilled Ground] duration on [Freeze|Freeze]@{0}s
-- `n`: [ChilledGround|Chilled Ground] duration on [Freeze|Freeze]@{0}s
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Cold
+- `n`: Cold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[ChilledGround|Chilled Ground] duration on [Freeze|Freeze]@{0}s","n":"[ChilledGround|Chilled Ground] duration on [Freeze|Freeze]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Cold","n":"Cold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 61. [Cold] [Exposure] you inflict lowers Total [Cold] [Resistances|Resistance] by an extra {0}%
+### 61. ColdRune
 
-- Match score: `105`
-- `k`: [Cold] [Exposure] you inflict lowers Total [Cold] [Resistances|Resistance] by an extra {0}%
-- `n`: [Cold] [Exposure] you inflict lowers Total [Cold] [Resistances|Resistance] by an extra {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ColdRune
+- `n`: ColdRune
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Cold] [Exposure] you inflict lowers Total [Cold] [Resistances|Resistance] by an extra {0}%","n":"[Cold] [Exposure] you inflict lowers Total [Cold] [Resistances|Resistance] by an extra {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ColdRune","n":"ColdRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 62. [Cold] [Resistances|Resistance] [Penetration]@{0}%
+### 62. ConquerorsDamageCold
 
-- Match score: `105`
-- `k`: [Cold] [Resistances|Resistance] [Penetration]@{0}%
-- `n`: [Cold] [Resistances|Resistance] [Penetration]@{0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ConquerorsDamageCold
+- `n`: ConquerorsDamageCold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Cold] [Resistances|Resistance] [Penetration]@{0}%","n":"[Cold] [Resistances|Resistance] [Penetration]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 63. [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
+### 63. CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
 
-- Match score: `105`
-- `k`: [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
-- `n`: [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
+- `n`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup","n":"[Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","n":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 64. [Cold] damage per second if [ChilledGround|Chilled Ground] absorbed@{0}
+### 64. CraftedJewelMaximumChaosResistance
 
-- Match score: `105`
-- `k`: [Cold] damage per second if [ChilledGround|Chilled Ground] absorbed@{0}
-- `n`: [Cold] damage per second if [ChilledGround|Chilled Ground] absorbed@{0}
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CraftedJewelMaximumChaosResistance
+- `n`: CraftedJewelMaximumChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Cold] damage per second if [ChilledGround|Chilled Ground] absorbed@{0}","n":"[Cold] damage per second if [ChilledGround|Chilled Ground] absorbed@{0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelMaximumChaosResistance","n":"CraftedJewelMaximumChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 65. [Critical|Attack Critical Hit Chance] with Supported Skills [ForksCrit|Bifurcates]
+### 65. CraftedJewelRadiusChaosResistance
 
-- Match score: `105`
-- `k`: [Critical|Attack Critical Hit Chance] with Supported Skills [ForksCrit|Bifurcates]
-- `n`: [Critical|Attack Critical Hit Chance] with Supported Skills [ForksCrit|Bifurcates]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CraftedJewelRadiusChaosResistance
+- `n`: CraftedJewelRadiusChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Critical|Attack Critical Hit Chance] with Supported Skills [ForksCrit|Bifurcates]","n":"[Critical|Attack Critical Hit Chance] with Supported Skills [ForksCrit|Bifurcates]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 66. [Critical|Critical Hit] Chance is increased by Lightning Resistance
+### 66. CraftedJewelRadiusFireResistance
 
-- Match score: `105`
-- `k`: [Critical|Critical Hit] Chance is increased by Lightning Resistance
-- `n`: [Critical|Critical Hit] Chance is increased by Lightning Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CraftedJewelRadiusFireResistance
+- `n`: CraftedJewelRadiusFireResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Critical|Critical Hit] Chance is increased by Lightning Resistance","n":"[Critical|Critical Hit] Chance is increased by Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 67. [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
+### 67. CraftedJewelRadiusLightningResistance
 
-- Match score: `105`
-- `k`: [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
-- `n`: [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: CraftedJewelRadiusLightningResistance
+- `n`: CraftedJewelRadiusLightningResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance","n":"[Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 68. [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
+### 68. DamagingAilments
 
-- Match score: `105`
-- `k`: [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
-- `n`: [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: DamagingAilments
+- `n`: DamagingAilments
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]","n":"[Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"DamagingAilments","n":"DamagingAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 69. [ElementalAilments|Elemental Ailments] other than [Freeze] you inflict are Reflected to you
+### 69. display_indexable_non_active_support
 
-- Match score: `105`
-- `k`: [ElementalAilments|Elemental Ailments] other than [Freeze] you inflict are Reflected to you
-- `n`: [ElementalAilments|Elemental Ailments] other than [Freeze] you inflict are Reflected to you
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: display_indexable_non_active_support
+- `n`: display_indexable_non_active_support
+- `cat`: repoe_stat_value_handlers
+- `src`: repoe_poe2/stat_value_handlers.json
 
 ```json
-{"k":"[ElementalAilments|Elemental Ailments] other than [Freeze] you inflict are Reflected to you","n":"[ElementalAilments|Elemental Ailments] other than [Freeze] you inflict are Reflected to you","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"display_indexable_non_active_support","n":"display_indexable_non_active_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
 ```
 
-### 70. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+### 70. display_indexable_support
 
-- Match score: `105`
-- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
-- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: display_indexable_support
+- `n`: display_indexable_support
+- `cat`: repoe_stat_value_handlers
+- `src`: repoe_poe2/stat_value_handlers.json
 
 ```json
-{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"display_indexable_support","n":"display_indexable_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
 ```
 
-### 71. [Exposure] lowers Total [ElementalDamage|Elemental]
-[Resistances] by an additional {0}%
+### 71. ElementalArchon
 
-- Match score: `105`
-- `k`: [Exposure] lowers Total [ElementalDamage|Elemental]
-[Resistances] by an additional {0}%
-- `n`: [Exposure] lowers Total [ElementalDamage|Elemental]
-[Resistances] by an additional {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalArchon
+- `n`: ElementalArchon
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","n":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalArchon","n":"ElementalArchon","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 72. [Freeze|Freezes] [Consume|Consumed] by Supported Skills [Chill] the target
+### 72. ElementalDamage
 
-- Match score: `105`
-- `k`: [Freeze|Freezes] [Consume|Consumed] by Supported Skills [Chill] the target
-- `n`: [Freeze|Freezes] [Consume|Consumed] by Supported Skills [Chill] the target
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalDamage
+- `n`: ElementalDamage
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Freeze|Freezes] [Consume|Consumed] by Supported Skills [Chill] the target","n":"[Freeze|Freezes] [Consume|Consumed] by Supported Skills [Chill] the target","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalDamage","n":"ElementalDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 73. [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] Enemies
+### 73. ElementalEquilibrium
 
-- Match score: `105`
-- `k`: [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] Enemies
-- `n`: [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalEquilibrium
+- `n`: ElementalEquilibrium
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] Enemies","n":"[Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalEquilibrium","n":"ElementalEquilibrium","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 74. [Gain] {0}% of [Lightning] Damage as Extra [Cold] Damage against [Chill|Chilled] Enemies
+### 74. ElementalGround
 
-- Match score: `105`
-- `k`: [Gain] {0}% of [Lightning] Damage as Extra [Cold] Damage against [Chill|Chilled] Enemies
-- `n`: [Gain] {0}% of [Lightning] Damage as Extra [Cold] Damage against [Chill|Chilled] Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalGround
+- `n`: ElementalGround
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Gain] {0}% of [Lightning] Damage as Extra [Cold] Damage against [Chill|Chilled] Enemies","n":"[Gain] {0}% of [Lightning] Damage as Extra [Cold] Damage against [Chill|Chilled] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalGround","n":"ElementalGround","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 75. [Gain] {0}% of Damage as [Cold] Damage for {1} seconds on [Freeze|Freezing] an enemy with Supported Skills
+### 75. ElementalInfusion
 
-- Match score: `105`
-- `k`: [Gain] {0}% of Damage as [Cold] Damage for {1} seconds on [Freeze|Freezing] an enemy with Supported Skills
-- `n`: [Gain] {0}% of Damage as [Cold] Damage for {1} seconds on [Freeze|Freezing] an enemy with Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalInfusion
+- `n`: ElementalInfusion
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Gain] {0}% of Damage as [Cold] Damage for {1} seconds on [Freeze|Freezing] an enemy with Supported Skills","n":"[Gain] {0}% of Damage as [Cold] Damage for {1} seconds on [Freeze|Freezing] an enemy with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalInfusion","n":"ElementalInfusion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 76. [Gain] {0}% of Damage as Extra [Cold] Damage while on [ChilledGround|Chilled Ground]
+### 76. ElementalWeakness
 
-- Match score: `105`
-- `k`: [Gain] {0}% of Damage as Extra [Cold] Damage while on [ChilledGround|Chilled Ground]
-- `n`: [Gain] {0}% of Damage as Extra [Cold] Damage while on [ChilledGround|Chilled Ground]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ElementalWeakness
+- `n`: ElementalWeakness
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Gain] {0}% of Damage as Extra [Cold] Damage while on [ChilledGround|Chilled Ground]","n":"[Gain] {0}% of Damage as Extra [Cold] Damage while on [ChilledGround|Chilled Ground]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ElementalWeakness","n":"ElementalWeakness","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 77. [Hit|Hits] against targets [Freeze|Frozen] by Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Physical] damage dealt
+### 77. EverlastingSacrifice
 
-- Match score: `105`
-- `k`: [Hit|Hits] against targets [Freeze|Frozen] by Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Physical] damage dealt
-- `n`: [Hit|Hits] against targets [Freeze|Frozen] by Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Physical] damage dealt
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: EverlastingSacrifice
+- `n`: EverlastingSacrifice
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] against targets [Freeze|Frozen] by Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Physical] damage dealt","n":"[Hit|Hits] against targets [Freeze|Frozen] by Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Physical] damage dealt","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"EverlastingSacrifice","n":"EverlastingSacrifice","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 78. [Hit|Hits] ignore non-negative [ElementalDamage|Elemental] [Resistances] of [Frozen] Enemies
+### 78. Exposure
 
-- Match score: `105`
-- `k`: [Hit|Hits] ignore non-negative [ElementalDamage|Elemental] [Resistances] of [Frozen] Enemies
-- `n`: [Hit|Hits] ignore non-negative [ElementalDamage|Elemental] [Resistances] of [Frozen] Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Exposure
+- `n`: Exposure
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] ignore non-negative [ElementalDamage|Elemental] [Resistances] of [Frozen] Enemies","n":"[Hit|Hits] ignore non-negative [ElementalDamage|Elemental] [Resistances] of [Frozen] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Exposure","n":"Exposure","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 79. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+### 79. ForksCrit
 
-- Match score: `105`
-- `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `n`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: ForksCrit
+- `n`: ForksCrit
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"ForksCrit","n":"ForksCrit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 80. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+### 80. Freeze
 
-- Match score: `105`
-- `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `n`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Freeze
+- `n`: Freeze
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Freeze","n":"Freeze","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 81. [IceCrystals|Ice Crystals] created by Supported Skills can [Impale] with [Cold] [Hit|Damage] as though it was [Physical]
+### 81. FreezeThreshold
 
-- Match score: `105`
-- `k`: [IceCrystals|Ice Crystals] created by Supported Skills can [Impale] with [Cold] [Hit|Damage] as though it was [Physical]
-- `n`: [IceCrystals|Ice Crystals] created by Supported Skills can [Impale] with [Cold] [Hit|Damage] as though it was [Physical]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: FreezeThreshold
+- `n`: FreezeThreshold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[IceCrystals|Ice Crystals] created by Supported Skills can [Impale] with [Cold] [Hit|Damage] as though it was [Physical]","n":"[IceCrystals|Ice Crystals] created by Supported Skills can [Impale] with [Cold] [Hit|Damage] as though it was [Physical]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"FreezeThreshold","n":"FreezeThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 82. [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
+### 82. Frozen
 
-- Match score: `105`
-- `k`: [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
-- `n`: [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Frozen
+- `n`: Frozen
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have","n":"[IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Frozen","n":"Frozen","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 83. [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
+### 83. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
 
-- Match score: `105`
-- `k`: [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
-- `n`: [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+- `n`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have","n":"[IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","n":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 84. [KillingBlow|Killing Blows] [Shatter] enemies as though [Freeze|Frozen]
+### 84. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
 
-- Match score: `105`
-- `k`: [KillingBlow|Killing Blows] [Shatter] enemies as though [Freeze|Frozen]
-- `n`: [KillingBlow|Killing Blows] [Shatter] enemies as though [Freeze|Frozen]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+- `n`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[KillingBlow|Killing Blows] [Shatter] enemies as though [Freeze|Frozen]","n":"[KillingBlow|Killing Blows] [Shatter] enemies as though [Freeze|Frozen]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 85. [KillingBlow|Killing Blows] with Burning Arrow or Explosive Arrow [Shatter] enemies as though [Freeze|Frozen]
+### 85. GenesisTreeRingExposureEffectCrafted
 
-- Match score: `105`
-- `k`: [KillingBlow|Killing Blows] with Burning Arrow or Explosive Arrow [Shatter] enemies as though [Freeze|Frozen]
-- `n`: [KillingBlow|Killing Blows] with Burning Arrow or Explosive Arrow [Shatter] enemies as though [Freeze|Frozen]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeRingExposureEffectCrafted
+- `n`: GenesisTreeRingExposureEffectCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[KillingBlow|Killing Blows] with Burning Arrow or Explosive Arrow [Shatter] enemies as though [Freeze|Frozen]","n":"[KillingBlow|Killing Blows] with Burning Arrow or Explosive Arrow [Shatter] enemies as though [Freeze|Frozen]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeRingExposureEffectCrafted","n":"GenesisTreeRingExposureEffectCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 86. [KillingBlow|Killing Blows] with Earthquake and Earthshatter [Shatter] enemies as though [Freeze|Frozen]
+### 86. GenesisTreeRingMaximumElementalInfusionCrafted
 
-- Match score: `105`
-- `k`: [KillingBlow|Killing Blows] with Earthquake and Earthshatter [Shatter] enemies as though [Freeze|Frozen]
-- `n`: [KillingBlow|Killing Blows] with Earthquake and Earthshatter [Shatter] enemies as though [Freeze|Frozen]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeRingMaximumElementalInfusionCrafted
+- `n`: GenesisTreeRingMaximumElementalInfusionCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[KillingBlow|Killing Blows] with Earthquake and Earthshatter [Shatter] enemies as though [Freeze|Frozen]","n":"[KillingBlow|Killing Blows] with Earthquake and Earthshatter [Shatter] enemies as though [Freeze|Frozen]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeRingMaximumElementalInfusionCrafted","n":"GenesisTreeRingMaximumElementalInfusionCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 87. [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+### 87. GenesisTreeRingMinionAilmentMagnitudeCrafted
 
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `n`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeRingMinionAilmentMagnitudeCrafted
+- `n`: GenesisTreeRingMinionAilmentMagnitudeCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeRingMinionAilmentMagnitudeCrafted","n":"GenesisTreeRingMinionAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 88. [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
+### 88. GenesisTreeRingSpellDamageAsExtraColdCrafted
 
-- Match score: `105`
-- `k`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
-- `n`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
+- `n`: GenesisTreeRingSpellDamageAsExtraColdCrafted
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 89. [Oil] applies [Exposure], lowering Total
-[ElementalDamage|Elemental] [Resistances] by {0}%
+### 89. GreaterEssenceCold
 
-- Match score: `105`
-- `k`: [Oil] applies [Exposure], lowering Total
-[ElementalDamage|Elemental] [Resistances] by {0}%
-- `n`: [Oil] applies [Exposure], lowering Total
-[ElementalDamage|Elemental] [Resistances] by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GreaterEssenceCold
+- `n`: GreaterEssenceCold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","n":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GreaterEssenceCold","n":"GreaterEssenceCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 90. [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+### 90. GreaterEssenceColdResist
 
-- Match score: `105`
-- `k`: [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
-- `n`: [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: GreaterEssenceColdResist
+- `n`: GreaterEssenceColdResist
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"GreaterEssenceColdResist","n":"GreaterEssenceColdResist","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 91. [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
+### 91. Herald
 
-- Match score: `105`
-- `k`: [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
-- `n`: [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: Herald
+- `n`: Herald
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Penetration|Penetrates] {0}% [Resistances|Cold Resistance]","n":"[Penetration|Penetrates] {0}% [Resistances|Cold Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"Herald","n":"Herald","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 92. [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
+### 92. HonourResistance
 
-- Match score: `105`
-- `k`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
-- `n`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: HonourResistance
+- `n`: HonourResistance
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","n":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"HonourResistance","n":"HonourResistance","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 93. [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+### 93. IceArchon
 
-- Match score: `105`
-- `k`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `n`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: IceArchon
+- `n`: IceArchon
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"IceArchon","n":"IceArchon","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 94. [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ChilledGround|Chilled Ground]
+### 94. IceCrystals
 
-- Match score: `105`
-- `k`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ChilledGround|Chilled Ground]
-- `n`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ChilledGround|Chilled Ground]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: IceCrystals
+- `n`: IceCrystals
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [ChilledGround|Chilled Ground]","n":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [ChilledGround|Chilled Ground]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"IceCrystals","n":"IceCrystals","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 95. [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited] and [ChilledGround|Chilled] Ground
+### 95. IgnoreResistances
 
-- Match score: `105`
-- `k`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited] and [ChilledGround|Chilled] Ground
-- `n`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited] and [ChilledGround|Chilled] Ground
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: IgnoreResistances
+- `n`: IgnoreResistances
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [IgnitedGround|Ignited] and [ChilledGround|Chilled] Ground","n":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [IgnitedGround|Ignited] and [ChilledGround|Chilled] Ground","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"IgnoreResistances","n":"IgnoreResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 96. [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited], [ShockedGround|Shocked], and [ChilledGround|Chilled] Ground
+### 96. JewelAilmentChance
 
-- Match score: `105`
-- `k`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited], [ShockedGround|Shocked], and [ChilledGround|Chilled] Ground
-- `n`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [IgnitedGround|Ignited], [ShockedGround|Shocked], and [ChilledGround|Chilled] Ground
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelAilmentChance
+- `n`: JewelAilmentChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [IgnitedGround|Ignited], [ShockedGround|Shocked], and [ChilledGround|Chilled] Ground","n":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [IgnitedGround|Ignited], [ShockedGround|Shocked], and [ChilledGround|Chilled] Ground","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAilmentChance","n":"JewelAilmentChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 97. [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ShockedGround|Shocked] and [ChilledGround|Chilled] Ground
+### 97. JewelAilmentEffect
 
-- Match score: `105`
-- `k`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ShockedGround|Shocked] and [ChilledGround|Chilled] Ground
-- `n`: [Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count
-as being boosted by [ShockedGround|Shocked] and [ChilledGround|Chilled] Ground
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelAilmentEffect
+- `n`: JewelAilmentEffect
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [ShockedGround|Shocked] and [ChilledGround|Chilled] Ground","n":"[Wind|Wind Skills] which can be boosted by [ElementalGround|Elemental Ground Surfaces] count\nas being boosted by [ShockedGround|Shocked] and [ChilledGround|Chilled] Ground","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAilmentEffect","n":"JewelAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 98. Adds {0} to {1} Cold Damage against Chilled Enemies
+### 98. JewelAilmentThreshold
 
-- Match score: `105`
-- `k`: Adds {0} to {1} Cold Damage against Chilled Enemies
-- `n`: Adds {0} to {1} Cold Damage against Chilled Enemies
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelAilmentThreshold
+- `n`: JewelAilmentThreshold
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Adds {0} to {1} Cold Damage against Chilled Enemies","n":"Adds {0} to {1} Cold Damage against Chilled Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAilmentThreshold","n":"JewelAilmentThreshold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 99. Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
+### 99. JewelAilmentThresholdfromEnergyShield
 
-- Match score: `105`
-- `k`: Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
-- `n`: Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelAilmentThresholdfromEnergyShield
+- `n`: JewelAilmentThresholdfromEnergyShield
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelAilmentThresholdfromEnergyShield","n":"JewelAilmentThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 100. Cannot be Chilled or Frozen while moving
+### 100. JewelChillDuration
 
-- Match score: `105`
-- `k`: Cannot be Chilled or Frozen while moving
-- `n`: Cannot be Chilled or Frozen while moving
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelChillDuration
+- `n`: JewelChillDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Cannot be Chilled or Frozen while moving","n":"Cannot be Chilled or Frozen while moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelChillDuration","n":"JewelChillDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 101. Cold Snap and Creeping Frost always Sap Enemies in Chilling Areas
+### 101. JewelColdDamage
 
-- Match score: `105`
-- `k`: Cold Snap and Creeping Frost always Sap Enemies in Chilling Areas
-- `n`: Cold Snap and Creeping Frost always Sap Enemies in Chilling Areas
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelColdDamage
+- `n`: JewelColdDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Cold Snap and Creeping Frost always Sap Enemies in Chilling Areas","n":"Cold Snap and Creeping Frost always Sap Enemies in Chilling Areas","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelColdDamage","n":"JewelColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 102. Consume a [Charges|Power Charge] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
+### 102. JewelDamagingAilmentDuration
 
-- Match score: `105`
-- `k`: Consume a [Charges|Power Charge] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
-- `n`: Consume a [Charges|Power Charge] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelDamagingAilmentDuration
+- `n`: JewelDamagingAilmentDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Consume a [Charges|Power Charge] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills","n":"Consume a [Charges|Power Charge] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelDamagingAilmentDuration","n":"JewelDamagingAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 103. Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
+### 103. JewelElementalDamage
 
-- Match score: `105`
-- `k`: Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
-- `n`: Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelElementalDamage
+- `n`: JewelElementalDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","n":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelElementalDamage","n":"JewelElementalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 104. Consume {0} [Charges|Power Charges] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
+### 104. JewelFasterAilments
 
-- Match score: `105`
-- `k`: Consume {0} [Charges|Power Charges] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
-- `n`: Consume {0} [Charges|Power Charges] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelFasterAilments
+- `n`: JewelFasterAilments
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Consume {0} [Charges|Power Charges] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills","n":"Consume {0} [Charges|Power Charges] to [Trigger] Creeping Chill on an [IceCrystals|Ice Crystal] created by Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelFasterAilments","n":"JewelFasterAilments","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 105. Create Chilled Ground when you Freeze an Enemy
+### 105. JewelFirePenetration
 
-- Match score: `105`
-- `k`: Create Chilled Ground when you Freeze an Enemy
-- `n`: Create Chilled Ground when you Freeze an Enemy
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelFirePenetration
+- `n`: JewelFirePenetration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Create Chilled Ground when you Freeze an Enemy","n":"Create Chilled Ground when you Freeze an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelFirePenetration","n":"JewelFirePenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 106. Created [ChilledGround|Chilled Ground] [Chill|Chills] as though dealing damage equal to {0}% of the [IceCrystals|Ice Crystal]'s maximum Life
+### 106. JewelFreezeAmount
 
-- Match score: `105`
-- `k`: Created [ChilledGround|Chilled Ground] [Chill|Chills] as though dealing damage equal to {0}% of the [IceCrystals|Ice Crystal]'s maximum Life
-- `n`: Created [ChilledGround|Chilled Ground] [Chill|Chills] as though dealing damage equal to {0}% of the [IceCrystals|Ice Crystal]'s maximum Life
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelFreezeAmount
+- `n`: JewelFreezeAmount
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
 
 ```json
-{"k":"Created [ChilledGround|Chilled Ground] [Chill|Chills] as though dealing damage equal to {0}% of the [IceCrystals|Ice Crystal]'s maximum Life","n":"Created [ChilledGround|Chilled Ground] [Chill|Chills] as though dealing damage equal to {0}% of the [IceCrystals|Ice Crystal]'s maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelFreezeAmount","n":"JewelFreezeAmount","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
 ```
 
-### 107. Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+### 107. JewelFreezeThreshold
 
-- Match score: `105`
-- `k`: Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
-- `n`: Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelFreezeThreshold
+- `n`: JewelFreezeThreshold
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelFreezeThreshold","n":"JewelFreezeThreshold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 108. Damage [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
+### 108. JewelHeraldDamage
 
-- Match score: `105`
-- `k`: Damage [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
-- `n`: Damage [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelHeraldDamage
+- `n`: JewelHeraldDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Damage [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]","n":"Damage [Penetration|Penetrates] {0}% [Resistances|Cold Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelHeraldDamage","n":"JewelHeraldDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 109. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
+### 109. JewelleryQualityCold
 
-- Match score: `105`
-- `k`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
-- `n`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelleryQualityCold
+- `n`: JewelleryQualityCold
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
 
 ```json
-{"k":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","n":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelleryQualityCold","n":"JewelleryQualityCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 110. Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
+### 110. JewelLightningPenetration
 
-- Match score: `105`
-- `k`: Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
-- `n`: Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelLightningPenetration
+- `n`: JewelLightningPenetration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]","n":"Destroying an [IceCrystals|Ice Crystal] grants Supported Skills {0}% of Damage [Gain|Gained] as extra [Cold] for {1} seconds, per two thousand maximum Life of the destroyed [IceCrystals|Ice Crystal]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelLightningPenetration","n":"JewelLightningPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 111. Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
+### 111. JewelMaximumFireResistance
 
-- Match score: `105`
-- `k`: Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
-- `n`: Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelMaximumFireResistance
+- `n`: JewelMaximumFireResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%","n":"Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMaximumFireResistance","n":"JewelMaximumFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 112. Elusive also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Skills Supported by Nightblade
+### 112. JewelMaximumLightningResistance
 
-- Match score: `105`
-- `k`: Elusive also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Skills Supported by Nightblade
-- `n`: Elusive also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Skills Supported by Nightblade
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelMaximumLightningResistance
+- `n`: JewelMaximumLightningResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Elusive also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Skills Supported by Nightblade","n":"Elusive also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Skills Supported by Nightblade","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMaximumLightningResistance","n":"JewelMaximumLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 113. Elusive from Supported Skills also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
+### 113. JewelMinionChaosResistance
 
-- Match score: `105`
-- `k`: Elusive from Supported Skills also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
-- `n`: Elusive from Supported Skills also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelMinionChaosResistance
+- `n`: JewelMinionChaosResistance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Elusive from Supported Skills also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for\nSkills Supported by Nightblade","n":"Elusive from Supported Skills also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for\nSkills Supported by Nightblade","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionChaosResistance","n":"JewelMinionChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 114. Elusive from this Skill also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
+### 114. JewelMinionResistances
 
-- Match score: `105`
-- `k`: Elusive from this Skill also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
-- `n`: Elusive from this Skill also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for
-Skills Supported by Nightblade
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelMinionResistances
+- `n`: JewelMinionResistances
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Elusive from this Skill also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for\nSkills Supported by Nightblade","n":"Elusive from this Skill also grants {0}% to [CriticalDamageBonus|Critical Damage Bonus] for\nSkills Supported by Nightblade","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelMinionResistances","n":"JewelMinionResistances","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 115. Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed
+### 115. JewelQuarterstaffFreezeBuildup
 
-- Match score: `105`
-- `k`: Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed
-- `n`: Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelQuarterstaffFreezeBuildup
+- `n`: JewelQuarterstaffFreezeBuildup
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed","n":"Enemies Become Chilled as they Unfreeze, causing 30% reduced Action Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelQuarterstaffFreezeBuildup","n":"JewelQuarterstaffFreezeBuildup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 116. Enemies Frozen become Covered in Frost for 4 seconds as they Unfreeze
+### 116. JewelRadiusAilmentChance
 
-- Match score: `105`
-- `k`: Enemies Frozen become Covered in Frost for 4 seconds as they Unfreeze
-- `n`: Enemies Frozen become Covered in Frost for 4 seconds as they Unfreeze
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelRadiusAilmentChance
+- `n`: JewelRadiusAilmentChance
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Frozen become Covered in Frost for 4 seconds as they Unfreeze","n":"Enemies Frozen become Covered in Frost for 4 seconds as they Unfreeze","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAilmentChance","n":"JewelRadiusAilmentChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 117. Enemies Frozen by this Skill have {0}% to Cold Resistance
+### 117. JewelRadiusAilmentEffect
 
-- Match score: `105`
-- `k`: Enemies Frozen by this Skill have {0}% to Cold Resistance
-- `n`: Enemies Frozen by this Skill have {0}% to Cold Resistance
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelRadiusAilmentEffect
+- `n`: JewelRadiusAilmentEffect
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies Frozen by this Skill have {0}% to Cold Resistance","n":"Enemies Frozen by this Skill have {0}% to Cold Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAilmentEffect","n":"JewelRadiusAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 118. Enemies lose {0}% Cold Resistance while Frozen
+### 118. JewelRadiusAilmentThreshold
 
-- Match score: `105`
-- `k`: Enemies lose {0}% Cold Resistance while Frozen
-- `n`: Enemies lose {0}% Cold Resistance while Frozen
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelRadiusAilmentThreshold
+- `n`: JewelRadiusAilmentThreshold
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Enemies lose {0}% Cold Resistance while Frozen","n":"Enemies lose {0}% Cold Resistance while Frozen","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAilmentThreshold","n":"JewelRadiusAilmentThreshold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 119. Exposure lowers the Total Elemental Resistance matching highest Damage taken by {0}%
+### 119. JewelRadiusAilmentThresholdfromEnergyShield
 
-- Match score: `105`
-- `k`: Exposure lowers the Total Elemental Resistance matching highest Damage taken by {0}%
-- `n`: Exposure lowers the Total Elemental Resistance matching highest Damage taken by {0}%
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
+- Match score: `35`
+- `k`: JewelRadiusAilmentThresholdfromEnergyShield
+- `n`: JewelRadiusAilmentThresholdfromEnergyShield
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
 
 ```json
-{"k":"Exposure lowers the Total Elemental Resistance matching highest Damage taken by {0}%","n":"Exposure lowers the Total Elemental Resistance matching highest Damage taken by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+{"k":"JewelRadiusAilmentThresholdfromEnergyShield","n":"JewelRadiusAilmentThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 120. For each colour of Socketed Support Gem that is most numerous, gain:
-•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
-•Blue: Skills have {1}% less cost
-•Green: {2}% less Movement Speed Penalty from using Skills while Moving
+### 120. JewelRadiusChillDuration
 
-- Match score: `105`
-- `k`: For each colour of Socketed Support Gem that is most numerous, gain:
-•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
-•Blue: Skills have {1}% less cost
-•Green: {2}% less Movement Speed Penalty from using Skills while Moving
-- `n`: For each colour of Socketed Support Gem that is most numerous, gain:
-•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
-•Blue: Skills have {1}% less cost
-•Green: {2}% less Movement Speed Penalty from using Skills while Moving
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","n":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+- Match score: `35`
+- `k`: JewelRadiusChillDuration
+- `n`: JewelRadiusChillDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusChillDuration","n":"JewelRadiusChillDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
 ## Index match summary
@@ -9729,5 +9730,5 @@ Skills Supported by Nightblade
 | Item bases/classes | OK | 120 |
 | Mods and affixes | OK | 120 |
 | Rune mods | OK | 9 |
-| Uniques | OK | 12 |
+| Uniques | OK | 14 |
 | Misc | OK | 120 |
