@@ -1,6 +1,6 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-12T03:20:32+00:00`
+- Generated UTC: `2026-12-13T01:59:25+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
@@ -25,7 +25,7 @@
 | OK | `sources/repoe_poe2/uniques.json` | 517 | 197,402 | https://repoe-fork.github.io/poe2/uniques.json |
 | OK | `sources/repoe_poe2/stats_by_file.json` | 0 | 2 | https://repoe-fork.github.io/poe2/stats_by_file.json |
 | OK | `sources/repoe_poe2/stat_value_handlers.json` | 93 | 430,371 | https://repoe-fork.github.io/poe2/stat_value_handlers.json |
-| OK | `sources/pob_data_poe2/Gems.json` | 966 | 549,954 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
+| OK | `sources/pob_data_poe2/Gems.json` | 970 | 553,142 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
 | OK | `sources/pob_data_poe2/ModItem.json` | 2,550 | 1,151,859 | https://repoe-fork.github.io/pob-data/poe2/ModItem.json |
 | OK | `sources/pob_data_poe2/ModRunes.json` | 305 | 328,860 | https://repoe-fork.github.io/pob-data/poe2/ModRunes.json |
 | OK | `sources/pob_data_poe2/ModJewel.json` | 377 | 164,518 | https://repoe-fork.github.io/pob-data/poe2/ModJewel.json |
@@ -35,7 +35,7 @@
 | OK | `sources/pob_data_poe2/SkillStatMap.json` | 973 | 196,804 | https://repoe-fork.github.io/pob-data/poe2/SkillStatMap.json |
 | OK | `sources/pob_data_poe2/TradeSiteStats.json` | 10 | 1,134,801 | https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json |
 | OK | `sources/pob_data_poe2/Costs.json` | 19 | 2,437 | https://repoe-fork.github.io/pob-data/poe2/Costs.json |
-| OK | `sources/pob_data_poe2/Misc.json` | 21 | 20,209 | https://repoe-fork.github.io/pob-data/poe2/Misc.json |
+| OK | `sources/pob_data_poe2/Misc.json` | 23 | 20,695 | https://repoe-fork.github.io/pob-data/poe2/Misc.json |
 | OK | `sources/pob_data_poe2/Minions.json` | 32 | 36,250 | https://repoe-fork.github.io/pob-data/poe2/Minions.json |
 
 ## Generated compact indexes
@@ -43,10 +43,10 @@
 | Index | Records | Size | Recommended for Claude Project Knowledge? |
 |---|---:|---:|---|
 | `CLAUDE_DATA_HUB_INSTRUCTIONS.md` | 1 | 951 | YES |
-| `gem_index.json` | 13,786 | 2,615,331 | YES |
+| `gem_index.json` | 13,790 | 2,616,424 | YES |
 | `item_base_index.json` | 8,773 | 1,841,351 | YES |
-| `manifest_summary.md` | 1 | 5,603 | YES |
-| `misc_index.json` | 1,909 | 231,480 | OPTIONAL |
+| `manifest_summary.md` | 1 | 5,586 | YES |
+| `misc_index.json` | 1,911 | 232,602 | OPTIONAL |
 | `mod_index.json` | 21,350 | 5,966,666 | YES, if size allows |
 | `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
 | `passive_tree_full_compact.json` | 5,593 | 763,637 | ONLY when exact small-node routing is needed |
