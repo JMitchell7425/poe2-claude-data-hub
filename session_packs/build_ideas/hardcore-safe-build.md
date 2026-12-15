@@ -1,6 +1,6 @@
 # Build Idea Pack — Hardcore-Safe Build
 
-- Generated UTC: `2026-12-14T01:53:25+00:00`
+- Generated UTC: `2026-12-15T07:38:14+00:00`
 - Idea slug: `hardcore-safe-build`
 - Purpose: Engineer a conservative survival-first build with reliable damage and minimal mechanical risk.
 - Keywords: `hardcore, safe, survival, defense, life, maximum life, energy shield, armour, evasion, block, resistance, chaos resistance, recovery, regen, leech, recoup, ailment, stun, guard, boss, map, controller, ps5`
@@ -7447,13 +7447,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeLeechAmount1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_life_leech_amount_+%","max":15,"min":10}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeLeechAmount1","n":"AssassinCoinPrefixLifeLeechAmount1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeLeechAmount1","n":"AssassinCoinPrefixLifeLeechAmount1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 97. AssassinCoinPrefixLifeLeechAmount2
@@ -7463,13 +7463,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeLeechAmount2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_life_leech_amount_+%","max":20,"min":14}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeLeechAmount2","n":"AssassinCoinPrefixLifeLeechAmount2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":20,"min":14}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeLeechAmount2","n":"AssassinCoinPrefixLifeLeechAmount2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":20,"min":14}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 98. AssassinCoinPrefixLifeRecoupForJewel1
@@ -7479,13 +7479,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRecoupForJewel1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":8,"min":4}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRecoupForJewel1","n":"AssassinCoinPrefixLifeRecoupForJewel1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":8,"min":4}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRecoupForJewel1","n":"AssassinCoinPrefixLifeRecoupForJewel1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":8,"min":4}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 99. AssassinCoinPrefixLifeRecoupForJewel2
@@ -7495,13 +7495,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRecoupForJewel2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":12,"min":7}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRecoupForJewel2","n":"AssassinCoinPrefixLifeRecoupForJewel2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":12,"min":7}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRecoupForJewel2","n":"AssassinCoinPrefixLifeRecoupForJewel2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":12,"min":7}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 100. AssassinCoinPrefixLifeRegenerationRate1
@@ -7511,13 +7511,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRegenerationRate1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"life_regeneration_rate_+%","max":15,"min":10}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 101. AssassinCoinPrefixLifeRegenerationRate2
@@ -7527,13 +7527,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRegenerationRate2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"life_regeneration_rate_+%","max":19,"min":13}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 102. AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1

@@ -1,6 +1,6 @@
 # Build Idea Pack — Fire Ignite Build
 
-- Generated UTC: `2026-12-14T01:53:22+00:00`
+- Generated UTC: `2026-12-15T07:38:11+00:00`
 - Idea slug: `fire-ignite-build`
 - Purpose: Engineer a fire/ignite build with strong map clear and boss damage-over-time scaling.
 - Keywords: `fire, ignite, burn, burning, flammability, exposure, penetration, ailment, elemental, damage over time, dot, area, aoe, spell, attack, projectile, spirit, support, resistance, infernalist, sorceress`
@@ -7147,13 +7147,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixElementalPenetration1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}]
 
 ```json
-{"k":"AssassinCoinPrefixElementalPenetration1","n":"AssassinCoinPrefixElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixElementalPenetration1","n":"AssassinCoinPrefixElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 70. AssassinCoinPrefixElementalPenetration2
@@ -7163,13 +7163,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixElementalPenetration2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}]
 
 ```json
-{"k":"AssassinCoinPrefixElementalPenetration2","n":"AssassinCoinPrefixElementalPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixElementalPenetration2","n":"AssassinCoinPrefixElementalPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 71. Burning

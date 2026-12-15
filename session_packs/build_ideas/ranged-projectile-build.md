@@ -1,6 +1,6 @@
 # Build Idea Pack — Ranged Projectile Build
 
-- Generated UTC: `2026-12-14T01:53:21+00:00`
+- Generated UTC: `2026-12-15T07:38:09+00:00`
 - Idea slug: `ranged-projectile-build`
 - Purpose: Engineer a ranged projectile build with high clear coverage and strong boss scaling.
 - Keywords: `projectile, bow, crossbow, wand, ranged, chain, fork, pierce, multiple projectiles, reload, grenade, bolt, arrow, attack, critical, crit, poison, shock, freeze, ignite, area, clear, boss, deadeye, mercenary, witchhunter`
@@ -7788,13 +7788,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeChance1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"critical_strike_chance_+%","max":12,"min":6}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 109. AssassinCoinPrefixCriticalStrikeChance2
@@ -7804,13 +7804,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeChance2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"critical_strike_chance_+%","max":20,"min":10}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 110. AssassinCoinPrefixCriticalStrikeMultiplier1
@@ -7820,13 +7820,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeMultiplier1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_critical_strike_multiplier_+","max":20,"min":12}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 111. AssassinCoinPrefixCriticalStrikeMultiplier2
@@ -7836,13 +7836,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeMultiplier2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_critical_strike_multiplier_+","max":28,"min":18}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 112. AttackAdditionalProjectilesUnique__1

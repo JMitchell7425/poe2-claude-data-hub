@@ -1,6 +1,6 @@
 # Build Idea Pack — Cold Freeze Build
 
-- Generated UTC: `2026-12-14T01:53:22+00:00`
+- Generated UTC: `2026-12-15T07:38:10+00:00`
 - Idea slug: `cold-freeze-build`
 - Purpose: Engineer a cold/freeze/shatter build for safe clear and controlled bossing.
 - Keywords: `cold, freeze, frozen, chill, chilled, shatter, ice, glacial, frost, exposure, penetration, ailment, elemental, critical, crit, herald, spirit, support, resistance, monk, sorceress`
@@ -6815,13 +6815,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixElementalPenetration1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}]
 
 ```json
-{"k":"AssassinCoinPrefixElementalPenetration1","n":"AssassinCoinPrefixElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixElementalPenetration1","n":"AssassinCoinPrefixElementalPenetration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 47. AssassinCoinPrefixElementalPenetration2
@@ -6831,13 +6831,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixElementalPenetration2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}]
 
 ```json
-{"k":"AssassinCoinPrefixElementalPenetration2","n":"AssassinCoinPrefixElementalPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixElementalPenetration2","n":"AssassinCoinPrefixElementalPenetration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"reduce_enemy_elemental_resistance_%","max":15,"min":9}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 48. ChanceToAvoidChilledUnique__1
@@ -7643,13 +7643,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixColdResistance1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_cold_damage_resistance_%","max":10,"min":6}]
 
 ```json
-{"k":"AssassinCoinPrefixColdResistance1","n":"AssassinCoinPrefixColdResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixColdResistance1","n":"AssassinCoinPrefixColdResistance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":10,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 98. AssassinCoinPrefixColdResistance2
@@ -7659,13 +7659,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixColdResistance2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_cold_damage_resistance_%","max":15,"min":8}]
 
 ```json
-{"k":"AssassinCoinPrefixColdResistance2","n":"AssassinCoinPrefixColdResistance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":15,"min":8}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixColdResistance2","n":"AssassinCoinPrefixColdResistance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_cold_damage_resistance_%","max":15,"min":8}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 99. AssassinCoinPrefixCriticalStrikeChance1
@@ -7675,13 +7675,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeChance1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"critical_strike_chance_+%","max":12,"min":6}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 100. AssassinCoinPrefixCriticalStrikeChance2
@@ -7691,13 +7691,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeChance2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"critical_strike_chance_+%","max":20,"min":10}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 101. AssassinCoinPrefixCriticalStrikeMultiplier1
@@ -7707,13 +7707,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeMultiplier1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_critical_strike_multiplier_+","max":20,"min":12}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 102. AssassinCoinPrefixCriticalStrikeMultiplier2
@@ -7723,13 +7723,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixCriticalStrikeMultiplier2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"base_critical_strike_multiplier_+","max":28,"min":18}]
 
 ```json
-{"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 103. AttackCriticalStrikeChance1

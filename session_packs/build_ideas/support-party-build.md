@@ -1,6 +1,6 @@
 # Build Idea Pack — Support / Party Build
 
-- Generated UTC: `2026-12-14T01:53:25+00:00`
+- Generated UTC: `2026-12-15T07:38:14+00:00`
 - Idea slug: `support-party-build`
 - Purpose: Engineer party support builds focused on curses, auras, control, debuffs, and ally amplification.
 - Keywords: `support, party, ally, aura, curse, blasphemy, temporal chains, enfeeble, exposure, shock, freeze, resistance, spirit, reservation, duration, cooldown, chronomancer, witch, sorceress, debuff, control`
@@ -6347,13 +6347,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixFreezeDuration1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"freeze_duration_+%","max":10,"min":5}]
 
 ```json
-{"k":"AssassinCoinPrefixFreezeDuration1","n":"AssassinCoinPrefixFreezeDuration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"freeze_duration_+%","max":10,"min":5}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixFreezeDuration1","n":"AssassinCoinPrefixFreezeDuration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"freeze_duration_+%","max":10,"min":5}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 12. AssassinCoinPrefixFreezeDuration2
@@ -6363,13 +6363,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixFreezeDuration2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"freeze_duration_+%","max":12,"min":8}]
 
 ```json
-{"k":"AssassinCoinPrefixFreezeDuration2","n":"AssassinCoinPrefixFreezeDuration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"freeze_duration_+%","max":12,"min":8}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixFreezeDuration2","n":"AssassinCoinPrefixFreezeDuration2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"freeze_duration_+%","max":12,"min":8}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 13. ControlledDestructionSupportUnique__1

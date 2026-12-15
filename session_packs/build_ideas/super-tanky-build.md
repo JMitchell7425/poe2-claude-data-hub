@@ -1,6 +1,6 @@
 # Build Idea Pack — Super Tanky Build
 
-- Generated UTC: `2026-12-14T01:53:17+00:00`
+- Generated UTC: `2026-12-15T07:38:05+00:00`
 - Idea slug: `super-tanky-build`
 - Purpose: Find the strongest practical defensive build with enough damage for bosses and maps.
 - Keywords: `tank, tanky, survivability, life, maximum life, energy shield, armour, evasion, block, shield, resistance, chaos resistance, recovery, regeneration, regen, leech, recoup, damage reduction, guard, stun, ailment, boss, bossing, mitigation, warrior, mercenary, monk, defense, endurance charge`
@@ -6544,13 +6544,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRegenerationRate1
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"life_regeneration_rate_+%","max":15,"min":10}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 22. AssassinCoinPrefixLifeRegenerationRate2
@@ -6560,13 +6560,13 @@ _No keyword matches in this index._
 - `n`: AssassinCoinPrefixLifeRegenerationRate2
 - `cat`: repoe_mods
 - `src`: repoe_poe2/mods.json
-- `lvl`: 0
+- `lvl`: 1
 - `gen`: prefix
 - `domain`: assassin_coin
 - `stats`: [{"id":"life_regeneration_rate_+%","max":19,"min":13}]
 
 ```json
-{"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":0}
+{"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
 ### 23. AviansFlightLifeRegenerationUnique__1
