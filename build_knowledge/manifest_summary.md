@@ -1,6 +1,6 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-16T04:44:12+00:00`
+- Generated UTC: `2026-12-16T19:54:50+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
@@ -25,17 +25,17 @@
 | OK | `sources/repoe_poe2/uniques.json` | 517 | 197,402 | https://repoe-fork.github.io/poe2/uniques.json |
 | OK | `sources/repoe_poe2/stats_by_file.json` | 0 | 2 | https://repoe-fork.github.io/poe2/stats_by_file.json |
 | OK | `sources/repoe_poe2/stat_value_handlers.json` | 93 | 432,035 | https://repoe-fork.github.io/poe2/stat_value_handlers.json |
-| OK | `sources/pob_data_poe2/Gems.json` | 970 | 553,142 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
-| OK | `sources/pob_data_poe2/ModItem.json` | 2,550 | 1,151,859 | https://repoe-fork.github.io/pob-data/poe2/ModItem.json |
-| OK | `sources/pob_data_poe2/ModRunes.json` | 305 | 328,860 | https://repoe-fork.github.io/pob-data/poe2/ModRunes.json |
-| OK | `sources/pob_data_poe2/ModJewel.json` | 377 | 164,518 | https://repoe-fork.github.io/pob-data/poe2/ModJewel.json |
-| OK | `sources/pob_data_poe2/ModCharm.json` | 51 | 18,999 | https://repoe-fork.github.io/pob-data/poe2/ModCharm.json |
-| OK | `sources/pob_data_poe2/ModFlask.json` | 78 | 33,291 | https://repoe-fork.github.io/pob-data/poe2/ModFlask.json |
-| OK | `sources/pob_data_poe2/QueryMods.json` | 8 | 696,425 | https://repoe-fork.github.io/pob-data/poe2/QueryMods.json |
+| OK | `sources/pob_data_poe2/Gems.json` | 1,243 | 732,549 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
+| OK | `sources/pob_data_poe2/ModItem.json` | 2,672 | 1,211,379 | https://repoe-fork.github.io/pob-data/poe2/ModItem.json |
+| OK | `sources/pob_data_poe2/ModRunes.json` | 318 | 361,673 | https://repoe-fork.github.io/pob-data/poe2/ModRunes.json |
+| OK | `sources/pob_data_poe2/ModJewel.json` | 398 | 174,194 | https://repoe-fork.github.io/pob-data/poe2/ModJewel.json |
+| OK | `sources/pob_data_poe2/ModCharm.json` | 51 | 19,122 | https://repoe-fork.github.io/pob-data/poe2/ModCharm.json |
+| OK | `sources/pob_data_poe2/ModFlask.json` | 78 | 33,441 | https://repoe-fork.github.io/pob-data/poe2/ModFlask.json |
+| OK | `sources/pob_data_poe2/QueryMods.json` | 8 | 834,957 | https://repoe-fork.github.io/pob-data/poe2/QueryMods.json |
 | OK | `sources/pob_data_poe2/SkillStatMap.json` | 973 | 196,804 | https://repoe-fork.github.io/pob-data/poe2/SkillStatMap.json |
-| OK | `sources/pob_data_poe2/TradeSiteStats.json` | 10 | 1,134,801 | https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json |
+| OK | `sources/pob_data_poe2/TradeSiteStats.json` | 10 | 1,279,802 | https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json |
 | OK | `sources/pob_data_poe2/Costs.json` | 19 | 2,437 | https://repoe-fork.github.io/pob-data/poe2/Costs.json |
-| OK | `sources/pob_data_poe2/Misc.json` | 23 | 20,695 | https://repoe-fork.github.io/pob-data/poe2/Misc.json |
+| OK | `sources/pob_data_poe2/Misc.json` | 23 | 26,855 | https://repoe-fork.github.io/pob-data/poe2/Misc.json |
 | OK | `sources/pob_data_poe2/Minions.json` | 32 | 36,250 | https://repoe-fork.github.io/pob-data/poe2/Minions.json |
 
 ## Generated compact indexes
@@ -43,15 +43,15 @@
 | Index | Records | Size | Recommended for Claude Project Knowledge? |
 |---|---:|---:|---|
 | `CLAUDE_DATA_HUB_INSTRUCTIONS.md` | 1 | 951 | YES |
-| `gem_index.json` | 13,790 | 2,616,424 | YES |
+| `gem_index.json` | 14,063 | 2,680,857 | YES |
 | `item_base_index.json` | 8,773 | 1,841,351 | YES |
 | `manifest_summary.md` | 1 | 5,586 | YES |
-| `misc_index.json` | 1,911 | 232,602 | OPTIONAL |
-| `mod_index.json` | 21,350 | 5,966,814 | YES, if size allows |
+| `misc_index.json` | 1,932 | 235,410 | OPTIONAL |
+| `mod_index.json` | 21,472 | 5,989,612 | YES, if size allows |
 | `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
 | `passive_tree_full_compact.json` | 5,593 | 763,637 | ONLY when exact small-node routing is needed |
 | `passive_tree_key_nodes.json` | 5,427 | 755,937 | YES |
-| `rune_mod_index.json` | 305 | 35,161 | YES |
+| `rune_mod_index.json` | 318 | 36,727 | YES |
 | `unique_index.json` | 517 | 67,364 | YES |
 
 ## Claude Project Knowledge recommendation
