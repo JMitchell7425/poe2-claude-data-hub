@@ -1,6 +1,6 @@
 # Build Idea Pack — Fastest Mapper + Boss Killer
 
-- Generated UTC: `2026-12-16T04:44:36+00:00`
+- Generated UTC: `2026-12-16T19:55:13+00:00`
 - Idea slug: `fastest-map-boss-build`
 - Purpose: Find the fastest practical build that still deletes bosses without becoming fragile.
 - Keywords: `fast, fastest, map, mapping, clear, clearing, boss, bossing, single target, area, aoe, projectile, chain, fork, pierce, explosion, explode, movement speed, attack speed, cast speed, critical, crit, charge, damage, more damage, penetration, exposure, shock, freeze, ignite, poison, minion, spirit, recovery, defense`
@@ -3361,10 +3361,10 @@ _No keyword matches in this index._
 - `n`: Shockchain Arrow
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
-- `tags`: {"area":true,"attack":true,"chaining":true,"dexterity":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}
+- `tags`: {"area":true,"attack":true,"chaining":true,"dexterity":true,"duration":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemShockchainArrow","n":"Shockchain Arrow","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaining":true,"dexterity":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}}
+{"k":"Metadata/Items/Gems/SkillGemShockchainArrow","n":"Shockchain Arrow","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaining":true,"dexterity":true,"duration":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}}
 ```
 
 ### 37. SupportFreezeforkPlayer
@@ -3993,20 +3993,7 @@ _No keyword matches in this index._
 {"k":"base_self_critical_strike_multiplier_-%","n":"base_self_critical_strike_multiplier_-%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 89. Freezefork
-
-- Match score: `80`
-- `k`: Metadata/Items/Gems/SkillGemFreezeForkSupport
-- `n`: Freezefork
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"cold":true,"projectile":true,"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemFreezeForkSupport","n":"Freezefork","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"projectile":true,"support":true}}
-```
-
-### 90. Metadata/Items/Gem/SupportGemFreezefork
+### 89. Metadata/Items/Gem/SupportGemFreezefork
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemFreezefork
@@ -4020,7 +4007,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemFreezefork","n":"Metadata/Items/Gem/SupportGemFreezefork","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Sin's Lament","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"},"tags":["support","lineage","projectile","cold"]}
 ```
 
-### 91. Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
+### 90. Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
@@ -4034,7 +4021,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","n":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","release_state":"released"},"tags":["grants_active_skill","spell","trigger","area","fire"]}
 ```
 
-### 92. minion_always_crit
+### 91. minion_always_crit
 
 - Match score: `80`
 - `k`: minion_always_crit
@@ -4046,7 +4033,7 @@ _No keyword matches in this index._
 {"k":"minion_always_crit","n":"minion_always_crit","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 93. minion_life_leech_from_elemental_damage_permyriad
+### 92. minion_life_leech_from_elemental_damage_permyriad
 
 - Match score: `80`
 - `k`: minion_life_leech_from_elemental_damage_permyriad
@@ -4058,7 +4045,7 @@ _No keyword matches in this index._
 {"k":"minion_life_leech_from_elemental_damage_permyriad","n":"minion_life_leech_from_elemental_damage_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 94. minions_cannot_be_damaged
+### 93. minions_cannot_be_damaged
 
 - Match score: `80`
 - `k`: minions_cannot_be_damaged
@@ -4070,7 +4057,7 @@ _No keyword matches in this index._
 {"k":"minions_cannot_be_damaged","n":"minions_cannot_be_damaged","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 95. minions_deal_no_damage
+### 94. minions_deal_no_damage
 
 - Match score: `80`
 - `k`: minions_deal_no_damage
@@ -4082,7 +4069,7 @@ _No keyword matches in this index._
 {"k":"minions_deal_no_damage","n":"minions_deal_no_damage","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 96. override_off_hand_base_critical_strike_chance_to_5%
+### 95. override_off_hand_base_critical_strike_chance_to_5%
 
 - Match score: `80`
 - `k`: override_off_hand_base_critical_strike_chance_to_5%
@@ -4094,7 +4081,7 @@ _No keyword matches in this index._
 {"k":"override_off_hand_base_critical_strike_chance_to_5%","n":"override_off_hand_base_critical_strike_chance_to_5%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 97. skill_minion_explosion_life_%
+### 96. skill_minion_explosion_life_%
 
 - Match score: `80`
 - `k`: skill_minion_explosion_life_%
@@ -4106,7 +4093,7 @@ _No keyword matches in this index._
 {"k":"skill_minion_explosion_life_%","n":"skill_minion_explosion_life_%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 98. Supercritical
+### 97. Supercritical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport
@@ -4119,7 +4106,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport","n":"Supercritical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 99. SupportBlazingCriticalPlayer
+### 98. SupportBlazingCriticalPlayer
 
 - Match score: `80`
 - `k`: SupportBlazingCriticalPlayer
@@ -4133,7 +4120,7 @@ _No keyword matches in this index._
 {"k":"SupportBlazingCriticalPlayer","n":"SupportBlazingCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 100. SupportInevitableCriticalsPlayer
+### 99. SupportInevitableCriticalsPlayer
 
 - Match score: `80`
 - `k`: SupportInevitableCriticalsPlayer
@@ -4147,7 +4134,7 @@ _No keyword matches in this index._
 {"k":"SupportInevitableCriticalsPlayer","n":"SupportInevitableCriticalsPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 101. SupportInevitableCriticalsPlayerTwo
+### 100. SupportInevitableCriticalsPlayerTwo
 
 - Match score: `80`
 - `k`: SupportInevitableCriticalsPlayerTwo
@@ -4161,7 +4148,7 @@ _No keyword matches in this index._
 {"k":"SupportInevitableCriticalsPlayerTwo","n":"SupportInevitableCriticalsPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":["UsedByProxy","Triggered","Persistent"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 102. SupportPinpointCriticalPlayer
+### 101. SupportPinpointCriticalPlayer
 
 - Match score: `80`
 - `k`: SupportPinpointCriticalPlayer
@@ -4175,7 +4162,7 @@ _No keyword matches in this index._
 {"k":"SupportPinpointCriticalPlayer","n":"SupportPinpointCriticalPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 103. SupportElementalDischargePlayer
+### 102. SupportElementalDischargePlayer
 
 - Match score: `75`
 - `k`: SupportElementalDischargePlayer
@@ -4187,6 +4174,19 @@ _No keyword matches in this index._
 
 ```json
 {"k":"SupportElementalDischargePlayer","n":"SupportElementalDischargePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Hit","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
+```
+
+### 103. Avowed Inexorable Critical
+
+- Match score: `70`
+- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Avowed Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
 ### 104. BaronBossMapShapeShiftFromWolf

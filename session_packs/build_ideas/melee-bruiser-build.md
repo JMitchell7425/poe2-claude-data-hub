@@ -1,6 +1,6 @@
 # Build Idea Pack — Melee Bruiser Build
 
-- Generated UTC: `2026-12-16T04:44:38+00:00`
+- Generated UTC: `2026-12-16T19:55:15+00:00`
 - Idea slug: `melee-bruiser-build`
 - Purpose: Engineer a close-range build with strong defenses, reliable recovery, and boss-capable damage.
 - Keywords: `melee, strike, slam, quarterstaff, mace, two handed, shield, attack, attack speed, stun, armour, evasion, block, life, leech, recovery, charge, rage, warcry, boss, clear, warrior, monk, mercenary`
@@ -3553,7 +3553,20 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Metadata/Items/Gems/SkillGemShieldCharge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Shield Charge","id":"Metadata/Items/Gems/SkillGemShieldCharge","release_state":"released"},"tags":["strength","grants_active_skill","active_blocking","attack","melee","area","physical","channelling","travel"]}
 ```
 
-### 52. Mace Strike
+### 52. Shield Charge
+
+- Match score: `100`
+- `k`: Metadata/Items/Gems/SkillGemShieldCharge
+- `n`: Shield Charge
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Shield Charge","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}}
+```
+
+### 53. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefault1HMace
@@ -3566,7 +3579,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefault1HMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 53. Mace Strike
+### 54. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefault2HMace
@@ -3579,7 +3592,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefault2HMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 54. Mace Strike
+### 55. Mace Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace
@@ -3592,7 +3605,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace","n":"Mace Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
 ```
 
-### 55. Metadata/Items/Gem/SkillGemShieldBlock
+### 56. Metadata/Items/Gem/SkillGemShieldBlock
 
 - Match score: `90`
 - `k`: Metadata/Items/Gem/SkillGemShieldBlock
@@ -3606,7 +3619,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemShieldBlock","n":"Metadata/Items/Gem/SkillGemShieldBlock","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Raise Shield","id":"Metadata/Items/Gem/SkillGemShieldBlock","release_state":"released"},"tags":["grants_active_skill","active_blocking","attack","melee","area","physical","channelling"]}
 ```
 
-### 56. Metadata/Items/Gems/SkillGemSuperchargedSlam
+### 57. Metadata/Items/Gems/SkillGemSuperchargedSlam
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemSuperchargedSlam
@@ -3620,7 +3633,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemSuperchargedSlam","n":"Metadata/Items/Gems/SkillGemSuperchargedSlam","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Supercharged Slam","id":"Metadata/Items/Gems/SkillGemSuperchargedSlam","release_state":"released"},"tags":["strength","grants_active_skill","attack","melee","slam","area","channelling","stages"]}
 ```
 
-### 57. Quarterstaff Strike
+### 58. Quarterstaff Strike
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff
@@ -3631,19 +3644,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff","n":"Quarterstaff Strike","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"grants_active_skill":true,"melee":true,"strike":true}}
-```
-
-### 58. Shield Charge
-
-- Match score: `90`
-- `k`: Metadata/Items/Gems/SkillGemShieldCharge
-- `n`: Shield Charge
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Shield Charge","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}}
 ```
 
 ### 59. Supercharged Slam

@@ -1,6 +1,6 @@
 # Build Idea Pack — Charge-Stacking Build
 
-- Generated UTC: `2026-12-16T04:44:41+00:00`
+- Generated UTC: `2026-12-16T19:55:18+00:00`
 - Idea slug: `charge-stacking-build`
 - Purpose: Engineer around power, frenzy, endurance, charge generation, charge consumption, and charge scaling.
 - Keywords: `charge, charges, power charge, frenzy charge, endurance charge, gain charge, consume charge, maximum charge, critical, crit, duration, killing palm, charge profusion, overflowing power, damage, speed, boss, clear`
@@ -3383,7 +3383,20 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","n":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 39. base_self_critical_strike_multiplier_-%
+### 39. Avowed Inexorable Critical
+
+- Match score: `70`
+- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Avowed Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
+```
+
+### 40. base_self_critical_strike_multiplier_-%
 
 - Match score: `70`
 - `k`: base_self_critical_strike_multiplier_-%
@@ -3395,7 +3408,7 @@ _No keyword matches in this index._
 {"k":"base_self_critical_strike_multiplier_-%","n":"base_self_critical_strike_multiplier_-%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 40. CannotConsumeCharges
+### 41. CannotConsumeCharges
 
 - Match score: `70`
 - `k`: 212
@@ -3407,7 +3420,7 @@ _No keyword matches in this index._
 {"k":"212","n":"CannotConsumeCharges","cat":"repoe_active_skill_types","src":"repoe_poe2/active_skill_types.json","v":"CannotConsumeCharges"}
 ```
 
-### 41. Cast on Critical
+### 42. Cast on Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnCriticalStrike
@@ -3420,7 +3433,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnCriticalStrike","n":"Cast on Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"grants_active_skill":true,"intelligence":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 42. CGEFallenGodBossChaosChargeFire
+### 43. CGEFallenGodBossChaosChargeFire
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFire
@@ -3433,7 +3446,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFire","n":"CGEFallenGodBossChaosChargeFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 43. CGEFallenGodBossChaosChargeFireSanctified
+### 44. CGEFallenGodBossChaosChargeFireSanctified
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFireSanctified
@@ -3446,7 +3459,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFireSanctified","n":"CGEFallenGodBossChaosChargeFireSanctified","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 44. CGEHarborBossChargeBurningGround
+### 45. CGEHarborBossChargeBurningGround
 
 - Match score: `70`
 - `k`: CGEHarborBossChargeBurningGround
@@ -3459,7 +3472,7 @@ _No keyword matches in this index._
 {"k":"CGEHarborBossChargeBurningGround","n":"CGEHarborBossChargeBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. Charge Profusion I
+### 46. Charge Profusion I
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemChargeProfusionSupport
@@ -3472,7 +3485,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemChargeProfusionSupport","n":"Charge Profusion I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 46. Charge Profusion II
+### 47. Charge Profusion II
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo
@@ -3485,7 +3498,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo","n":"Charge Profusion II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 47. ConsumesCharges
+### 48. ConsumesCharges
 
 - Match score: `70`
 - `k`: 124
@@ -3497,7 +3510,7 @@ _No keyword matches in this index._
 {"k":"124","n":"ConsumesCharges","cat":"repoe_active_skill_types","src":"repoe_poe2/active_skill_types.json","v":"ConsumesCharges"}
 ```
 
-### 48. EASKulemakBossHeadCharge
+### 49. EASKulemakBossHeadCharge
 
 - Match score: `70`
 - `k`: EASKulemakBossHeadCharge
@@ -3510,7 +3523,7 @@ _No keyword matches in this index._
 {"k":"EASKulemakBossHeadCharge","n":"EASKulemakBossHeadCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 49. GAArenaBeastBossFissureDamage
+### 50. GAArenaBeastBossFissureDamage
 
 - Match score: `70`
 - `k`: GAArenaBeastBossFissureDamage
@@ -3523,7 +3536,7 @@ _No keyword matches in this index._
 {"k":"GAArenaBeastBossFissureDamage","n":"GAArenaBeastBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 50. GAChaosGodOwlBossBatDamage
+### 51. GAChaosGodOwlBossBatDamage
 
 - Match score: `70`
 - `k`: GAChaosGodOwlBossBatDamage
@@ -3536,7 +3549,7 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossBatDamage","n":"GAChaosGodOwlBossBatDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 51. GAConqCountessDreamBossSwordSpinnerDamage
+### 52. GAConqCountessDreamBossSwordSpinnerDamage
 
 - Match score: `70`
 - `k`: GAConqCountessDreamBossSwordSpinnerDamage
@@ -3549,7 +3562,7 @@ _No keyword matches in this index._
 {"k":"GAConqCountessDreamBossSwordSpinnerDamage","n":"GAConqCountessDreamBossSwordSpinnerDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 52. GACountessDreamBossSwordSpinnerDamage
+### 53. GACountessDreamBossSwordSpinnerDamage
 
 - Match score: `70`
 - `k`: GACountessDreamBossSwordSpinnerDamage
@@ -3562,7 +3575,7 @@ _No keyword matches in this index._
 {"k":"GACountessDreamBossSwordSpinnerDamage","n":"GACountessDreamBossSwordSpinnerDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 53. GAFountainStatueBossBackStatueSpearChargedExplosion
+### 54. GAFountainStatueBossBackStatueSpearChargedExplosion
 
 - Match score: `70`
 - `k`: GAFountainStatueBossBackStatueSpearChargedExplosion
@@ -3575,7 +3588,7 @@ _No keyword matches in this index._
 {"k":"GAFountainStatueBossBackStatueSpearChargedExplosion","n":"GAFountainStatueBossBackStatueSpearChargedExplosion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 54. GAHarborBossChargeBash
+### 55. GAHarborBossChargeBash
 
 - Match score: `70`
 - `k`: GAHarborBossChargeBash
@@ -3588,7 +3601,7 @@ _No keyword matches in this index._
 {"k":"GAHarborBossChargeBash","n":"GAHarborBossChargeBash","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 55. GAHellscapeDemonBossLeapSlamDamage
+### 56. GAHellscapeDemonBossLeapSlamDamage
 
 - Match score: `70`
 - `k`: GAHellscapeDemonBossLeapSlamDamage
@@ -3601,7 +3614,7 @@ _No keyword matches in this index._
 {"k":"GAHellscapeDemonBossLeapSlamDamage","n":"GAHellscapeDemonBossLeapSlamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 56. GAMastodonChargeShape
+### 57. GAMastodonChargeShape
 
 - Match score: `70`
 - `k`: GAMastodonChargeShape
@@ -3614,7 +3627,7 @@ _No keyword matches in this index._
 {"k":"GAMastodonChargeShape","n":"GAMastodonChargeShape","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 57. GAOgTheManglerChargeSlam
+### 58. GAOgTheManglerChargeSlam
 
 - Match score: `70`
 - `k`: GAOgTheManglerChargeSlam
@@ -3627,7 +3640,7 @@ _No keyword matches in this index._
 {"k":"GAOgTheManglerChargeSlam","n":"GAOgTheManglerChargeSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 58. GAPrimordialExpeditionBossChargedSlam
+### 59. GAPrimordialExpeditionBossChargedSlam
 
 - Match score: `70`
 - `k`: GAPrimordialExpeditionBossChargedSlam
@@ -3640,7 +3653,7 @@ _No keyword matches in this index._
 {"k":"GAPrimordialExpeditionBossChargedSlam","n":"GAPrimordialExpeditionBossChargedSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 59. GARathbreakerChargeSlash
+### 60. GARathbreakerChargeSlash
 
 - Match score: `70`
 - `k`: GARathbreakerChargeSlash
@@ -3653,7 +3666,7 @@ _No keyword matches in this index._
 {"k":"GARathbreakerChargeSlash","n":"GARathbreakerChargeSlash","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 60. GASerpentCasterBossTailSwipeDamage
+### 61. GASerpentCasterBossTailSwipeDamage
 
 - Match score: `70`
 - `k`: GASerpentCasterBossTailSwipeDamage
@@ -3666,7 +3679,7 @@ _No keyword matches in this index._
 {"k":"GASerpentCasterBossTailSwipeDamage","n":"GASerpentCasterBossTailSwipeDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 61. GASharkBossDiveLongRangeCharge
+### 62. GASharkBossDiveLongRangeCharge
 
 - Match score: `70`
 - `k`: GASharkBossDiveLongRangeCharge
@@ -3679,7 +3692,7 @@ _No keyword matches in this index._
 {"k":"GASharkBossDiveLongRangeCharge","n":"GASharkBossDiveLongRangeCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 62. GASharkBossDiveMediumRangeCharge
+### 63. GASharkBossDiveMediumRangeCharge
 
 - Match score: `70`
 - `k`: GASharkBossDiveMediumRangeCharge
@@ -3692,7 +3705,7 @@ _No keyword matches in this index._
 {"k":"GASharkBossDiveMediumRangeCharge","n":"GASharkBossDiveMediumRangeCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 63. GASkeletonSnakeBossHeadSlamBodyDamage
+### 64. GASkeletonSnakeBossHeadSlamBodyDamage
 
 - Match score: `70`
 - `k`: GASkeletonSnakeBossHeadSlamBodyDamage
@@ -3705,7 +3718,7 @@ _No keyword matches in this index._
 {"k":"GASkeletonSnakeBossHeadSlamBodyDamage","n":"GASkeletonSnakeBossHeadSlamBodyDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 64. GATitanBossFissureDamage
+### 65. GATitanBossFissureDamage
 
 - Match score: `70`
 - `k`: GATitanBossFissureDamage
@@ -3718,7 +3731,7 @@ _No keyword matches in this index._
 {"k":"GATitanBossFissureDamage","n":"GATitanBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 65. GAVaalColossusBossChargedSlam
+### 66. GAVaalColossusBossChargedSlam
 
 - Match score: `70`
 - `k`: GAVaalColossusBossChargedSlam
@@ -3731,7 +3744,7 @@ _No keyword matches in this index._
 {"k":"GAVaalColossusBossChargedSlam","n":"GAVaalColossusBossChargedSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 66. GAVolcanicMinibossFissureDamage
+### 67. GAVolcanicMinibossFissureDamage
 
 - Match score: `70`
 - `k`: GAVolcanicMinibossFissureDamage
@@ -3744,7 +3757,7 @@ _No keyword matches in this index._
 {"k":"GAVolcanicMinibossFissureDamage","n":"GAVolcanicMinibossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 67. GeneratesCharges
+### 68. GeneratesCharges
 
 - Match score: `70`
 - `k`: 139
@@ -3756,7 +3769,7 @@ _No keyword matches in this index._
 {"k":"139","n":"GeneratesCharges","cat":"repoe_active_skill_types","src":"repoe_poe2/active_skill_types.json","v":"GeneratesCharges"}
 ```
 
-### 68. GSCyclopsSpiderBossComboBeamDamage
+### 69. GSCyclopsSpiderBossComboBeamDamage
 
 - Match score: `70`
 - `k`: GSCyclopsSpiderBossComboBeamDamage
@@ -3769,7 +3782,7 @@ _No keyword matches in this index._
 {"k":"GSCyclopsSpiderBossComboBeamDamage","n":"GSCyclopsSpiderBossComboBeamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 69. GSCyclopsSpiderBossWebRockFlyingDamage
+### 70. GSCyclopsSpiderBossWebRockFlyingDamage
 
 - Match score: `70`
 - `k`: GSCyclopsSpiderBossWebRockFlyingDamage
@@ -3782,7 +3795,7 @@ _No keyword matches in this index._
 {"k":"GSCyclopsSpiderBossWebRockFlyingDamage","n":"GSCyclopsSpiderBossWebRockFlyingDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 70. GSDemonClawBossBulletHellDamageHigh
+### 71. GSDemonClawBossBulletHellDamageHigh
 
 - Match score: `70`
 - `k`: GSDemonClawBossBulletHellDamageHigh
@@ -3795,7 +3808,7 @@ _No keyword matches in this index._
 {"k":"GSDemonClawBossBulletHellDamageHigh","n":"GSDemonClawBossBulletHellDamageHigh","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 71. GSDemonClawBossBulletHellDamageLow
+### 72. GSDemonClawBossBulletHellDamageLow
 
 - Match score: `70`
 - `k`: GSDemonClawBossBulletHellDamageLow
@@ -3808,7 +3821,7 @@ _No keyword matches in this index._
 {"k":"GSDemonClawBossBulletHellDamageLow","n":"GSDemonClawBossBulletHellDamageLow","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 72. GSDwarvenPipeBossSpotLightSkillDamage
+### 73. GSDwarvenPipeBossSpotLightSkillDamage
 
 - Match score: `70`
 - `k`: GSDwarvenPipeBossSpotLightSkillDamage
@@ -3821,7 +3834,7 @@ _No keyword matches in this index._
 {"k":"GSDwarvenPipeBossSpotLightSkillDamage","n":"GSDwarvenPipeBossSpotLightSkillDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 73. GSFallenGodBossFireBeamDamage
+### 74. GSFallenGodBossFireBeamDamage
 
 - Match score: `70`
 - `k`: GSFallenGodBossFireBeamDamage
@@ -3834,7 +3847,7 @@ _No keyword matches in this index._
 {"k":"GSFallenGodBossFireBeamDamage","n":"GSFallenGodBossFireBeamDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 74. GSIceOwlBossIceSpikeDamage
+### 75. GSIceOwlBossIceSpikeDamage
 
 - Match score: `70`
 - `k`: GSIceOwlBossIceSpikeDamage
@@ -3847,7 +3860,7 @@ _No keyword matches in this index._
 {"k":"GSIceOwlBossIceSpikeDamage","n":"GSIceOwlBossIceSpikeDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 75. GSKaruiCaptainBoss2LaserDamage
+### 76. GSKaruiCaptainBoss2LaserDamage
 
 - Match score: `70`
 - `k`: GSKaruiCaptainBoss2LaserDamage
@@ -3860,7 +3873,7 @@ _No keyword matches in this index._
 {"k":"GSKaruiCaptainBoss2LaserDamage","n":"GSKaruiCaptainBoss2LaserDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 76. GSOverlordBossRaiseAndRazeExplosionDamage
+### 77. GSOverlordBossRaiseAndRazeExplosionDamage
 
 - Match score: `70`
 - `k`: GSOverlordBossRaiseAndRazeExplosionDamage
@@ -3873,7 +3886,7 @@ _No keyword matches in this index._
 {"k":"GSOverlordBossRaiseAndRazeExplosionDamage","n":"GSOverlordBossRaiseAndRazeExplosionDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 77. GSOverlordBossRaiseAndRazeRockUpwardDamage
+### 78. GSOverlordBossRaiseAndRazeRockUpwardDamage
 
 - Match score: `70`
 - `k`: GSOverlordBossRaiseAndRazeRockUpwardDamage
@@ -3886,7 +3899,7 @@ _No keyword matches in this index._
 {"k":"GSOverlordBossRaiseAndRazeRockUpwardDamage","n":"GSOverlordBossRaiseAndRazeRockUpwardDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 78. GSShipwreckBossWaveDamage
+### 79. GSShipwreckBossWaveDamage
 
 - Match score: `70`
 - `k`: GSShipwreckBossWaveDamage
@@ -3899,7 +3912,7 @@ _No keyword matches in this index._
 {"k":"GSShipwreckBossWaveDamage","n":"GSShipwreckBossWaveDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 79. GSUtulaTribeConquerorsBossFissureDamage
+### 80. GSUtulaTribeConquerorsBossFissureDamage
 
 - Match score: `70`
 - `k`: GSUtulaTribeConquerorsBossFissureDamage
@@ -3912,7 +3925,7 @@ _No keyword matches in this index._
 {"k":"GSUtulaTribeConquerorsBossFissureDamage","n":"GSUtulaTribeConquerorsBossFissureDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 80. GTLieutenantBruteChargeSlam
+### 81. GTLieutenantBruteChargeSlam
 
 - Match score: `70`
 - `k`: GTLieutenantBruteChargeSlam
@@ -3925,7 +3938,7 @@ _No keyword matches in this index._
 {"k":"GTLieutenantBruteChargeSlam","n":"GTLieutenantBruteChargeSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 81. Heightened Charges
+### 82. Heightened Charges
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemHeightenedChargesSupport
@@ -3938,7 +3951,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemHeightenedChargesSupport","n":"Heightened Charges","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 82. HeistMilitaryMinibossShieldCharge
+### 83. HeistMilitaryMinibossShieldCharge
 
 - Match score: `70`
 - `k`: HeistMilitaryMinibossShieldCharge
@@ -3951,7 +3964,7 @@ _No keyword matches in this index._
 {"k":"HeistMilitaryMinibossShieldCharge","n":"HeistMilitaryMinibossShieldCharge","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 83. HellscapeDemonBossMeleeAtAnimationSpeedFireKnockback
+### 84. HellscapeDemonBossMeleeAtAnimationSpeedFireKnockback
 
 - Match score: `70`
 - `k`: HellscapeDemonBossMeleeAtAnimationSpeedFireKnockback
@@ -3964,30 +3977,17 @@ _No keyword matches in this index._
 {"k":"HellscapeDemonBossMeleeAtAnimationSpeedFireKnockback","n":"HellscapeDemonBossMeleeAtAnimationSpeedFireKnockback","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 84. Inexorable Critical I
+### 85. Inexorable Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupport
-- `n`: Inexorable Critical I
+- `n`: Inexorable Critical
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
 - `tags`: {"support":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupport","n":"Inexorable Critical I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
-```
-
-### 85. Inexorable Critical II
-
-- Match score: `70`
-- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
-- `n`: Inexorable Critical II
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Inexorable Critical II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupport","n":"Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
 ### 86. MASBaronBossBackwardsChargeCleave

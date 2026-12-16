@@ -1,6 +1,6 @@
 # Build Idea Pack — Super Tanky Build
 
-- Generated UTC: `2026-12-16T04:44:35+00:00`
+- Generated UTC: `2026-12-16T19:55:12+00:00`
 - Idea slug: `super-tanky-build`
 - Purpose: Find the strongest practical defensive build with enough damage for bosses and maps.
 - Keywords: `tank, tanky, survivability, life, maximum life, energy shield, armour, evasion, block, shield, resistance, chaos resistance, recovery, regeneration, regen, leech, recoup, damage reduction, guard, stun, ailment, boss, bossing, mitigation, warrior, mercenary, monk, defense, endurance charge`
@@ -4251,13 +4251,39 @@ _No keyword matches in this index._
 - `n`: Raise Shield
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
-- `tags`: {"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true}
+- `tags`: {"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemShieldBlock","n":"Raise Shield","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true}}
+{"k":"Metadata/Items/Gems/SkillGemShieldBlock","n":"Raise Shield","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true}}
 ```
 
-### 108. SupportVanguardPlayer
+### 108. Resonating Shield
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SkillGemResonatingShield
+- `n`: Resonating Shield
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"sustained":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemResonatingShield","n":"Resonating Shield","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"sustained":true}}
+```
+
+### 109. Shield Charge
+
+- Match score: `45`
+- `k`: Metadata/Items/Gems/SkillGemShieldCharge
+- `n`: Shield Charge
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemShieldCharge","n":"Shield Charge","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"active_blocking":true,"area":true,"attack":true,"channelling":true,"grants_active_skill":true,"melee":true,"physical":true,"strength":true,"travel":true}}
+```
+
+### 110. SupportVanguardPlayer
 
 - Match score: `45`
 - `k`: SupportVanguardPlayer
@@ -4271,7 +4297,7 @@ _No keyword matches in this index._
 {"k":"SupportVanguardPlayer","n":"SupportVanguardPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","ShieldSkill","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 109. SupportVanguardPlayerTwo
+### 111. SupportVanguardPlayerTwo
 
 - Match score: `45`
 - `k`: SupportVanguardPlayerTwo
@@ -4285,7 +4311,7 @@ _No keyword matches in this index._
 {"k":"SupportVanguardPlayerTwo","n":"SupportVanguardPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","ShieldSkill","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 110. [ActiveBlocking|Blocking]
+### 112. [ActiveBlocking|Blocking]
 
 - Match score: `35`
 - `k`: active_blocking
@@ -4297,7 +4323,7 @@ _No keyword matches in this index._
 {"k":"active_blocking","n":"[ActiveBlocking|Blocking]","cat":"repoe_gem_tags","src":"repoe_poe2/gem_tags.json","v":"[ActiveBlocking|Blocking]"}
 ```
 
-### 111. [{'flags': 0, 'keywordFlags': 0, 'name': 'Accuracy', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LowLife'}}]
+### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'Accuracy', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LowLife'}}]
 
 - Match score: `35`
 - `k`: accuracy_rating_+%_when_on_low_life
@@ -4309,7 +4335,7 @@ _No keyword matches in this index._
 {"k":"accuracy_rating_+%_when_on_low_life","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Accuracy', 'type': 'INC', '1': {'type': 'Condition', 'var': 'LowLife'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Accuracy","type":"INC","1":{"type":"Condition","var":"LowLife"}}]}
 ```
 
-### 112. [{'flags': 0, 'keywordFlags': 0, 'name': 'AilmentEffect', 'type': 'INC'}]
+### 114. [{'flags': 0, 'keywordFlags': 0, 'name': 'AilmentEffect', 'type': 'INC'}]
 
 - Match score: `35`
 - `k`: base_poison_effect_+%
@@ -4321,7 +4347,7 @@ _No keyword matches in this index._
 {"k":"base_poison_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AilmentEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AilmentEffect","type":"INC"}]}
 ```
 
-### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'BASE'}]
+### 115. [{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'BASE'}]
 
 - Match score: `35`
 - `k`: base_physical_damage_reduction_rating
@@ -4333,7 +4359,7 @@ _No keyword matches in this index._
 {"k":"base_physical_damage_reduction_rating","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Armour","type":"BASE"}]}
 ```
 
-### 114. [{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'INC'}]
+### 116. [{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'INC'}]
 
 - Match score: `35`
 - `k`: physical_damage_reduction_rating_+%
@@ -4345,7 +4371,7 @@ _No keyword matches in this index._
 {"k":"physical_damage_reduction_rating_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Armour', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Armour","type":"INC"}]}
 ```
 
-### 115. [{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidInterruptStun', 'type': 'BASE'}]
+### 117. [{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidInterruptStun', 'type': 'BASE'}]
 
 - Match score: `35`
 - `k`: avoid_interruption_while_using_this_skill_%
@@ -4357,7 +4383,7 @@ _No keyword matches in this index._
 {"k":"avoid_interruption_while_using_this_skill_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidInterruptStun', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AvoidInterruptStun","type":"BASE"}]}
 ```
 
-### 116. [{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE'}]
+### 118. [{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE'}]
 
 - Match score: `35`
 - `k`: base_avoid_stun_%
@@ -4369,7 +4395,7 @@ _No keyword matches in this index._
 {"k":"base_avoid_stun_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AvoidStun', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AvoidStun","type":"BASE"}]}
 ```
 
-### 117. [{'flags': 0, 'keywordFlags': 0, 'name': 'BleedChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]
+### 119. [{'flags': 0, 'keywordFlags': 0, 'name': 'BleedChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]
 
 - Match score: `35`
 - `k`: bleed_chance_+%_vs_full_life_enemy
@@ -4381,7 +4407,7 @@ _No keyword matches in this index._
 {"k":"bleed_chance_+%_vs_full_life_enemy","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BleedChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'FullLife'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BleedChance","type":"INC","1":{"actor":"enemy","type":"ActorCondition","var":"FullLife"}}]}
 ```
 
-### 118. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChance', 'type': 'BASE'}]
+### 120. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChance', 'type': 'BASE'}]
 
 - Match score: `35`
 - `k`: monster_base_block_%
@@ -4391,30 +4417,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"monster_base_block_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BlockChance","type":"BASE"}]}
-```
-
-### 119. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChanceMax', 'type': 'BASE'}]
-
-- Match score: `35`
-- `k`: additional_maximum_block_%
-- `n`: [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChanceMax', 'type': 'BASE'}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"additional_maximum_block_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BlockChanceMax', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BlockChanceMax","type":"BASE"}]}
-```
-
-### 120. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockEffect', 'type': 'BASE'}]
-
-- Match score: `35`
-- `k`: base_block_%_damage_taken
-- `n`: [{'flags': 0, 'keywordFlags': 0, 'name': 'BlockEffect', 'type': 'BASE'}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"base_block_%_damage_taken","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BlockEffect', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BlockEffect","type":"BASE"}]}
 ```
 
 ## Item bases/classes

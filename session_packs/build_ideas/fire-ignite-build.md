@@ -1,6 +1,6 @@
 # Build Idea Pack — Fire Ignite Build
 
-- Generated UTC: `2026-12-16T04:44:40+00:00`
+- Generated UTC: `2026-12-16T19:55:16+00:00`
 - Idea slug: `fire-ignite-build`
 - Purpose: Engineer a fire/ignite build with strong map clear and boss damage-over-time scaling.
 - Keywords: `fire, ignite, burn, burning, flammability, exposure, penetration, ailment, elemental, damage over time, dot, area, aoe, spell, attack, projectile, spirit, support, resistance, infernalist, sorceress`
@@ -3018,7 +3018,20 @@ _No keyword matches in this index._
 {"k":"TriggeredBurningRunesRogueExileSorceress1","n":"TriggeredBurningRunesRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 9. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]
+### 9. Burning Effigy
+
+- Match score: `110`
+- `k`: Metadata/Items/Gems/SkillGemFlameEffigy
+- `n`: Burning Effigy
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"area":true,"duration":true,"fire":true,"grants_active_skill":true,"intelligence":true,"projectile":true,"spell":true,"totem":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemFlameEffigy","n":"Burning Effigy","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"duration":true,"fire":true,"grants_active_skill":true,"intelligence":true,"projectile":true,"spell":true,"totem":true}}
+```
+
+### 10. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]
 
 - Match score: `105`
 - `k`: global_maximum_added_fire_damage_vs_burning_enemies
@@ -3030,7 +3043,7 @@ _No keyword matches in this index._
 {"k":"global_maximum_added_fire_damage_vs_burning_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMax","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Burning"}}]}
 ```
 
-### 10. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]
+### 11. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]
 
 - Match score: `105`
 - `k`: global_minimum_added_fire_damage_vs_burning_enemies
@@ -3042,7 +3055,7 @@ _No keyword matches in this index._
 {"k":"global_minimum_added_fire_damage_vs_burning_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Burning'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireMin","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Burning"}}]}
 ```
 
-### 11. Metadata/Items/Gems/SupportGemFireExposure
+### 12. Metadata/Items/Gems/SupportGemFireExposure
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemFireExposure
@@ -3056,7 +3069,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFireExposure","n":"Metadata/Items/Gems/SupportGemFireExposure","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Fire Exposure","id":"Metadata/Items/Gems/SupportGemFireExposure","release_state":"released"},"tags":["support","fire","duration"]}
 ```
 
-### 12. Metadata/Items/Gems/SupportGemFirePenetrationTwo
+### 13. Metadata/Items/Gems/SupportGemFirePenetrationTwo
 
 - Match score: `105`
 - `k`: Metadata/Items/Gems/SupportGemFirePenetrationTwo
@@ -3070,7 +3083,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFirePenetrationTwo","n":"Metadata/Items/Gems/SupportGemFirePenetrationTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Fire Penetration II","id":"Metadata/Items/Gems/SupportGemFirePenetrationTwo","release_state":"released"},"tags":["support","fire"]}
 ```
 
-### 13. SupportBurningRunesPlayer
+### 14. SupportBurningRunesPlayer
 
 - Match score: `105`
 - `k`: SupportBurningRunesPlayer
@@ -3084,7 +3097,7 @@ _No keyword matches in this index._
 {"k":"SupportBurningRunesPlayer","n":"SupportBurningRunesPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["AppliesCurse","CreatesGroundRune"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 14. SupportElementalPenetrationPlayer
+### 15. SupportElementalPenetrationPlayer
 
 - Match score: `105`
 - `k`: SupportElementalPenetrationPlayer
@@ -3098,7 +3111,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalPenetrationPlayer","n":"SupportElementalPenetrationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 15. SupportFireExposurePlayer
+### 16. SupportFireExposurePlayer
 
 - Match score: `105`
 - `k`: SupportFireExposurePlayer
@@ -3112,7 +3125,7 @@ _No keyword matches in this index._
 {"k":"SupportFireExposurePlayer","n":"SupportFireExposurePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Duration"],"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 16. SupportFirePenetrationPlayer
+### 17. SupportFirePenetrationPlayer
 
 - Match score: `105`
 - `k`: SupportFirePenetrationPlayer
@@ -3126,7 +3139,7 @@ _No keyword matches in this index._
 {"k":"SupportFirePenetrationPlayer","n":"SupportFirePenetrationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 17. SupportFirePenetrationPlayerTwo
+### 18. SupportFirePenetrationPlayerTwo
 
 - Match score: `105`
 - `k`: SupportFirePenetrationPlayerTwo
@@ -3140,7 +3153,7 @@ _No keyword matches in this index._
 {"k":"SupportFirePenetrationPlayerTwo","n":"SupportFirePenetrationPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 18. SupportMetaCastFireSpellOnHitPlayer
+### 19. SupportMetaCastFireSpellOnHitPlayer
 
 - Match score: `105`
 - `k`: SupportMetaCastFireSpellOnHitPlayer
@@ -3154,7 +3167,7 @@ _No keyword matches in this index._
 {"k":"SupportMetaCastFireSpellOnHitPlayer","n":"SupportMetaCastFireSpellOnHitPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Triggered"],"allowed_types":["Spell","Triggerable","Fire","AND","AND"],"excluded_types":["InbuiltTrigger"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 19. SupportMetaRangedAttackOnIgnitePlayer
+### 20. SupportMetaRangedAttackOnIgnitePlayer
 
 - Match score: `105`
 - `k`: SupportMetaRangedAttackOnIgnitePlayer
@@ -3168,20 +3181,20 @@ _No keyword matches in this index._
 {"k":"SupportMetaRangedAttackOnIgnitePlayer","n":"SupportMetaRangedAttackOnIgnitePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":null,"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 20. Burning Inscription
+### 21. Burning Inscription
 
 - Match score: `100`
 - `k`: Metadata/Items/Gems/SkillGemBurningRunesSupport
 - `n`: Burning Inscription
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
-- `tags`: {"area":true,"fire":true,"grants_active_skill":true,"support":true,"trigger":true}
+- `tags`: {"area":true,"duration":true,"fire":true,"grants_active_skill":true,"support":true,"trigger":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemBurningRunesSupport","n":"Burning Inscription","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"fire":true,"grants_active_skill":true,"support":true,"trigger":true}}
+{"k":"Metadata/Items/Gems/SkillGemBurningRunesSupport","n":"Burning Inscription","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"duration":true,"fire":true,"grants_active_skill":true,"support":true,"trigger":true}}
 ```
 
-### 21. Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
+### 22. Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
 
 - Match score: `100`
 - `k`: Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite
@@ -3195,7 +3208,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","n":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SkillGemTriggeredElementalDischargeOnConsumeIgnite","release_state":"released"},"tags":["grants_active_skill","spell","trigger","area","fire"]}
 ```
 
-### 22. Metadata/Items/Gems/SupportGemElementalDischarge
+### 23. Metadata/Items/Gems/SupportGemElementalDischarge
 
 - Match score: `100`
 - `k`: Metadata/Items/Gems/SupportGemElementalDischarge
@@ -3209,7 +3222,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemElementalDischarge","n":"Metadata/Items/Gems/SupportGemElementalDischarge","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Discharge","id":"Metadata/Items/Gems/SupportGemElementalDischarge","release_state":"released"},"tags":["support","grants_active_skill","spell","trigger","area","lightning","cold","fire","payoff"]}
 ```
 
-### 23. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 24. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `90`
 - `k`: skill_base_oil_exposure_-_to_total_elemental_resistance
@@ -3221,7 +3234,7 @@ _No keyword matches in this index._
 {"k":"skill_base_oil_exposure_-_to_total_elemental_resistance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 24. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]
+### 25. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]
 
 - Match score: `90`
 - `k`: support_barrage_attack_time_+%_per_projectile_fired
@@ -3233,7 +3246,20 @@ _No keyword matches in this index._
 {"k":"support_barrage_attack_time_+%_per_projectile_fired","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillAttackTime","type":"MORE","1":{"type":"Condition","varList":["UsingBow","UsingWand"]},"2":{"stat":"ProjectileCount","type":"PerStat"}}]}
 ```
 
-### 25. Metadata/Items/Gems/SupportGemColdPenetration
+### 26. Elemental Penetration
+
+- Match score: `90`
+- `k`: Metadata/Items/Gems/SkillGemElementalPenetrationSupport
+- `n`: Elemental Penetration
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"cold":true,"fire":true,"lightning":true,"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemElementalPenetrationSupport","n":"Elemental Penetration","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"fire":true,"lightning":true,"support":true}}
+```
+
+### 27. Metadata/Items/Gems/SupportGemColdPenetration
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SupportGemColdPenetration
@@ -3247,7 +3273,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemColdPenetration","n":"Metadata/Items/Gems/SupportGemColdPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemColdPenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
 ```
 
-### 26. Metadata/Items/Gems/SupportGemLightningPenetration
+### 28. Metadata/Items/Gems/SupportGemLightningPenetration
 
 - Match score: `90`
 - `k`: Metadata/Items/Gems/SupportGemLightningPenetration
@@ -3261,7 +3287,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemLightningPenetration","n":"Metadata/Items/Gems/SupportGemLightningPenetration","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Elemental Penetration","id":"Metadata/Items/Gems/SupportGemLightningPenetration","release_state":"released"},"tags":["support","lightning","cold","fire"]}
 ```
 
-### 27. SupportDrainedAilmentPlayer
+### 29. SupportDrainedAilmentPlayer
 
 - Match score: `90`
 - `k`: SupportDrainedAilmentPlayer
@@ -3275,7 +3301,7 @@ _No keyword matches in this index._
 {"k":"SupportDrainedAilmentPlayer","n":"SupportDrainedAilmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SkillConsumesBleeding","SkillConsumesPoison","SupportedByDrainedAilment"],"allowed_types":["Spell","DamageOverTime","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SkillConsumesBleeding","OR","SkillConsumesPoison","OR","SupportedByDrainedAilment","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 28. SupportElementalDischargePlayer
+### 30. SupportElementalDischargePlayer
 
 - Match score: `90`
 - `k`: SupportElementalDischargePlayer
@@ -3289,7 +3315,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalDischargePlayer","n":"SupportElementalDischargePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SkillConsumesIgnite","SkillConsumesShock","SupportedByElementalDischarge"],"allowed_types":["Spell","Hit","AND"],"excluded_types":["SkillConsumesFreeze","SkillConsumesIgnite","OR","SkillConsumesShock","OR","SupportedByElementalDischarge","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 29. SupportPotentExposurePlayer
+### 31. SupportPotentExposurePlayer
 
 - Match score: `90`
 - `k`: SupportPotentExposurePlayer
@@ -3303,7 +3329,7 @@ _No keyword matches in this index._
 {"k":"SupportPotentExposurePlayer","n":"SupportPotentExposurePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Hit","Spell","DamageOverTime","Attack"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 30. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
+### 32. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: base_penetrate_elemental_resistances_%
@@ -3315,7 +3341,7 @@ _No keyword matches in this index._
 {"k":"base_penetrate_elemental_resistances_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ElementalPenetration","type":"BASE"}]}
 ```
 
-### 31. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
+### 33. [{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: reduce_enemy_elemental_resistance_%
@@ -3327,7 +3353,7 @@ _No keyword matches in this index._
 {"k":"reduce_enemy_elemental_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ElementalPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ElementalPenetration","type":"BASE"}]}
 ```
 
-### 32. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `80`
 - `k`: active_skill_all_elemental_exposure_magnitude
@@ -3339,7 +3365,7 @@ _No keyword matches in this index._
 {"k":"active_skill_all_elemental_exposure_magnitude","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 33. [{'flags': 0, 'keywordFlags': 0, 'name': 'FirePenetration', 'type': 'BASE'}]
+### 35. [{'flags': 0, 'keywordFlags': 0, 'name': 'FirePenetration', 'type': 'BASE'}]
 
 - Match score: `80`
 - `k`: base_reduce_enemy_fire_resistance_%
@@ -3351,7 +3377,7 @@ _No keyword matches in this index._
 {"k":"base_reduce_enemy_fire_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FirePenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FirePenetration","type":"BASE"}]}
 ```
 
-### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]
+### 36. [{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]
 
 - Match score: `80`
 - `k`: supported_elemental_skill_gem_level_+
@@ -3363,7 +3389,7 @@ _No keyword matches in this index._
 {"k":"supported_elemental_skill_gem_level_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SupportedGemProperty', 'type': 'LIST', 'value': {'key': 'level', 'keyword': 'grants_active_skill'}, '1': {'gemTagList': ['Lightning', 'Cold', 'Fire'], 'type': 'GemTag'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SupportedGemProperty","type":"LIST","value":{"key":"level","keyword":"grants_active_skill"},"1":{"gemTagList":["Lightning","Cold","Fire"],"type":"GemTag"}}]}
 ```
 
-### 35. BarrelCastGroundEffectBurningGroundSmall
+### 37. BarrelCastGroundEffectBurningGroundSmall
 
 - Match score: `80`
 - `k`: BarrelCastGroundEffectBurningGroundSmall
@@ -3376,7 +3402,7 @@ _No keyword matches in this index._
 {"k":"BarrelCastGroundEffectBurningGroundSmall","n":"BarrelCastGroundEffectBurningGroundSmall","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 36. CarnivorousPlantOrbProjectileFire
+### 38. CarnivorousPlantOrbProjectileFire
 
 - Match score: `80`
 - `k`: CarnivorousPlantOrbProjectileFire
@@ -3389,7 +3415,7 @@ _No keyword matches in this index._
 {"k":"CarnivorousPlantOrbProjectileFire","n":"CarnivorousPlantOrbProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 37. Cast on Elemental Ailment
+### 39. Cast on Elemental Ailment
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemCastOnElementalAilment
@@ -3402,7 +3428,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","n":"Cast on Elemental Ailment","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"cold":true,"fire":true,"grants_active_skill":true,"intelligence":true,"lightning":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 38. CGEArchnemesisBurningGround
+### 40. CGEArchnemesisBurningGround
 
 - Match score: `80`
 - `k`: CGEArchnemesisBurningGround
@@ -3415,7 +3441,7 @@ _No keyword matches in this index._
 {"k":"CGEArchnemesisBurningGround","n":"CGEArchnemesisBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 39. CGEArchnemesisBurningGroundParent
+### 41. CGEArchnemesisBurningGroundParent
 
 - Match score: `80`
 - `k`: CGEArchnemesisBurningGroundParent
@@ -3428,7 +3454,7 @@ _No keyword matches in this index._
 {"k":"CGEArchnemesisBurningGroundParent","n":"CGEArchnemesisBurningGroundParent","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 40. CGECasterEssenceBurningGround
+### 42. CGECasterEssenceBurningGround
 
 - Match score: `80`
 - `k`: CGECasterEssenceBurningGround
@@ -3441,7 +3467,7 @@ _No keyword matches in this index._
 {"k":"CGECasterEssenceBurningGround","n":"CGECasterEssenceBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 41. CGECentipedeReactorGuardianBurningGround
+### 43. CGECentipedeReactorGuardianBurningGround
 
 - Match score: `80`
 - `k`: CGECentipedeReactorGuardianBurningGround
@@ -3454,7 +3480,7 @@ _No keyword matches in this index._
 {"k":"CGECentipedeReactorGuardianBurningGround","n":"CGECentipedeReactorGuardianBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 42. CGEForsakenBurningGround
+### 44. CGEForsakenBurningGround
 
 - Match score: `80`
 - `k`: CGEForsakenBurningGround
@@ -3467,7 +3493,7 @@ _No keyword matches in this index._
 {"k":"CGEForsakenBurningGround","n":"CGEForsakenBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 43. CGEForsakenSonBurningGround
+### 45. CGEForsakenSonBurningGround
 
 - Match score: `80`
 - `k`: CGEForsakenSonBurningGround
@@ -3480,7 +3506,7 @@ _No keyword matches in this index._
 {"k":"CGEForsakenSonBurningGround","n":"CGEForsakenSonBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 44. CGEHarborBossChargeBurningGround
+### 46. CGEHarborBossChargeBurningGround
 
 - Match score: `80`
 - `k`: CGEHarborBossChargeBurningGround
@@ -3493,7 +3519,7 @@ _No keyword matches in this index._
 {"k":"CGEHarborBossChargeBurningGround","n":"CGEHarborBossChargeBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. CGEHarborBossFlamewallBurningGround
+### 47. CGEHarborBossFlamewallBurningGround
 
 - Match score: `80`
 - `k`: CGEHarborBossFlamewallBurningGround
@@ -3506,7 +3532,7 @@ _No keyword matches in this index._
 {"k":"CGEHarborBossFlamewallBurningGround","n":"CGEHarborBossFlamewallBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 46. CGEHeistRobotGolemBurningGround
+### 48. CGEHeistRobotGolemBurningGround
 
 - Match score: `80`
 - `k`: CGEHeistRobotGolemBurningGround
@@ -3519,7 +3545,7 @@ _No keyword matches in this index._
 {"k":"CGEHeistRobotGolemBurningGround","n":"CGEHeistRobotGolemBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 47. CGEMarakethSanctumSentinelsStatueDaemonBurningGround
+### 49. CGEMarakethSanctumSentinelsStatueDaemonBurningGround
 
 - Match score: `80`
 - `k`: CGEMarakethSanctumSentinelsStatueDaemonBurningGround
@@ -3532,7 +3558,7 @@ _No keyword matches in this index._
 {"k":"CGEMarakethSanctumSentinelsStatueDaemonBurningGround","n":"CGEMarakethSanctumSentinelsStatueDaemonBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 48. CGEMonsterModAbyssVolatileRockBurningGround
+### 50. CGEMonsterModAbyssVolatileRockBurningGround
 
 - Match score: `80`
 - `k`: CGEMonsterModAbyssVolatileRockBurningGround
@@ -3545,7 +3571,7 @@ _No keyword matches in this index._
 {"k":"CGEMonsterModAbyssVolatileRockBurningGround","n":"CGEMonsterModAbyssVolatileRockBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 49. CGEMonsterModAbyssVolatileRockBurningGroundPlayer
+### 51. CGEMonsterModAbyssVolatileRockBurningGroundPlayer
 
 - Match score: `80`
 - `k`: CGEMonsterModAbyssVolatileRockBurningGroundPlayer
@@ -3558,7 +3584,7 @@ _No keyword matches in this index._
 {"k":"CGEMonsterModAbyssVolatileRockBurningGroundPlayer","n":"CGEMonsterModAbyssVolatileRockBurningGroundPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 50. CGEWifeGhostflameBurning
+### 52. CGEWifeGhostflameBurning
 
 - Match score: `80`
 - `k`: CGEWifeGhostflameBurning
@@ -3571,7 +3597,7 @@ _No keyword matches in this index._
 {"k":"CGEWifeGhostflameBurning","n":"CGEWifeGhostflameBurning","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 51. DeliriumFireTornadoTick
+### 53. DeliriumFireTornadoTick
 
 - Match score: `80`
 - `k`: DeliriumFireTornadoTick
@@ -3584,7 +3610,7 @@ _No keyword matches in this index._
 {"k":"DeliriumFireTornadoTick","n":"DeliriumFireTornadoTick","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 52. EASFlammabilityRogueExileSorceress1
+### 54. EASFlammabilityRogueExileSorceress1
 
 - Match score: `80`
 - `k`: EASFlammabilityRogueExileSorceress1
@@ -3597,7 +3623,7 @@ _No keyword matches in this index._
 {"k":"EASFlammabilityRogueExileSorceress1","n":"EASFlammabilityRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 53. EASTheTrialMasterElementalProjectiles
+### 55. EASTheTrialMasterElementalProjectiles
 
 - Match score: `80`
 - `k`: EASTheTrialMasterElementalProjectiles
@@ -3610,7 +3636,7 @@ _No keyword matches in this index._
 {"k":"EASTheTrialMasterElementalProjectiles","n":"EASTheTrialMasterElementalProjectiles","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 54. EDSSpiritTurtleFireSprayLeft
+### 56. EDSSpiritTurtleFireSprayLeft
 
 - Match score: `80`
 - `k`: EDSSpiritTurtleFireSprayLeft
@@ -3623,7 +3649,7 @@ _No keyword matches in this index._
 {"k":"EDSSpiritTurtleFireSprayLeft","n":"EDSSpiritTurtleFireSprayLeft","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 55. EDSSpiritTurtleFireSprayRight
+### 57. EDSSpiritTurtleFireSprayRight
 
 - Match score: `80`
 - `k`: EDSSpiritTurtleFireSprayRight
@@ -3636,7 +3662,7 @@ _No keyword matches in this index._
 {"k":"EDSSpiritTurtleFireSprayRight","n":"EDSSpiritTurtleFireSprayRight","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 56. EGFireBeastProximityBurnCorpse
+### 58. EGFireBeastProximityBurnCorpse
 
 - Match score: `80`
 - `k`: EGFireBeastProximityBurnCorpse
@@ -3649,7 +3675,7 @@ _No keyword matches in this index._
 {"k":"EGFireBeastProximityBurnCorpse","n":"EGFireBeastProximityBurnCorpse","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 57. EGForsakenBurningGround
+### 59. EGForsakenBurningGround
 
 - Match score: `80`
 - `k`: EGForsakenBurningGround
@@ -3662,7 +3688,7 @@ _No keyword matches in this index._
 {"k":"EGForsakenBurningGround","n":"EGForsakenBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 58. EmptyActionSpellDeliriumSkillDaemonFire
+### 60. EmptyActionSpellDeliriumSkillDaemonFire
 
 - Match score: `80`
 - `k`: EmptyActionSpellDeliriumSkillDaemonFire
@@ -3675,7 +3701,7 @@ _No keyword matches in this index._
 {"k":"EmptyActionSpellDeliriumSkillDaemonFire","n":"EmptyActionSpellDeliriumSkillDaemonFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 59. Fire Exposure
+### 61. Fire Exposure
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemFireExposureSupport
@@ -3688,20 +3714,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemFireExposureSupport","n":"Fire Exposure","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"duration":true,"fire":true,"support":true}}
 ```
 
-### 60. Fire Penetration I
-
-- Match score: `80`
-- `k`: Metadata/Items/Gems/SkillGemFirePenetrationSupport
-- `n`: Fire Penetration I
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"fire":true,"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemFirePenetrationSupport","n":"Fire Penetration I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"fire":true,"support":true}}
-```
-
-### 61. Fire Penetration II
+### 62. Fire Penetration II
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo
@@ -3714,7 +3727,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo","n":"Fire Penetration II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"fire":true,"support":true}}
 ```
 
-### 62. FireboltRogueExileSorceress2
+### 63. FireboltRogueExileSorceress2
 
 - Match score: `80`
 - `k`: FireboltRogueExileSorceress2
@@ -3727,7 +3740,7 @@ _No keyword matches in this index._
 {"k":"FireboltRogueExileSorceress2","n":"FireboltRogueExileSorceress2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 63. FirestormRogueExileSorceress1
+### 64. FirestormRogueExileSorceress1
 
 - Match score: `80`
 - `k`: FirestormRogueExileSorceress1
@@ -3740,7 +3753,7 @@ _No keyword matches in this index._
 {"k":"FirestormRogueExileSorceress1","n":"FirestormRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 64. FlammabilityRogueExileSorceress1
+### 65. FlammabilityRogueExileSorceress1
 
 - Match score: `80`
 - `k`: FlammabilityRogueExileSorceress1
@@ -3753,7 +3766,7 @@ _No keyword matches in this index._
 {"k":"FlammabilityRogueExileSorceress1","n":"FlammabilityRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 65. GCEGiantSnakeBossBurningGround
+### 66. GCEGiantSnakeBossBurningGround
 
 - Match score: `80`
 - `k`: GCEGiantSnakeBossBurningGround
@@ -3766,7 +3779,7 @@ _No keyword matches in this index._
 {"k":"GCEGiantSnakeBossBurningGround","n":"GCEGiantSnakeBossBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 66. GCEGiantSnakeBossHeadSlamBurningGround
+### 67. GCEGiantSnakeBossHeadSlamBurningGround
 
 - Match score: `80`
 - `k`: GCEGiantSnakeBossHeadSlamBurningGround
@@ -3779,7 +3792,7 @@ _No keyword matches in this index._
 {"k":"GCEGiantSnakeBossHeadSlamBurningGround","n":"GCEGiantSnakeBossHeadSlamBurningGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 67. GeometrySpellFireCombo
+### 68. GeometrySpellFireCombo
 
 - Match score: `80`
 - `k`: GeometrySpellFireCombo
@@ -3792,7 +3805,7 @@ _No keyword matches in this index._
 {"k":"GeometrySpellFireCombo","n":"GeometrySpellFireCombo","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 68. GPSKaruiSpiritMinionProjectile
+### 69. GPSKaruiSpiritMinionProjectile
 
 - Match score: `80`
 - `k`: GPSKaruiSpiritMinionProjectile
@@ -3805,7 +3818,7 @@ _No keyword matches in this index._
 {"k":"GPSKaruiSpiritMinionProjectile","n":"GPSKaruiSpiritMinionProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 69. GSBlackbarkDemolisherBurningNova
+### 70. GSBlackbarkDemolisherBurningNova
 
 - Match score: `80`
 - `k`: GSBlackbarkDemolisherBurningNova
@@ -3818,7 +3831,7 @@ _No keyword matches in this index._
 {"k":"GSBlackbarkDemolisherBurningNova","n":"GSBlackbarkDemolisherBurningNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 70. GSDeliriumDemonFlurryProjectileFireImpact
+### 71. GSDeliriumDemonFlurryProjectileFireImpact
 
 - Match score: `80`
 - `k`: GSDeliriumDemonFlurryProjectileFireImpact
@@ -3831,7 +3844,7 @@ _No keyword matches in this index._
 {"k":"GSDeliriumDemonFlurryProjectileFireImpact","n":"GSDeliriumDemonFlurryProjectileFireImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 71. GSMonsterModBurningGroundNova
+### 72. GSMonsterModBurningGroundNova
 
 - Match score: `80`
 - `k`: GSMonsterModBurningGroundNova
@@ -3844,7 +3857,7 @@ _No keyword matches in this index._
 {"k":"GSMonsterModBurningGroundNova","n":"GSMonsterModBurningGroundNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 72. GSMonsterModBurningGroundNovaOnDeath
+### 73. GSMonsterModBurningGroundNovaOnDeath
 
 - Match score: `80`
 - `k`: GSMonsterModBurningGroundNovaOnDeath
@@ -3857,7 +3870,7 @@ _No keyword matches in this index._
 {"k":"GSMonsterModBurningGroundNovaOnDeath","n":"GSMonsterModBurningGroundNovaOnDeath","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 73. GSPlayerMonsterModBurningGroundNova
+### 74. GSPlayerMonsterModBurningGroundNova
 
 - Match score: `80`
 - `k`: GSPlayerMonsterModBurningGroundNova
@@ -3870,7 +3883,7 @@ _No keyword matches in this index._
 {"k":"GSPlayerMonsterModBurningGroundNova","n":"GSPlayerMonsterModBurningGroundNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 74. GSRagingFireSpiritsVolatileSanctum
+### 75. GSRagingFireSpiritsVolatileSanctum
 
 - Match score: `80`
 - `k`: GSRagingFireSpiritsVolatileSanctum
@@ -3883,7 +3896,7 @@ _No keyword matches in this index._
 {"k":"GSRagingFireSpiritsVolatileSanctum","n":"GSRagingFireSpiritsVolatileSanctum","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 75. GSTrialMasterBossFirecrackerProjectileExplode
+### 76. GSTrialMasterBossFirecrackerProjectileExplode
 
 - Match score: `80`
 - `k`: GSTrialMasterBossFirecrackerProjectileExplode
@@ -3896,7 +3909,7 @@ _No keyword matches in this index._
 {"k":"GSTrialMasterBossFirecrackerProjectileExplode","n":"GSTrialMasterBossFirecrackerProjectileExplode","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 76. GTDeliriumFinalBossFireProjectileSpam
+### 77. GTDeliriumFinalBossFireProjectileSpam
 
 - Match score: `80`
 - `k`: GTDeliriumFinalBossFireProjectileSpam
@@ -3909,7 +3922,7 @@ _No keyword matches in this index._
 {"k":"GTDeliriumFinalBossFireProjectileSpam","n":"GTDeliriumFinalBossFireProjectileSpam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 77. GTRagingFireSpiritsSanctum
+### 78. GTRagingFireSpiritsSanctum
 
 - Match score: `80`
 - `k`: GTRagingFireSpiritsSanctum
@@ -3922,7 +3935,7 @@ _No keyword matches in this index._
 {"k":"GTRagingFireSpiritsSanctum","n":"GTRagingFireSpiritsSanctum","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 78. MeleeThrustAttackIncursionFire
+### 79. MeleeThrustAttackIncursionFire
 
 - Match score: `80`
 - `k`: MeleeThrustAttackIncursionFire
@@ -3935,7 +3948,7 @@ _No keyword matches in this index._
 {"k":"MeleeThrustAttackIncursionFire","n":"MeleeThrustAttackIncursionFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 79. MetaCastFireSpellOnHitPlayer
+### 80. MetaCastFireSpellOnHitPlayer
 
 - Match score: `80`
 - `k`: MetaCastFireSpellOnHitPlayer
@@ -3948,7 +3961,7 @@ _No keyword matches in this index._
 {"k":"MetaCastFireSpellOnHitPlayer","n":"MetaCastFireSpellOnHitPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 80. MetaCastOnElementalAilmentPlayer
+### 81. MetaCastOnElementalAilmentPlayer
 
 - Match score: `80`
 - `k`: MetaCastOnElementalAilmentPlayer
@@ -3961,7 +3974,7 @@ _No keyword matches in this index._
 {"k":"MetaCastOnElementalAilmentPlayer","n":"MetaCastOnElementalAilmentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 81. Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite
+### 82. Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite
@@ -3975,7 +3988,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite","n":"Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"[DNT-UNUSED] Meta Ranged Attack on Ignite","id":"Metadata/Items/Gem/SkillGemAscendancyMetaRangedAttackOnIgnite","release_state":"released"},"tags":["grants_active_skill","buff","persistent","fire","meta"]}
 ```
 
-### 82. Metadata/Items/Gem/SupportGemSpellCascade
+### 83. Metadata/Items/Gem/SupportGemSpellCascade
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemSpellCascade
@@ -3989,7 +4002,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemSpellCascade","n":"Metadata/Items/Gem/SupportGemSpellCascade","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Spell Cascade","id":"Metadata/Items/Gem/SupportGemSpellCascade","release_state":"released"},"tags":["support","area"]}
 ```
 
-### 83. Metadata/Items/Gems/SkillGemCastOnElementalAilment
+### 84. Metadata/Items/Gems/SkillGemCastOnElementalAilment
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SkillGemCastOnElementalAilment
@@ -4003,7 +4016,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","n":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Cast on Elemental Ailment","id":"Metadata/Items/Gems/SkillGemCastOnElementalAilment","release_state":"released"},"tags":["intelligence","grants_active_skill","buff","persistent","trigger","lightning","cold","fire","meta"]}
 ```
 
-### 84. Metadata/Items/Gems/SupportGemCrescendoThree
+### 85. Metadata/Items/Gems/SupportGemCrescendoThree
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemCrescendoThree
@@ -4017,7 +4030,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemCrescendoThree","n":"Metadata/Items/Gems/SupportGemCrescendoThree","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ancestral Crescendo","id":"Metadata/Items/Gems/SupportGemCrescendoThree","release_state":"released"},"tags":["support","attack","melee","strike"]}
 ```
 
-### 85. Metadata/Items/Gems/SupportGemCrescendoTwo
+### 86. Metadata/Items/Gems/SupportGemCrescendoTwo
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemCrescendoTwo
@@ -4031,7 +4044,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemCrescendoTwo","n":"Metadata/Items/Gems/SupportGemCrescendoTwo","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Crescendo II","id":"Metadata/Items/Gems/SupportGemCrescendoTwo","release_state":"released"},"tags":["support","attack","melee","strike"]}
 ```
 
-### 86. Metadata/Items/Gems/SupportGemDrainAilments
+### 87. Metadata/Items/Gems/SupportGemDrainAilments
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemDrainAilments
@@ -4045,7 +4058,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemDrainAilments","n":"Metadata/Items/Gems/SupportGemDrainAilments","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Drain Ailments","id":"Metadata/Items/Gems/SupportGemDrainAilments","release_state":"released"},"tags":["support","spell"]}
 ```
 
-### 87. Metadata/Items/Gems/SupportGemFireAncestralBoost
+### 88. Metadata/Items/Gems/SupportGemFireAncestralBoost
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemFireAncestralBoost
@@ -4059,7 +4072,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemFireAncestralBoost","n":"Metadata/Items/Gems/SupportGemFireAncestralBoost","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ancestral Inferno","id":"Metadata/Items/Gems/SupportGemFireAncestralBoost","release_state":"released"},"tags":["support","spell","fire"]}
 ```
 
-### 88. Metadata/Items/Gems/SupportGemNgamahusFire
+### 89. Metadata/Items/Gems/SupportGemNgamahusFire
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemNgamahusFire
@@ -4073,7 +4086,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemNgamahusFire","n":"Metadata/Items/Gems/SupportGemNgamahusFire","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Ngamahu's Fire","id":"Metadata/Items/Gems/SupportGemNgamahusFire","release_state":"released"},"tags":["support","lineage","spell","fire"]}
 ```
 
-### 89. Metadata/Items/Gems/SupportGemSpellEcho
+### 90. Metadata/Items/Gems/SupportGemSpellEcho
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemSpellEcho
@@ -4087,7 +4100,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSpellEcho","n":"Metadata/Items/Gems/SupportGemSpellEcho","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Spell Echo","id":"Metadata/Items/Gems/SupportGemSpellEcho","release_state":"released"},"tags":["support","spell","area"]}
 ```
 
-### 90. Metadata/Items/Gems/SupportGemWildfire
+### 91. Metadata/Items/Gems/SupportGemWildfire
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemWildfire
@@ -4101,7 +4114,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemWildfire","n":"Metadata/Items/Gems/SupportGemWildfire","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Wildfire","id":"Metadata/Items/Gems/SupportGemWildfire","release_state":"released"},"tags":["support","area","fire"]}
 ```
 
-### 91. MetaRangedAttackOnIgnitePlayer
+### 92. MetaRangedAttackOnIgnitePlayer
 
 - Match score: `80`
 - `k`: MetaRangedAttackOnIgnitePlayer
@@ -4114,7 +4127,7 @@ _No keyword matches in this index._
 {"k":"MetaRangedAttackOnIgnitePlayer","n":"MetaRangedAttackOnIgnitePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 92. MonsterBurningArrow
+### 93. MonsterBurningArrow
 
 - Match score: `80`
 - `k`: MonsterBurningArrow
@@ -4127,7 +4140,7 @@ _No keyword matches in this index._
 {"k":"MonsterBurningArrow","n":"MonsterBurningArrow","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 93. MPSAncestralTotemSpiritSoulCasterProjectile
+### 94. MPSAncestralTotemSpiritSoulCasterProjectile
 
 - Match score: `80`
 - `k`: MPSAncestralTotemSpiritSoulCasterProjectile
@@ -4140,7 +4153,7 @@ _No keyword matches in this index._
 {"k":"MPSAncestralTotemSpiritSoulCasterProjectile","n":"MPSAncestralTotemSpiritSoulCasterProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 94. MPSBasicSkeletonProjectileFire
+### 95. MPSBasicSkeletonProjectileFire
 
 - Match score: `80`
 - `k`: MPSBasicSkeletonProjectileFire
@@ -4153,7 +4166,7 @@ _No keyword matches in this index._
 {"k":"MPSBasicSkeletonProjectileFire","n":"MPSBasicSkeletonProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 95. MPSBoneRabbleBurningArrow
+### 96. MPSBoneRabbleBurningArrow
 
 - Match score: `80`
 - `k`: MPSBoneRabbleBurningArrow
@@ -4166,7 +4179,7 @@ _No keyword matches in this index._
 {"k":"MPSBoneRabbleBurningArrow","n":"MPSBoneRabbleBurningArrow","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 96. MPSDeliriumDemonFlurryProjectileFire
+### 97. MPSDeliriumDemonFlurryProjectileFire
 
 - Match score: `80`
 - `k`: MPSDeliriumDemonFlurryProjectileFire
@@ -4179,7 +4192,7 @@ _No keyword matches in this index._
 {"k":"MPSDeliriumDemonFlurryProjectileFire","n":"MPSDeliriumDemonFlurryProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 97. MPSDeliriumDemonFlurryProjectileFireSmall
+### 98. MPSDeliriumDemonFlurryProjectileFireSmall
 
 - Match score: `80`
 - `k`: MPSDeliriumDemonFlurryProjectileFireSmall
@@ -4192,7 +4205,7 @@ _No keyword matches in this index._
 {"k":"MPSDeliriumDemonFlurryProjectileFireSmall","n":"MPSDeliriumDemonFlurryProjectileFireSmall","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 98. MPSDeliriumDemonProjectileSpammableFire
+### 99. MPSDeliriumDemonProjectileSpammableFire
 
 - Match score: `80`
 - `k`: MPSDeliriumDemonProjectileSpammableFire
@@ -4205,7 +4218,7 @@ _No keyword matches in this index._
 {"k":"MPSDeliriumDemonProjectileSpammableFire","n":"MPSDeliriumDemonProjectileSpammableFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 99. MPSFallenCrawlerFireProjectile
+### 100. MPSFallenCrawlerFireProjectile
 
 - Match score: `80`
 - `k`: MPSFallenCrawlerFireProjectile
@@ -4218,7 +4231,7 @@ _No keyword matches in this index._
 {"k":"MPSFallenCrawlerFireProjectile","n":"MPSFallenCrawlerFireProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 100. MPSKaruiSpiritProjectile
+### 101. MPSKaruiSpiritProjectile
 
 - Match score: `80`
 - `k`: MPSKaruiSpiritProjectile
@@ -4231,7 +4244,7 @@ _No keyword matches in this index._
 {"k":"MPSKaruiSpiritProjectile","n":"MPSKaruiSpiritProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 101. MPSPainterBasicProjectileFire
+### 102. MPSPainterBasicProjectileFire
 
 - Match score: `80`
 - `k`: MPSPainterBasicProjectileFire
@@ -4244,7 +4257,7 @@ _No keyword matches in this index._
 {"k":"MPSPainterBasicProjectileFire","n":"MPSPainterBasicProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 102. MPSPainterTriggerProjectileFire
+### 103. MPSPainterTriggerProjectileFire
 
 - Match score: `80`
 - `k`: MPSPainterTriggerProjectileFire
@@ -4257,7 +4270,7 @@ _No keyword matches in this index._
 {"k":"MPSPainterTriggerProjectileFire","n":"MPSPainterTriggerProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 103. MPSSoulCasterJadeSpiritBasicProjectile
+### 104. MPSSoulCasterJadeSpiritBasicProjectile
 
 - Match score: `80`
 - `k`: MPSSoulCasterJadeSpiritBasicProjectile
@@ -4270,7 +4283,7 @@ _No keyword matches in this index._
 {"k":"MPSSoulCasterJadeSpiritBasicProjectile","n":"MPSSoulCasterJadeSpiritBasicProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 104. MPSTheTrialMasterFireProjectile
+### 105. MPSTheTrialMasterFireProjectile
 
 - Match score: `80`
 - `k`: MPSTheTrialMasterFireProjectile
@@ -4283,7 +4296,7 @@ _No keyword matches in this index._
 {"k":"MPSTheTrialMasterFireProjectile","n":"MPSTheTrialMasterFireProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 105. MPSUltimatumTurretFireProjectile
+### 106. MPSUltimatumTurretFireProjectile
 
 - Match score: `80`
 - `k`: MPSUltimatumTurretFireProjectile
@@ -4296,7 +4309,7 @@ _No keyword matches in this index._
 {"k":"MPSUltimatumTurretFireProjectile","n":"MPSUltimatumTurretFireProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 106. MPSVaalZealotFireProjectile
+### 107. MPSVaalZealotFireProjectile
 
 - Match score: `80`
 - `k`: MPSVaalZealotFireProjectile
@@ -4309,7 +4322,7 @@ _No keyword matches in this index._
 {"k":"MPSVaalZealotFireProjectile","n":"MPSVaalZealotFireProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 107. MPSVoodooKing2SpellProjectile
+### 108. MPSVoodooKing2SpellProjectile
 
 - Match score: `80`
 - `k`: MPSVoodooKing2SpellProjectile
@@ -4322,7 +4335,7 @@ _No keyword matches in this index._
 {"k":"MPSVoodooKing2SpellProjectile","n":"MPSVoodooKing2SpellProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 108. MPSVoodooKing3SpellProjectile
+### 109. MPSVoodooKing3SpellProjectile
 
 - Match score: `80`
 - `k`: MPSVoodooKing3SpellProjectile
@@ -4335,7 +4348,7 @@ _No keyword matches in this index._
 {"k":"MPSVoodooKing3SpellProjectile","n":"MPSVoodooKing3SpellProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 109. MPWHeistThugRangedBurningArrow
+### 110. MPWHeistThugRangedBurningArrow
 
 - Match score: `80`
 - `k`: MPWHeistThugRangedBurningArrow
@@ -4348,7 +4361,7 @@ _No keyword matches in this index._
 {"k":"MPWHeistThugRangedBurningArrow","n":"MPWHeistThugRangedBurningArrow","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 110. RagingSpiritsRogueExileSorceress1
+### 111. RagingSpiritsRogueExileSorceress1
 
 - Match score: `80`
 - `k`: RagingSpiritsRogueExileSorceress1
@@ -4361,7 +4374,7 @@ _No keyword matches in this index._
 {"k":"RagingSpiritsRogueExileSorceress1","n":"RagingSpiritsRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 111. SkeletonProjectileFire
+### 112. SkeletonProjectileFire
 
 - Match score: `80`
 - `k`: SkeletonProjectileFire
@@ -4374,7 +4387,7 @@ _No keyword matches in this index._
 {"k":"SkeletonProjectileFire","n":"SkeletonProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 112. SpiritOfNgamahuSpell
+### 113. SpiritOfNgamahuSpell
 
 - Match score: `80`
 - `k`: SpiritOfNgamahuSpell
@@ -4387,7 +4400,7 @@ _No keyword matches in this index._
 {"k":"SpiritOfNgamahuSpell","n":"SpiritOfNgamahuSpell","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 113. SpiritsOfSoleraiSpell
+### 114. SpiritsOfSoleraiSpell
 
 - Match score: `80`
 - `k`: SpiritsOfSoleraiSpell
@@ -4400,7 +4413,7 @@ _No keyword matches in this index._
 {"k":"SpiritsOfSoleraiSpell","n":"SpiritsOfSoleraiSpell","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 114. SSMRagingFireSpiritsSanctum
+### 115. SSMRagingFireSpiritsSanctum
 
 - Match score: `80`
 - `k`: SSMRagingFireSpiritsSanctum
@@ -4413,7 +4426,7 @@ _No keyword matches in this index._
 {"k":"SSMRagingFireSpiritsSanctum","n":"SSMRagingFireSpiritsSanctum","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 115. SupportElementalArmamentPlayer
+### 116. SupportElementalArmamentPlayer
 
 - Match score: `80`
 - `k`: SupportElementalArmamentPlayer
@@ -4427,7 +4440,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalArmamentPlayer","n":"SupportElementalArmamentPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 116. SupportElementalArmamentPlayerThree
+### 117. SupportElementalArmamentPlayerThree
 
 - Match score: `80`
 - `k`: SupportElementalArmamentPlayerThree
@@ -4441,7 +4454,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalArmamentPlayerThree","n":"SupportElementalArmamentPlayerThree","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 117. SupportElementalArmamentPlayerTwo
+### 118. SupportElementalArmamentPlayerTwo
 
 - Match score: `80`
 - `k`: SupportElementalArmamentPlayerTwo
@@ -4455,7 +4468,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalArmamentPlayerTwo","n":"SupportElementalArmamentPlayerTwo","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":null,"allowed_types":["Attack","Hit","AND"],"excluded_types":null,"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 118. SupportElementalInvocationPlayer
+### 119. SupportElementalInvocationPlayer
 
 - Match score: `80`
 - `k`: SupportElementalInvocationPlayer
@@ -4469,7 +4482,7 @@ _No keyword matches in this index._
 {"k":"SupportElementalInvocationPlayer","n":"SupportElementalInvocationPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Triggered"],"allowed_types":["Spell","Triggerable","AND"],"excluded_types":["InbuiltTrigger"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 119. SupportFrostfirePlayer
+### 120. SupportFrostfirePlayer
 
 - Match score: `80`
 - `k`: SupportFrostfirePlayer
@@ -4481,20 +4494,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"SupportFrostfirePlayer","n":"SupportFrostfirePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SkillConsumesFreeze","SupportedByFrostfire"],"allowed_types":["Hit"],"excluded_types":["SkillConsumesIgnite","SkillConsumesFreeze","SupportedByFrostfire","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
-```
-
-### 120. SupportMetaCastOnIgnitePlayer
-
-- Match score: `80`
-- `k`: SupportMetaCastOnIgnitePlayer
-- `n`: SupportMetaCastOnIgnitePlayer
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `support`: {"added_minion_types":null,"added_types":["Triggered"],"allowed_types":["Spell","Triggerable","AND"],"excluded_types":["InbuiltTrigger"],"letter":"","supports_gems_only":false}
-- `is_support`: True
-
-```json
-{"k":"SupportMetaCastOnIgnitePlayer","n":"SupportMetaCastOnIgnitePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["Triggered"],"allowed_types":["Spell","Triggerable","AND"],"excluded_types":["InbuiltTrigger"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
 ## Item bases/classes

@@ -1,6 +1,6 @@
 # Build Idea Pack — Lazy Controller-Friendly Build
 
-- Generated UTC: `2026-12-16T04:44:37+00:00`
+- Generated UTC: `2026-12-16T19:55:14+00:00`
 - Idea slug: `lazy-controller-build`
 - Purpose: Find low-button, low-aim, PS5-friendly builds with high clear reliability and safe bossing.
 - Keywords: `controller, ps5, persistent, aura, herald, minion, totem, trigger, auto, duration, area, aoe, nearby, radius, nova, chain, projectile, slam, strike, movement, cooldown, spirit, reservation, defense, recovery, map, boss`
@@ -8025,7 +8025,19 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionArea","n":"JewelRadiusMinionArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 3. ContainsMapBoss
+### 3. JewelRadiusTrapCooldownRecovery
+
+- Match score: `105`
+- `k`: JewelRadiusTrapCooldownRecovery
+- `n`: JewelRadiusTrapCooldownRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusTrapCooldownRecovery","n":"JewelRadiusTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 4. ContainsMapBoss
 
 - Match score: `70`
 - `k`: ContainsMapBoss
@@ -8037,7 +8049,7 @@ _No keyword matches in this index._
 {"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 4. CooldownRecovery
+### 5. CooldownRecovery
 
 - Match score: `70`
 - `k`: CooldownRecovery
@@ -8049,7 +8061,7 @@ _No keyword matches in this index._
 {"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 5. DeadlyMapBoss
+### 6. DeadlyMapBoss
 
 - Match score: `70`
 - `k`: DeadlyMapBoss
@@ -8061,7 +8073,7 @@ _No keyword matches in this index._
 {"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 6. GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
+### 7. GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
 
 - Match score: `70`
 - `k`: GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
@@ -8073,7 +8085,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 7. GenesisTreeBeltMinionDurationCrafted
+### 8. GenesisTreeBeltMinionDurationCrafted
 
 - Match score: `70`
 - `k`: GenesisTreeBeltMinionDurationCrafted
@@ -8085,7 +8097,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeBeltMinionDurationCrafted","n":"GenesisTreeBeltMinionDurationCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 8. GenesisTreeBeltMinionReservationEfficiencyCrafted
+### 9. GenesisTreeBeltMinionReservationEfficiencyCrafted
 
 - Match score: `70`
 - `k`: GenesisTreeBeltMinionReservationEfficiencyCrafted
@@ -8097,7 +8109,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeBeltMinionReservationEfficiencyCrafted","n":"GenesisTreeBeltMinionReservationEfficiencyCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 9. GenesisTreeRingMinionAdditionalProjectileChanceCrafted
+### 10. GenesisTreeRingMinionAdditionalProjectileChanceCrafted
 
 - Match score: `70`
 - `k`: GenesisTreeRingMinionAdditionalProjectileChanceCrafted
@@ -8109,7 +8121,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 10. JewelMinionArea
+### 11. JewelMinionArea
 
 - Match score: `70`
 - `k`: JewelMinionArea
@@ -8121,7 +8133,7 @@ _No keyword matches in this index._
 {"k":"JewelMinionArea","n":"JewelMinionArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 11. JewelRadiusAreaofEffect
+### 12. JewelRadiusAreaofEffect
 
 - Match score: `70`
 - `k`: JewelRadiusAreaofEffect
@@ -8133,7 +8145,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusAreaofEffect","n":"JewelRadiusAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 12. JewelRadiusArmourBreakDuration
+### 13. JewelRadiusArmourBreakDuration
 
 - Match score: `70`
 - `k`: JewelRadiusArmourBreakDuration
@@ -8145,7 +8157,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusArmourBreakDuration","n":"JewelRadiusArmourBreakDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 13. JewelRadiusAuraEffect
+### 14. JewelRadiusAuraEffect
 
 - Match score: `70`
 - `k`: JewelRadiusAuraEffect
@@ -8157,7 +8169,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusAuraEffect","n":"JewelRadiusAuraEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 14. JewelRadiusBannerArea
+### 15. JewelRadiusBannerArea
 
 - Match score: `70`
 - `k`: JewelRadiusBannerArea
@@ -8169,7 +8181,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusBannerArea","n":"JewelRadiusBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 15. JewelRadiusBannerDuration
+### 16. JewelRadiusBannerDuration
 
 - Match score: `70`
 - `k`: JewelRadiusBannerDuration
@@ -8181,7 +8193,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusBannerDuration","n":"JewelRadiusBannerDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 16. JewelRadiusBleedingDuration
+### 17. JewelRadiusBleedingDuration
 
 - Match score: `70`
 - `k`: JewelRadiusBleedingDuration
@@ -8193,7 +8205,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusBleedingDuration","n":"JewelRadiusBleedingDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 17. JewelRadiusChainFromTerrain
+### 18. JewelRadiusChainFromTerrain
 
 - Match score: `70`
 - `k`: JewelRadiusChainFromTerrain
@@ -8205,7 +8217,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusChainFromTerrain","n":"JewelRadiusChainFromTerrain","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 18. JewelRadiusCharmDuration
+### 19. JewelRadiusCharmDuration
 
 - Match score: `70`
 - `k`: JewelRadiusCharmDuration
@@ -8217,7 +8229,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusCharmDuration","n":"JewelRadiusCharmDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 19. JewelRadiusChillDuration
+### 20. JewelRadiusChillDuration
 
 - Match score: `70`
 - `k`: JewelRadiusChillDuration
@@ -8229,7 +8241,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusChillDuration","n":"JewelRadiusChillDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 20. JewelRadiusCooldownSpeed
+### 21. JewelRadiusCooldownSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusCooldownSpeed
@@ -8241,7 +8253,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusCooldownSpeed","n":"JewelRadiusCooldownSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 21. JewelRadiusCurseArea
+### 22. JewelRadiusCurseArea
 
 - Match score: `70`
 - `k`: JewelRadiusCurseArea
@@ -8253,7 +8265,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusCurseArea","n":"JewelRadiusCurseArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 22. JewelRadiusCurseDuration
+### 23. JewelRadiusCurseDuration
 
 - Match score: `70`
 - `k`: JewelRadiusCurseDuration
@@ -8265,7 +8277,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusCurseDuration","n":"JewelRadiusCurseDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 23. JewelRadiusDamagingAilmentDuration
+### 24. JewelRadiusDamagingAilmentDuration
 
 - Match score: `70`
 - `k`: JewelRadiusDamagingAilmentDuration
@@ -8277,7 +8289,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusDamagingAilmentDuration","n":"JewelRadiusDamagingAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 24. JewelRadiusElementalAilmentDuration
+### 25. JewelRadiusElementalAilmentDuration
 
 - Match score: `70`
 - `k`: JewelRadiusElementalAilmentDuration
@@ -8289,7 +8301,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusElementalAilmentDuration","n":"JewelRadiusElementalAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 25. JewelRadiusFlaskDuration
+### 26. JewelRadiusFlaskDuration
 
 - Match score: `70`
 - `k`: JewelRadiusFlaskDuration
@@ -8301,7 +8313,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusFlaskDuration","n":"JewelRadiusFlaskDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 26. JewelRadiusForkingProjectiles
+### 27. JewelRadiusForkingProjectiles
 
 - Match score: `70`
 - `k`: JewelRadiusForkingProjectiles
@@ -8313,7 +8325,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusForkingProjectiles","n":"JewelRadiusForkingProjectiles","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 27. JewelRadiusHeraldDamage
+### 28. JewelRadiusHeraldDamage
 
 - Match score: `70`
 - `k`: JewelRadiusHeraldDamage
@@ -8325,7 +8337,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusHeraldDamage","n":"JewelRadiusHeraldDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 28. JewelRadiusIncreasedDuration
+### 29. JewelRadiusIncreasedDuration
 
 - Match score: `70`
 - `k`: JewelRadiusIncreasedDuration
@@ -8337,7 +8349,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusIncreasedDuration","n":"JewelRadiusIncreasedDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 29. JewelRadiusLifeFlaskRecovery
+### 30. JewelRadiusLifeFlaskRecovery
 
 - Match score: `70`
 - `k`: JewelRadiusLifeFlaskRecovery
@@ -8349,7 +8361,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusLifeFlaskRecovery","n":"JewelRadiusLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 30. JewelRadiusManaFlaskRecovery
+### 31. JewelRadiusManaFlaskRecovery
 
 - Match score: `70`
 - `k`: JewelRadiusManaFlaskRecovery
@@ -8361,7 +8373,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusManaFlaskRecovery","n":"JewelRadiusManaFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 31. JewelRadiusMarkDuration
+### 32. JewelRadiusMarkDuration
 
 - Match score: `70`
 - `k`: JewelRadiusMarkDuration
@@ -8373,7 +8385,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMarkDuration","n":"JewelRadiusMarkDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 32. JewelRadiusMeleeDamageIfProjectileHitRecently
+### 33. JewelRadiusMeleeDamageIfProjectileHitRecently
 
 - Match score: `70`
 - `k`: JewelRadiusMeleeDamageIfProjectileHitRecently
@@ -8385,7 +8397,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMeleeDamageIfProjectileHitRecently","n":"JewelRadiusMeleeDamageIfProjectileHitRecently","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 33. JewelRadiusMinionAccuracy
+### 34. JewelRadiusMinionAccuracy
 
 - Match score: `70`
 - `k`: JewelRadiusMinionAccuracy
@@ -8397,7 +8409,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionAccuracy","n":"JewelRadiusMinionAccuracy","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 34. JewelRadiusMinionAttackandCastSpeed
+### 35. JewelRadiusMinionAttackandCastSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusMinionAttackandCastSpeed
@@ -8409,7 +8421,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionAttackandCastSpeed","n":"JewelRadiusMinionAttackandCastSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 35. JewelRadiusMinionChaosResistance
+### 36. JewelRadiusMinionChaosResistance
 
 - Match score: `70`
 - `k`: JewelRadiusMinionChaosResistance
@@ -8421,7 +8433,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionChaosResistance","n":"JewelRadiusMinionChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 36. JewelRadiusMinionCriticalChance
+### 37. JewelRadiusMinionCriticalChance
 
 - Match score: `70`
 - `k`: JewelRadiusMinionCriticalChance
@@ -8433,7 +8445,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionCriticalChance","n":"JewelRadiusMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 37. JewelRadiusMinionCriticalMultiplier
+### 38. JewelRadiusMinionCriticalMultiplier
 
 - Match score: `70`
 - `k`: JewelRadiusMinionCriticalMultiplier
@@ -8445,7 +8457,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionCriticalMultiplier","n":"JewelRadiusMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 38. JewelRadiusMinionDamage
+### 39. JewelRadiusMinionDamage
 
 - Match score: `70`
 - `k`: JewelRadiusMinionDamage
@@ -8457,7 +8469,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionDamage","n":"JewelRadiusMinionDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 39. JewelRadiusMinionLife
+### 40. JewelRadiusMinionLife
 
 - Match score: `70`
 - `k`: JewelRadiusMinionLife
@@ -8469,7 +8481,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionLife","n":"JewelRadiusMinionLife","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 40. JewelRadiusMinionPhysicalDamageReduction
+### 41. JewelRadiusMinionPhysicalDamageReduction
 
 - Match score: `70`
 - `k`: JewelRadiusMinionPhysicalDamageReduction
@@ -8481,7 +8493,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionPhysicalDamageReduction","n":"JewelRadiusMinionPhysicalDamageReduction","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 41. JewelRadiusMinionResistances
+### 42. JewelRadiusMinionResistances
 
 - Match score: `70`
 - `k`: JewelRadiusMinionResistances
@@ -8493,7 +8505,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionResistances","n":"JewelRadiusMinionResistances","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 42. JewelRadiusMinionReviveSpeed
+### 43. JewelRadiusMinionReviveSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusMinionReviveSpeed
@@ -8505,7 +8517,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionReviveSpeed","n":"JewelRadiusMinionReviveSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 43. JewelRadiusMovementSpeed
+### 44. JewelRadiusMovementSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusMovementSpeed
@@ -8517,7 +8529,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMovementSpeed","n":"JewelRadiusMovementSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 44. JewelRadiusOfferingDuration
+### 45. JewelRadiusOfferingDuration
 
 - Match score: `70`
 - `k`: JewelRadiusOfferingDuration
@@ -8529,7 +8541,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusOfferingDuration","n":"JewelRadiusOfferingDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 45. JewelRadiusParriedDebuffDuration
+### 46. JewelRadiusParriedDebuffDuration
 
 - Match score: `70`
 - `k`: JewelRadiusParriedDebuffDuration
@@ -8541,7 +8553,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusParriedDebuffDuration","n":"JewelRadiusParriedDebuffDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 46. JewelRadiusPiercingProjectiles
+### 47. JewelRadiusPiercingProjectiles
 
 - Match score: `70`
 - `k`: JewelRadiusPiercingProjectiles
@@ -8553,7 +8565,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusPiercingProjectiles","n":"JewelRadiusPiercingProjectiles","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 47. JewelRadiusPoisonDuration
+### 48. JewelRadiusPoisonDuration
 
 - Match score: `70`
 - `k`: JewelRadiusPoisonDuration
@@ -8565,7 +8577,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusPoisonDuration","n":"JewelRadiusPoisonDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 48. JewelRadiusProjectileDamage
+### 49. JewelRadiusProjectileDamage
 
 - Match score: `70`
 - `k`: JewelRadiusProjectileDamage
@@ -8577,7 +8589,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusProjectileDamage","n":"JewelRadiusProjectileDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 49. JewelRadiusProjectileDamageIfMeleeHitRecently
+### 50. JewelRadiusProjectileDamageIfMeleeHitRecently
 
 - Match score: `70`
 - `k`: JewelRadiusProjectileDamageIfMeleeHitRecently
@@ -8589,7 +8601,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusProjectileDamageIfMeleeHitRecently","n":"JewelRadiusProjectileDamageIfMeleeHitRecently","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 50. JewelRadiusProjectileSpeed
+### 51. JewelRadiusProjectileSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusProjectileSpeed
@@ -8601,7 +8613,31 @@ _No keyword matches in this index._
 {"k":"JewelRadiusProjectileSpeed","n":"JewelRadiusProjectileSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 51. JewelRadiusShockDuration
+### 52. JewelRadiusSanddiskArea
+
+- Match score: `70`
+- `k`: JewelRadiusSanddiskArea
+- `n`: JewelRadiusSanddiskArea
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusSanddiskArea","n":"JewelRadiusSanddiskArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 53. JewelRadiusShadeDuration
+
+- Match score: `70`
+- `k`: JewelRadiusShadeDuration
+- `n`: JewelRadiusShadeDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusShadeDuration","n":"JewelRadiusShadeDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 54. JewelRadiusShockDuration
 
 - Match score: `70`
 - `k`: JewelRadiusShockDuration
@@ -8613,7 +8649,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusShockDuration","n":"JewelRadiusShockDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 52. JewelRadiusTotemDamage
+### 55. JewelRadiusTotemDamage
 
 - Match score: `70`
 - `k`: JewelRadiusTotemDamage
@@ -8625,7 +8661,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusTotemDamage","n":"JewelRadiusTotemDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 53. JewelRadiusTotemLife
+### 56. JewelRadiusTotemLife
 
 - Match score: `70`
 - `k`: JewelRadiusTotemLife
@@ -8637,7 +8673,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusTotemLife","n":"JewelRadiusTotemLife","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 54. JewelRadiusTotemPlacementSpeed
+### 57. JewelRadiusTotemPlacementSpeed
 
 - Match score: `70`
 - `k`: JewelRadiusTotemPlacementSpeed
@@ -8649,7 +8685,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusTotemPlacementSpeed","n":"JewelRadiusTotemPlacementSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 55. JewelRadiusTriggeredSpellDamage
+### 58. JewelRadiusTriggeredSpellDamage
 
 - Match score: `70`
 - `k`: JewelRadiusTriggeredSpellDamage
@@ -8661,7 +8697,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusTriggeredSpellDamage","n":"JewelRadiusTriggeredSpellDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 56. JewelRadiusWarcryCooldown
+### 59. JewelRadiusWarcryCooldown
 
 - Match score: `70`
 - `k`: JewelRadiusWarcryCooldown
@@ -8673,7 +8709,19 @@ _No keyword matches in this index._
 {"k":"JewelRadiusWarcryCooldown","n":"JewelRadiusWarcryCooldown","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 57. MapBoss
+### 60. JewelTrapCooldownRecovery
+
+- Match score: `70`
+- `k`: JewelTrapCooldownRecovery
+- `n`: JewelTrapCooldownRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelTrapCooldownRecovery","n":"JewelTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 61. MapBoss
 
 - Match score: `70`
 - `k`: MapBoss
@@ -8685,7 +8733,7 @@ _No keyword matches in this index._
 {"k":"MapBoss","n":"MapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 58. MapBossAugment
+### 62. MapBossAugment
 
 - Match score: `70`
 - `k`: MapBossAugment
@@ -8697,7 +8745,7 @@ _No keyword matches in this index._
 {"k":"MapBossAugment","n":"MapBossAugment","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 59. MapBossMapDrop
+### 63. MapBossMapDrop
 
 - Match score: `70`
 - `k`: MapBossMapDrop
@@ -8709,7 +8757,7 @@ _No keyword matches in this index._
 {"k":"MapBossMapDrop","n":"MapBossMapDrop","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 60. MonsterImmuneAuraMinion2
+### 64. MonsterImmuneAuraMinion2
 
 - Match score: `70`
 - `k`: MonsterImmuneAuraMinion2
@@ -8721,7 +8769,7 @@ _No keyword matches in this index._
 {"k":"MonsterImmuneAuraMinion2","n":"MonsterImmuneAuraMinion2","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 61. MonsterPreventRecoveryAura1
+### 65. MonsterPreventRecoveryAura1
 
 - Match score: `70`
 - `k`: MonsterPreventRecoveryAura1
@@ -8733,7 +8781,7 @@ _No keyword matches in this index._
 {"k":"MonsterPreventRecoveryAura1","n":"MonsterPreventRecoveryAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 62. PowerfulMapBoss
+### 66. PowerfulMapBoss
 
 - Match score: `70`
 - `k`: PowerfulMapBoss
@@ -8745,7 +8793,7 @@ _No keyword matches in this index._
 {"k":"PowerfulMapBoss","n":"PowerfulMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 63. SpiritWalkerBearAura
+### 67. SpiritWalkerBearAura
 
 - Match score: `70`
 - `k`: SpiritWalkerBearAura
@@ -8757,7 +8805,7 @@ _No keyword matches in this index._
 {"k":"SpiritWalkerBearAura","n":"SpiritWalkerBearAura","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 64. Ancestral Spirit Turtle
+### 68. Ancestral Spirit Turtle
 
 - Match score: `45`
 - `k`: AncestralSpiritTurtle
@@ -8769,7 +8817,7 @@ _No keyword matches in this index._
 {"k":"AncestralSpiritTurtle","n":"Ancestral Spirit Turtle","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
 ```
 
-### 65. Raging Spirit
+### 69. Raging Spirit
 
 - Match score: `45`
 - `k`: SummonedRagingSpirit
@@ -8781,7 +8829,7 @@ _No keyword matches in this index._
 {"k":"SummonedRagingSpirit","n":"Raging Spirit","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
 ```
 
-### 66. Wild Bear Spirit
+### 70. Wild Bear Spirit
 
 - Match score: `45`
 - `k`: BearCompanion
@@ -8793,7 +8841,7 @@ _No keyword matches in this index._
 {"k":"BearCompanion","n":"Wild Bear Spirit","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
 ```
 
-### 67. AbandonedCityMap
+### 71. AbandonedCityMap
 
 - Match score: `35`
 - `k`: AbandonedCityMap
@@ -8805,7 +8853,7 @@ _No keyword matches in this index._
 {"k":"AbandonedCityMap","n":"AbandonedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 68. AoESkill
+### 72. AoESkill
 
 - Match score: `35`
 - `k`: AoESkill
@@ -8817,7 +8865,7 @@ _No keyword matches in this index._
 {"k":"AoESkill","n":"AoESkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 69. Aura
+### 73. Aura
 
 - Match score: `35`
 - `k`: Aura
@@ -8829,7 +8877,7 @@ _No keyword matches in this index._
 {"k":"Aura","n":"Aura","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 70. AzmeriSpirit
+### 74. AzmeriSpirit
 
 - Match score: `35`
 - `k`: AzmeriSpirit
@@ -8841,7 +8889,7 @@ _No keyword matches in this index._
 {"k":"AzmeriSpirit","n":"AzmeriSpirit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 71. AzmeriSpiritPrimal
+### 75. AzmeriSpiritPrimal
 
 - Match score: `35`
 - `k`: AzmeriSpiritPrimal
@@ -8853,7 +8901,7 @@ _No keyword matches in this index._
 {"k":"AzmeriSpiritPrimal","n":"AzmeriSpiritPrimal","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 72. AzmeriSpiritVivid
+### 76. AzmeriSpiritVivid
 
 - Match score: `35`
 - `k`: AzmeriSpiritVivid
@@ -8865,7 +8913,7 @@ _No keyword matches in this index._
 {"k":"AzmeriSpiritVivid","n":"AzmeriSpiritVivid","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 73. AzmeriSpiritWild
+### 77. AzmeriSpiritWild
 
 - Match score: `35`
 - `k`: AzmeriSpiritWild
@@ -8877,7 +8925,7 @@ _No keyword matches in this index._
 {"k":"AzmeriSpiritWild","n":"AzmeriSpiritWild","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 74. BasicMap
+### 78. BasicMap
 
 - Match score: `35`
 - `k`: BasicMap
@@ -8889,7 +8937,7 @@ _No keyword matches in this index._
 {"k":"BasicMap","n":"BasicMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 75. BindingChains
+### 79. BindingChains
 
 - Match score: `35`
 - `k`: BindingChains
@@ -8901,7 +8949,7 @@ _No keyword matches in this index._
 {"k":"BindingChains","n":"BindingChains","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 76. BonusMapEvent
+### 80. BonusMapEvent
 
 - Match score: `35`
 - `k`: BonusMapEvent
@@ -8913,7 +8961,7 @@ _No keyword matches in this index._
 {"k":"BonusMapEvent","n":"BonusMapEvent","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 77. Chain
+### 81. Chain
 
 - Match score: `35`
 - `k`: Chain
@@ -8925,7 +8973,7 @@ _No keyword matches in this index._
 {"k":"Chain","n":"Chain","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 78. CharmIncreasedDuration1
+### 82. CharmIncreasedDuration1
 
 - Match score: `35`
 - `k`: CharmIncreasedDuration1
@@ -8937,7 +8985,7 @@ _No keyword matches in this index._
 {"k":"CharmIncreasedDuration1","n":"CharmIncreasedDuration1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 79. CharmIncreasedDuration2
+### 83. CharmIncreasedDuration2
 
 - Match score: `35`
 - `k`: CharmIncreasedDuration2
@@ -8949,7 +8997,7 @@ _No keyword matches in this index._
 {"k":"CharmIncreasedDuration2","n":"CharmIncreasedDuration2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":20}
 ```
 
-### 80. CharmIncreasedDuration3
+### 84. CharmIncreasedDuration3
 
 - Match score: `35`
 - `k`: CharmIncreasedDuration3
@@ -8961,7 +9009,7 @@ _No keyword matches in this index._
 {"k":"CharmIncreasedDuration3","n":"CharmIncreasedDuration3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":42}
 ```
 
-### 81. CharmIncreasedDuration4
+### 85. CharmIncreasedDuration4
 
 - Match score: `35`
 - `k`: CharmIncreasedDuration4
@@ -8973,7 +9021,7 @@ _No keyword matches in this index._
 {"k":"CharmIncreasedDuration4","n":"CharmIncreasedDuration4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":61}
 ```
 
-### 82. CharmIncreasedDuration5
+### 86. CharmIncreasedDuration5
 
 - Match score: `35`
 - `k`: CharmIncreasedDuration5
@@ -8985,7 +9033,7 @@ _No keyword matches in this index._
 {"k":"CharmIncreasedDuration5","n":"CharmIncreasedDuration5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":78}
 ```
 
-### 83. CheckpointMaps
+### 87. CheckpointMaps
 
 - Match score: `35`
 - `k`: CheckpointMaps
@@ -8997,7 +9045,7 @@ _No keyword matches in this index._
 {"k":"CheckpointMaps","n":"CheckpointMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 84. CitadelBossImproved
+### 88. CitadelBossImproved
 
 - Match score: `35`
 - `k`: CitadelBossImproved
@@ -9009,7 +9057,7 @@ _No keyword matches in this index._
 {"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 85. ContainsUniqueMap
+### 89. ContainsUniqueMap
 
 - Match score: `35`
 - `k`: ContainsUniqueMap
@@ -9021,7 +9069,7 @@ _No keyword matches in this index._
 {"k":"ContainsUniqueMap","n":"ContainsUniqueMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 86. CorruptedBoss
+### 90. CorruptedBoss
 
 - Match score: `35`
 - `k`: CorruptedBoss
@@ -9033,7 +9081,7 @@ _No keyword matches in this index._
 {"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 87. CraftedJewelRadiusChaosResistance
+### 91. CraftedJewelRadiusChaosResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusChaosResistance
@@ -9045,7 +9093,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 88. CraftedJewelRadiusColdResistance
+### 92. CraftedJewelRadiusColdResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusColdResistance
@@ -9057,7 +9105,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 89. CraftedJewelRadiusExtraLargeSize
+### 93. CraftedJewelRadiusExtraLargeSize
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusExtraLargeSize
@@ -9069,7 +9117,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusExtraLargeSize","n":"CraftedJewelRadiusExtraLargeSize","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 90. CraftedJewelRadiusFireResistance
+### 94. CraftedJewelRadiusFireResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusFireResistance
@@ -9081,7 +9129,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 91. CraftedJewelRadiusLightningResistance
+### 95. CraftedJewelRadiusLightningResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusLightningResistance
@@ -9093,7 +9141,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 92. CullingStrike
+### 96. CullingStrike
 
 - Match score: `35`
 - `k`: CullingStrike
@@ -9105,7 +9153,7 @@ _No keyword matches in this index._
 {"k":"CullingStrike","n":"CullingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 93. DecimatingStrike
+### 97. DecimatingStrike
 
 - Match score: `35`
 - `k`: DecimatingStrike
@@ -9117,7 +9165,7 @@ _No keyword matches in this index._
 {"k":"DecimatingStrike","n":"DecimatingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 94. DeliriumApexPredators
+### 98. DeliriumApexPredators
 
 - Match score: `35`
 - `k`: DeliriumApexPredators
@@ -9129,7 +9177,7 @@ _No keyword matches in this index._
 {"k":"DeliriumApexPredators","n":"DeliriumApexPredators","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 95. DivineStrikes
+### 99. DivineStrikes
 
 - Match score: `35`
 - `k`: DivineStrikes
@@ -9141,7 +9189,7 @@ _No keyword matches in this index._
 {"k":"DivineStrikes","n":"DivineStrikes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 96. DurationSkill
+### 100. DurationSkill
 
 - Match score: `35`
 - `k`: DurationSkill
@@ -9153,7 +9201,7 @@ _No keyword matches in this index._
 {"k":"DurationSkill","n":"DurationSkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 97. EmpoweredMonsterMinions
+### 101. EmpoweredMonsterMinions
 
 - Match score: `35`
 - `k`: EmpoweredMonsterMinions
@@ -9165,7 +9213,7 @@ _No keyword matches in this index._
 {"k":"EmpoweredMonsterMinions","n":"EmpoweredMonsterMinions","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 98. FinalStrike
+### 102. FinalStrike
 
 - Match score: `35`
 - `k`: FinalStrike
@@ -9177,7 +9225,7 @@ _No keyword matches in this index._
 {"k":"FinalStrike","n":"FinalStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 99. FlaskFullInstantRecovery1
+### 103. FlaskFullInstantRecovery1
 
 - Match score: `35`
 - `k`: FlaskFullInstantRecovery1
@@ -9189,7 +9237,7 @@ _No keyword matches in this index._
 {"k":"FlaskFullInstantRecovery1","n":"FlaskFullInstantRecovery1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":42}
 ```
 
-### 100. FlaskHealsMinions1
+### 104. FlaskHealsMinions1
 
 - Match score: `35`
 - `k`: FlaskHealsMinions1
@@ -9201,7 +9249,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions1","n":"FlaskHealsMinions1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":10}
 ```
 
-### 101. FlaskHealsMinions2
+### 105. FlaskHealsMinions2
 
 - Match score: `35`
 - `k`: FlaskHealsMinions2
@@ -9213,7 +9261,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions2","n":"FlaskHealsMinions2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":28}
 ```
 
-### 102. FlaskHealsMinions3
+### 106. FlaskHealsMinions3
 
 - Match score: `35`
 - `k`: FlaskHealsMinions3
@@ -9225,7 +9273,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions3","n":"FlaskHealsMinions3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
 ```
 
-### 103. FlaskHealsMinions4____
+### 107. FlaskHealsMinions4____
 
 - Match score: `35`
 - `k`: FlaskHealsMinions4____
@@ -9237,7 +9285,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions4____","n":"FlaskHealsMinions4____","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 104. FlaskHealsMinions5
+### 108. FlaskHealsMinions5
 
 - Match score: `35`
 - `k`: FlaskHealsMinions5
@@ -9249,7 +9297,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions5","n":"FlaskHealsMinions5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
 ```
 
-### 105. FlaskIncreasedRecoveryAmount1
+### 109. FlaskIncreasedRecoveryAmount1
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount1
@@ -9261,7 +9309,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount1","n":"FlaskIncreasedRecoveryAmount1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 106. FlaskIncreasedRecoveryAmount2_
+### 110. FlaskIncreasedRecoveryAmount2_
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount2_
@@ -9273,7 +9321,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount2_","n":"FlaskIncreasedRecoveryAmount2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":11}
 ```
 
-### 107. FlaskIncreasedRecoveryAmount3
+### 111. FlaskIncreasedRecoveryAmount3
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount3
@@ -9285,7 +9333,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount3","n":"FlaskIncreasedRecoveryAmount3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":23}
 ```
 
-### 108. FlaskIncreasedRecoveryAmount4
+### 112. FlaskIncreasedRecoveryAmount4
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount4
@@ -9297,7 +9345,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount4","n":"FlaskIncreasedRecoveryAmount4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
 ```
 
-### 109. FlaskIncreasedRecoveryAmount5
+### 113. FlaskIncreasedRecoveryAmount5
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount5
@@ -9309,7 +9357,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount5","n":"FlaskIncreasedRecoveryAmount5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
 ```
 
-### 110. FlaskIncreasedRecoveryAmount6
+### 114. FlaskIncreasedRecoveryAmount6
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount6
@@ -9321,7 +9369,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount6","n":"FlaskIncreasedRecoveryAmount6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":56}
 ```
 
-### 111. FlaskIncreasedRecoveryAmount7
+### 115. FlaskIncreasedRecoveryAmount7
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount7
@@ -9333,7 +9381,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount7","n":"FlaskIncreasedRecoveryAmount7","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":67}
 ```
 
-### 112. FlaskIncreasedRecoveryAmount8
+### 116. FlaskIncreasedRecoveryAmount8
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount8
@@ -9345,7 +9393,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount8","n":"FlaskIncreasedRecoveryAmount8","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
 ```
 
-### 113. FlaskIncreasedRecoveryOnLowLife1
+### 117. FlaskIncreasedRecoveryOnLowLife1
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife1
@@ -9357,7 +9405,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
 ```
 
-### 114. FlaskIncreasedRecoveryOnLowLife2_
+### 118. FlaskIncreasedRecoveryOnLowLife2_
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife2_
@@ -9369,7 +9417,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
 ```
 
-### 115. FlaskIncreasedRecoveryOnLowLife3
+### 119. FlaskIncreasedRecoveryOnLowLife3
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife3
@@ -9381,7 +9429,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
 ```
 
-### 116. FlaskIncreasedRecoveryOnLowLife4
+### 120. FlaskIncreasedRecoveryOnLowLife4
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife4
@@ -9391,54 +9439,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
-```
-
-### 117. FlaskIncreasedRecoveryOnLowLife5
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowLife5
-- `n`: FlaskIncreasedRecoveryOnLowLife5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowLife5","n":"FlaskIncreasedRecoveryOnLowLife5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
-```
-
-### 118. FlaskIncreasedRecoveryOnLowMana1
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana1
-- `n`: FlaskIncreasedRecoveryOnLowMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana1","n":"FlaskIncreasedRecoveryOnLowMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
-```
-
-### 119. FlaskIncreasedRecoveryOnLowMana2
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana2
-- `n`: FlaskIncreasedRecoveryOnLowMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana2","n":"FlaskIncreasedRecoveryOnLowMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
-```
-
-### 120. FlaskIncreasedRecoveryOnLowMana3
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana3
-- `n`: FlaskIncreasedRecoveryOnLowMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana3","n":"FlaskIncreasedRecoveryOnLowMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
 ```
 
 ## Index match summary

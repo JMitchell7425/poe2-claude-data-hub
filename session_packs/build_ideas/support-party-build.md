@@ -1,6 +1,6 @@
 # Build Idea Pack — Support / Party Build
 
-- Generated UTC: `2026-12-16T04:44:42+00:00`
+- Generated UTC: `2026-12-16T19:55:19+00:00`
 - Idea slug: `support-party-build`
 - Purpose: Engineer party support builds focused on curses, auras, control, debuffs, and ally amplification.
 - Keywords: `support, party, ally, aura, curse, blasphemy, temporal chains, enfeeble, exposure, shock, freeze, resistance, spirit, reservation, duration, cooldown, chronomancer, witch, sorceress, debuff, control`
@@ -9385,7 +9385,19 @@ _No keyword matches in this index._
 {"k":"JewelRadiusQuarterstaffFreezeBuildup","n":"JewelRadiusQuarterstaffFreezeBuildup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 102. JewelRadiusShockChance
+### 102. JewelRadiusShadeDuration
+
+- Match score: `35`
+- `k`: JewelRadiusShadeDuration
+- `n`: JewelRadiusShadeDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusShadeDuration","n":"JewelRadiusShadeDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 103. JewelRadiusShockChance
 
 - Match score: `35`
 - `k`: JewelRadiusShockChance
@@ -9398,7 +9410,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusShockChance","n":"JewelRadiusShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
 ```
 
-### 103. JewelRadiusShockEffect
+### 104. JewelRadiusShockEffect
 
 - Match score: `35`
 - `k`: JewelRadiusShockEffect
@@ -9410,7 +9422,19 @@ _No keyword matches in this index._
 {"k":"JewelRadiusShockEffect","n":"JewelRadiusShockEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 104. JewelRadiusWarcryCooldown
+### 105. JewelRadiusTrapCooldownRecovery
+
+- Match score: `35`
+- `k`: JewelRadiusTrapCooldownRecovery
+- `n`: JewelRadiusTrapCooldownRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusTrapCooldownRecovery","n":"JewelRadiusTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 106. JewelRadiusWarcryCooldown
 
 - Match score: `35`
 - `k`: JewelRadiusWarcryCooldown
@@ -9422,7 +9446,19 @@ _No keyword matches in this index._
 {"k":"JewelRadiusWarcryCooldown","n":"JewelRadiusWarcryCooldown","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 105. JewelShockChance
+### 107. JewelShadeDuration
+
+- Match score: `35`
+- `k`: JewelShadeDuration
+- `n`: JewelShadeDuration
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelShadeDuration","n":"JewelShadeDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 108. JewelShockChance
 
 - Match score: `35`
 - `k`: JewelShockChance
@@ -9435,7 +9471,7 @@ _No keyword matches in this index._
 {"k":"JewelShockChance","n":"JewelShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
 ```
 
-### 106. JewelShockEffect
+### 109. JewelShockEffect
 
 - Match score: `35`
 - `k`: JewelShockEffect
@@ -9447,7 +9483,19 @@ _No keyword matches in this index._
 {"k":"JewelShockEffect","n":"JewelShockEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 107. JewelWarcryCooldown
+### 110. JewelTrapCooldownRecovery
+
+- Match score: `35`
+- `k`: JewelTrapCooldownRecovery
+- `n`: JewelTrapCooldownRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelTrapCooldownRecovery","n":"JewelTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 111. JewelWarcryCooldown
 
 - Match score: `35`
 - `k`: JewelWarcryCooldown
@@ -9459,7 +9507,7 @@ _No keyword matches in this index._
 {"k":"JewelWarcryCooldown","n":"JewelWarcryCooldown","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 108. KalguuranSupportGemLimit
+### 112. KalguuranSupportGemLimit
 
 - Match score: `35`
 - `k`: KalguuranSupportGemLimit
@@ -9471,7 +9519,7 @@ _No keyword matches in this index._
 {"k":"KalguuranSupportGemLimit","n":"KalguuranSupportGemLimit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 109. LineageSupports
+### 113. LineageSupports
 
 - Match score: `35`
 - `k`: LineageSupports
@@ -9483,7 +9531,7 @@ _No keyword matches in this index._
 {"k":"LineageSupports","n":"LineageSupports","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 110. MaximumResistances
+### 114. MaximumResistances
 
 - Match score: `35`
 - `k`: MaximumResistances
@@ -9495,7 +9543,7 @@ _No keyword matches in this index._
 {"k":"MaximumResistances","n":"MaximumResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 111. MonsterChaosResistance1
+### 115. MonsterChaosResistance1
 
 - Match score: `35`
 - `k`: MonsterChaosResistance1
@@ -9507,7 +9555,7 @@ _No keyword matches in this index._
 {"k":"MonsterChaosResistance1","n":"MonsterChaosResistance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 112. MonsterColdResistance1
+### 116. MonsterColdResistance1
 
 - Match score: `35`
 - `k`: MonsterColdResistance1
@@ -9519,7 +9567,7 @@ _No keyword matches in this index._
 {"k":"MonsterColdResistance1","n":"MonsterColdResistance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 113. MonsterEnergyShieldAura1
+### 117. MonsterEnergyShieldAura1
 
 - Match score: `35`
 - `k`: MonsterEnergyShieldAura1
@@ -9531,7 +9579,7 @@ _No keyword matches in this index._
 {"k":"MonsterEnergyShieldAura1","n":"MonsterEnergyShieldAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 114. MonsterFireResistance1
+### 118. MonsterFireResistance1
 
 - Match score: `35`
 - `k`: MonsterFireResistance1
@@ -9543,7 +9591,7 @@ _No keyword matches in this index._
 {"k":"MonsterFireResistance1","n":"MonsterFireResistance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 115. MonsterFlaskRemovalAura1
+### 119. MonsterFlaskRemovalAura1
 
 - Match score: `35`
 - `k`: MonsterFlaskRemovalAura1
@@ -9555,7 +9603,7 @@ _No keyword matches in this index._
 {"k":"MonsterFlaskRemovalAura1","n":"MonsterFlaskRemovalAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 116. MonsterHinderAura1
+### 120. MonsterHinderAura1
 
 - Match score: `35`
 - `k`: MonsterHinderAura1
@@ -9565,54 +9613,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"MonsterHinderAura1","n":"MonsterHinderAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 117. MonsterImmuneAura1
-
-- Match score: `35`
-- `k`: MonsterImmuneAura1
-- `n`: MonsterImmuneAura1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"MonsterImmuneAura1","n":"MonsterImmuneAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 118. MonsterImmuneAura2
-
-- Match score: `35`
-- `k`: MonsterImmuneAura2
-- `n`: MonsterImmuneAura2
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"MonsterImmuneAura2","n":"MonsterImmuneAura2","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 119. MonsterImmuneAuraMinion2
-
-- Match score: `35`
-- `k`: MonsterImmuneAuraMinion2
-- `n`: MonsterImmuneAuraMinion2
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"MonsterImmuneAuraMinion2","n":"MonsterImmuneAuraMinion2","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 120. MonsterIncreasedSpeedAura1
-
-- Match score: `35`
-- `k`: MonsterIncreasedSpeedAura1
-- `n`: MonsterIncreasedSpeedAura1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"MonsterIncreasedSpeedAura1","n":"MonsterIncreasedSpeedAura1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
 ## Index match summary

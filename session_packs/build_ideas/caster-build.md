@@ -1,6 +1,6 @@
 # Build Idea Pack — Caster Build
 
-- Generated UTC: `2026-12-16T04:44:35+00:00`
+- Generated UTC: `2026-12-16T19:55:12+00:00`
 - Idea slug: `caster-build`
 - Purpose: Engineer a high-damage spellcaster with strong map clear, bossing, sustain, and PS5-friendly execution.
 - Keywords: `spell, caster, cast speed, critical, crit, mana, energy shield, spirit, lightning, cold, fire, chaos, projectile, area, aoe, exposure, penetration, shock, freeze, ignite, wand, staff, focus, sorceress, witch, chronomancer, stormweaver, blood mage`
@@ -3818,7 +3818,20 @@ _No keyword matches in this index._
 {"k":"68","n":"AreaSpell","cat":"repoe_active_skill_types","src":"repoe_poe2/active_skill_types.json","v":"AreaSpell"}
 ```
 
-### 75. BallLightningRogueExileSorceress2
+### 75. Avowed Inexorable Critical
+
+- Match score: `70`
+- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Avowed Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
+```
+
+### 76. BallLightningRogueExileSorceress2
 
 - Match score: `70`
 - `k`: BallLightningRogueExileSorceress2
@@ -3831,7 +3844,7 @@ _No keyword matches in this index._
 {"k":"BallLightningRogueExileSorceress2","n":"BallLightningRogueExileSorceress2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 76. base_self_critical_strike_multiplier_-%
+### 77. base_self_critical_strike_multiplier_-%
 
 - Match score: `70`
 - `k`: base_self_critical_strike_multiplier_-%
@@ -3843,7 +3856,7 @@ _No keyword matches in this index._
 {"k":"base_self_critical_strike_multiplier_-%","n":"base_self_critical_strike_multiplier_-%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 77. CarnivorousPlantOrbProjectileFire
+### 78. CarnivorousPlantOrbProjectileFire
 
 - Match score: `70`
 - `k`: CarnivorousPlantOrbProjectileFire
@@ -3856,7 +3869,7 @@ _No keyword matches in this index._
 {"k":"CarnivorousPlantOrbProjectileFire","n":"CarnivorousPlantOrbProjectileFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 78. Cast on Critical
+### 79. Cast on Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnCriticalStrike
@@ -3869,7 +3882,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnCriticalStrike","n":"Cast on Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"grants_active_skill":true,"intelligence":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 79. CGECasterEssenceShockedGround
+### 80. CGECasterEssenceShockedGround
 
 - Match score: `70`
 - `k`: CGECasterEssenceShockedGround
@@ -3882,7 +3895,7 @@ _No keyword matches in this index._
 {"k":"CGECasterEssenceShockedGround","n":"CGECasterEssenceShockedGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 80. CGEFallenGodBossChaosChargeFire
+### 81. CGEFallenGodBossChaosChargeFire
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFire
@@ -3895,7 +3908,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFire","n":"CGEFallenGodBossChaosChargeFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 81. CGEFallenGodBossChaosChargeFireSanctified
+### 82. CGEFallenGodBossChaosChargeFireSanctified
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFireSanctified
@@ -3908,7 +3921,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFireSanctified","n":"CGEFallenGodBossChaosChargeFireSanctified","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 82. CGEManaEssenceManaBlastTrapShockedGround
+### 83. CGEManaEssenceManaBlastTrapShockedGround
 
 - Match score: `70`
 - `k`: CGEManaEssenceManaBlastTrapShockedGround
@@ -3921,7 +3934,7 @@ _No keyword matches in this index._
 {"k":"CGEManaEssenceManaBlastTrapShockedGround","n":"CGEManaEssenceManaBlastTrapShockedGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 83. ChaosArchitectProjectileNova
+### 84. ChaosArchitectProjectileNova
 
 - Match score: `70`
 - `k`: ChaosArchitectProjectileNova
@@ -3934,7 +3947,7 @@ _No keyword matches in this index._
 {"k":"ChaosArchitectProjectileNova","n":"ChaosArchitectProjectileNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 84. ChaosGodOwlBossBallLightning
+### 85. ChaosGodOwlBossBallLightning
 
 - Match score: `70`
 - `k`: ChaosGodOwlBossBallLightning
@@ -3947,7 +3960,7 @@ _No keyword matches in this index._
 {"k":"ChaosGodOwlBossBallLightning","n":"ChaosGodOwlBossBallLightning","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 85. ChargedStaffShockwavePlayer
+### 86. ChargedStaffShockwavePlayer
 
 - Match score: `70`
 - `k`: ChargedStaffShockwavePlayer
@@ -3960,7 +3973,7 @@ _No keyword matches in this index._
 {"k":"ChargedStaffShockwavePlayer","n":"ChargedStaffShockwavePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 86. Cold Exposure
+### 87. Cold Exposure
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemColdExposureSupport
@@ -3971,19 +3984,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Gems/SkillGemColdExposureSupport","n":"Cold Exposure","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"duration":true,"support":true}}
-```
-
-### 87. Cold Penetration
-
-- Match score: `70`
-- `k`: Metadata/Items/Gems/SkillGemColdPenetrationSupport
-- `n`: Cold Penetration
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"cold":true,"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemColdPenetrationSupport","n":"Cold Penetration","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"support":true}}
 ```
 
 ### 88. DarkEffigyProjectileRogueExileWitch2
@@ -4194,20 +4194,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemFireExposureSupport","n":"Fire Exposure","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"duration":true,"fire":true,"support":true}}
 ```
 
-### 104. Fire Penetration I
-
-- Match score: `70`
-- `k`: Metadata/Items/Gems/SkillGemFirePenetrationSupport
-- `n`: Fire Penetration I
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"fire":true,"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemFirePenetrationSupport","n":"Fire Penetration I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"fire":true,"support":true}}
-```
-
-### 105. Fire Penetration II
+### 104. Fire Penetration II
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo
@@ -4220,7 +4207,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo","n":"Fire Penetration II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"fire":true,"support":true}}
 ```
 
-### 106. Fire Spell on Hit
+### 105. Fire Spell on Hit
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastFireSpellOnHit
@@ -4233,7 +4220,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastFireSpellOnHit","n":"Fire Spell on Hit","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"fire":true,"grants_active_skill":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 107. FireballIncursionChaos
+### 106. FireballIncursionChaos
 
 - Match score: `70`
 - `k`: FireballIncursionChaos
@@ -4246,7 +4233,7 @@ _No keyword matches in this index._
 {"k":"FireballIncursionChaos","n":"FireballIncursionChaos","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 108. FireballIncusionLightning
+### 107. FireballIncusionLightning
 
 - Match score: `70`
 - `k`: FireballIncusionLightning
@@ -4259,7 +4246,7 @@ _No keyword matches in this index._
 {"k":"FireballIncusionLightning","n":"FireballIncusionLightning","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 109. FireboltRogueExileSorceress2
+### 108. FireboltRogueExileSorceress2
 
 - Match score: `70`
 - `k`: FireboltRogueExileSorceress2
@@ -4272,7 +4259,7 @@ _No keyword matches in this index._
 {"k":"FireboltRogueExileSorceress2","n":"FireboltRogueExileSorceress2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 110. FirestormRogueExileSorceress1
+### 109. FirestormRogueExileSorceress1
 
 - Match score: `70`
 - `k`: FirestormRogueExileSorceress1
@@ -4285,7 +4272,7 @@ _No keyword matches in this index._
 {"k":"FirestormRogueExileSorceress1","n":"FirestormRogueExileSorceress1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 111. GeometrySpellFireCombo
+### 110. GeometrySpellFireCombo
 
 - Match score: `70`
 - `k`: GeometrySpellFireCombo
@@ -4298,7 +4285,7 @@ _No keyword matches in this index._
 {"k":"GeometrySpellFireCombo","n":"GeometrySpellFireCombo","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 112. GPSBreachHandMageChaosVolatileProjectile
+### 111. GPSBreachHandMageChaosVolatileProjectile
 
 - Match score: `70`
 - `k`: GPSBreachHandMageChaosVolatileProjectile
@@ -4311,7 +4298,7 @@ _No keyword matches in this index._
 {"k":"GPSBreachHandMageChaosVolatileProjectile","n":"GPSBreachHandMageChaosVolatileProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 113. GPSBreachHandMageLightningVolatileProjectile
+### 112. GPSBreachHandMageLightningVolatileProjectile
 
 - Match score: `70`
 - `k`: GPSBreachHandMageLightningVolatileProjectile
@@ -4324,7 +4311,7 @@ _No keyword matches in this index._
 {"k":"GPSBreachHandMageLightningVolatileProjectile","n":"GPSBreachHandMageLightningVolatileProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 114. GPSColdEssenceProjectileNova
+### 113. GPSColdEssenceProjectileNova
 
 - Match score: `70`
 - `k`: GPSColdEssenceProjectileNova
@@ -4337,7 +4324,7 @@ _No keyword matches in this index._
 {"k":"GPSColdEssenceProjectileNova","n":"GPSColdEssenceProjectileNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 115. GPSKaruiSpiritMinionProjectile
+### 114. GPSKaruiSpiritMinionProjectile
 
 - Match score: `70`
 - `k`: GPSKaruiSpiritMinionProjectile
@@ -4350,7 +4337,7 @@ _No keyword matches in this index._
 {"k":"GPSKaruiSpiritMinionProjectile","n":"GPSKaruiSpiritMinionProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 116. GSChaosGodOwlBossLightningCascade
+### 115. GSChaosGodOwlBossLightningCascade
 
 - Match score: `70`
 - `k`: GSChaosGodOwlBossLightningCascade
@@ -4363,7 +4350,7 @@ _No keyword matches in this index._
 {"k":"GSChaosGodOwlBossLightningCascade","n":"GSChaosGodOwlBossLightningCascade","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 117. GSDeliriumDemonFlurryProjectileFireImpact
+### 116. GSDeliriumDemonFlurryProjectileFireImpact
 
 - Match score: `70`
 - `k`: GSDeliriumDemonFlurryProjectileFireImpact
@@ -4376,7 +4363,7 @@ _No keyword matches in this index._
 {"k":"GSDeliriumDemonFlurryProjectileFireImpact","n":"GSDeliriumDemonFlurryProjectileFireImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 118. GSDeliriumDemonProjectileLightningImpact
+### 117. GSDeliriumDemonProjectileLightningImpact
 
 - Match score: `70`
 - `k`: GSDeliriumDemonProjectileLightningImpact
@@ -4389,7 +4376,7 @@ _No keyword matches in this index._
 {"k":"GSDeliriumDemonProjectileLightningImpact","n":"GSDeliriumDemonProjectileLightningImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 119. GSHeistMilitaryCasterBallLightning
+### 118. GSHeistMilitaryCasterBallLightning
 
 - Match score: `70`
 - `k`: GSHeistMilitaryCasterBallLightning
@@ -4402,7 +4389,7 @@ _No keyword matches in this index._
 {"k":"GSHeistMilitaryCasterBallLightning","n":"GSHeistMilitaryCasterBallLightning","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 120. GSMonsterModLightningMirageAOE
+### 119. GSMonsterModLightningMirageAOE
 
 - Match score: `70`
 - `k`: GSMonsterModLightningMirageAOE
@@ -4413,6 +4400,19 @@ _No keyword matches in this index._
 
 ```json
 {"k":"GSMonsterModLightningMirageAOE","n":"GSMonsterModLightningMirageAOE","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 120. GSMonsterModLightningMirageAOE2
+
+- Match score: `70`
+- `k`: GSMonsterModLightningMirageAOE2
+- `n`: GSMonsterModLightningMirageAOE2
+- `cat`: repoe_skills
+- `src`: repoe_poe2/skills.json
+- `is_support`: False
+
+```json
+{"k":"GSMonsterModLightningMirageAOE2","n":"GSMonsterModLightningMirageAOE2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ## Item bases/classes
@@ -7545,7 +7545,72 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelTwoHandWeapon5","n":"GlobalChaosSpellGemsLevelTwoHandWeapon5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":81}
 ```
 
-### 106. GlobalChaosSpellGemsLevelWeapon1
+### 106. GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1
+- `n`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1","n":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":2}
+```
+
+### 107. GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2
+- `n`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2","n":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":18}
+```
+
+### 108. GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3
+- `n`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3","n":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":36}
+```
+
+### 109. GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4
+- `n`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4","n":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":55}
+```
+
+### 110. GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5
+- `n`: GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5","n":"GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":78}
+```
+
+### 111. GlobalChaosSpellGemsLevelWeapon1
 
 - Match score: `100`
 - `k`: GlobalChaosSpellGemsLevelWeapon1
@@ -7558,7 +7623,7 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelWeapon1","n":"GlobalChaosSpellGemsLevelWeapon1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":2}
 ```
 
-### 107. GlobalChaosSpellGemsLevelWeapon2
+### 112. GlobalChaosSpellGemsLevelWeapon2
 
 - Match score: `100`
 - `k`: GlobalChaosSpellGemsLevelWeapon2
@@ -7571,7 +7636,7 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelWeapon2","n":"GlobalChaosSpellGemsLevelWeapon2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":18}
 ```
 
-### 108. GlobalChaosSpellGemsLevelWeapon3
+### 113. GlobalChaosSpellGemsLevelWeapon3
 
 - Match score: `100`
 - `k`: GlobalChaosSpellGemsLevelWeapon3
@@ -7584,7 +7649,7 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelWeapon3","n":"GlobalChaosSpellGemsLevelWeapon3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":36}
 ```
 
-### 109. GlobalChaosSpellGemsLevelWeapon4
+### 114. GlobalChaosSpellGemsLevelWeapon4
 
 - Match score: `100`
 - `k`: GlobalChaosSpellGemsLevelWeapon4
@@ -7597,7 +7662,7 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelWeapon4","n":"GlobalChaosSpellGemsLevelWeapon4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":55}
 ```
 
-### 110. GlobalChaosSpellGemsLevelWeapon5
+### 115. GlobalChaosSpellGemsLevelWeapon5
 
 - Match score: `100`
 - `k`: GlobalChaosSpellGemsLevelWeapon5
@@ -7610,7 +7675,59 @@ _No keyword matches in this index._
 {"k":"GlobalChaosSpellGemsLevelWeapon5","n":"GlobalChaosSpellGemsLevelWeapon5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":81}
 ```
 
-### 111. GlobalColdSpellGemsLevel1_
+### 116. GlobalChaosSpellGemsLevelWeaponPrefix1
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelWeaponPrefix1
+- `n`: GlobalChaosSpellGemsLevelWeaponPrefix1
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelWeaponPrefix1","n":"GlobalChaosSpellGemsLevelWeaponPrefix1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":2}
+```
+
+### 117. GlobalChaosSpellGemsLevelWeaponPrefix2
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelWeaponPrefix2
+- `n`: GlobalChaosSpellGemsLevelWeaponPrefix2
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelWeaponPrefix2","n":"GlobalChaosSpellGemsLevelWeaponPrefix2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":24}
+```
+
+### 118. GlobalChaosSpellGemsLevelWeaponPrefix3
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelWeaponPrefix3
+- `n`: GlobalChaosSpellGemsLevelWeaponPrefix3
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelWeaponPrefix3","n":"GlobalChaosSpellGemsLevelWeaponPrefix3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":48}
+```
+
+### 119. GlobalChaosSpellGemsLevelWeaponPrefix4
+
+- Match score: `100`
+- `k`: GlobalChaosSpellGemsLevelWeaponPrefix4
+- `n`: GlobalChaosSpellGemsLevelWeaponPrefix4
+- `cat`: pob_mod_item
+- `src`: pob_data_poe2/ModItem.json
+- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"]
+
+```json
+{"k":"GlobalChaosSpellGemsLevelWeaponPrefix4","n":"GlobalChaosSpellGemsLevelWeaponPrefix4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_lightning_spell_mods","no_physical_spell_mods"],"level":75}
+```
+
+### 120. GlobalColdSpellGemsLevel1_
 
 - Match score: `100`
 - `k`: GlobalColdSpellGemsLevel1_
@@ -7621,123 +7738,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"GlobalColdSpellGemsLevel1_","n":"GlobalColdSpellGemsLevel1_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":5}
-```
-
-### 112. GlobalColdSpellGemsLevel2
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevel2
-- `n`: GlobalColdSpellGemsLevel2
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevel2","n":"GlobalColdSpellGemsLevel2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":41}
-```
-
-### 113. GlobalColdSpellGemsLevel3
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevel3
-- `n`: GlobalColdSpellGemsLevel3
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevel3","n":"GlobalColdSpellGemsLevel3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":75}
-```
-
-### 114. GlobalColdSpellGemsLevelTwoHandWeapon1
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelTwoHandWeapon1
-- `n`: GlobalColdSpellGemsLevelTwoHandWeapon1
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelTwoHandWeapon1","n":"GlobalColdSpellGemsLevelTwoHandWeapon1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":2}
-```
-
-### 115. GlobalColdSpellGemsLevelTwoHandWeapon2
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelTwoHandWeapon2
-- `n`: GlobalColdSpellGemsLevelTwoHandWeapon2
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelTwoHandWeapon2","n":"GlobalColdSpellGemsLevelTwoHandWeapon2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":18}
-```
-
-### 116. GlobalColdSpellGemsLevelTwoHandWeapon3
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelTwoHandWeapon3
-- `n`: GlobalColdSpellGemsLevelTwoHandWeapon3
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelTwoHandWeapon3","n":"GlobalColdSpellGemsLevelTwoHandWeapon3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":36}
-```
-
-### 117. GlobalColdSpellGemsLevelTwoHandWeapon4
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelTwoHandWeapon4
-- `n`: GlobalColdSpellGemsLevelTwoHandWeapon4
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelTwoHandWeapon4","n":"GlobalColdSpellGemsLevelTwoHandWeapon4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":55}
-```
-
-### 118. GlobalColdSpellGemsLevelTwoHandWeapon5
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelTwoHandWeapon5
-- `n`: GlobalColdSpellGemsLevelTwoHandWeapon5
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelTwoHandWeapon5","n":"GlobalColdSpellGemsLevelTwoHandWeapon5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":81}
-```
-
-### 119. GlobalColdSpellGemsLevelWeapon1
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelWeapon1
-- `n`: GlobalColdSpellGemsLevelWeapon1
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelWeapon1","n":"GlobalColdSpellGemsLevelWeapon1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":2}
-```
-
-### 120. GlobalColdSpellGemsLevelWeapon2
-
-- Match score: `100`
-- `k`: GlobalColdSpellGemsLevelWeapon2
-- `n`: GlobalColdSpellGemsLevelWeapon2
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"]
-
-```json
-{"k":"GlobalColdSpellGemsLevelWeapon2","n":"GlobalColdSpellGemsLevelWeapon2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods","no_physical_spell_mods"],"level":18}
 ```
 
 ## Rune mods

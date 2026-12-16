@@ -1,6 +1,6 @@
 # Build Idea Pack — Chaos Poison Build
 
-- Generated UTC: `2026-12-16T04:44:41+00:00`
+- Generated UTC: `2026-12-16T19:55:17+00:00`
 - Idea slug: `chaos-poison-build`
 - Purpose: Engineer a chaos/poison build with strong damage-over-time scaling and boss reliability.
 - Keywords: `chaos, poison, poisoned, wither, damage over time, dot, ailment, duration, projectile, attack, spell, critical, crit, area, clear, boss, resistance, pathfinder, ranger, witch, blood mage`
@@ -3111,7 +3111,20 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemPoisonSporesSupport","n":"Poison Spores","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"buff":true,"chaos":true,"duration":true,"grants_active_skill":true,"physical":true,"plant":true,"support":true,"trigger":true}}
 ```
 
-### 16. Wither
+### 16. Poison Trap
+
+- Match score: `75`
+- `k`: Metadata/Items/Gems/SkillGemPoisonTrap
+- `n`: Poison Trap
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"area":true,"attack":true,"chaos":true,"dexterity":true,"duration":true,"fire":true,"grants_active_skill":true,"hazard":true,"intelligence":true,"trap":true,"trigger":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemPoisonTrap","n":"Poison Trap","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaos":true,"dexterity":true,"duration":true,"fire":true,"grants_active_skill":true,"hazard":true,"intelligence":true,"trap":true,"trigger":true}}
+```
+
+### 17. Wither
 
 - Match score: `75`
 - `k`: Metadata/Items/Gems/SkillGemWither
@@ -3124,7 +3137,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemWither","n":"Wither","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"channelling":true,"chaos":true,"duration":true,"grants_active_skill":true,"intelligence":true,"spell":true}}
 ```
 
-### 17. [{'flags': 0, 'keywordFlags': 0, 'name': 'ChaosDotMultiplier', 'type': 'BASE'}]
+### 18. [{'flags': 0, 'keywordFlags': 0, 'name': 'ChaosDotMultiplier', 'type': 'BASE'}]
 
 - Match score: `70`
 - `k`: chaos_dot_multiplier_+
@@ -3136,7 +3149,7 @@ _No keyword matches in this index._
 {"k":"chaos_dot_multiplier_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ChaosDotMultiplier', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ChaosDotMultiplier","type":"BASE"}]}
 ```
 
-### 18. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'MORE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamagingAilmentDuration', 'type': 'MORE'}]
+### 19. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'MORE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamagingAilmentDuration', 'type': 'MORE'}]
 
 - Match score: `70`
 - `k`: support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final
@@ -3148,7 +3161,7 @@ _No keyword matches in this index._
 {"k":"support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'MORE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamagingAilmentDuration', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Duration","type":"MORE"},{"flags":0,"keywordFlags":0,"name":"DamagingAilmentDuration","type":"MORE"}]}
 ```
 
-### 19. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyAilmentDuration', 'type': 'INC'}]
+### 20. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyAilmentDuration', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_all_ailment_duration_+%
@@ -3160,7 +3173,7 @@ _No keyword matches in this index._
 {"k":"base_all_ailment_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyAilmentDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyAilmentDuration","type":"INC"}]}
 ```
 
-### 20. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]
+### 21. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_elemental_status_ailment_duration_+%
@@ -3172,7 +3185,7 @@ _No keyword matches in this index._
 {"k":"base_elemental_status_ailment_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyElementalAilmentDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyElementalAilmentDuration","type":"INC"}]}
 ```
 
-### 21. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'INC'}]
+### 22. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: base_poison_duration_+%
@@ -3184,7 +3197,7 @@ _No keyword matches in this index._
 {"k":"base_poison_duration_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyPoisonDuration","type":"INC"}]}
 ```
 
-### 22. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'MORE'}]
+### 23. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'MORE'}]
 
 - Match score: `70`
 - `k`: active_skill_poison_duration_+%_final
@@ -3196,7 +3209,7 @@ _No keyword matches in this index._
 {"k":"active_skill_poison_duration_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyPoisonDuration', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyPoisonDuration","type":"MORE"}]}
 ```
 
-### 23. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
+### 24. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
 
 - Match score: `70`
 - `k`: inflict_exposure_for_x_ms_on_cold_crit
@@ -3208,7 +3221,7 @@ _No keyword matches in this index._
 {"k":"inflict_exposure_for_x_ms_on_cold_crit","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ExposureDuration","type":"BASE","1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}},{"flags":0,"keywordFlags":0,"name":"InflictExposure","type":"FLAG","value":true,"1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}}]}
 ```
 
-### 24. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]
+### 25. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]
 
 - Match score: `70`
 - `k`: support_barrage_attack_time_+%_per_projectile_fired
@@ -3220,7 +3233,7 @@ _No keyword matches in this index._
 {"k":"support_barrage_attack_time_+%_per_projectile_fired","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillAttackTime', 'type': 'MORE', '1': {'type': 'Condition', 'varList': ['UsingBow', 'UsingWand']}, '2': {'stat': 'ProjectileCount', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillAttackTime","type":"MORE","1":{"type":"Condition","varList":["UsingBow","UsingWand"]},"2":{"stat":"ProjectileCount","type":"PerStat"}}]}
 ```
 
-### 25. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsProjectile', 'value': True}}]
+### 26. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsProjectile', 'value': True}}]
 
 - Match score: `70`
 - `k`: projectile_damage_modifiers_apply_to_skill_dot
@@ -3232,7 +3245,7 @@ _No keyword matches in this index._
 {"k":"projectile_damage_modifiers_apply_to_skill_dot","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsProjectile', 'value': True}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"dotIsProjectile","value":true}}]}
 ```
 
-### 26. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsSpell', 'value': True}}]
+### 27. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsSpell', 'value': True}}]
 
 - Match score: `70`
 - `k`: spell_damage_modifiers_apply_to_skill_dot
@@ -3244,7 +3257,7 @@ _No keyword matches in this index._
 {"k":"spell_damage_modifiers_apply_to_skill_dot","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'dotIsSpell', 'value': True}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"dotIsSpell","value":true}}]}
 ```
 
-### 27. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'poisonDurationIsSkillDuration', 'value': True}}]
+### 28. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'poisonDurationIsSkillDuration', 'value': True}}]
 
 - Match score: `70`
 - `k`: poison_duration_is_skill_duration
@@ -3256,7 +3269,7 @@ _No keyword matches in this index._
 {"k":"poison_duration_is_skill_duration","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'poisonDurationIsSkillDuration', 'value': True}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"poisonDurationIsSkillDuration","value":true}}]}
 ```
 
-### 28. [{'flags': 0, 'keywordFlags': 0, 'name': 'SpellDamageAppliesToAttacks', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ImprovedSpellDamageAppliesToAttacks', 'type': 'MAX'}]
+### 29. [{'flags': 0, 'keywordFlags': 0, 'name': 'SpellDamageAppliesToAttacks', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ImprovedSpellDamageAppliesToAttacks', 'type': 'MAX'}]
 
 - Match score: `70`
 - `k`: active_skill_additive_spell_damage_modifiers_apply_to_attack_damage_at_%_value
@@ -3268,7 +3281,7 @@ _No keyword matches in this index._
 {"k":"active_skill_additive_spell_damage_modifiers_apply_to_attack_damage_at_%_value","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SpellDamageAppliesToAttacks', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ImprovedSpellDamageAppliesToAttacks', 'type': 'MAX'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SpellDamageAppliesToAttacks","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"ImprovedSpellDamageAppliesToAttacks","type":"MAX"}]}
 ```
 
-### 29. additional_base_critical_strike_chance
+### 30. additional_base_critical_strike_chance
 
 - Match score: `70`
 - `k`: additional_base_critical_strike_chance
@@ -3280,7 +3293,7 @@ _No keyword matches in this index._
 {"k":"additional_base_critical_strike_chance","n":"additional_base_critical_strike_chance","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 30. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
+### 31. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
 
 - Match score: `70`
 - `k`: additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
@@ -3292,7 +3305,7 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","n":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 31. additional_critical_strike_chance_permyriad_while_affected_by_elusive
+### 32. additional_critical_strike_chance_permyriad_while_affected_by_elusive
 
 - Match score: `70`
 - `k`: additional_critical_strike_chance_permyriad_while_affected_by_elusive
@@ -3304,7 +3317,7 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","n":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 32. AreaSpell
+### 33. AreaSpell
 
 - Match score: `70`
 - `k`: 68
@@ -3316,7 +3329,20 @@ _No keyword matches in this index._
 {"k":"68","n":"AreaSpell","cat":"repoe_active_skill_types","src":"repoe_poe2/active_skill_types.json","v":"AreaSpell"}
 ```
 
-### 33. base_self_critical_strike_multiplier_-%
+### 34. Avowed Inexorable Critical
+
+- Match score: `70`
+- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Avowed Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
+```
+
+### 35. base_self_critical_strike_multiplier_-%
 
 - Match score: `70`
 - `k`: base_self_critical_strike_multiplier_-%
@@ -3328,7 +3354,7 @@ _No keyword matches in this index._
 {"k":"base_self_critical_strike_multiplier_-%","n":"base_self_critical_strike_multiplier_-%","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 34. Cast on Critical
+### 36. Cast on Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnCriticalStrike
@@ -3341,7 +3367,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnCriticalStrike","n":"Cast on Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"buff":true,"grants_active_skill":true,"intelligence":true,"meta":true,"persistent":true,"trigger":true}}
 ```
 
-### 35. CGEChimeraBossPoisonSpray
+### 37. CGEChimeraBossPoisonSpray
 
 - Match score: `70`
 - `k`: CGEChimeraBossPoisonSpray
@@ -3354,7 +3380,7 @@ _No keyword matches in this index._
 {"k":"CGEChimeraBossPoisonSpray","n":"CGEChimeraBossPoisonSpray","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 36. CGEFallenGodBossChaosChargeFire
+### 38. CGEFallenGodBossChaosChargeFire
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFire
@@ -3367,7 +3393,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFire","n":"CGEFallenGodBossChaosChargeFire","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 37. CGEFallenGodBossChaosChargeFireSanctified
+### 39. CGEFallenGodBossChaosChargeFireSanctified
 
 - Match score: `70`
 - `k`: CGEFallenGodBossChaosChargeFireSanctified
@@ -3380,7 +3406,7 @@ _No keyword matches in this index._
 {"k":"CGEFallenGodBossChaosChargeFireSanctified","n":"CGEFallenGodBossChaosChargeFireSanctified","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 38. CGEScorpionBossPoisonGround
+### 40. CGEScorpionBossPoisonGround
 
 - Match score: `70`
 - `k`: CGEScorpionBossPoisonGround
@@ -3393,7 +3419,7 @@ _No keyword matches in this index._
 {"k":"CGEScorpionBossPoisonGround","n":"CGEScorpionBossPoisonGround","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 39. channel_end_duration_as_%_of_attack_time
+### 41. channel_end_duration_as_%_of_attack_time
 
 - Match score: `70`
 - `k`: channel_end_duration_as_%_of_attack_time
@@ -3405,7 +3431,7 @@ _No keyword matches in this index._
 {"k":"channel_end_duration_as_%_of_attack_time","n":"channel_end_duration_as_%_of_attack_time","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 40. ChaosArchitectProjectileNova
+### 42. ChaosArchitectProjectileNova
 
 - Match score: `70`
 - `k`: ChaosArchitectProjectileNova
@@ -3418,7 +3444,7 @@ _No keyword matches in this index._
 {"k":"ChaosArchitectProjectileNova","n":"ChaosArchitectProjectileNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 41. ChaosGodOwlBossBallLightning
+### 43. ChaosGodOwlBossBallLightning
 
 - Match score: `70`
 - `k`: ChaosGodOwlBossBallLightning
@@ -3431,7 +3457,7 @@ _No keyword matches in this index._
 {"k":"ChaosGodOwlBossBallLightning","n":"ChaosGodOwlBossBallLightning","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 42. ChaosGodOwlBossSparknado
+### 44. ChaosGodOwlBossSparknado
 
 - Match score: `70`
 - `k`: ChaosGodOwlBossSparknado
@@ -3444,7 +3470,7 @@ _No keyword matches in this index._
 {"k":"ChaosGodOwlBossSparknado","n":"ChaosGodOwlBossSparknado","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 43. CTS1ChaosGodOwlBossExitTornadoForm
+### 45. CTS1ChaosGodOwlBossExitTornadoForm
 
 - Match score: `70`
 - `k`: CTS1ChaosGodOwlBossExitTornadoForm
@@ -3457,7 +3483,7 @@ _No keyword matches in this index._
 {"k":"CTS1ChaosGodOwlBossExitTornadoForm","n":"CTS1ChaosGodOwlBossExitTornadoForm","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 44. CTS3ChaosGodOwlBossTornadoForm
+### 46. CTS3ChaosGodOwlBossTornadoForm
 
 - Match score: `70`
 - `k`: CTS3ChaosGodOwlBossTornadoForm
@@ -3470,7 +3496,7 @@ _No keyword matches in this index._
 {"k":"CTS3ChaosGodOwlBossTornadoForm","n":"CTS3ChaosGodOwlBossTornadoForm","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 45. DarkEffigyProjectileRogueExileWitch2
+### 47. DarkEffigyProjectileRogueExileWitch2
 
 - Match score: `70`
 - `k`: DarkEffigyProjectileRogueExileWitch2
@@ -3483,7 +3509,7 @@ _No keyword matches in this index._
 {"k":"DarkEffigyProjectileRogueExileWitch2","n":"DarkEffigyProjectileRogueExileWitch2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 46. DeceleratingProjectileDwarvenBossSmoke
+### 48. DeceleratingProjectileDwarvenBossSmoke
 
 - Match score: `70`
 - `k`: DeceleratingProjectileDwarvenBossSmoke
@@ -3496,7 +3522,7 @@ _No keyword matches in this index._
 {"k":"DeceleratingProjectileDwarvenBossSmoke","n":"DeceleratingProjectileDwarvenBossSmoke","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 47. DeceleratingProjectileSerpentClanBoss
+### 49. DeceleratingProjectileSerpentClanBoss
 
 - Match score: `70`
 - `k`: DeceleratingProjectileSerpentClanBoss
@@ -3509,7 +3535,7 @@ _No keyword matches in this index._
 {"k":"DeceleratingProjectileSerpentClanBoss","n":"DeceleratingProjectileSerpentClanBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 48. DeceleratingProjectileSerpentClanBossIdleForImpact
+### 50. DeceleratingProjectileSerpentClanBossIdleForImpact
 
 - Match score: `70`
 - `k`: DeceleratingProjectileSerpentClanBossIdleForImpact
@@ -3522,7 +3548,7 @@ _No keyword matches in this index._
 {"k":"DeceleratingProjectileSerpentClanBossIdleForImpact","n":"DeceleratingProjectileSerpentClanBossIdleForImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 49. DeliriumPhysBossGeometryAttackGroundSlam1
+### 51. DeliriumPhysBossGeometryAttackGroundSlam1
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackGroundSlam1
@@ -3535,7 +3561,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackGroundSlam1","n":"DeliriumPhysBossGeometryAttackGroundSlam1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 50. DeliriumPhysBossGeometryAttackGroundSlam2
+### 52. DeliriumPhysBossGeometryAttackGroundSlam2
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackGroundSlam2
@@ -3548,7 +3574,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackGroundSlam2","n":"DeliriumPhysBossGeometryAttackGroundSlam2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 51. DeliriumPhysBossGeometryAttackLeapSlam1
+### 53. DeliriumPhysBossGeometryAttackLeapSlam1
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackLeapSlam1
@@ -3561,7 +3587,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackLeapSlam1","n":"DeliriumPhysBossGeometryAttackLeapSlam1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 52. DeliriumPhysBossGeometryAttackMultiSlam1
+### 54. DeliriumPhysBossGeometryAttackMultiSlam1
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackMultiSlam1
@@ -3574,7 +3600,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackMultiSlam1","n":"DeliriumPhysBossGeometryAttackMultiSlam1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 53. DeliriumPhysBossGeometryAttackMultiSlam2
+### 55. DeliriumPhysBossGeometryAttackMultiSlam2
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackMultiSlam2
@@ -3587,7 +3613,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackMultiSlam2","n":"DeliriumPhysBossGeometryAttackMultiSlam2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 54. DeliriumPhysBossGeometryAttackSweepCleave1
+### 56. DeliriumPhysBossGeometryAttackSweepCleave1
 
 - Match score: `70`
 - `k`: DeliriumPhysBossGeometryAttackSweepCleave1
@@ -3600,7 +3626,7 @@ _No keyword matches in this index._
 {"k":"DeliriumPhysBossGeometryAttackSweepCleave1","n":"DeliriumPhysBossGeometryAttackSweepCleave1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 55. display_fake_attack_hit_poison
+### 57. display_fake_attack_hit_poison
 
 - Match score: `70`
 - `k`: display_fake_attack_hit_poison
@@ -3612,7 +3638,7 @@ _No keyword matches in this index._
 {"k":"display_fake_attack_hit_poison","n":"display_fake_attack_hit_poison","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 56. EAAChaosGodOwlBossDashKick
+### 58. EAAChaosGodOwlBossDashKick
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashKick
@@ -3625,7 +3651,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashKick","n":"EAAChaosGodOwlBossDashKick","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 57. EAAChaosGodOwlBossDashLeftLong
+### 59. EAAChaosGodOwlBossDashLeftLong
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashLeftLong
@@ -3638,7 +3664,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashLeftLong","n":"EAAChaosGodOwlBossDashLeftLong","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 58. EAAChaosGodOwlBossDashLeftMid
+### 60. EAAChaosGodOwlBossDashLeftMid
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashLeftMid
@@ -3651,7 +3677,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashLeftMid","n":"EAAChaosGodOwlBossDashLeftMid","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 59. EAAChaosGodOwlBossDashLeftShort
+### 61. EAAChaosGodOwlBossDashLeftShort
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashLeftShort
@@ -3664,7 +3690,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashLeftShort","n":"EAAChaosGodOwlBossDashLeftShort","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 60. EAAChaosGodOwlBossDashRightLong
+### 62. EAAChaosGodOwlBossDashRightLong
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashRightLong
@@ -3677,7 +3703,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashRightLong","n":"EAAChaosGodOwlBossDashRightLong","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 61. EAAChaosGodOwlBossDashRightMid
+### 63. EAAChaosGodOwlBossDashRightMid
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashRightMid
@@ -3690,7 +3716,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashRightMid","n":"EAAChaosGodOwlBossDashRightMid","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 62. EAAChaosGodOwlBossDashRightShort
+### 64. EAAChaosGodOwlBossDashRightShort
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDashRightShort
@@ -3703,7 +3729,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDashRightShort","n":"EAAChaosGodOwlBossDashRightShort","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 63. EAAChaosGodOwlBossDiveBomb
+### 65. EAAChaosGodOwlBossDiveBomb
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossDiveBomb
@@ -3716,7 +3742,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossDiveBomb","n":"EAAChaosGodOwlBossDiveBomb","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 64. EAAChaosGodOwlBossNighttimeDaytime
+### 66. EAAChaosGodOwlBossNighttimeDaytime
 
 - Match score: `70`
 - `k`: EAAChaosGodOwlBossNighttimeDaytime
@@ -3729,7 +3755,7 @@ _No keyword matches in this index._
 {"k":"EAAChaosGodOwlBossNighttimeDaytime","n":"EAAChaosGodOwlBossNighttimeDaytime","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 65. EASChaosGodTriheadBatPoisonBlast
+### 67. EASChaosGodTriheadBatPoisonBlast
 
 - Match score: `70`
 - `k`: EASChaosGodTriheadBatPoisonBlast
@@ -3742,7 +3768,7 @@ _No keyword matches in this index._
 {"k":"EASChaosGodTriheadBatPoisonBlast","n":"EASChaosGodTriheadBatPoisonBlast","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 66. EASKaruiCaptainBoss2BeginPhase2ComboAttack
+### 68. EASKaruiCaptainBoss2BeginPhase2ComboAttack
 
 - Match score: `70`
 - `k`: EASKaruiCaptainBoss2BeginPhase2ComboAttack
@@ -3755,7 +3781,7 @@ _No keyword matches in this index._
 {"k":"EASKaruiCaptainBoss2BeginPhase2ComboAttack","n":"EASKaruiCaptainBoss2BeginPhase2ComboAttack","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 67. EASLumeriusBossCommandSpellBombard
+### 69. EASLumeriusBossCommandSpellBombard
 
 - Match score: `70`
 - `k`: EASLumeriusBossCommandSpellBombard
@@ -3768,7 +3794,7 @@ _No keyword matches in this index._
 {"k":"EASLumeriusBossCommandSpellBombard","n":"EASLumeriusBossCommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 68. EASLumeriusBossFlingAntigravProjectiles
+### 70. EASLumeriusBossFlingAntigravProjectiles
 
 - Match score: `70`
 - `k`: EASLumeriusBossFlingAntigravProjectiles
@@ -3781,7 +3807,7 @@ _No keyword matches in this index._
 {"k":"EASLumeriusBossFlingAntigravProjectiles","n":"EASLumeriusBossFlingAntigravProjectiles","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 69. EASLumeriusBossP2CommandSpellBombard
+### 71. EASLumeriusBossP2CommandSpellBombard
 
 - Match score: `70`
 - `k`: EASLumeriusBossP2CommandSpellBombard
@@ -3794,7 +3820,7 @@ _No keyword matches in this index._
 {"k":"EASLumeriusBossP2CommandSpellBombard","n":"EASLumeriusBossP2CommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 70. EDSChimeraBossPoisonSpray
+### 72. EDSChimeraBossPoisonSpray
 
 - Match score: `70`
 - `k`: EDSChimeraBossPoisonSpray
@@ -3807,7 +3833,7 @@ _No keyword matches in this index._
 {"k":"EDSChimeraBossPoisonSpray","n":"EDSChimeraBossPoisonSpray","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 71. EmptyActionAttackDeliriumPhysBossGroundSlam
+### 73. EmptyActionAttackDeliriumPhysBossGroundSlam
 
 - Match score: `70`
 - `k`: EmptyActionAttackDeliriumPhysBossGroundSlam
@@ -3820,7 +3846,7 @@ _No keyword matches in this index._
 {"k":"EmptyActionAttackDeliriumPhysBossGroundSlam","n":"EmptyActionAttackDeliriumPhysBossGroundSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 72. EmptyActionAttackDeliriumPhysBossMultiSlam
+### 74. EmptyActionAttackDeliriumPhysBossMultiSlam
 
 - Match score: `70`
 - `k`: EmptyActionAttackDeliriumPhysBossMultiSlam
@@ -3833,7 +3859,7 @@ _No keyword matches in this index._
 {"k":"EmptyActionAttackDeliriumPhysBossMultiSlam","n":"EmptyActionAttackDeliriumPhysBossMultiSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 73. EmptyActionAttackDeliriumPhysBossSweepCleave
+### 75. EmptyActionAttackDeliriumPhysBossSweepCleave
 
 - Match score: `70`
 - `k`: EmptyActionAttackDeliriumPhysBossSweepCleave
@@ -3846,7 +3872,7 @@ _No keyword matches in this index._
 {"k":"EmptyActionAttackDeliriumPhysBossSweepCleave","n":"EmptyActionAttackDeliriumPhysBossSweepCleave","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 74. EmptyActionAttackOssuaryWitchLance
+### 76. EmptyActionAttackOssuaryWitchLance
 
 - Match score: `70`
 - `k`: EmptyActionAttackOssuaryWitchLance
@@ -3859,7 +3885,7 @@ _No keyword matches in this index._
 {"k":"EmptyActionAttackOssuaryWitchLance","n":"EmptyActionAttackOssuaryWitchLance","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 75. GAAmberTavakaiDreamBossBasicAttackSlam
+### 77. GAAmberTavakaiDreamBossBasicAttackSlam
 
 - Match score: `70`
 - `k`: GAAmberTavakaiDreamBossBasicAttackSlam
@@ -3872,7 +3898,7 @@ _No keyword matches in this index._
 {"k":"GAAmberTavakaiDreamBossBasicAttackSlam","n":"GAAmberTavakaiDreamBossBasicAttackSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 76. GAChaosGodOwlBossBatDamage
+### 78. GAChaosGodOwlBossBatDamage
 
 - Match score: `70`
 - `k`: GAChaosGodOwlBossBatDamage
@@ -3885,7 +3911,7 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossBatDamage","n":"GAChaosGodOwlBossBatDamage","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 77. GAChaosGodOwlBossDashKickLacerateLeft
+### 79. GAChaosGodOwlBossDashKickLacerateLeft
 
 - Match score: `70`
 - `k`: GAChaosGodOwlBossDashKickLacerateLeft
@@ -3898,7 +3924,7 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossDashKickLacerateLeft","n":"GAChaosGodOwlBossDashKickLacerateLeft","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 78. GAChaosGodOwlBossDashKickLacerateRight
+### 80. GAChaosGodOwlBossDashKickLacerateRight
 
 - Match score: `70`
 - `k`: GAChaosGodOwlBossDashKickLacerateRight
@@ -3911,7 +3937,7 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossDashKickLacerateRight","n":"GAChaosGodOwlBossDashKickLacerateRight","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 79. GAChaosGodOwlBossDiveBombImpact
+### 81. GAChaosGodOwlBossDiveBombImpact
 
 - Match score: `70`
 - `k`: GAChaosGodOwlBossDiveBombImpact
@@ -3924,7 +3950,7 @@ _No keyword matches in this index._
 {"k":"GAChaosGodOwlBossDiveBombImpact","n":"GAChaosGodOwlBossDiveBombImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 80. GAGemlingBossSlipAttackLeft
+### 82. GAGemlingBossSlipAttackLeft
 
 - Match score: `70`
 - `k`: GAGemlingBossSlipAttackLeft
@@ -3937,7 +3963,7 @@ _No keyword matches in this index._
 {"k":"GAGemlingBossSlipAttackLeft","n":"GAGemlingBossSlipAttackLeft","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 81. GAGemlingBossSlipAttackRight
+### 83. GAGemlingBossSlipAttackRight
 
 - Match score: `70`
 - `k`: GAGemlingBossSlipAttackRight
@@ -3950,7 +3976,7 @@ _No keyword matches in this index._
 {"k":"GAGemlingBossSlipAttackRight","n":"GAGemlingBossSlipAttackRight","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 82. GAGiantSnakeBossAttackImpact
+### 84. GAGiantSnakeBossAttackImpact
 
 - Match score: `70`
 - `k`: GAGiantSnakeBossAttackImpact
@@ -3963,7 +3989,7 @@ _No keyword matches in this index._
 {"k":"GAGiantSnakeBossAttackImpact","n":"GAGiantSnakeBossAttackImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 83. GATavakaiDreamBossBasicAttackSlam
+### 85. GATavakaiDreamBossBasicAttackSlam
 
 - Match score: `70`
 - `k`: GATavakaiDreamBossBasicAttackSlam
@@ -3976,7 +4002,7 @@ _No keyword matches in this index._
 {"k":"GATavakaiDreamBossBasicAttackSlam","n":"GATavakaiDreamBossBasicAttackSlam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 84. GPAChaosGodOwlBossFeatherSwipeLeft
+### 86. GPAChaosGodOwlBossFeatherSwipeLeft
 
 - Match score: `70`
 - `k`: GPAChaosGodOwlBossFeatherSwipeLeft
@@ -3989,7 +4015,7 @@ _No keyword matches in this index._
 {"k":"GPAChaosGodOwlBossFeatherSwipeLeft","n":"GPAChaosGodOwlBossFeatherSwipeLeft","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 85. GPAChaosGodOwlBossFeatherSwipeRight
+### 87. GPAChaosGodOwlBossFeatherSwipeRight
 
 - Match score: `70`
 - `k`: GPAChaosGodOwlBossFeatherSwipeRight
@@ -4002,7 +4028,7 @@ _No keyword matches in this index._
 {"k":"GPAChaosGodOwlBossFeatherSwipeRight","n":"GPAChaosGodOwlBossFeatherSwipeRight","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 86. GPSBreachHandMageChaosVolatileProjectile
+### 88. GPSBreachHandMageChaosVolatileProjectile
 
 - Match score: `70`
 - `k`: GPSBreachHandMageChaosVolatileProjectile
@@ -4015,7 +4041,7 @@ _No keyword matches in this index._
 {"k":"GPSBreachHandMageChaosVolatileProjectile","n":"GPSBreachHandMageChaosVolatileProjectile","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 87. GSArchitectBossChaosBounceNova
+### 89. GSArchitectBossChaosBounceNova
 
 - Match score: `70`
 - `k`: GSArchitectBossChaosBounceNova
@@ -4028,7 +4054,7 @@ _No keyword matches in this index._
 {"k":"GSArchitectBossChaosBounceNova","n":"GSArchitectBossChaosBounceNova","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 88. GSArchitectBossChaosCloudBurst
+### 90. GSArchitectBossChaosCloudBurst
 
 - Match score: `70`
 - `k`: GSArchitectBossChaosCloudBurst
@@ -4041,7 +4067,7 @@ _No keyword matches in this index._
 {"k":"GSArchitectBossChaosCloudBurst","n":"GSArchitectBossChaosCloudBurst","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 89. GSChaosGodOwlBossLightningCascade
+### 91. GSChaosGodOwlBossLightningCascade
 
 - Match score: `70`
 - `k`: GSChaosGodOwlBossLightningCascade
@@ -4054,7 +4080,7 @@ _No keyword matches in this index._
 {"k":"GSChaosGodOwlBossLightningCascade","n":"GSChaosGodOwlBossLightningCascade","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 90. GSChaosGodTriheadBatPoisonBlastSingle
+### 92. GSChaosGodTriheadBatPoisonBlastSingle
 
 - Match score: `70`
 - `k`: GSChaosGodTriheadBatPoisonBlastSingle
@@ -4067,7 +4093,7 @@ _No keyword matches in this index._
 {"k":"GSChaosGodTriheadBatPoisonBlastSingle","n":"GSChaosGodTriheadBatPoisonBlastSingle","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 91. GSChimeraWetlandsBossChaosSprayImpact
+### 93. GSChimeraWetlandsBossChaosSprayImpact
 
 - Match score: `70`
 - `k`: GSChimeraWetlandsBossChaosSprayImpact
@@ -4080,7 +4106,7 @@ _No keyword matches in this index._
 {"k":"GSChimeraWetlandsBossChaosSprayImpact","n":"GSChimeraWetlandsBossChaosSprayImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 92. GSJetpackMiniBossDeceleratingProjectileExplosion
+### 94. GSJetpackMiniBossDeceleratingProjectileExplosion
 
 - Match score: `70`
 - `k`: GSJetpackMiniBossDeceleratingProjectileExplosion
@@ -4093,7 +4119,7 @@ _No keyword matches in this index._
 {"k":"GSJetpackMiniBossDeceleratingProjectileExplosion","n":"GSJetpackMiniBossDeceleratingProjectileExplosion","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 93. GSJetpackMiniBossDeceleratingProjectileExplosionTick
+### 95. GSJetpackMiniBossDeceleratingProjectileExplosionTick
 
 - Match score: `70`
 - `k`: GSJetpackMiniBossDeceleratingProjectileExplosionTick
@@ -4106,7 +4132,7 @@ _No keyword matches in this index._
 {"k":"GSJetpackMiniBossDeceleratingProjectileExplosionTick","n":"GSJetpackMiniBossDeceleratingProjectileExplosionTick","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 94. GSJetpackMiniBossFloatingDeceleratingProjectileExplosionTick
+### 96. GSJetpackMiniBossFloatingDeceleratingProjectileExplosionTick
 
 - Match score: `70`
 - `k`: GSJetpackMiniBossFloatingDeceleratingProjectileExplosionTick
@@ -4119,7 +4145,7 @@ _No keyword matches in this index._
 {"k":"GSJetpackMiniBossFloatingDeceleratingProjectileExplosionTick","n":"GSJetpackMiniBossFloatingDeceleratingProjectileExplosionTick","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 95. GSLumeriusBossCommandSpellBombardImpact
+### 97. GSLumeriusBossCommandSpellBombardImpact
 
 - Match score: `70`
 - `k`: GSLumeriusBossCommandSpellBombardImpact
@@ -4132,7 +4158,7 @@ _No keyword matches in this index._
 {"k":"GSLumeriusBossCommandSpellBombardImpact","n":"GSLumeriusBossCommandSpellBombardImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 96. GSSerpentClanSpellNovaBoss
+### 98. GSSerpentClanSpellNovaBoss
 
 - Match score: `70`
 - `k`: GSSerpentClanSpellNovaBoss
@@ -4145,7 +4171,7 @@ _No keyword matches in this index._
 {"k":"GSSerpentClanSpellNovaBoss","n":"GSSerpentClanSpellNovaBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 97. GSSerpentClanSpellNovaBossNoBlock
+### 99. GSSerpentClanSpellNovaBossNoBlock
 
 - Match score: `70`
 - `k`: GSSerpentClanSpellNovaBossNoBlock
@@ -4158,7 +4184,7 @@ _No keyword matches in this index._
 {"k":"GSSerpentClanSpellNovaBossNoBlock","n":"GSSerpentClanSpellNovaBossNoBlock","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 98. GSTrialMasterBossFirecrackerProjectileExplode
+### 100. GSTrialMasterBossFirecrackerProjectileExplode
 
 - Match score: `70`
 - `k`: GSTrialMasterBossFirecrackerProjectileExplode
@@ -4171,7 +4197,7 @@ _No keyword matches in this index._
 {"k":"GSTrialMasterBossFirecrackerProjectileExplode","n":"GSTrialMasterBossFirecrackerProjectileExplode","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 99. GSTrialMasterBossOmegaProjectileExplode
+### 101. GSTrialMasterBossOmegaProjectileExplode
 
 - Match score: `70`
 - `k`: GSTrialMasterBossOmegaProjectileExplode
@@ -4184,7 +4210,7 @@ _No keyword matches in this index._
 {"k":"GSTrialMasterBossOmegaProjectileExplode","n":"GSTrialMasterBossOmegaProjectileExplode","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 100. GSTrialMasterBossOmegaProjectileExplodeRuin
+### 102. GSTrialMasterBossOmegaProjectileExplodeRuin
 
 - Match score: `70`
 - `k`: GSTrialMasterBossOmegaProjectileExplodeRuin
@@ -4197,7 +4223,7 @@ _No keyword matches in this index._
 {"k":"GSTrialMasterBossOmegaProjectileExplodeRuin","n":"GSTrialMasterBossOmegaProjectileExplodeRuin","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 101. GTChaosGodOwlBossLightningCascade
+### 103. GTChaosGodOwlBossLightningCascade
 
 - Match score: `70`
 - `k`: GTChaosGodOwlBossLightningCascade
@@ -4210,7 +4236,7 @@ _No keyword matches in this index._
 {"k":"GTChaosGodOwlBossLightningCascade","n":"GTChaosGodOwlBossLightningCascade","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 102. GTDeliriumFinalBossFireProjectileSpam
+### 104. GTDeliriumFinalBossFireProjectileSpam
 
 - Match score: `70`
 - `k`: GTDeliriumFinalBossFireProjectileSpam
@@ -4223,7 +4249,7 @@ _No keyword matches in this index._
 {"k":"GTDeliriumFinalBossFireProjectileSpam","n":"GTDeliriumFinalBossFireProjectileSpam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 103. GTDeliriumFinalBossLightningProjectileSpam
+### 105. GTDeliriumFinalBossLightningProjectileSpam
 
 - Match score: `70`
 - `k`: GTDeliriumFinalBossLightningProjectileSpam
@@ -4236,7 +4262,7 @@ _No keyword matches in this index._
 {"k":"GTDeliriumFinalBossLightningProjectileSpam","n":"GTDeliriumFinalBossLightningProjectileSpam","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 104. GTInterludeSerpentClanBossDeceleratingProjectiles
+### 106. GTInterludeSerpentClanBossDeceleratingProjectiles
 
 - Match score: `70`
 - `k`: GTInterludeSerpentClanBossDeceleratingProjectiles
@@ -4249,7 +4275,7 @@ _No keyword matches in this index._
 {"k":"GTInterludeSerpentClanBossDeceleratingProjectiles","n":"GTInterludeSerpentClanBossDeceleratingProjectiles","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 105. GTLumeriusBossCommandSpellBombard
+### 107. GTLumeriusBossCommandSpellBombard
 
 - Match score: `70`
 - `k`: GTLumeriusBossCommandSpellBombard
@@ -4262,7 +4288,7 @@ _No keyword matches in this index._
 {"k":"GTLumeriusBossCommandSpellBombard","n":"GTLumeriusBossCommandSpellBombard","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 106. GTSerpentClanBossDeceleratingProjectiles
+### 108. GTSerpentClanBossDeceleratingProjectiles
 
 - Match score: `70`
 - `k`: GTSerpentClanBossDeceleratingProjectiles
@@ -4275,7 +4301,7 @@ _No keyword matches in this index._
 {"k":"GTSerpentClanBossDeceleratingProjectiles","n":"GTSerpentClanBossDeceleratingProjectiles","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 107. HarvestParasitePoisonProjectileSingle
+### 109. HarvestParasitePoisonProjectileSingle
 
 - Match score: `70`
 - `k`: HarvestParasitePoisonProjectileSingle
@@ -4288,7 +4314,7 @@ _No keyword matches in this index._
 {"k":"HarvestParasitePoisonProjectileSingle","n":"HarvestParasitePoisonProjectileSingle","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 108. IncursionChaosArchitectProjectile1
+### 110. IncursionChaosArchitectProjectile1
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile1
@@ -4301,7 +4327,7 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile1","n":"IncursionChaosArchitectProjectile1","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 109. IncursionChaosArchitectProjectile2
+### 111. IncursionChaosArchitectProjectile2
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile2
@@ -4314,7 +4340,7 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile2","n":"IncursionChaosArchitectProjectile2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 110. IncursionChaosArchitectProjectile3
+### 112. IncursionChaosArchitectProjectile3
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile3
@@ -4327,7 +4353,7 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile3","n":"IncursionChaosArchitectProjectile3","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 111. IncursionChaosArchitectProjectile4
+### 113. IncursionChaosArchitectProjectile4
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile4
@@ -4340,7 +4366,7 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile4","n":"IncursionChaosArchitectProjectile4","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 112. IncursionChaosArchitectProjectile5
+### 114. IncursionChaosArchitectProjectile5
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile5
@@ -4353,7 +4379,7 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile5","n":"IncursionChaosArchitectProjectile5","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 113. IncursionChaosArchitectProjectile6
+### 115. IncursionChaosArchitectProjectile6
 
 - Match score: `70`
 - `k`: IncursionChaosArchitectProjectile6
@@ -4366,33 +4392,20 @@ _No keyword matches in this index._
 {"k":"IncursionChaosArchitectProjectile6","n":"IncursionChaosArchitectProjectile6","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 114. Inexorable Critical I
+### 116. Inexorable Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupport
-- `n`: Inexorable Critical I
+- `n`: Inexorable Critical
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
 - `tags`: {"support":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupport","n":"Inexorable Critical I","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupport","n":"Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
-### 115. Inexorable Critical II
-
-- Match score: `70`
-- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
-- `n`: Inexorable Critical II
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Inexorable Critical II","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
-```
-
-### 116. InterludeDeceleratingProjectileSerpentClanBoss
+### 117. InterludeDeceleratingProjectileSerpentClanBoss
 
 - Match score: `70`
 - `k`: InterludeDeceleratingProjectileSerpentClanBoss
@@ -4405,7 +4418,7 @@ _No keyword matches in this index._
 {"k":"InterludeDeceleratingProjectileSerpentClanBoss","n":"InterludeDeceleratingProjectileSerpentClanBoss","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 117. InterludeDeceleratingProjectileSerpentClanBossIdleForImpact
+### 118. InterludeDeceleratingProjectileSerpentClanBossIdleForImpact
 
 - Match score: `70`
 - `k`: InterludeDeceleratingProjectileSerpentClanBossIdleForImpact
@@ -4418,7 +4431,7 @@ _No keyword matches in this index._
 {"k":"InterludeDeceleratingProjectileSerpentClanBossIdleForImpact","n":"InterludeDeceleratingProjectileSerpentClanBossIdleForImpact","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 118. KaruiCaptainBossPhase1ToPhase2KnockdownDoT
+### 119. KaruiCaptainBossPhase1ToPhase2KnockdownDoT
 
 - Match score: `70`
 - `k`: KaruiCaptainBossPhase1ToPhase2KnockdownDoT
@@ -4431,7 +4444,7 @@ _No keyword matches in this index._
 {"k":"KaruiCaptainBossPhase1ToPhase2KnockdownDoT","n":"KaruiCaptainBossPhase1ToPhase2KnockdownDoT","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
-### 119. MAASBreachBossSpiderLeapAttack
+### 120. MAASBreachBossSpiderLeapAttack
 
 - Match score: `70`
 - `k`: MAASBreachBossSpiderLeapAttack
@@ -4442,19 +4455,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"MAASBreachBossSpiderLeapAttack","n":"MAASBreachBossSpiderLeapAttack","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
-```
-
-### 120. MAASRitualWendigoBossRepositionAttackEnter
-
-- Match score: `70`
-- `k`: MAASRitualWendigoBossRepositionAttackEnter
-- `n`: MAASRitualWendigoBossRepositionAttackEnter
-- `cat`: repoe_skills
-- `src`: repoe_poe2/skills.json
-- `is_support`: False
-
-```json
-{"k":"MAASRitualWendigoBossRepositionAttackEnter","n":"MAASRitualWendigoBossRepositionAttackEnter","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
 ```
 
 ## Item bases/classes

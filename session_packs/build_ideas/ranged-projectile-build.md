@@ -1,6 +1,6 @@
 # Build Idea Pack — Ranged Projectile Build
 
-- Generated UTC: `2026-12-16T04:44:38+00:00`
+- Generated UTC: `2026-12-16T19:55:15+00:00`
 - Idea slug: `ranged-projectile-build`
 - Purpose: Engineer a ranged projectile build with high clear coverage and strong boss scaling.
 - Keywords: `projectile, bow, crossbow, wand, ranged, chain, fork, pierce, multiple projectiles, reload, grenade, bolt, arrow, attack, critical, crit, poison, shock, freeze, ignite, area, clear, boss, deadeye, mercenary, witchhunter`
@@ -2944,10 +2944,10 @@ _No keyword matches in this index._
 - `n`: Shockchain Arrow
 - `cat`: pob_gems
 - `src`: pob_data_poe2/Gems.json
-- `tags`: {"area":true,"attack":true,"chaining":true,"dexterity":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}
+- `tags`: {"area":true,"attack":true,"chaining":true,"dexterity":true,"duration":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}
 
 ```json
-{"k":"Metadata/Items/Gems/SkillGemShockchainArrow","n":"Shockchain Arrow","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaining":true,"dexterity":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}}
+{"k":"Metadata/Items/Gems/SkillGemShockchainArrow","n":"Shockchain Arrow","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaining":true,"dexterity":true,"duration":true,"grants_active_skill":true,"lightning":true,"payoff":true,"projectile":true,"repeatable":true}}
 ```
 
 ### 4. [{'flags': 0, 'keywordFlags': 0, 'name': 'CannotFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'CannotIgnite', 'type': 'FLAG', 'value': True}]
@@ -3289,20 +3289,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemBlazingCriticalSupport","n":"Blazing Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"attack":true,"duration":true,"fire":true,"support":true}}
 ```
 
-### 30. Freezefork
-
-- Match score: `80`
-- `k`: Metadata/Items/Gems/SkillGemFreezeForkSupport
-- `n`: Freezefork
-- `cat`: pob_gems
-- `src`: pob_data_poe2/Gems.json
-- `tags`: {"cold":true,"projectile":true,"support":true}
-
-```json
-{"k":"Metadata/Items/Gems/SkillGemFreezeForkSupport","n":"Freezefork","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"cold":true,"projectile":true,"support":true}}
-```
-
-### 31. Metadata/Items/Gem/SupportGemFreezefork
+### 30. Metadata/Items/Gem/SupportGemFreezefork
 
 - Match score: `80`
 - `k`: Metadata/Items/Gem/SupportGemFreezefork
@@ -3316,7 +3303,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SupportGemFreezefork","n":"Metadata/Items/Gem/SupportGemFreezefork","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Sin's Lament","id":"Metadata/Items/Gem/SupportGemFreezefork","release_state":"released"},"tags":["support","lineage","projectile","cold"]}
 ```
 
-### 32. Metadata/Items/Gems/SupportGemBlazingCritical
+### 31. Metadata/Items/Gems/SupportGemBlazingCritical
 
 - Match score: `80`
 - `k`: Metadata/Items/Gems/SupportGemBlazingCritical
@@ -3330,7 +3317,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBlazingCritical","n":"Metadata/Items/Gems/SupportGemBlazingCritical","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Blazing Critical","id":"Metadata/Items/Gems/SupportGemBlazingCritical","release_state":"released"},"tags":["support","attack","fire","duration"]}
 ```
 
-### 33. SupportFreezeforkPlayer
+### 32. SupportFreezeforkPlayer
 
 - Match score: `80`
 - `k`: SupportFreezeforkPlayer
@@ -3344,7 +3331,7 @@ _No keyword matches in this index._
 {"k":"SupportFreezeforkPlayer","n":"SupportFreezeforkPlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["SupportedByFreezefork"],"allowed_types":["Projectile"],"excluded_types":["ProjectileNoCollision"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 34. Lightning Arrow
+### 33. Lightning Arrow
 
 - Match score: `75`
 - `k`: Metadata/Items/Gems/SkillGemLightningArrow
@@ -3357,7 +3344,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemLightningArrow","n":"Lightning Arrow","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"chaining":true,"dexterity":true,"grants_active_skill":true,"lightning":true,"projectile":true,"repeatable":true}}
 ```
 
-### 35. Metadata/Items/Gems/SkillGemLightningArrow
+### 34. Metadata/Items/Gems/SkillGemLightningArrow
 
 - Match score: `75`
 - `k`: Metadata/Items/Gems/SkillGemLightningArrow
@@ -3371,7 +3358,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemLightningArrow","n":"Metadata/Items/Gems/SkillGemLightningArrow","cat":"repoe_skill_gems","src":"repoe_poe2/skill_gems.json","base":{"display_name":"Lightning Arrow","id":"Metadata/Items/Gems/SkillGemLightningArrow","release_state":"released"},"tags":["dexterity","grants_active_skill","attack","projectile","area","lightning","chaining","repeatable"]}
 ```
 
-### 36. SupportMirageDeadeyePlayer
+### 35. SupportMirageDeadeyePlayer
 
 - Match score: `75`
 - `k`: SupportMirageDeadeyePlayer
@@ -3385,7 +3372,7 @@ _No keyword matches in this index._
 {"k":"SupportMirageDeadeyePlayer","n":"SupportMirageDeadeyePlayer","cat":"repoe_skills","src":"repoe_poe2/skills.json","support":{"added_minion_types":null,"added_types":["UsedByClone","UsedByProxy","SupportedByMirageDeadeye"],"allowed_types":["RangedAttack","CrossbowAmmoSkill","OR","MirageArcherCanUse","AND"],"excluded_types":["HasUsageCondition","Melee","Meta","Triggered","Persistent","UsedByProxy","SupportedByMirageDeadeye","NOT","AND"],"letter":"","supports_gems_only":false},"is_support":true}
 ```
 
-### 37. Voltaic Grenade
+### 36. Voltaic Grenade
 
 - Match score: `75`
 - `k`: Metadata/Items/Gems/SkillGemShockGrenade
@@ -3398,7 +3385,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemShockGrenade","n":"Voltaic Grenade","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"dexterity":true,"duration":true,"grants_active_skill":true,"grenade":true,"lightning":true,"projectile":true,"strength":true}}
 ```
 
-### 38. [Crossbow]
+### 37. [Crossbow]
 
 - Match score: `70`
 - `k`: crossbow
@@ -3410,7 +3397,7 @@ _No keyword matches in this index._
 {"k":"crossbow","n":"[Crossbow]","cat":"repoe_gem_tags","src":"repoe_poe2/gem_tags.json","v":"[Crossbow]"}
 ```
 
-### 39. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]
+### 38. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]
 
 - Match score: `70`
 - `k`: active_skill_area_of_effect_+%_final_when_cast_on_frostbolt
@@ -3422,7 +3409,7 @@ _No keyword matches in this index._
 {"k":"active_skill_area_of_effect_+%_final_when_cast_on_frostbolt","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"MORE","1":{"type":"Condition","var":"CastOnFrostbolt"}}]}
 ```
 
-### 40. [{'flags': 0, 'keywordFlags': 0, 'name': 'BleedFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'PoisonFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'IgniteFaster', 'type': 'INC'}]
+### 39. [{'flags': 0, 'keywordFlags': 0, 'name': 'BleedFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'PoisonFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'IgniteFaster', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: damaging_ailments_deal_damage_+%_faster
@@ -3434,7 +3421,7 @@ _No keyword matches in this index._
 {"k":"damaging_ailments_deal_damage_+%_faster","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BleedFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'PoisonFaster', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'IgniteFaster', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BleedFaster","type":"INC"},{"flags":0,"keywordFlags":0,"name":"PoisonFaster","type":"INC"},{"flags":0,"keywordFlags":0,"name":"IgniteFaster","type":"INC"}]}
 ```
 
-### 41. [{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
+### 40. [{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
 
 - Match score: `70`
 - `k`: critical_ailment_dot_multiplier_+
@@ -3446,7 +3433,7 @@ _No keyword matches in this index._
 {"k":"critical_ailment_dot_multiplier_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DotMultiplier', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DotMultiplier","type":"BASE","1":{"type":"Condition","var":"CriticalStrike"}}]}
 ```
 
-### 42. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
+### 41. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]
 
 - Match score: `70`
 - `k`: non_damaging_ailment_effect_+%
@@ -3458,7 +3445,7 @@ _No keyword matches in this index._
 {"k":"non_damaging_ailment_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnemyChillMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyShockMagnitude', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'EnemyFreezeBuildup', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnemyChillMagnitude","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyShockMagnitude","type":"INC"},{"flags":0,"keywordFlags":0,"name":"EnemyFreezeBuildup","type":"INC"}]}
 ```
 
-### 43. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Electrocuted'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Frozen'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Ignited'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Shocked'}}}}]
+### 42. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Electrocuted'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Frozen'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Ignited'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Shocked'}}}}]
 
 - Match score: `70`
 - `k`: minion_damage_+%_final_per_different_elemental_ailment_on_target
@@ -3470,7 +3457,7 @@ _No keyword matches in this index._
 {"k":"minion_damage_+%_final_per_different_elemental_ailment_on_target","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Electrocuted'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Frozen'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'MORE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}}}, {'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': ...[trimmed]
 ```
 
-### 44. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoAdditionalProjectiles', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalProjectilesAddChainsInstead', 'type': 'FLAG', 'value': True}]
+### 43. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoAdditionalProjectiles', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalProjectilesAddChainsInstead', 'type': 'FLAG', 'value': True}]
 
 - Match score: `70`
 - `k`: modifiers_to_number_of_projectiles_instead_apply_to_chaining
@@ -3482,7 +3469,7 @@ _No keyword matches in this index._
 {"k":"modifiers_to_number_of_projectiles_instead_apply_to_chaining","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'NoAdditionalProjectiles', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalProjectilesAddChainsInstead', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"NoAdditionalProjectiles","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"AdditionalProjectilesAddChainsInstead","type":"FLAG","value":true}]}
 ```
 
-### 45. [{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Ignited'}}]
+### 44. [{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Ignited'}}]
 
 - Match score: `70`
 - `k`: chance_to_pierce_ignited_enemy_%
@@ -3494,7 +3481,7 @@ _No keyword matches in this index._
 {"k":"chance_to_pierce_ignited_enemy_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Ignited'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PierceAllTargets","type":"FLAG","value":true,"1":{"actor":"enemy","type":"ActorCondition","var":"Ignited"}}]}
 ```
 
-### 46. [{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'ReturningProjectile'}}]
+### 45. [{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'ReturningProjectile'}}]
 
 - Match score: `70`
 - `k`: returning_projectiles_always_pierce
@@ -3506,7 +3493,7 @@ _No keyword matches in this index._
 {"k":"returning_projectiles_always_pierce","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PierceAllTargets', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'ReturningProjectile'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PierceAllTargets","type":"FLAG","value":true,"1":{"type":"Condition","var":"ReturningProjectile"}}]}
 ```
 
-### 47. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]
+### 46. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]
 
 - Match score: `70`
 - `k`: additive_arrow_speed_modifiers_apply_to_area_of_effect
@@ -3518,7 +3505,7 @@ _No keyword matches in this index._
 {"k":"additive_arrow_speed_modifiers_apply_to_area_of_effect","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"arrowSpeedAppliesToAreaOfEffect","value":true}}]}
 ```
 
-### 48. [{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
+### 47. [{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]
 
 - Match score: `70`
 - `k`: spell_impale_on_crit_%_chance
@@ -3530,7 +3517,7 @@ _No keyword matches in this index._
 {"k":"spell_impale_on_crit_%_chance","n":"[{'flags': 2, 'keywordFlags': 0, 'name': 'ImpaleChance', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CriticalStrike'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":2,"keywordFlags":0,"name":"ImpaleChance","type":"BASE","1":{"type":"Condition","var":"CriticalStrike"}}]}
 ```
 
-### 49. additional_base_critical_strike_chance
+### 48. additional_base_critical_strike_chance
 
 - Match score: `70`
 - `k`: additional_base_critical_strike_chance
@@ -3542,7 +3529,7 @@ _No keyword matches in this index._
 {"k":"additional_base_critical_strike_chance","n":"additional_base_critical_strike_chance","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 50. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
+### 49. additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
 
 - Match score: `70`
 - `k`: additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad
@@ -3554,7 +3541,7 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","n":"additional_critical_strike_chance_per_10_shield_maximum_energy_shield_permyriad","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 51. additional_critical_strike_chance_permyriad_while_affected_by_elusive
+### 50. additional_critical_strike_chance_permyriad_while_affected_by_elusive
 
 - Match score: `70`
 - `k`: additional_critical_strike_chance_permyriad_while_affected_by_elusive
@@ -3566,7 +3553,7 @@ _No keyword matches in this index._
 {"k":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","n":"additional_critical_strike_chance_permyriad_while_affected_by_elusive","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json"}
 ```
 
-### 52. ArtilleryBallistaProjectileRogueExileMercenary2
+### 51. ArtilleryBallistaProjectileRogueExileMercenary2
 
 - Match score: `70`
 - `k`: ArtilleryBallistaProjectileRogueExileMercenary2
@@ -3577,6 +3564,19 @@ _No keyword matches in this index._
 
 ```json
 {"k":"ArtilleryBallistaProjectileRogueExileMercenary2","n":"ArtilleryBallistaProjectileRogueExileMercenary2","cat":"repoe_skills","src":"repoe_poe2/skills.json","is_support":false}
+```
+
+### 52. Avowed Inexorable Critical
+
+- Match score: `70`
+- `k`: Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo
+- `n`: Avowed Inexorable Critical
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"support":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo","n":"Avowed Inexorable Critical","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"support":true}}
 ```
 
 ### 53. base_self_critical_strike_multiplier_-%

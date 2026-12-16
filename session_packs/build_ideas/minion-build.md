@@ -1,6 +1,6 @@
 # Build Idea Pack — Minion Build
 
-- Generated UTC: `2026-12-16T04:44:37+00:00`
+- Generated UTC: `2026-12-16T19:55:14+00:00`
 - Idea slug: `minion-build`
 - Purpose: Engineer a minion-focused build for safe clear, boss damage, and low mechanical strain.
 - Keywords: `minion, summon, skeleton, zombie, spirit, persistent, aura, command, revive, ally, damage, life, resistance, energy shield, curse, support, boss, clear, witch, infernalist, blood mage`
@@ -9437,7 +9437,19 @@ _No keyword matches in this index._
 {"k":"IgnoreResistances","n":"IgnoreResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 113. JewelAttackCriticalDamage
+### 113. JewelAmbushDamage
+
+- Match score: `35`
+- `k`: JewelAmbushDamage
+- `n`: JewelAmbushDamage
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelAmbushDamage","n":"JewelAmbushDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 114. JewelAttackCriticalDamage
 
 - Match score: `35`
 - `k`: JewelAttackCriticalDamage
@@ -9449,7 +9461,7 @@ _No keyword matches in this index._
 {"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 114. JewelAttackDamage
+### 115. JewelAttackDamage
 
 - Match score: `35`
 - `k`: JewelAttackDamage
@@ -9461,7 +9473,7 @@ _No keyword matches in this index._
 {"k":"JewelAttackDamage","n":"JewelAttackDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 115. JewelAuraEffect
+### 116. JewelAuraEffect
 
 - Match score: `35`
 - `k`: JewelAuraEffect
@@ -9473,7 +9485,7 @@ _No keyword matches in this index._
 {"k":"JewelAuraEffect","n":"JewelAuraEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 116. JewelAxeDamage
+### 117. JewelAxeDamage
 
 - Match score: `35`
 - `k`: JewelAxeDamage
@@ -9485,7 +9497,7 @@ _No keyword matches in this index._
 {"k":"JewelAxeDamage","n":"JewelAxeDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 117. JewelBowDamage
+### 118. JewelBowDamage
 
 - Match score: `35`
 - `k`: JewelBowDamage
@@ -9497,7 +9509,7 @@ _No keyword matches in this index._
 {"k":"JewelBowDamage","n":"JewelBowDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 118. JewelChaosDamage
+### 119. JewelChaosDamage
 
 - Match score: `35`
 - `k`: JewelChaosDamage
@@ -9509,7 +9521,7 @@ _No keyword matches in this index._
 {"k":"JewelChaosDamage","n":"JewelChaosDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 119. JewelCharmDamageWhileUsing
+### 120. JewelCharmDamageWhileUsing
 
 - Match score: `35`
 - `k`: JewelCharmDamageWhileUsing
@@ -9519,18 +9531,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"JewelCharmDamageWhileUsing","n":"JewelCharmDamageWhileUsing","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 120. JewelColdDamage
-
-- Match score: `35`
-- `k`: JewelColdDamage
-- `n`: JewelColdDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelColdDamage","n":"JewelColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
 ## Index match summary

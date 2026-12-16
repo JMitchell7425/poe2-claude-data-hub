@@ -1,6 +1,6 @@
 # Build Idea Pack — Flicker Strike Map Clear (CI Monk)
 
-- Generated UTC: `2026-12-16T04:44:43+00:00`
+- Generated UTC: `2026-12-16T19:55:19+00:00`
 - Idea slug: `flicker-strike-map-clear`
 - Purpose: Engineer and optimize Flicker Strike as a primary map-clear skill for a CI Energy Shield Monk, focused on charge-fed teleport-strike clear speed, AoE coverage, and support gem selection aligned to clearing rather than bossing.
 - Keywords: `flicker strike, teleport, charge, power charge, charge profusion, perpetual charge, combo, culmination, ailith's chimes, shattering palm, killing palm, monk, martial artist, cold, conversion, energy shield, chaos inoculation, area, aoe, radius, close combat, concentrated area, blindside, blind, cooldown, clear, map, controller, ps5`
@@ -3282,7 +3282,20 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemShatteringPalm","n":"Shattering Palm","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"cold":true,"dexterity":true,"grants_active_skill":true,"intelligence":true,"melee":true,"strike":true,"trigger":true}}
 ```
 
-### 30. [AoESkill|AoE]
+### 30. Tasalio's Charge
+
+- Match score: `55`
+- `k`: Metadata/Items/Gems/SkillGemTasaliosCharge
+- `n`: Tasalio's Charge
+- `cat`: pob_gems
+- `src`: pob_data_poe2/Gems.json
+- `tags`: {"area":true,"attack":true,"cold":true,"grants_active_skill":true,"melee":true,"payoff":true,"physical":true,"strike":true}
+
+```json
+{"k":"Metadata/Items/Gems/SkillGemTasaliosCharge","n":"Tasalio's Charge","cat":"pob_gems","src":"pob_data_poe2/Gems.json","tags":{"area":true,"attack":true,"cold":true,"grants_active_skill":true,"melee":true,"payoff":true,"physical":true,"strike":true}}
+```
+
+### 31. [AoESkill|AoE]
 
 - Match score: `45`
 - `k`: area
@@ -3294,7 +3307,7 @@ _No keyword matches in this index._
 {"k":"area","n":"[AoESkill|AoE]","cat":"repoe_gem_tags","src":"repoe_poe2/gem_tags.json","v":"[AoESkill|AoE]"}
 ```
 
-### 31. [{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'AncestralCallCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]
+### 32. [{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'AncestralCallCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: ancestral_call_spirit_strike_interval_ms
@@ -3306,7 +3319,7 @@ _No keyword matches in this index._
 {"k":"ancestral_call_spirit_strike_interval_ms","n":"[{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'AncestralCallCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"div":1000,"1":{"flags":0,"keywordFlags":0,"name":"AncestralCallCooldown","type":"BASE"}},{"flags":0,"keywordFlags":0,"name":"Condition:AncestrallyBoosted","type":"FLAG","value":true}]}
 ```
 
-### 32. [{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'FistOfWarCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]
+### 33. [{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'FistOfWarCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: ancestral_slam_interval_duration
@@ -3318,7 +3331,7 @@ _No keyword matches in this index._
 {"k":"ancestral_slam_interval_duration","n":"[{'div': 1000, '1': {'flags': 0, 'keywordFlags': 0, 'name': 'FistOfWarCooldown', 'type': 'BASE'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'Condition:AncestrallyBoosted', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"div":1000,"1":{"flags":0,"keywordFlags":0,"name":"FistOfWarCooldown","type":"BASE"}},{"flags":0,"keywordFlags":0,"name":"Condition:AncestrallyBoosted","type":"FLAG","value":true}]}
 ```
 
-### 33. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalChargeChance', 'type': 'BASE'}]
+### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalChargeChance', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: chance_to_gain_1_more_charge_%
@@ -3330,7 +3343,7 @@ _No keyword matches in this index._
 {"k":"chance_to_gain_1_more_charge_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalChargeChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AdditionalChargeChance","type":"BASE"}]}
 ```
 
-### 34. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'neg': True, 'skillType': 64, 'type': 'SkillType'}}]
+### 35. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'neg': True, 'skillType': 64, 'type': 'SkillType'}}]
 
 - Match score: `45`
 - `k`: support_added_cooldown_count_if_not_instant
@@ -3342,7 +3355,7 @@ _No keyword matches in this index._
 {"k":"support_added_cooldown_count_if_not_instant","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'neg': True, 'skillType': 64, 'type': 'SkillType'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AdditionalCooldownUses","type":"BASE","1":{"neg":true,"skillType":64,"type":"SkillType"}}]}
 ```
 
-### 35. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'skillType': 254, 'type': 'SkillType'}}]
+### 36. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'skillType': 254, 'type': 'SkillType'}}]
 
 - Match score: `45`
 - `k`: support_storm_skill_limit_+
@@ -3354,7 +3367,7 @@ _No keyword matches in this index._
 {"k":"support_storm_skill_limit_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE', '1': {'skillType': 254, 'type': 'SkillType'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AdditionalCooldownUses","type":"BASE","1":{"skillType":254,"type":"SkillType"}}]}
 ```
 
-### 36. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]
+### 37. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_added_cooldown_count
@@ -3366,7 +3379,7 @@ _No keyword matches in this index._
 {"k":"base_added_cooldown_count","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AdditionalCooldownUses","type":"BASE"}]}
 ```
 
-### 37. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]
+### 38. [{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_limit_+
@@ -3378,7 +3391,7 @@ _No keyword matches in this index._
 {"k":"base_limit_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AdditionalCooldownUses', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AdditionalCooldownUses","type":"BASE"}]}
 ```
 
-### 38. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC', '1': {'neg': True, 'type': 'Condition', 'var': 'DualWielding'}}]
+### 39. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC', '1': {'neg': True, 'type': 'Condition', 'var': 'DualWielding'}}]
 
 - Match score: `45`
 - `k`: area_of_effect_+%_while_not_dual_wielding
@@ -3390,7 +3403,7 @@ _No keyword matches in this index._
 {"k":"area_of_effect_+%_while_not_dual_wielding","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC', '1': {'neg': True, 'type': 'Condition', 'var': 'DualWielding'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"INC","1":{"neg":true,"type":"Condition","var":"DualWielding"}}]}
 ```
 
-### 39. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}]
+### 40. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: base_skill_area_of_effect_+%
@@ -3402,7 +3415,7 @@ _No keyword matches in this index._
 {"k":"base_skill_area_of_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"INC"}]}
 ```
 
-### 40. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]
+### 41. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]
 
 - Match score: `45`
 - `k`: active_skill_area_of_effect_+%_final_when_cast_on_frostbolt
@@ -3414,7 +3427,7 @@ _No keyword matches in this index._
 {"k":"active_skill_area_of_effect_+%_final_when_cast_on_frostbolt","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'CastOnFrostbolt'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"MORE","1":{"type":"Condition","var":"CastOnFrostbolt"}}]}
 ```
 
-### 41. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'SandStance'}}]
+### 42. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'SandStance'}}]
 
 - Match score: `45`
 - `k`: skill_area_of_effect_+%_final_in_sand_stance
@@ -3426,7 +3439,7 @@ _No keyword matches in this index._
 {"k":"skill_area_of_effect_+%_final_in_sand_stance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE', '1': {'type': 'Condition', 'var': 'SandStance'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"MORE","1":{"type":"Condition","var":"SandStance"}}]}
 ```
 
-### 42. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]
+### 43. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]
 
 - Match score: `45`
 - `k`: active_skill_area_of_effect_+%_final
@@ -3438,7 +3451,7 @@ _No keyword matches in this index._
 {"k":"active_skill_area_of_effect_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"MORE"}]}
 ```
 
-### 43. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]
+### 44. [{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]
 
 - Match score: `45`
 - `k`: support_area_of_effect_+%_final
@@ -3450,7 +3463,7 @@ _No keyword matches in this index._
 {"k":"support_area_of_effect_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"MORE"}]}
 ```
 
-### 44. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlindChance', 'type': 'BASE'}]
+### 45. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlindChance', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: global_chance_to_blind_on_hit_%
@@ -3462,7 +3475,7 @@ _No keyword matches in this index._
 {"k":"global_chance_to_blind_on_hit_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BlindChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BlindChance","type":"BASE"}]}
 ```
 
-### 45. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlindEffect', 'type': 'INC', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 46. [{'flags': 0, 'keywordFlags': 0, 'name': 'BlindEffect', 'type': 'INC', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `45`
 - `k`: blind_effect_+%
@@ -3474,7 +3487,7 @@ _No keyword matches in this index._
 {"k":"blind_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'BlindEffect', 'type': 'INC', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"BlindEffect","type":"INC","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 46. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'INC'}]
+### 47. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: cold_damage_+%
@@ -3486,7 +3499,7 @@ _No keyword matches in this index._
 {"k":"cold_damage_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDamage","type":"INC"}]}
 ```
 
-### 47. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'MORE'}]
+### 48. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'MORE'}]
 
 - Match score: `45`
 - `k`: active_skill_cold_damage_+%_final
@@ -3498,7 +3511,7 @@ _No keyword matches in this index._
 {"k":"active_skill_cold_damage_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamage', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDamage","type":"MORE"}]}
 ```
 
-### 48. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsChaos', 'type': 'BASE'}]
+### 49. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsChaos', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: non_skill_base_cold_damage_%_to_gain_as_chaos
@@ -3510,7 +3523,7 @@ _No keyword matches in this index._
 {"k":"non_skill_base_cold_damage_%_to_gain_as_chaos","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsChaos', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDamageGainAsChaos","type":"BASE"}]}
 ```
 
-### 49. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsFire', 'type': 'BASE'}]
+### 50. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsFire', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: cold_damage_%_to_add_as_fire
@@ -3522,7 +3535,7 @@ _No keyword matches in this index._
 {"k":"cold_damage_%_to_add_as_fire","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageGainAsFire', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDamageGainAsFire","type":"BASE"}]}
 ```
 
-### 50. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageTaken', 'type': 'INC'}]
+### 51. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageTaken', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: cold_damage_taken_+%
@@ -3534,7 +3547,7 @@ _No keyword matches in this index._
 {"k":"cold_damage_taken_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDamageTaken', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDamageTaken","type":"INC"}]}
 ```
 
-### 51. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDotMultiplier', 'type': 'BASE'}]
+### 52. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDotMultiplier', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: cold_dot_multiplier_+
@@ -3546,7 +3559,7 @@ _No keyword matches in this index._
 {"k":"cold_dot_multiplier_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdDotMultiplier', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdDotMultiplier","type":"BASE"}]}
 ```
 
-### 52. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]
+### 53. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_inflict_cold_exposure_on_hit_%_chance
@@ -3558,7 +3571,7 @@ _No keyword matches in this index._
 {"k":"base_inflict_cold_exposure_on_hit_%_chance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdExposureChance","type":"BASE"}]}
 ```
 
-### 53. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
+### 54. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
 
 - Match score: `45`
 - `k`: maximum_added_cold_damage_vs_chilled_enemies
@@ -3570,7 +3583,7 @@ _No keyword matches in this index._
 {"k":"maximum_added_cold_damage_vs_chilled_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMax","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
 ```
 
-### 54. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 55. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `45`
 - `k`: off_hand_maximum_added_cold_damage_per_15_shield_evasion
@@ -3582,7 +3595,7 @@ _No keyword matches in this index._
 {"k":"off_hand_maximum_added_cold_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMax","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 55. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE'}]
+### 56. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: global_maximum_added_cold_damage
@@ -3594,7 +3607,7 @@ _No keyword matches in this index._
 {"k":"global_maximum_added_cold_damage","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMax', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMax","type":"BASE"}]}
 ```
 
-### 56. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
+### 57. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]
 
 - Match score: `45`
 - `k`: minimum_added_cold_damage_vs_chilled_enemies
@@ -3606,7 +3619,7 @@ _No keyword matches in this index._
 {"k":"minimum_added_cold_damage_vs_chilled_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Chilled'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMin","type":"BASE","1":{"actor":"enemy","type":"ActorCondition","var":"Chilled"}}]}
 ```
 
-### 57. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
+### 58. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]
 
 - Match score: `45`
 - `k`: off_hand_minimum_added_cold_damage_per_15_shield_evasion
@@ -3618,7 +3631,7 @@ _No keyword matches in this index._
 {"k":"off_hand_minimum_added_cold_damage_per_15_shield_evasion","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'OffHandAttack'}, '2': {'div': 15, 'stat': 'EvasionOnWeapon 2', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMin","type":"BASE","1":{"type":"Condition","var":"OffHandAttack"},"2":{"div":15,"stat":"EvasionOnWeapon 2","type":"PerStat"}}]}
 ```
 
-### 58. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE'}]
+### 59. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: global_minimum_added_cold_damage
@@ -3630,7 +3643,7 @@ _No keyword matches in this index._
 {"k":"global_minimum_added_cold_damage","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdMin', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdMin","type":"BASE"}]}
 ```
 
-### 59. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]
+### 60. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_reduce_enemy_cold_resistance_%
@@ -3642,7 +3655,7 @@ _No keyword matches in this index._
 {"k":"base_reduce_enemy_cold_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdPenetration', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdPenetration","type":"BASE"}]}
 ```
 
-### 60. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}]
+### 61. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_cold_damage_resistance_%
@@ -3654,7 +3667,7 @@ _No keyword matches in this index._
 {"k":"base_cold_damage_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdResist","type":"BASE"}]}
 ```
 
-### 61. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResistMax', 'type': 'BASE'}]
+### 62. [{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResistMax', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_maximum_cold_damage_resistance_%
@@ -3666,7 +3679,7 @@ _No keyword matches in this index._
 {"k":"base_maximum_cold_damage_resistance_%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ColdResistMax', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ColdResistMax","type":"BASE"}]}
 ```
 
-### 62. [{'flags': 0, 'keywordFlags': 0, 'name': 'Condition:CannotConsumeCharges', 'type': 'FLAG', 'value': True}]
+### 63. [{'flags': 0, 'keywordFlags': 0, 'name': 'Condition:CannotConsumeCharges', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: cannot_consume_power_frenzy_endurance_charges
@@ -3678,7 +3691,7 @@ _No keyword matches in this index._
 {"k":"cannot_consume_power_frenzy_endurance_charges","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Condition:CannotConsumeCharges', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Condition:CannotConsumeCharges","type":"FLAG","value":true}]}
 ```
 
-### 63. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownDoesNotLimitSkillSpeed', 'type': 'FLAG', 'value': True}]
+### 64. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownDoesNotLimitSkillSpeed', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: channelled_skill_do_not_go_on_cooldown_on_finishing_channel
@@ -3690,7 +3703,7 @@ _No keyword matches in this index._
 {"k":"channelled_skill_do_not_go_on_cooldown_on_finishing_channel","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownDoesNotLimitSkillSpeed', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownDoesNotLimitSkillSpeed","type":"FLAG","value":true}]}
 ```
 
-### 64. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
+### 65. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: base_cooldown_speed_+%
@@ -3702,7 +3715,7 @@ _No keyword matches in this index._
 {"k":"base_cooldown_speed_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}]}
 ```
 
-### 65. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
+### 66. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: base_spell_cooldown_speed_+%
@@ -3714,7 +3727,7 @@ _No keyword matches in this index._
 {"k":"base_spell_cooldown_speed_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}]}
 ```
 
-### 66. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
+### 67. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: grenade_skill_cooldown_speed_+%
@@ -3726,7 +3739,7 @@ _No keyword matches in this index._
 {"k":"grenade_skill_cooldown_speed_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}]}
 ```
 
-### 67. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
+### 68. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: support_cooldown_reduction_cooldown_recovery_+%
@@ -3738,7 +3751,7 @@ _No keyword matches in this index._
 {"k":"support_cooldown_reduction_cooldown_recovery_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}]}
 ```
 
-### 68. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'MORE'}]
+### 69. [{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'MORE'}]
 
 - Match score: `45`
 - `k`: base_cooldown_speed_+%_final
@@ -3750,7 +3763,7 @@ _No keyword matches in this index._
 {"k":"base_cooldown_speed_+%_final","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'MORE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"MORE"}]}
 ```
 
-### 69. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Blinded'}}]
+### 70. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Blinded'}}]
 
 - Match score: `45`
 - `k`: critical_strike_chance_+%_vs_blinded_enemies
@@ -3762,7 +3775,7 @@ _No keyword matches in this index._
 {"k":"critical_strike_chance_+%_vs_blinded_enemies","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'actor': 'enemy', 'type': 'ActorCondition', 'var': 'Blinded'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CritChance","type":"INC","1":{"actor":"enemy","type":"ActorCondition","var":"Blinded"}}]}
 ```
 
-### 70. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
+### 71. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
 
 - Match score: `45`
 - `k`: critical_strike_chance_+%_per_power_charge
@@ -3774,7 +3787,7 @@ _No keyword matches in this index._
 {"k":"critical_strike_chance_+%_per_power_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CritChance', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CritChance","type":"INC","1":{"type":"Multiplier","var":"PowerCharge"}}]}
 ```
 
-### 71. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritMultiplier', 'type': 'BASE', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
+### 72. [{'flags': 0, 'keywordFlags': 0, 'name': 'CritMultiplier', 'type': 'BASE', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
 
 - Match score: `45`
 - `k`: critical_strike_multiplier_+_per_power_charge
@@ -3786,7 +3799,7 @@ _No keyword matches in this index._
 {"k":"critical_strike_multiplier_+_per_power_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'CritMultiplier', 'type': 'BASE', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"CritMultiplier","type":"BASE","1":{"type":"Multiplier","var":"PowerCharge"}}]}
 ```
 
-### 72. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}, '2': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}, '3': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovablePowerCharge'}}]
+### 73. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}, '2': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}, '3': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovablePowerCharge'}}]
 
 - Match score: `45`
 - `k`: discharge_damage_+%_if_3_charge_types_removed
@@ -3798,7 +3811,7 @@ _No keyword matches in this index._
 {"k":"discharge_damage_+%_if_3_charge_types_removed","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}, '2': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}, '3': {'limit': 1, 'type': 'Multiplier', 'var': 'RemovablePowerCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"limit":1,"type":"Multiplier","var":"RemovableEnduranceCharge"},"2":{"limit":1,"type":"Multiplier","var":"RemovableFrenzyCharge"},"3":{"limit":1,"type":"Multiplier","var":"RemovablePowerCharge"}}]}
 ```
 
-### 73. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'EnduranceCharge'}}]
+### 74. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'EnduranceCharge'}}]
 
 - Match score: `45`
 - `k`: damage_+%_per_endurance_charge
@@ -3810,7 +3823,7 @@ _No keyword matches in this index._
 {"k":"damage_+%_per_endurance_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'EnduranceCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"type":"Multiplier","var":"EnduranceCharge"}}]}
 ```
 
-### 74. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
+### 75. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
 
 - Match score: `45`
 - `k`: damage_+%_per_frenzy_charge
@@ -3822,7 +3835,7 @@ _No keyword matches in this index._
 {"k":"damage_+%_per_frenzy_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"type":"Multiplier","var":"FrenzyCharge"}}]}
 ```
 
-### 75. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
+### 76. [{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]
 
 - Match score: `45`
 - `k`: damage_+%_per_power_charge
@@ -3834,7 +3847,7 @@ _No keyword matches in this index._
 {"k":"damage_+%_per_power_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Damage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'PowerCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Damage","type":"INC","1":{"type":"Multiplier","var":"PowerCharge"}}]}
 ```
 
-### 76. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]
+### 77. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: active_skill_base_all_damage_%_to_gain_as_cold
@@ -3846,7 +3859,7 @@ _No keyword matches in this index._
 {"k":"active_skill_base_all_damage_%_to_gain_as_cold","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DamageGainAsCold","type":"BASE"}]}
 ```
 
-### 77. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]
+### 78. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: non_skill_base_all_damage_%_to_gain_as_cold
@@ -3858,7 +3871,7 @@ _No keyword matches in this index._
 {"k":"non_skill_base_all_damage_%_to_gain_as_cold","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DamageGainAsCold","type":"BASE"}]}
 ```
 
-### 78. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsFire', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffFire'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffCold'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsLightning', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffLightning'}}]
+### 79. [{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsFire', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffFire'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffCold'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsLightning', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffLightning'}}]
 
 - Match score: `45`
 - `k`: windstorm_gain_all_damage_%_as_corresponding_element_if_empowered
@@ -3870,7 +3883,7 @@ _No keyword matches in this index._
 {"k":"windstorm_gain_all_damage_%_as_corresponding_element_if_empowered","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsFire', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffFire'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsCold', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffCold'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'DamageGainAsLightning', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'WhirlwindBuffLightning'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DamageGainAsFire","type":"BASE","1":{"type":"Condition","var":"WhirlwindBuffFire"}},{"flags":0,"keywordFlags":0,"name":"DamageGainAsCold","type":"BASE","1":{"type":"Condition","var":"WhirlwindBuffCold"}},{"flags":0,"keywordFlags":0,"name":"DamageGainAsLightning","type":"BASE","1":{"type":"Condition","v...[trimmed]
 ```
 
-### 79. [{'flags': 0, 'keywordFlags': 0, 'name': 'DealNoFire', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoCold', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoLightning', 'type': 'FLAG', 'value': True}]
+### 80. [{'flags': 0, 'keywordFlags': 0, 'name': 'DealNoFire', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoCold', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoLightning', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: deal_no_elemental_damage
@@ -3882,7 +3895,7 @@ _No keyword matches in this index._
 {"k":"deal_no_elemental_damage","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'DealNoFire', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoCold', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'DealNoLightning', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"DealNoFire","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"DealNoCold","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"DealNoLightning","type":"FLAG","value":true}]}
 ```
 
-### 80. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'limit': 5, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]
+### 81. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'limit': 5, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]
 
 - Match score: `45`
 - `k`: buff_effect_duration_+%_per_removable_endurance_charge_limited_to_5
@@ -3894,7 +3907,7 @@ _No keyword matches in this index._
 {"k":"buff_effect_duration_+%_per_removable_endurance_charge_limited_to_5","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'limit': 5, 'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Duration","type":"INC","1":{"limit":5,"type":"Multiplier","var":"RemovableEnduranceCharge"}}]}
 ```
 
-### 81. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]
+### 82. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]
 
 - Match score: `45`
 - `k`: buff_effect_duration_+%_per_removable_endurance_charge
@@ -3906,7 +3919,7 @@ _No keyword matches in this index._
 {"k":"buff_effect_duration_+%_per_removable_endurance_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableEnduranceCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Duration","type":"INC","1":{"type":"Multiplier","var":"RemovableEnduranceCharge"}}]}
 ```
 
-### 82. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}}]
+### 83. [{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}}]
 
 - Match score: `45`
 - `k`: skill_effect_duration_+%_per_removable_frenzy_charge
@@ -3918,7 +3931,7 @@ _No keyword matches in this index._
 {"k":"skill_effect_duration_+%_per_removable_frenzy_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Duration', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'RemovableFrenzyCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Duration","type":"INC","1":{"type":"Multiplier","var":"RemovableFrenzyCharge"}}]}
 ```
 
-### 83. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnduranceChargesMax', 'type': 'OVERRIDE'}]
+### 84. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnduranceChargesMax', 'type': 'OVERRIDE'}]
 
 - Match score: `45`
 - `k`: set_max_endurance_charges
@@ -3930,7 +3943,7 @@ _No keyword matches in this index._
 {"k":"set_max_endurance_charges","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnduranceChargesMax', 'type': 'OVERRIDE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnduranceChargesMax","type":"OVERRIDE"}]}
 ```
 
-### 84. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]
+### 85. [{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: base_skill_buff_energy_shield_recharge_rate_+%_to_apply
@@ -3942,7 +3955,7 @@ _No keyword matches in this index._
 {"k":"base_skill_buff_energy_shield_recharge_rate_+%_to_apply","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'EnergyShieldRecharge', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"EnergyShieldRecharge","type":"INC"}]}
 ```
 
-### 85. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
+### 86. [{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]
 
 - Match score: `45`
 - `k`: inflict_exposure_for_x_ms_on_cold_crit
@@ -3954,7 +3967,7 @@ _No keyword matches in this index._
 {"k":"inflict_exposure_for_x_ms_on_cold_crit","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'ExposureDuration', 'type': 'BASE', '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'InflictExposure', 'type': 'FLAG', 'value': True, '1': {'type': 'Condition', 'var': 'CritInPast8Sec'}, '2': {'type': 'Condition', 'var': 'ColdHasDamage'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"ExposureDuration","type":"BASE","1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}},{"flags":0,"keywordFlags":0,"name":"InflictExposure","type":"FLAG","value":true,"1":{"type":"Condition","var":"CritInPast8Sec"},"2":{"type":"Condition","var":"ColdHasDamage"}}]}
 ```
 
-### 86. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 87. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `45`
 - `k`: active_skill_all_elemental_exposure_magnitude
@@ -3966,7 +3979,7 @@ _No keyword matches in this index._
 {"k":"active_skill_all_elemental_exposure_magnitude","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 87. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 88. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `45`
 - `k`: all_exposure_on_hit_magnitude
@@ -3978,7 +3991,7 @@ _No keyword matches in this index._
 {"k":"all_exposure_on_hit_magnitude","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 88. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
+### 89. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]
 
 - Match score: `45`
 - `k`: skill_base_oil_exposure_-_to_total_elemental_resistance
@@ -3990,7 +4003,7 @@ _No keyword matches in this index._
 {"k":"skill_base_oil_exposure_-_to_total_elemental_resistance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposure', 'type': 'BASE', '1': {'effectType': 'Debuff', 'type': 'GlobalEffect'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"ColdExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}},{"flags":0,"keywordFlags":0,"name":"LightningExposure","type":"BASE","1":{"effectType":"Debuff","type":"GlobalEffect"}}]}
 ```
 
-### 89. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]
+### 90. [{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: exposure_effect_+%
@@ -4002,7 +4015,7 @@ _No keyword matches in this index._
 {"k":"exposure_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureEffect', 'type': 'INC'}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FireExposureEffect","type":"INC"},{"flags":0,"keywordFlags":0,"name":"ColdExposureEffect","type":"INC"},{"flags":0,"keywordFlags":0,"name":"LightningExposureEffect","type":"INC"}]}
 ```
 
-### 90. [{'flags': 0, 'keywordFlags': 0, 'name': 'FrenzyChargesMax', 'type': 'OVERRIDE'}]
+### 91. [{'flags': 0, 'keywordFlags': 0, 'name': 'FrenzyChargesMax', 'type': 'OVERRIDE'}]
 
 - Match score: `45`
 - `k`: set_max_frenzy_charges
@@ -4014,7 +4027,7 @@ _No keyword matches in this index._
 {"k":"set_max_frenzy_charges","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'FrenzyChargesMax', 'type': 'OVERRIDE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"FrenzyChargesMax","type":"OVERRIDE"}]}
 ```
 
-### 91. [{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]
+### 92. [{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: hits_ignore_enemy_cold_resistance
@@ -4026,7 +4039,7 @@ _No keyword matches in this index._
 {"k":"hits_ignore_enemy_cold_resistance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'IgnoreColdResistance', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"IgnoreColdResistance","type":"FLAG","value":true}]}
 ```
 
-### 92. [{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]
+### 93. [{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: inflict_exposure_on_hit_%_chance
@@ -4038,7 +4051,7 @@ _No keyword matches in this index._
 {"k":"inflict_exposure_on_hit_%_chance","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'LightningExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdExposureChance', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireExposureChance', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"LightningExposureChance","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"ColdExposureChance","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"FireExposureChance","type":"BASE"}]}
 ```
 
-### 93. [{'flags': 0, 'keywordFlags': 0, 'name': 'MineLayingSpeed', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
+### 94. [{'flags': 0, 'keywordFlags': 0, 'name': 'MineLayingSpeed', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
 
 - Match score: `45`
 - `k`: mine_throwing_speed_+%_per_frenzy_charge
@@ -4050,7 +4063,7 @@ _No keyword matches in this index._
 {"k":"mine_throwing_speed_+%_per_frenzy_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MineLayingSpeed', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MineLayingSpeed","type":"INC","1":{"type":"Multiplier","var":"FrenzyCharge"}}]}
 ```
 
-### 94. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}}}]
+### 95. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}}}]
 
 - Match score: `45`
 - `k`: minion_skill_area_of_effect_+%
@@ -4062,7 +4075,7 @@ _No keyword matches in this index._
 {"k":"minion_skill_area_of_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'AreaOfEffect', 'type': 'INC'}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"AreaOfEffect","type":"INC"}}}]}
 ```
 
-### 95. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}}}]
+### 96. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}}}]
 
 - Match score: `45`
 - `k`: summon_cold_resistance_+
@@ -4074,7 +4087,7 @@ _No keyword matches in this index._
 {"k":"summon_cold_resistance_+","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'ColdResist', 'type': 'BASE'}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"ColdResist","type":"BASE"}}}]}
 ```
 
-### 96. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC', '1': {'type': 'Condition', 'var': 'CommandableSkill'}}}}]
+### 97. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC', '1': {'type': 'Condition', 'var': 'CommandableSkill'}}}}]
 
 - Match score: `45`
 - `k`: minion_command_skill_cooldown_speed_+%
@@ -4086,7 +4099,7 @@ _No keyword matches in this index._
 {"k":"minion_command_skill_cooldown_speed_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC', '1': {'type': 'Condition', 'var': 'CommandableSkill'}}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC","1":{"type":"Condition","var":"CommandableSkill"}}}}]}
 ```
 
-### 97. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]
+### 98. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]
 
 - Match score: `45`
 - `k`: golem_cooldown_recovery_+%
@@ -4098,7 +4111,7 @@ _No keyword matches in this index._
 {"k":"golem_cooldown_recovery_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}}}]}
 ```
 
-### 98. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]
+### 99. [{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]
 
 - Match score: `45`
 - `k`: minion_cooldown_recovery_+%
@@ -4110,7 +4123,7 @@ _No keyword matches in this index._
 {"k":"minion_cooldown_recovery_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'MinionModifier', 'type': 'LIST', 'value': {'mod': {'flags': 0, 'keywordFlags': 0, 'name': 'CooldownRecovery', 'type': 'INC'}}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"MinionModifier","type":"LIST","value":{"mod":{"flags":0,"keywordFlags":0,"name":"CooldownRecovery","type":"INC"}}}]}
 ```
 
-### 99. [{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ComboStacksMax', 'type': 'BASE'}]
+### 100. [{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ComboStacksMax', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: skill_maximum_number_of_combo_stacks
@@ -4122,7 +4135,7 @@ _No keyword matches in this index._
 {"k":"skill_maximum_number_of_combo_stacks","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ComboStacksMax', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Multiplier:ComboStacksMax","type":"BASE"}]}
 ```
 
-### 100. [{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedEnduranceChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedFrenzyChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedPowerChargeEffect', 'type': 'BASE'}]
+### 101. [{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedEnduranceChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedFrenzyChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedPowerChargeEffect', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: chance_%_to_double_effect_of_removing_charges
@@ -4134,7 +4147,7 @@ _No keyword matches in this index._
 {"k":"chance_%_to_double_effect_of_removing_charges","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedEnduranceChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedFrenzyChargeEffect', 'type': 'BASE'}, {'flags': 0, 'keywordFlags': 0, 'name': 'Multiplier:ConsumedPowerChargeEffect', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"Multiplier:ConsumedEnduranceChargeEffect","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"Multiplier:ConsumedFrenzyChargeEffect","type":"BASE"},{"flags":0,"keywordFlags":0,"name":"Multiplier:ConsumedPowerChargeEffect","type":"BASE"}]}
 ```
 
-### 101. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoCooldownRecoveryInDuration', 'type': 'FLAG', 'value': True}]
+### 102. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoCooldownRecoveryInDuration', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: display_this_skill_cooldown_does_not_recover_during_buff
@@ -4146,7 +4159,7 @@ _No keyword matches in this index._
 {"k":"display_this_skill_cooldown_does_not_recover_during_buff","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'NoCooldownRecoveryInDuration', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"NoCooldownRecoveryInDuration","type":"FLAG","value":true}]}
 ```
 
-### 102. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]
+### 103. [{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: cannot_recharge_energy_shield
@@ -4158,7 +4171,7 @@ _No keyword matches in this index._
 {"k":"cannot_recharge_energy_shield","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'NoEnergyShieldRecharge', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"NoEnergyShieldRecharge","type":"FLAG","value":true}]}
 ```
 
-### 103. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
+### 104. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: all_damage_can_ignite_freeze_shock
@@ -4170,7 +4183,7 @@ _No keyword matches in this index._
 {"k":"all_damage_can_ignite_freeze_shock","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanFreeze', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags':...[trimmed]
 ```
 
-### 104. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}]
+### 105. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: all_damage_can_ignite
@@ -4182,7 +4195,7 @@ _No keyword matches in this index._
 {"k":"all_damage_can_ignite","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'LightningCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanIgnite', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanIgnite', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalCanIgnite","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"LightningCanIgnite","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"ColdCanIgnite","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"ChaosCanIgnite","type":"FLAG","value":true}]}
 ```
 
-### 105. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
+### 106. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]
 
 - Match score: `45`
 - `k`: all_damage_can_shock
@@ -4194,7 +4207,7 @@ _No keyword matches in this index._
 {"k":"all_damage_can_shock","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ColdCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'FireCanShock', 'type': 'FLAG', 'value': True}, {'flags': 0, 'keywordFlags': 0, 'name': 'ChaosCanShock', 'type': 'FLAG', 'value': True}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalCanShock","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"ColdCanShock","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"FireCanShock","type":"FLAG","value":true},{"flags":0,"keywordFlags":0,"name":"ChaosCanShock","type":"FLAG","value":true}]}
 ```
 
-### 106. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
+### 107. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]
 
 - Match score: `45`
 - `k`: physical_damage_+%_per_frenzy_charge
@@ -4206,7 +4219,7 @@ _No keyword matches in this index._
 {"k":"physical_damage_+%_per_frenzy_charge","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamage', 'type': 'INC', '1': {'type': 'Multiplier', 'var': 'FrenzyCharge'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalDamage","type":"INC","1":{"type":"Multiplier","var":"FrenzyCharge"}}]}
 ```
 
-### 107. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageConvertToCold', 'type': 'BASE'}]
+### 108. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageConvertToCold', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: base_physical_damage_%_to_convert_to_cold
@@ -4218,7 +4231,7 @@ _No keyword matches in this index._
 {"k":"base_physical_damage_%_to_convert_to_cold","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageConvertToCold', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalDamageConvertToCold","type":"BASE"}]}
 ```
 
-### 108. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]
+### 109. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: active_skill_base_physical_damage_%_to_gain_as_cold
@@ -4230,7 +4243,7 @@ _No keyword matches in this index._
 {"k":"active_skill_base_physical_damage_%_to_gain_as_cold","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalDamageGainAsCold","type":"BASE"}]}
 ```
 
-### 109. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]
+### 110. [{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: physical_damage_%_to_add_as_cold
@@ -4242,7 +4255,7 @@ _No keyword matches in this index._
 {"k":"physical_damage_%_to_add_as_cold","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PhysicalDamageGainAsCold', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PhysicalDamageGainAsCold","type":"BASE"}]}
 ```
 
-### 110. [{'flags': 0, 'keywordFlags': 0, 'name': 'PowerChargesMax', 'type': 'OVERRIDE'}]
+### 111. [{'flags': 0, 'keywordFlags': 0, 'name': 'PowerChargesMax', 'type': 'OVERRIDE'}]
 
 - Match score: `45`
 - `k`: set_max_power_charges
@@ -4254,7 +4267,7 @@ _No keyword matches in this index._
 {"k":"set_max_power_charges","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'PowerChargesMax', 'type': 'OVERRIDE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"PowerChargesMax","type":"OVERRIDE"}]}
 ```
 
-### 111. [{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]
+### 112. [{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: echoed_spell_area_of_effect_+%
@@ -4266,7 +4279,7 @@ _No keyword matches in this index._
 {"k":"echoed_spell_area_of_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"RepeatAreaOfEffect","type":"INC"}]}
 ```
 
-### 112. [{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]
+### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]
 
 - Match score: `45`
 - `k`: support_spell_echo_area_of_effect_+%
@@ -4278,7 +4291,7 @@ _No keyword matches in this index._
 {"k":"support_spell_echo_area_of_effect_+%","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'RepeatAreaOfEffect', 'type': 'INC'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"RepeatAreaOfEffect","type":"INC"}]}
 ```
 
-### 113. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]
+### 114. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: active_skill_base_cold_damage_%_to_convert_to_chaos
@@ -4290,7 +4303,7 @@ _No keyword matches in this index._
 {"k":"active_skill_base_cold_damage_%_to_convert_to_chaos","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillColdDamageConvertToChaos","type":"BASE"}]}
 ```
 
-### 114. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]
+### 115. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: skill_cold_damage_%_to_convert_to_chaos
@@ -4302,7 +4315,7 @@ _No keyword matches in this index._
 {"k":"skill_cold_damage_%_to_convert_to_chaos","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToChaos', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillColdDamageConvertToChaos","type":"BASE"}]}
 ```
 
-### 115. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]
+### 116. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: active_skill_base_cold_damage_%_to_convert_to_fire
@@ -4314,7 +4327,7 @@ _No keyword matches in this index._
 {"k":"active_skill_base_cold_damage_%_to_convert_to_fire","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillColdDamageConvertToFire","type":"BASE"}]}
 ```
 
-### 116. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]
+### 117. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: skill_cold_damage_%_to_convert_to_fire
@@ -4326,7 +4339,7 @@ _No keyword matches in this index._
 {"k":"skill_cold_damage_%_to_convert_to_fire","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToFire', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillColdDamageConvertToFire","type":"BASE"}]}
 ```
 
-### 117. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToLightning', 'type': 'BASE'}]
+### 118. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToLightning', 'type': 'BASE'}]
 
 - Match score: `45`
 - `k`: active_skill_base_cold_damage_%_to_convert_to_lightning
@@ -4338,7 +4351,7 @@ _No keyword matches in this index._
 {"k":"active_skill_base_cold_damage_%_to_convert_to_lightning","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillColdDamageConvertToLightning', 'type': 'BASE'}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillColdDamageConvertToLightning","type":"BASE"}]}
 ```
 
-### 118. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'AreaOfEffect'}, '1': {'div': 50, 'stat': 'Str', 'type': 'PerStat'}}]
+### 119. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'AreaOfEffect'}, '1': {'div': 50, 'stat': 'Str', 'type': 'PerStat'}}]
 
 - Match score: `45`
 - `k`: area_of_effect_+%_per_50_strength
@@ -4350,7 +4363,7 @@ _No keyword matches in this index._
 {"k":"area_of_effect_+%_per_50_strength","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'AreaOfEffect'}, '1': {'div': 50, 'stat': 'Str', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"AreaOfEffect"},"1":{"div":50,"stat":"Str","type":"PerStat"}}]}
 ```
 
-### 119. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]
+### 120. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]
 
 - Match score: `45`
 - `k`: additive_arrow_speed_modifiers_apply_to_area_of_effect
@@ -4360,18 +4373,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"additive_arrow_speed_modifiers_apply_to_area_of_effect","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'arrowSpeedAppliesToAreaOfEffect', 'value': True}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"arrowSpeedAppliesToAreaOfEffect","value":true}}]}
-```
-
-### 120. [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'ColdMax'}, '1': {'div': 10, 'stat': 'Int', 'type': 'PerStat'}}]
-
-- Match score: `45`
-- `k`: spell_maximum_base_cold_damage_+_per_10_intelligence
-- `n`: [{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'ColdMax'}, '1': {'div': 10, 'stat': 'Int', 'type': 'PerStat'}}]
-- `cat`: pob_skill_stat_map
-- `src`: pob_data_poe2/SkillStatMap.json
-
-```json
-{"k":"spell_maximum_base_cold_damage_+_per_10_intelligence","n":"[{'flags': 0, 'keywordFlags': 0, 'name': 'SkillData', 'type': 'LIST', 'value': {'key': 'ColdMax'}, '1': {'div': 10, 'stat': 'Int', 'type': 'PerStat'}}]","cat":"pob_skill_stat_map","src":"pob_data_poe2/SkillStatMap.json","v":[{"flags":0,"keywordFlags":0,"name":"SkillData","type":"LIST","value":{"key":"ColdMax"},"1":{"div":10,"stat":"Int","type":"PerStat"}}]}
 ```
 
 ## Item bases/classes
@@ -8087,7 +8088,31 @@ _No keyword matches in this index._
 {"k":"JewelRadiusMinionArea","n":"JewelRadiusMinionArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 19. JewelRadiusWarcryCooldown
+### 19. JewelRadiusSanddiskArea
+
+- Match score: `70`
+- `k`: JewelRadiusSanddiskArea
+- `n`: JewelRadiusSanddiskArea
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusSanddiskArea","n":"JewelRadiusSanddiskArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 20. JewelRadiusTrapCooldownRecovery
+
+- Match score: `70`
+- `k`: JewelRadiusTrapCooldownRecovery
+- `n`: JewelRadiusTrapCooldownRecovery
+- `cat`: pob_mod_jewel
+- `src`: pob_data_poe2/ModJewel.json
+
+```json
+{"k":"JewelRadiusTrapCooldownRecovery","n":"JewelRadiusTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+```
+
+### 21. JewelRadiusWarcryCooldown
 
 - Match score: `70`
 - `k`: JewelRadiusWarcryCooldown
@@ -8099,7 +8124,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusWarcryCooldown","n":"JewelRadiusWarcryCooldown","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 20. JewelRadiusIgniteChance
+### 22. JewelRadiusIgniteChance
 
 - Match score: `45`
 - `k`: JewelRadiusIgniteChance
@@ -8112,7 +8137,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusIgniteChance","n":"JewelRadiusIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
 ```
 
-### 21. JewelRadiusShockChance
+### 23. JewelRadiusShockChance
 
 - Match score: `45`
 - `k`: JewelRadiusShockChance
@@ -8125,7 +8150,7 @@ _No keyword matches in this index._
 {"k":"JewelRadiusShockChance","n":"JewelRadiusShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
 ```
 
-### 22. Martial Artist
+### 24. Martial Artist
 
 - Match score: `45`
 - `k`: Monk1
@@ -8137,7 +8162,7 @@ _No keyword matches in this index._
 {"k":"Monk1","n":"Martial Artist","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
 ```
 
-### 23. AbandonedCityMap
+### 25. AbandonedCityMap
 
 - Match score: `35`
 - `k`: AbandonedCityMap
@@ -8149,7 +8174,7 @@ _No keyword matches in this index._
 {"k":"AbandonedCityMap","n":"AbandonedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 24. AoESkill
+### 26. AoESkill
 
 - Match score: `35`
 - `k`: AoESkill
@@ -8161,7 +8186,7 @@ _No keyword matches in this index._
 {"k":"AoESkill","n":"AoESkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 25. BasicMap
+### 27. BasicMap
 
 - Match score: `35`
 - `k`: BasicMap
@@ -8173,7 +8198,7 @@ _No keyword matches in this index._
 {"k":"BasicMap","n":"BasicMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 26. Blind
+### 28. Blind
 
 - Match score: `35`
 - `k`: Blind
@@ -8185,7 +8210,7 @@ _No keyword matches in this index._
 {"k":"Blind","n":"Blind","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 27. BonusMapEvent
+### 29. BonusMapEvent
 
 - Match score: `35`
 - `k`: BonusMapEvent
@@ -8197,7 +8222,7 @@ _No keyword matches in this index._
 {"k":"BonusMapEvent","n":"BonusMapEvent","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 28. ChargeCycle
+### 30. ChargeCycle
 
 - Match score: `35`
 - `k`: ChargeCycle
@@ -8209,7 +8234,7 @@ _No keyword matches in this index._
 {"k":"ChargeCycle","n":"ChargeCycle","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 29. ChargedSparks
+### 31. ChargedSparks
 
 - Match score: `35`
 - `k`: ChargedSparks
@@ -8221,7 +8246,7 @@ _No keyword matches in this index._
 {"k":"ChargedSparks","n":"ChargedSparks","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 30. Charges
+### 32. Charges
 
 - Match score: `35`
 - `k`: Charges
@@ -8233,7 +8258,7 @@ _No keyword matches in this index._
 {"k":"Charges","n":"Charges","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 31. CheckpointMaps
+### 33. CheckpointMaps
 
 - Match score: `35`
 - `k`: CheckpointMaps
@@ -8245,7 +8270,7 @@ _No keyword matches in this index._
 {"k":"CheckpointMaps","n":"CheckpointMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 32. Cold
+### 34. Cold
 
 - Match score: `35`
 - `k`: Cold
@@ -8257,7 +8282,7 @@ _No keyword matches in this index._
 {"k":"Cold","n":"Cold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 33. ColdRune
+### 35. ColdRune
 
 - Match score: `35`
 - `k`: ColdRune
@@ -8269,7 +8294,7 @@ _No keyword matches in this index._
 {"k":"ColdRune","n":"ColdRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 34. Combo
+### 36. Combo
 
 - Match score: `35`
 - `k`: Combo
@@ -8281,7 +8306,7 @@ _No keyword matches in this index._
 {"k":"Combo","n":"Combo","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 35. ConquerorsDamageCold
+### 37. ConquerorsDamageCold
 
 - Match score: `35`
 - `k`: ConquerorsDamageCold
@@ -8293,7 +8318,7 @@ _No keyword matches in this index._
 {"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 36. ContainsMapBoss
+### 38. ContainsMapBoss
 
 - Match score: `35`
 - `k`: ContainsMapBoss
@@ -8305,7 +8330,7 @@ _No keyword matches in this index._
 {"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 37. ContainsUniqueMap
+### 39. ContainsUniqueMap
 
 - Match score: `35`
 - `k`: ContainsUniqueMap
@@ -8317,7 +8342,7 @@ _No keyword matches in this index._
 {"k":"ContainsUniqueMap","n":"ContainsUniqueMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 38. Conversion
+### 40. Conversion
 
 - Match score: `35`
 - `k`: Conversion
@@ -8329,7 +8354,7 @@ _No keyword matches in this index._
 {"k":"Conversion","n":"Conversion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 39. CooldownRecovery
+### 41. CooldownRecovery
 
 - Match score: `35`
 - `k`: CooldownRecovery
@@ -8341,7 +8366,7 @@ _No keyword matches in this index._
 {"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 40. CraftedJewelBlindOnHitWhileRubySapphireSocketed
+### 42. CraftedJewelBlindOnHitWhileRubySapphireSocketed
 
 - Match score: `35`
 - `k`: CraftedJewelBlindOnHitWhileRubySapphireSocketed
@@ -8353,7 +8378,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelBlindOnHitWhileRubySapphireSocketed","n":"CraftedJewelBlindOnHitWhileRubySapphireSocketed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 41. CraftedJewelRadiusChaosResistance
+### 43. CraftedJewelRadiusChaosResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusChaosResistance
@@ -8365,7 +8390,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 42. CraftedJewelRadiusExtraLargeSize
+### 44. CraftedJewelRadiusExtraLargeSize
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusExtraLargeSize
@@ -8377,7 +8402,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusExtraLargeSize","n":"CraftedJewelRadiusExtraLargeSize","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 43. CraftedJewelRadiusFireResistance
+### 45. CraftedJewelRadiusFireResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusFireResistance
@@ -8389,7 +8414,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 44. CraftedJewelRadiusLightningResistance
+### 46. CraftedJewelRadiusLightningResistance
 
 - Match score: `35`
 - `k`: CraftedJewelRadiusLightningResistance
@@ -8401,7 +8426,7 @@ _No keyword matches in this index._
 {"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 45. DeadlyMapBoss
+### 47. DeadlyMapBoss
 
 - Match score: `35`
 - `k`: DeadlyMapBoss
@@ -8413,7 +8438,7 @@ _No keyword matches in this index._
 {"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 46. DeliriumApexPredators
+### 48. DeliriumApexPredators
 
 - Match score: `35`
 - `k`: DeliriumApexPredators
@@ -8425,7 +8450,7 @@ _No keyword matches in this index._
 {"k":"DeliriumApexPredators","n":"DeliriumApexPredators","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 47. ESRecharge
+### 49. ESRecharge
 
 - Match score: `35`
 - `k`: ESRecharge
@@ -8437,7 +8462,7 @@ _No keyword matches in this index._
 {"k":"ESRecharge","n":"ESRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 48. ESRechargeRate
+### 50. ESRechargeRate
 
 - Match score: `35`
 - `k`: ESRechargeRate
@@ -8449,7 +8474,7 @@ _No keyword matches in this index._
 {"k":"ESRechargeRate","n":"ESRechargeRate","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 49. FasterESRechargeStart
+### 51. FasterESRechargeStart
 
 - Match score: `35`
 - `k`: FasterESRechargeStart
@@ -8461,7 +8486,7 @@ _No keyword matches in this index._
 {"k":"FasterESRechargeStart","n":"FasterESRechargeStart","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 50. FlaskChanceRechargeOnKill1
+### 52. FlaskChanceRechargeOnKill1
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill1
@@ -8473,7 +8498,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
 ```
 
-### 51. FlaskChanceRechargeOnKill1
+### 53. FlaskChanceRechargeOnKill1
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill1
@@ -8485,7 +8510,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
 ```
 
-### 52. FlaskChanceRechargeOnKill2
+### 54. FlaskChanceRechargeOnKill2
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill2
@@ -8497,7 +8522,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
 ```
 
-### 53. FlaskChanceRechargeOnKill2
+### 55. FlaskChanceRechargeOnKill2
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill2
@@ -8509,7 +8534,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
 ```
 
-### 54. FlaskChanceRechargeOnKill3
+### 56. FlaskChanceRechargeOnKill3
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill3
@@ -8521,7 +8546,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
 ```
 
-### 55. FlaskChanceRechargeOnKill3
+### 57. FlaskChanceRechargeOnKill3
 
 - Match score: `35`
 - `k`: FlaskChanceRechargeOnKill3
@@ -8533,7 +8558,7 @@ _No keyword matches in this index._
 {"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
 ```
 
-### 56. FlaskChargesAddedIncreasePercent1
+### 58. FlaskChargesAddedIncreasePercent1
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent1
@@ -8545,7 +8570,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 57. FlaskChargesAddedIncreasePercent1
+### 59. FlaskChargesAddedIncreasePercent1
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent1
@@ -8557,7 +8582,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 58. FlaskChargesAddedIncreasePercent2_
+### 60. FlaskChargesAddedIncreasePercent2_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent2_
@@ -8569,7 +8594,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":13}
 ```
 
-### 59. FlaskChargesAddedIncreasePercent2_
+### 61. FlaskChargesAddedIncreasePercent2_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent2_
@@ -8581,7 +8606,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
 ```
 
-### 60. FlaskChargesAddedIncreasePercent3_
+### 62. FlaskChargesAddedIncreasePercent3_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent3_
@@ -8593,7 +8618,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":33}
 ```
 
-### 61. FlaskChargesAddedIncreasePercent3_
+### 63. FlaskChargesAddedIncreasePercent3_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent3_
@@ -8605,7 +8630,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":33}
 ```
 
-### 62. FlaskChargesAddedIncreasePercent4_
+### 64. FlaskChargesAddedIncreasePercent4_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent4_
@@ -8617,7 +8642,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
 ```
 
-### 63. FlaskChargesAddedIncreasePercent4_
+### 65. FlaskChargesAddedIncreasePercent4_
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent4_
@@ -8629,7 +8654,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":48}
 ```
 
-### 64. FlaskChargesAddedIncreasePercent5__
+### 66. FlaskChargesAddedIncreasePercent5__
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent5__
@@ -8641,7 +8666,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":63}
 ```
 
-### 65. FlaskChargesAddedIncreasePercent5__
+### 67. FlaskChargesAddedIncreasePercent5__
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent5__
@@ -8653,7 +8678,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
 ```
 
-### 66. FlaskChargesAddedIncreasePercent6
+### 68. FlaskChargesAddedIncreasePercent6
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent6
@@ -8665,7 +8690,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":82}
 ```
 
-### 67. FlaskChargesAddedIncreasePercent6
+### 69. FlaskChargesAddedIncreasePercent6
 
 - Match score: `35`
 - `k`: FlaskChargesAddedIncreasePercent6
@@ -8677,7 +8702,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
 ```
 
-### 68. FlaskChargesUsed1
+### 70. FlaskChargesUsed1
 
 - Match score: `35`
 - `k`: FlaskChargesUsed1
@@ -8689,7 +8714,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 69. FlaskChargesUsed1
+### 71. FlaskChargesUsed1
 
 - Match score: `35`
 - `k`: FlaskChargesUsed1
@@ -8701,7 +8726,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 70. FlaskChargesUsed2
+### 72. FlaskChargesUsed2
 
 - Match score: `35`
 - `k`: FlaskChargesUsed2
@@ -8713,7 +8738,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
 ```
 
-### 71. FlaskChargesUsed2
+### 73. FlaskChargesUsed2
 
 - Match score: `35`
 - `k`: FlaskChargesUsed2
@@ -8725,7 +8750,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":14}
 ```
 
-### 72. FlaskChargesUsed3__
+### 74. FlaskChargesUsed3__
 
 - Match score: `35`
 - `k`: FlaskChargesUsed3__
@@ -8737,7 +8762,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":34}
 ```
 
-### 73. FlaskChargesUsed3__
+### 75. FlaskChargesUsed3__
 
 - Match score: `35`
 - `k`: FlaskChargesUsed3__
@@ -8749,7 +8774,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
 ```
 
-### 74. FlaskChargesUsed4__
+### 76. FlaskChargesUsed4__
 
 - Match score: `35`
 - `k`: FlaskChargesUsed4__
@@ -8761,7 +8786,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":49}
 ```
 
-### 75. FlaskChargesUsed4__
+### 77. FlaskChargesUsed4__
 
 - Match score: `35`
 - `k`: FlaskChargesUsed4__
@@ -8773,7 +8798,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":49}
 ```
 
-### 76. FlaskChargesUsed5
+### 78. FlaskChargesUsed5
 
 - Match score: `35`
 - `k`: FlaskChargesUsed5
@@ -8785,7 +8810,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":64}
 ```
 
-### 77. FlaskChargesUsed5
+### 79. FlaskChargesUsed5
 
 - Match score: `35`
 - `k`: FlaskChargesUsed5
@@ -8797,7 +8822,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 78. FlaskChargesUsed6
+### 80. FlaskChargesUsed6
 
 - Match score: `35`
 - `k`: FlaskChargesUsed6
@@ -8809,7 +8834,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":83}
 ```
 
-### 79. FlaskChargesUsed6
+### 81. FlaskChargesUsed6
 
 - Match score: `35`
 - `k`: FlaskChargesUsed6
@@ -8821,7 +8846,7 @@ _No keyword matches in this index._
 {"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
 ```
 
-### 80. FlaskExtraCharges1
+### 82. FlaskExtraCharges1
 
 - Match score: `35`
 - `k`: FlaskExtraCharges1
@@ -8833,7 +8858,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
 ```
 
-### 81. FlaskExtraCharges1
+### 83. FlaskExtraCharges1
 
 - Match score: `35`
 - `k`: FlaskExtraCharges1
@@ -8845,7 +8870,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 82. FlaskExtraCharges2__
+### 84. FlaskExtraCharges2__
 
 - Match score: `35`
 - `k`: FlaskExtraCharges2__
@@ -8857,7 +8882,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":12}
 ```
 
-### 83. FlaskExtraCharges2__
+### 85. FlaskExtraCharges2__
 
 - Match score: `35`
 - `k`: FlaskExtraCharges2__
@@ -8869,7 +8894,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":12}
 ```
 
-### 84. FlaskExtraCharges3_
+### 86. FlaskExtraCharges3_
 
 - Match score: `35`
 - `k`: FlaskExtraCharges3_
@@ -8881,7 +8906,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":32}
 ```
 
-### 85. FlaskExtraCharges3_
+### 87. FlaskExtraCharges3_
 
 - Match score: `35`
 - `k`: FlaskExtraCharges3_
@@ -8893,7 +8918,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":32}
 ```
 
-### 86. FlaskExtraCharges4__
+### 88. FlaskExtraCharges4__
 
 - Match score: `35`
 - `k`: FlaskExtraCharges4__
@@ -8905,7 +8930,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
 ```
 
-### 87. FlaskExtraCharges4__
+### 89. FlaskExtraCharges4__
 
 - Match score: `35`
 - `k`: FlaskExtraCharges4__
@@ -8917,7 +8942,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
 ```
 
-### 88. FlaskExtraCharges5
+### 90. FlaskExtraCharges5
 
 - Match score: `35`
 - `k`: FlaskExtraCharges5
@@ -8929,7 +8954,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":62}
 ```
 
-### 89. FlaskExtraCharges5
+### 91. FlaskExtraCharges5
 
 - Match score: `35`
 - `k`: FlaskExtraCharges5
@@ -8941,7 +8966,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":62}
 ```
 
-### 90. FlaskExtraCharges6
+### 92. FlaskExtraCharges6
 
 - Match score: `35`
 - `k`: FlaskExtraCharges6
@@ -8953,7 +8978,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":81}
 ```
 
-### 91. FlaskExtraCharges6
+### 93. FlaskExtraCharges6
 
 - Match score: `35`
 - `k`: FlaskExtraCharges6
@@ -8965,7 +8990,7 @@ _No keyword matches in this index._
 {"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
 ```
 
-### 92. FlaskFillChargesPerMinute1
+### 94. FlaskFillChargesPerMinute1
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute1
@@ -8977,7 +9002,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
 ```
 
-### 93. FlaskFillChargesPerMinute1
+### 95. FlaskFillChargesPerMinute1
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute1
@@ -8989,7 +9014,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
 ```
 
-### 94. FlaskFillChargesPerMinute2
+### 96. FlaskFillChargesPerMinute2
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute2
@@ -9001,7 +9026,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
 ```
 
-### 95. FlaskFillChargesPerMinute2
+### 97. FlaskFillChargesPerMinute2
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute2
@@ -9013,7 +9038,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
 ```
 
-### 96. FlaskFillChargesPerMinute3
+### 98. FlaskFillChargesPerMinute3
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute3
@@ -9025,7 +9050,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
 ```
 
-### 97. FlaskFillChargesPerMinute3
+### 99. FlaskFillChargesPerMinute3
 
 - Match score: `35`
 - `k`: FlaskFillChargesPerMinute3
@@ -9037,7 +9062,7 @@ _No keyword matches in this index._
 {"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
 ```
 
-### 98. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+### 100. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
 
 - Match score: `35`
 - `k`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
@@ -9049,7 +9074,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","n":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 99. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+### 101. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
 
 - Match score: `35`
 - `k`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
@@ -9061,7 +9086,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 100. GenesisTreeRingMinionCooldownRecoveryCrafted
+### 102. GenesisTreeRingMinionCooldownRecoveryCrafted
 
 - Match score: `35`
 - `k`: GenesisTreeRingMinionCooldownRecoveryCrafted
@@ -9073,7 +9098,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeRingMinionCooldownRecoveryCrafted","n":"GenesisTreeRingMinionCooldownRecoveryCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 101. GenesisTreeRingSpellDamageAsExtraColdCrafted
+### 103. GenesisTreeRingSpellDamageAsExtraColdCrafted
 
 - Match score: `35`
 - `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
@@ -9085,7 +9110,7 @@ _No keyword matches in this index._
 {"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 102. GreaterEssenceCold
+### 104. GreaterEssenceCold
 
 - Match score: `35`
 - `k`: GreaterEssenceCold
@@ -9097,7 +9122,7 @@ _No keyword matches in this index._
 {"k":"GreaterEssenceCold","n":"GreaterEssenceCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 103. GreaterEssenceColdResist
+### 105. GreaterEssenceColdResist
 
 - Match score: `35`
 - `k`: GreaterEssenceColdResist
@@ -9109,7 +9134,7 @@ _No keyword matches in this index._
 {"k":"GreaterEssenceColdResist","n":"GreaterEssenceColdResist","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 104. HiddenMaps
+### 106. HiddenMaps
 
 - Match score: `35`
 - `k`: HiddenMaps
@@ -9121,7 +9146,7 @@ _No keyword matches in this index._
 {"k":"HiddenMaps","n":"HiddenMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 105. InvadedCityMap
+### 107. InvadedCityMap
 
 - Match score: `35`
 - `k`: InvadedCityMap
@@ -9133,7 +9158,7 @@ _No keyword matches in this index._
 {"k":"InvadedCityMap","n":"InvadedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 106. JewelAreaofEffect
+### 108. JewelAreaofEffect
 
 - Match score: `35`
 - `k`: JewelAreaofEffect
@@ -9145,7 +9170,7 @@ _No keyword matches in this index._
 {"k":"JewelAreaofEffect","n":"JewelAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 107. JewelBannerArea
+### 109. JewelBannerArea
 
 - Match score: `35`
 - `k`: JewelBannerArea
@@ -9157,7 +9182,7 @@ _No keyword matches in this index._
 {"k":"JewelBannerArea","n":"JewelBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 108. JewelBlindEffect
+### 110. JewelBlindEffect
 
 - Match score: `35`
 - `k`: JewelBlindEffect
@@ -9169,7 +9194,7 @@ _No keyword matches in this index._
 {"k":"JewelBlindEffect","n":"JewelBlindEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 109. JewelBlindonHit
+### 111. JewelBlindonHit
 
 - Match score: `35`
 - `k`: JewelBlindonHit
@@ -9181,7 +9206,7 @@ _No keyword matches in this index._
 {"k":"JewelBlindonHit","n":"JewelBlindonHit","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 110. JewelCharmChargesGained
+### 112. JewelCharmChargesGained
 
 - Match score: `35`
 - `k`: JewelCharmChargesGained
@@ -9193,7 +9218,7 @@ _No keyword matches in this index._
 {"k":"JewelCharmChargesGained","n":"JewelCharmChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 111. JewelColdDamage
+### 113. JewelColdDamage
 
 - Match score: `35`
 - `k`: JewelColdDamage
@@ -9205,7 +9230,7 @@ _No keyword matches in this index._
 {"k":"JewelColdDamage","n":"JewelColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 112. JewelColdPenetration
+### 114. JewelColdPenetration
 
 - Match score: `35`
 - `k`: JewelColdPenetration
@@ -9217,7 +9242,7 @@ _No keyword matches in this index._
 {"k":"JewelColdPenetration","n":"JewelColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 113. JewelCooldownSpeed
+### 115. JewelCooldownSpeed
 
 - Match score: `35`
 - `k`: JewelCooldownSpeed
@@ -9229,7 +9254,7 @@ _No keyword matches in this index._
 {"k":"JewelCooldownSpeed","n":"JewelCooldownSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 114. JewelCurseArea
+### 116. JewelCurseArea
 
 - Match score: `35`
 - `k`: JewelCurseArea
@@ -9241,7 +9266,7 @@ _No keyword matches in this index._
 {"k":"JewelCurseArea","n":"JewelCurseArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 115. JewelEnergyShieldRecharge
+### 117. JewelEnergyShieldRecharge
 
 - Match score: `35`
 - `k`: JewelEnergyShieldRecharge
@@ -9253,7 +9278,7 @@ _No keyword matches in this index._
 {"k":"JewelEnergyShieldRecharge","n":"JewelEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 116. JewelFlaskChargesGained
+### 118. JewelFlaskChargesGained
 
 - Match score: `35`
 - `k`: JewelFlaskChargesGained
@@ -9265,7 +9290,7 @@ _No keyword matches in this index._
 {"k":"JewelFlaskChargesGained","n":"JewelFlaskChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
-### 117. JewelleryQualityCold
+### 119. JewelleryQualityCold
 
 - Match score: `35`
 - `k`: JewelleryQualityCold
@@ -9277,7 +9302,7 @@ _No keyword matches in this index._
 {"k":"JewelleryQualityCold","n":"JewelleryQualityCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 118. JewelLifeFlaskChargeGen
+### 120. JewelLifeFlaskChargeGen
 
 - Match score: `35`
 - `k`: JewelLifeFlaskChargeGen
@@ -9287,30 +9312,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"JewelLifeFlaskChargeGen","n":"JewelLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 119. JewelManaFlaskChargeGen
-
-- Match score: `35`
-- `k`: JewelManaFlaskChargeGen
-- `n`: JewelManaFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelManaFlaskChargeGen","n":"JewelManaFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 120. JewelMaximumColdResistance
-
-- Match score: `35`
-- `k`: JewelMaximumColdResistance
-- `n`: JewelMaximumColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMaximumColdResistance","n":"JewelMaximumColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
 ```
 
 ## Index match summary
