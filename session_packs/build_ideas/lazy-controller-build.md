@@ -1,6 +1,6 @@
 # Build Idea Pack — Lazy Controller-Friendly Build
 
-- Generated UTC: `2026-12-16T19:55:14+00:00`
+- Generated UTC: `2026-12-17T16:31:20+00:00`
 - Idea slug: `lazy-controller-build`
 - Purpose: Find low-button, low-aim, PS5-friendly builds with high clear reliability and safe bossing.
 - Keywords: `controller, ps5, persistent, aura, herald, minion, totem, trigger, auto, duration, area, aoe, nearby, radius, nova, chain, projectile, slam, strike, movement, cooldown, spirit, reservation, defense, recovery, map, boss`
@@ -9213,7 +9213,19 @@ _No keyword matches in this index._
 {"k":"EmpoweredMonsterMinions","n":"EmpoweredMonsterMinions","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 102. FinalStrike
+### 102. EviscerateAdditionalStrikes
+
+- Match score: `35`
+- `k`: EviscerateAdditionalStrikes
+- `n`: EviscerateAdditionalStrikes
+- `cat`: repoe_keywords
+- `src`: repoe_poe2/keywords.json
+
+```json
+{"k":"EviscerateAdditionalStrikes","n":"EviscerateAdditionalStrikes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+```
+
+### 103. FinalStrike
 
 - Match score: `35`
 - `k`: FinalStrike
@@ -9225,7 +9237,7 @@ _No keyword matches in this index._
 {"k":"FinalStrike","n":"FinalStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 103. FlaskFullInstantRecovery1
+### 104. FlaskFullInstantRecovery1
 
 - Match score: `35`
 - `k`: FlaskFullInstantRecovery1
@@ -9237,7 +9249,7 @@ _No keyword matches in this index._
 {"k":"FlaskFullInstantRecovery1","n":"FlaskFullInstantRecovery1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":42}
 ```
 
-### 104. FlaskHealsMinions1
+### 105. FlaskHealsMinions1
 
 - Match score: `35`
 - `k`: FlaskHealsMinions1
@@ -9249,7 +9261,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions1","n":"FlaskHealsMinions1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":10}
 ```
 
-### 105. FlaskHealsMinions2
+### 106. FlaskHealsMinions2
 
 - Match score: `35`
 - `k`: FlaskHealsMinions2
@@ -9261,7 +9273,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions2","n":"FlaskHealsMinions2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":28}
 ```
 
-### 106. FlaskHealsMinions3
+### 107. FlaskHealsMinions3
 
 - Match score: `35`
 - `k`: FlaskHealsMinions3
@@ -9273,7 +9285,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions3","n":"FlaskHealsMinions3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
 ```
 
-### 107. FlaskHealsMinions4____
+### 108. FlaskHealsMinions4____
 
 - Match score: `35`
 - `k`: FlaskHealsMinions4____
@@ -9285,7 +9297,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions4____","n":"FlaskHealsMinions4____","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
 ```
 
-### 108. FlaskHealsMinions5
+### 109. FlaskHealsMinions5
 
 - Match score: `35`
 - `k`: FlaskHealsMinions5
@@ -9297,7 +9309,7 @@ _No keyword matches in this index._
 {"k":"FlaskHealsMinions5","n":"FlaskHealsMinions5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
 ```
 
-### 109. FlaskIncreasedRecoveryAmount1
+### 110. FlaskIncreasedRecoveryAmount1
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount1
@@ -9309,7 +9321,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount1","n":"FlaskIncreasedRecoveryAmount1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
 ```
 
-### 110. FlaskIncreasedRecoveryAmount2_
+### 111. FlaskIncreasedRecoveryAmount2_
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount2_
@@ -9321,7 +9333,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount2_","n":"FlaskIncreasedRecoveryAmount2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":11}
 ```
 
-### 111. FlaskIncreasedRecoveryAmount3
+### 112. FlaskIncreasedRecoveryAmount3
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount3
@@ -9333,7 +9345,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount3","n":"FlaskIncreasedRecoveryAmount3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":23}
 ```
 
-### 112. FlaskIncreasedRecoveryAmount4
+### 113. FlaskIncreasedRecoveryAmount4
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount4
@@ -9345,7 +9357,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount4","n":"FlaskIncreasedRecoveryAmount4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
 ```
 
-### 113. FlaskIncreasedRecoveryAmount5
+### 114. FlaskIncreasedRecoveryAmount5
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount5
@@ -9357,7 +9369,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount5","n":"FlaskIncreasedRecoveryAmount5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
 ```
 
-### 114. FlaskIncreasedRecoveryAmount6
+### 115. FlaskIncreasedRecoveryAmount6
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount6
@@ -9369,7 +9381,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount6","n":"FlaskIncreasedRecoveryAmount6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":56}
 ```
 
-### 115. FlaskIncreasedRecoveryAmount7
+### 116. FlaskIncreasedRecoveryAmount7
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount7
@@ -9381,7 +9393,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount7","n":"FlaskIncreasedRecoveryAmount7","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":67}
 ```
 
-### 116. FlaskIncreasedRecoveryAmount8
+### 117. FlaskIncreasedRecoveryAmount8
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryAmount8
@@ -9393,7 +9405,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryAmount8","n":"FlaskIncreasedRecoveryAmount8","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
 ```
 
-### 117. FlaskIncreasedRecoveryOnLowLife1
+### 118. FlaskIncreasedRecoveryOnLowLife1
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife1
@@ -9405,7 +9417,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
 ```
 
-### 118. FlaskIncreasedRecoveryOnLowLife2_
+### 119. FlaskIncreasedRecoveryOnLowLife2_
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife2_
@@ -9417,7 +9429,7 @@ _No keyword matches in this index._
 {"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
 ```
 
-### 119. FlaskIncreasedRecoveryOnLowLife3
+### 120. FlaskIncreasedRecoveryOnLowLife3
 
 - Match score: `35`
 - `k`: FlaskIncreasedRecoveryOnLowLife3
@@ -9427,18 +9439,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
-```
-
-### 120. FlaskIncreasedRecoveryOnLowLife4
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowLife4
-- `n`: FlaskIncreasedRecoveryOnLowLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
 ```
 
 ## Index match summary

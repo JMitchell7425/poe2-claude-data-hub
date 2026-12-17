@@ -1,6 +1,6 @@
 # Build Idea Pack — Ranged Projectile Build
 
-- Generated UTC: `2026-12-16T19:55:15+00:00`
+- Generated UTC: `2026-12-17T16:31:22+00:00`
 - Idea slug: `ranged-projectile-build`
 - Purpose: Engineer a ranged projectile build with high clear coverage and strong boss scaling.
 - Keywords: `projectile, bow, crossbow, wand, ranged, chain, fork, pierce, multiple projectiles, reload, grenade, bolt, arrow, attack, critical, crit, poison, shock, freeze, ignite, area, clear, boss, deadeye, mercenary, witchhunter`
@@ -7473,23 +7473,7 @@ _No keyword matches in this index._
 {"k":"UniqueInactiveCrossbowAmmoOverload1","n":"UniqueInactiveCrossbowAmmoOverload1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"inactive_crossbow_ammo_skills_overload_a_bolt_every_X_ms","max":1000,"min":1000}],"domain":"item","gen":"unique","lvl":65}
 ```
 
-### 89. UniquePoisonOnCrit1
-
-- Match score: `80`
-- `k`: UniquePoisonOnCrit1
-- `n`: UniquePoisonOnCrit1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"poison_on_critical_strike","max":1,"min":1}]
-
-```json
-{"k":"UniquePoisonOnCrit1","n":"UniquePoisonOnCrit1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"poison_on_critical_strike","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 90. UniqueProjectilesReturnIfPiercedArmourBroken1
+### 89. UniqueProjectilesReturnIfPiercedArmourBroken1
 
 - Match score: `80`
 - `k`: UniqueProjectilesReturnIfPiercedArmourBroken1
@@ -7505,7 +7489,7 @@ _No keyword matches in this index._
 {"k":"UniqueProjectilesReturnIfPiercedArmourBroken1","n":"UniqueProjectilesReturnIfPiercedArmourBroken1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrow_projectiles_return_if_they_have_pierced_a_fully_armour_broken_target","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 91. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+### 90. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
@@ -7531,7 +7515,7 @@ _No keyword matches in this index._
 {"k":"ExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 92. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+### 91. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
 <font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
@@ -7557,7 +7541,7 @@ _No keyword matches in this index._
 {"k":"ExpeditionMonsterModRunePrismaticPower","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<font:'fontin'>{<italic>{<rgb(110,87,66)>{Monsters gain:}}}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":30,"min":30},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":20,"min":20},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 93. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
+### 92. <<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}
 <rgb(135,134,253)>{All Damage can Shock}
 <rgb(135,134,253)>{All Damage can Chill}
 <rgb(135,134,253)>{All Damage can Ignite}
@@ -7581,7 +7565,7 @@ _No keyword matches in this index._
 {"k":"PlayerExpeditionMonsterModRunePrismatic","n":"<<ExpedRunePrismatic>><rgb(219,217,206)>{Prismatic Rune}\r\n<rgb(135,134,253)>{All Damage can Shock}\r\n<rgb(135,134,253)>{All Damage can Chill}\r\n<rgb(135,134,253)>{All Damage can Ignite}\r\n<rgb(135,134,253)>{Increased Elemental Resistances}","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_resist_all_elements_%","max":15,"min":15},{"id":"non_skill_base_all_damage_%_to_gain_as_random_element","max":0,"min":0},{"id":"all_damage_can_chill","max":1,"min":1},{"id":"all_damage_can_shock","max":1,"min":1},{"id":"all_damage_can_ignite","max":1,"min":1}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 94. AdditionalArrowPierceImplicitQuiver12_
+### 93. AdditionalArrowPierceImplicitQuiver12_
 
 - Match score: `70`
 - `k`: AdditionalArrowPierceImplicitQuiver12_
@@ -7597,7 +7581,7 @@ _No keyword matches in this index._
 {"k":"AdditionalArrowPierceImplicitQuiver12_","n":"AdditionalArrowPierceImplicitQuiver12_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrow_base_number_of_targets_to_pierce","max":1,"min":1}],"domain":"item","gen":"unique","lvl":45}
 ```
 
-### 95. AdditionalArrowPierceImplicitQuiver5New
+### 94. AdditionalArrowPierceImplicitQuiver5New
 
 - Match score: `70`
 - `k`: AdditionalArrowPierceImplicitQuiver5New
@@ -7613,7 +7597,7 @@ _No keyword matches in this index._
 {"k":"AdditionalArrowPierceImplicitQuiver5New","n":"AdditionalArrowPierceImplicitQuiver5New","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrow_base_number_of_targets_to_pierce","max":1,"min":1}],"domain":"item","gen":"unique","lvl":32}
 ```
 
-### 96. AdditionalCriticalStrikeChancePerPowerChargeUnique__1
+### 95. AdditionalCriticalStrikeChancePerPowerChargeUnique__1
 
 - Match score: `70`
 - `k`: AdditionalCriticalStrikeChancePerPowerChargeUnique__1
@@ -7629,7 +7613,7 @@ _No keyword matches in this index._
 {"k":"AdditionalCriticalStrikeChancePerPowerChargeUnique__1","n":"AdditionalCriticalStrikeChancePerPowerChargeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"additional_critical_strike_chance_per_power_charge_permyriad","max":30,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 97. AlloyAttackAreaOfEffect1
+### 96. AlloyAttackAreaOfEffect1
 
 - Match score: `70`
 - `k`: AlloyAttackAreaOfEffect1
@@ -7641,7 +7625,7 @@ _No keyword matches in this index._
 {"k":"AlloyAttackAreaOfEffect1","n":"AlloyAttackAreaOfEffect1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":45}
 ```
 
-### 98. AlwaysCritShockedEnemiesUnique__1
+### 97. AlwaysCritShockedEnemiesUnique__1
 
 - Match score: `70`
 - `k`: AlwaysCritShockedEnemiesUnique__1
@@ -7657,7 +7641,7 @@ _No keyword matches in this index._
 {"k":"AlwaysCritShockedEnemiesUnique__1","n":"AlwaysCritShockedEnemiesUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"always_crit_shocked_enemies","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 99. ArrowDamageAgainstPiercedTargetsUnique__1
+### 98. ArrowDamageAgainstPiercedTargetsUnique__1
 
 - Match score: `70`
 - `k`: ArrowDamageAgainstPiercedTargetsUnique__1
@@ -7673,7 +7657,7 @@ _No keyword matches in this index._
 {"k":"ArrowDamageAgainstPiercedTargetsUnique__1","n":"ArrowDamageAgainstPiercedTargetsUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrow_damage_+%_vs_pierced_targets","max":50,"min":50}],"domain":"item","gen":"unique","lvl":45}
 ```
 
-### 100. ArrowPierceChance1
+### 99. ArrowPierceChance1
 
 - Match score: `70`
 - `k`: ArrowPierceChance1
@@ -7685,7 +7669,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceChance1","n":"ArrowPierceChance1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":11}
 ```
 
-### 101. ArrowPierceChance2
+### 100. ArrowPierceChance2
 
 - Match score: `70`
 - `k`: ArrowPierceChance2
@@ -7697,7 +7681,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceChance2","n":"ArrowPierceChance2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":26}
 ```
 
-### 102. ArrowPierceChance3
+### 101. ArrowPierceChance3
 
 - Match score: `70`
 - `k`: ArrowPierceChance3
@@ -7709,7 +7693,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceChance3","n":"ArrowPierceChance3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":44}
 ```
 
-### 103. ArrowPierceChance4
+### 102. ArrowPierceChance4
 
 - Match score: `70`
 - `k`: ArrowPierceChance4
@@ -7721,7 +7705,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceChance4","n":"ArrowPierceChance4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":61}
 ```
 
-### 104. ArrowPierceChance5
+### 103. ArrowPierceChance5
 
 - Match score: `70`
 - `k`: ArrowPierceChance5
@@ -7733,7 +7717,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceChance5","n":"ArrowPierceChance5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":77}
 ```
 
-### 105. ArrowPierceEssence1
+### 104. ArrowPierceEssence1
 
 - Match score: `70`
 - `k`: ArrowPierceEssence1
@@ -7749,7 +7733,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceEssence1","n":"ArrowPierceEssence1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrows_pierce_1_additional_target_per_10_stat_value","max":10,"min":10}],"domain":"item","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 106. ArrowPierceImplicitQuiver12
+### 105. ArrowPierceImplicitQuiver12
 
 - Match score: `70`
 - `k`: ArrowPierceImplicitQuiver12
@@ -7765,7 +7749,7 @@ _No keyword matches in this index._
 {"k":"ArrowPierceImplicitQuiver12","n":"ArrowPierceImplicitQuiver12","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrows_pierce_1_additional_target_per_10_stat_value","max":10,"min":10}],"domain":"item","gen":"unique","lvl":45}
 ```
 
-### 107. ArrowsThatPierceCauseBleedingUnique__1
+### 106. ArrowsThatPierceCauseBleedingUnique__1
 
 - Match score: `70`
 - `k`: ArrowsThatPierceCauseBleedingUnique__1
@@ -7781,7 +7765,7 @@ _No keyword matches in this index._
 {"k":"ArrowsThatPierceCauseBleedingUnique__1","n":"ArrowsThatPierceCauseBleedingUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arrows_that_pierce_chance_to_bleed_25%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 108. AssassinCoinPrefixCriticalStrikeChance1
+### 107. AssassinCoinPrefixCriticalStrikeChance1
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixCriticalStrikeChance1
@@ -7797,7 +7781,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixCriticalStrikeChance1","n":"AssassinCoinPrefixCriticalStrikeChance1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":12,"min":6}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 109. AssassinCoinPrefixCriticalStrikeChance2
+### 108. AssassinCoinPrefixCriticalStrikeChance2
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixCriticalStrikeChance2
@@ -7813,7 +7797,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixCriticalStrikeChance2","n":"AssassinCoinPrefixCriticalStrikeChance2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":20,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 110. AssassinCoinPrefixCriticalStrikeMultiplier1
+### 109. AssassinCoinPrefixCriticalStrikeMultiplier1
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixCriticalStrikeMultiplier1
@@ -7829,7 +7813,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixCriticalStrikeMultiplier1","n":"AssassinCoinPrefixCriticalStrikeMultiplier1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":20,"min":12}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 111. AssassinCoinPrefixCriticalStrikeMultiplier2
+### 110. AssassinCoinPrefixCriticalStrikeMultiplier2
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixCriticalStrikeMultiplier2
@@ -7845,7 +7829,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixCriticalStrikeMultiplier2","n":"AssassinCoinPrefixCriticalStrikeMultiplier2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_critical_strike_multiplier_+","max":28,"min":18}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 112. AttackAdditionalProjectilesUnique__1
+### 111. AttackAdditionalProjectilesUnique__1
 
 - Match score: `70`
 - `k`: AttackAdditionalProjectilesUnique__1
@@ -7861,7 +7845,7 @@ _No keyword matches in this index._
 {"k":"AttackAdditionalProjectilesUnique__1","n":"AttackAdditionalProjectilesUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attacks_number_of_additional_projectiles","max":2,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 113. AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1
+### 112. AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1
 
 - Match score: `70`
 - `k`: AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1
@@ -7877,7 +7861,7 @@ _No keyword matches in this index._
 {"k":"AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1","n":"AttackDamageManaLeechAgainstPoisonedEnemiesUnique_1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 114. AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2
+### 113. AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2
 
 - Match score: `70`
 - `k`: AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2
@@ -7893,7 +7877,7 @@ _No keyword matches in this index._
 {"k":"AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2","n":"AttackDamageManaLeechAgainstPoisonedEnemiesUnique_2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":50,"min":50}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 115. AttacksChainInMainHandUnique__1
+### 114. AttacksChainInMainHandUnique__1
 
 - Match score: `70`
 - `k`: AttacksChainInMainHandUnique__1
@@ -7909,7 +7893,7 @@ _No keyword matches in this index._
 {"k":"AttacksChainInMainHandUnique__1","n":"AttacksChainInMainHandUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attacks_num_of_additional_chains_when_in_main_hand","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 116. AttacksExtraProjectileInOffHandUnique__1
+### 115. AttacksExtraProjectileInOffHandUnique__1
 
 - Match score: `70`
 - `k`: AttacksExtraProjectileInOffHandUnique__1
@@ -7925,7 +7909,7 @@ _No keyword matches in this index._
 {"k":"AttacksExtraProjectileInOffHandUnique__1","n":"AttacksExtraProjectileInOffHandUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attacks_number_of_additional_projectiles_when_in_off_hand","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 117. AttacksShockAsIfDealingMoreDamageUnique__2
+### 116. AttacksShockAsIfDealingMoreDamageUnique__2
 
 - Match score: `70`
 - `k`: AttacksShockAsIfDealingMoreDamageUnique__2
@@ -7941,7 +7925,7 @@ _No keyword matches in this index._
 {"k":"AttacksShockAsIfDealingMoreDamageUnique__2","n":"AttacksShockAsIfDealingMoreDamageUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_hits_with_this_weapon_shock_as_though_damage_+%_final","max":300,"min":300}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 118. BaseUnarmedCriticalStrikeChanceUnique__1
+### 117. BaseUnarmedCriticalStrikeChanceUnique__1
 
 - Match score: `70`
 - `k`: BaseUnarmedCriticalStrikeChanceUnique__1
@@ -7957,7 +7941,7 @@ _No keyword matches in this index._
 {"k":"BaseUnarmedCriticalStrikeChanceUnique__1","n":"BaseUnarmedCriticalStrikeChanceUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_melee_critical_strike_chance_while_unarmed_%","max":700,"min":700}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 119. BaseUnarmedCriticalStrikeChanceUnique__2
+### 118. BaseUnarmedCriticalStrikeChanceUnique__2
 
 - Match score: `70`
 - `k`: BaseUnarmedCriticalStrikeChanceUnique__2
@@ -7973,7 +7957,7 @@ _No keyword matches in this index._
 {"k":"BaseUnarmedCriticalStrikeChanceUnique__2","n":"BaseUnarmedCriticalStrikeChanceUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_melee_critical_strike_chance_while_unarmed_%","max":110,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 120. BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
+### 119. BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
 
 - Match score: `70`
 - `k`: BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy
@@ -7987,6 +7971,22 @@ _No keyword matches in this index._
 
 ```json
 {"k":"BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy","n":"BetrayalUpgradeMonsterCriticalStrikeChanceAndAccuracy","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"critical_strike_chance_+%","max":300,"min":300},{"id":"base_critical_strike_multiplier_+","max":25,"min":25},{"id":"accuracy_rating_+%","max":40,"min":40}],"domain":"monster","gen":"unique","lvl":1}
+```
+
+### 120. BleedOnMeleeCriticalStrikeUnique__1
+
+- Match score: `70`
+- `k`: BleedOnMeleeCriticalStrikeUnique__1
+- `n`: BleedOnMeleeCriticalStrikeUnique__1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 1
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"local_chance_to_bleed_on_crit_50%","max":1,"min":1}]
+
+```json
+{"k":"BleedOnMeleeCriticalStrikeUnique__1","n":"BleedOnMeleeCriticalStrikeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_chance_to_bleed_on_crit_50%","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
 ## Rune mods
