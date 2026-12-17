@@ -1,6 +1,6 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-16T19:54:50+00:00`
+- Generated UTC: `2026-12-17T16:30:53+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
@@ -8,18 +8,18 @@
 | Status | File | Records | Size | Source |
 |---|---|---:|---:|---|
 | OK | `sources/ggg/passive_tree_data.json` | 10 | 5,332,408 | https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json |
-| OK | `sources/repoe_poe2/skill_gems.json` | 1,492 | 1,748,810 | https://repoe-fork.github.io/poe2/skill_gems.json |
-| OK | `sources/repoe_poe2/skills.json` | 9,963 | 36,819,665 | https://repoe-fork.github.io/poe2/skills.json |
+| OK | `sources/repoe_poe2/skill_gems.json` | 1,492 | 1,758,806 | https://repoe-fork.github.io/poe2/skill_gems.json |
+| OK | `sources/repoe_poe2/skills.json` | 9,976 | 36,869,486 | https://repoe-fork.github.io/poe2/skills.json |
 | OK | `sources/repoe_poe2/gem_tags.json` | 72 | 1,883 | https://repoe-fork.github.io/poe2/gem_tags.json |
 | OK | `sources/repoe_poe2/active_skill_types.json` | 320 | 6,982 | https://repoe-fork.github.io/poe2/active_skill_types.json |
 | OK | `sources/repoe_poe2/cost_types.json` | 18 | 1,769 | https://repoe-fork.github.io/poe2/cost_types.json |
-| OK | `sources/repoe_poe2/keywords.json` | 1,171 | 310,994 | https://repoe-fork.github.io/poe2/keywords.json |
-| OK | `sources/repoe_poe2/base_items.json` | 5,921 | 8,855,847 | https://repoe-fork.github.io/poe2/base_items.json |
+| OK | `sources/repoe_poe2/keywords.json` | 1,174 | 311,963 | https://repoe-fork.github.io/poe2/keywords.json |
+| OK | `sources/repoe_poe2/base_items.json` | 5,921 | 8,855,833 | https://repoe-fork.github.io/poe2/base_items.json |
 | OK | `sources/repoe_poe2/item_classes.json` | 124 | 16,808 | https://repoe-fork.github.io/poe2/item_classes.json |
 | OK | `sources/repoe_poe2/tags.json` | 1,364 | 29,690 | https://repoe-fork.github.io/poe2/tags.json |
 | OK | `sources/repoe_poe2/tag_details.json` | 1,364 | 102,111 | https://repoe-fork.github.io/poe2/tag_details.json |
-| OK | `sources/repoe_poe2/mods.json` | 18,697 | 14,868,844 | https://repoe-fork.github.io/poe2/mods.json |
-| OK | `sources/repoe_poe2/mods_by_base.json` | 85 | 6,604,170 | https://repoe-fork.github.io/poe2/mods_by_base.json |
+| OK | `sources/repoe_poe2/mods.json` | 18,698 | 14,869,990 | https://repoe-fork.github.io/poe2/mods.json |
+| OK | `sources/repoe_poe2/mods_by_base.json` | 85 | 6,604,081 | https://repoe-fork.github.io/poe2/mods_by_base.json |
 | OK | `sources/repoe_poe2/characters.json` | 12 | 6,985 | https://repoe-fork.github.io/poe2/characters.json |
 | OK | `sources/repoe_poe2/ascendancies.json` | 37 | 7,438,663 | https://repoe-fork.github.io/poe2/ascendancies.json |
 | OK | `sources/repoe_poe2/uniques.json` | 517 | 197,402 | https://repoe-fork.github.io/poe2/uniques.json |
@@ -43,11 +43,11 @@
 | Index | Records | Size | Recommended for Claude Project Knowledge? |
 |---|---:|---:|---|
 | `CLAUDE_DATA_HUB_INSTRUCTIONS.md` | 1 | 951 | YES |
-| `gem_index.json` | 14,063 | 2,680,857 | YES |
-| `item_base_index.json` | 8,773 | 1,841,351 | YES |
-| `manifest_summary.md` | 1 | 5,586 | YES |
-| `misc_index.json` | 1,932 | 235,410 | OPTIONAL |
-| `mod_index.json` | 21,472 | 5,989,612 | YES, if size allows |
+| `gem_index.json` | 14,076 | 2,682,790 | YES |
+| `item_base_index.json` | 8,773 | 1,841,344 | YES |
+| `manifest_summary.md` | 1 | 5,588 | YES |
+| `misc_index.json` | 1,935 | 235,758 | OPTIONAL |
+| `mod_index.json` | 21,473 | 5,989,928 | YES, if size allows |
 | `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
 | `passive_tree_full_compact.json` | 5,593 | 763,637 | ONLY when exact small-node routing is needed |
 | `passive_tree_key_nodes.json` | 5,427 | 755,937 | YES |
