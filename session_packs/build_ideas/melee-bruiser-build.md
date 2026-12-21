@@ -1,6 +1,6 @@
 # Build Idea Pack — Melee Bruiser Build
 
-- Generated UTC: `2026-12-20T15:41:38+00:00`
+- Generated UTC: `2026-12-21T19:48:46+00:00`
 - Idea slug: `melee-bruiser-build`
 - Purpose: Engineer a close-range build with strong defenses, reliable recovery, and boss-capable damage.
 - Keywords: `melee, strike, slam, quarterstaff, mace, two handed, shield, attack, attack speed, stun, armour, evasion, block, life, leech, recovery, charge, rage, warcry, boss, clear, warrior, monk, mercenary`
@@ -9477,1445 +9477,1507 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. ArmouredShield
+### 1. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
 
-- Match score: `70`
-- `k`: ArmouredShield
-- `n`: ArmouredShield
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `175`
+- `k`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `n`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmouredShield","n":"ArmouredShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
 ```
 
-### 2. EnergyShieldLeech
+### 2. [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
 
-- Match score: `70`
-- `k`: EnergyShieldLeech
-- `n`: EnergyShieldLeech
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
+- `n`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EnergyShieldLeech","n":"EnergyShieldLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","n":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 3. FlaskIncreasedRecoveryOnLowLife1
+### 3. [DNT-UNUSED] Select between:
+Every Rage also grants 1% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
+Attacks Consume an Endurance Charge if able to deal X% more Damage to Targets within 2m
+Empowered Attacks gain 40% of Damage as Extra Fire damage
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife1
-- `n`: FlaskIncreasedRecoveryOnLowLife1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [DNT-UNUSED] Select between:
+Every Rage also grants 1% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
+Attacks Consume an Endurance Charge if able to deal X% more Damage to Targets within 2m
+Empowered Attacks gain 40% of Damage as Extra Fire damage
+- `n`: [DNT-UNUSED] Select between:
+Every Rage also grants 1% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead
+Attacks Consume an Endurance Charge if able to deal X% more Damage to Targets within 2m
+Empowered Attacks gain 40% of Damage as Extra Fire damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
+{"k":"[DNT-UNUSED] Select between:\nEvery Rage also grants 1% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead\nAttacks Consume an Endurance Charge if able to deal X% more Damage to Targets within 2m\nEmpowered Attacks gain 40% of Damage as Extra Fire damage","n":"[DNT-UNUSED] Select between:\nEvery Rage also grants 1% of Life Loss from Hits is prevented, then that much Life is lost over 4 seconds instead\nAttacks Consume an Endurance Charge if able to deal X% more Damage to Targets within 2m\nEmpowered Attacks gain 40% of Damage as Extra Fire damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 4. FlaskIncreasedRecoveryOnLowLife2_
+### 4. [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife2_
-- `n`: FlaskIncreasedRecoveryOnLowLife2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
+- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
+{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 5. FlaskIncreasedRecoveryOnLowLife3
+### 5. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife3
-- `n`: FlaskIncreasedRecoveryOnLowLife3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
+{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 6. FlaskIncreasedRecoveryOnLowLife4
+### 6. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife4
-- `n`: FlaskIncreasedRecoveryOnLowLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 7. FlaskIncreasedRecoveryOnLowLife5
+### 7. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife5
-- `n`: FlaskIncreasedRecoveryOnLowLife5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife5","n":"FlaskIncreasedRecoveryOnLowLife5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 8. JewelEnergyShieldRecharge
+### 8. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: JewelEnergyShieldRecharge
-- `n`: JewelEnergyShieldRecharge
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelEnergyShieldRecharge","n":"JewelEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 9. JewelLifeFlaskChargeGen
+### 9. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: JewelLifeFlaskChargeGen
-- `n`: JewelLifeFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeFlaskChargeGen","n":"JewelLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. JewelLifeFlaskRecovery
+### 10. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: JewelLifeFlaskRecovery
-- `n`: JewelLifeFlaskRecovery
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeFlaskRecovery","n":"JewelLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 11. JewelLifeLeech
+### 11. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: JewelLifeLeech
-- `n`: JewelLifeLeech
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeLeech","n":"JewelLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. JewelMaceStun
+### 12. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `70`
-- `k`: JewelMaceStun
-- `n`: JewelMaceStun
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMaceStun","n":"JewelMaceStun","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 13. JewelRadiusEnergyShieldRecharge
+### 13. [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
 
-- Match score: `70`
-- `k`: JewelRadiusEnergyShieldRecharge
-- `n`: JewelRadiusEnergyShieldRecharge
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
+- `n`: [Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusEnergyShieldRecharge","n":"JewelRadiusEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%","n":"[Physical] [Attack] [LifeLeech|Life Leech] granted per [Rage]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. JewelRadiusLifeFlaskChargeGen
+### 14. [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
 
-- Match score: `70`
-- `k`: JewelRadiusLifeFlaskChargeGen
-- `n`: JewelRadiusLifeFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `n`: [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeFlaskChargeGen","n":"JewelRadiusLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","n":"[Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 15. JewelRadiusLifeFlaskRecovery
+### 15. [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
 
-- Match score: `70`
-- `k`: JewelRadiusLifeFlaskRecovery
-- `n`: JewelRadiusLifeFlaskRecovery
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `n`: [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeFlaskRecovery","n":"JewelRadiusLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","n":"[Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. JewelRadiusLifeLeech
+### 16. Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
 
-- Match score: `70`
-- `k`: JewelRadiusLifeLeech
-- `n`: JewelRadiusLifeLeech
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
+- `n`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeLeech","n":"JewelRadiusLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","n":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 17. JewelRadiusMaceStun
+### 17. Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
 
-- Match score: `70`
-- `k`: JewelRadiusMaceStun
-- `n`: JewelRadiusMaceStun
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
+- `n`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusMaceStun","n":"JewelRadiusMaceStun","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","n":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. JewelRadiusStunThresholdfromEnergyShield
+### 18. Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
 
-- Match score: `70`
-- `k`: JewelRadiusStunThresholdfromEnergyShield
-- `n`: JewelRadiusStunThresholdfromEnergyShield
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
+- `n`: Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusStunThresholdfromEnergyShield","n":"JewelRadiusStunThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]","n":"Grants {0}% of [Physical] [Attack] [LifeLeech|Leeched] as Life per [Rage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 19. JewelStunThresholdfromEnergyShield
+### 19. Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
 
-- Match score: `70`
-- `k`: JewelStunThresholdfromEnergyShield
-- `n`: JewelStunThresholdfromEnergyShield
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
+- `n`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelStunThresholdfromEnergyShield","n":"JewelStunThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","n":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. LifeLeech
+### 20. More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
 
-- Match score: `70`
-- `k`: LifeLeech
-- `n`: LifeLeech
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
+- `n`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"LifeLeech","n":"LifeLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%","n":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] with [Charges|Endurance Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 21. LifeRecharge
+### 21. {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
 
-- Match score: `70`
-- `k`: LifeRecharge
-- `n`: LifeRecharge
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
+- `n`: {0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"LifeRecharge","n":"LifeRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage","n":"{0} to [Armour] and [Evasion] Rating per 1% Chance to Block [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. RageLeech
+### 22. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
 
-- Match score: `70`
-- `k`: RageLeech
-- `n`: RageLeech
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"RageLeech","n":"RageLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. StunRecovery
+### 23. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
 
-- Match score: `70`
-- `k`: StunRecovery
-- `n`: StunRecovery
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"StunRecovery","n":"StunRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. Monk
+### 24. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
 
-- Match score: `45`
-- `k`: 10
-- `n`: Monk
-- `cat`: repoe_characters
-- `src`: repoe_poe2/characters.json
-- `desc`: My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!
+- Match score: `140`
+- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"10","n":"Monk","cat":"repoe_characters","src":"repoe_poe2/characters.json","desc":"My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!"}
+{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. ActiveBlocking
+### 25. {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
 
-- Match score: `35`
-- `k`: ActiveBlocking
-- `n`: ActiveBlocking
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+- `n`: {0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ActiveBlocking","n":"ActiveBlocking","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","n":"{0}% increased [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. AddedAttackCastTime
+### 26. {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
 
-- Match score: `35`
-- `k`: AddedAttackCastTime
-- `n`: AddedAttackCastTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `n`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AddedAttackCastTime","n":"AddedAttackCastTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. AddedAttackTime
+### 27. {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
 
-- Match score: `35`
-- `k`: AddedAttackTime
-- `n`: AddedAttackTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+- `n`: {0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AddedAttackTime","n":"AddedAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","n":"{0}% increased Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. Armour
+### 28. {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
 
-- Match score: `35`
-- `k`: Armour
-- `n`: Armour
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+- `n`: {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Armour","n":"Armour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","n":"{0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. ArmourBreak
+### 29. {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
 
-- Match score: `35`
-- `k`: ArmourBreak
-- `n`: ArmourBreak
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+- `n`: {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourBreak","n":"ArmourBreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","n":"{0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] while you have an [Charges|Endurance Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. ArmourOverbreak
+### 30. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
 
-- Match score: `35`
-- `k`: ArmourOverbreak
-- `n`: ArmourOverbreak
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourOverbreak","n":"ArmourOverbreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. ArmourPenalties
+### 31. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
 
-- Match score: `35`
-- `k`: ArmourPenalties
-- `n`: ArmourPenalties
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourPenalties","n":"ArmourPenalties","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. Attack
+### 32. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
 
-- Match score: `35`
-- `k`: Attack
-- `n`: Attack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Attack","n":"Attack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while wielding a [Quarterstaff]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. BaseSkillAttackTime
+### 33. {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
 
-- Match score: `35`
-- `k`: BaseSkillAttackTime
-- `n`: BaseSkillAttackTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+- `n`: {0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BaseSkillAttackTime","n":"BaseSkillAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","n":"{0}% reduced [Attack] Damage per 75 [ItemArmour|Item Armour] and [ItemEvasion|Evasion] on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. Block
+### 34. {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
 
-- Match score: `35`
-- `k`: Block
-- `n`: Block
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `n`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Block","n":"Block","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. ChanceToBlock
+### 35. {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
 
-- Match score: `35`
-- `k`: ChanceToBlock
-- `n`: ChanceToBlock
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+- `n`: {0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChanceToBlock","n":"ChanceToBlock","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","n":"{0}% reduced Recovery Rate of Life, Mana and [EnergyShield|Energy Shield] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. ChargeCycle
+### 36. +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
 
-- Match score: `35`
-- `k`: ChargeCycle
-- `n`: ChargeCycle
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
+- `n`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargeCycle","n":"ChargeCycle","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","n":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. ChargedSparks
+### 37. +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
 
-- Match score: `35`
-- `k`: ChargedSparks
-- `n`: ChargedSparks
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
+- `n`: +{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargedSparks","n":"ChargedSparks","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]","n":"+{0}% Chance to Block [Attack] Damage if you've Stunned an Enemy [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. Charges
+### 38. +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
 
-- Match score: `35`
-- `k`: Charges
-- `n`: Charges
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
+- `n`: +{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Charges","n":"Charges","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield","n":"+{0}% Chance to Block [Attack] Damage per 5% Chance to Block on Equipped Shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. CharmGainLifeOnUse1
+### 39. 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse1
-- `n`: CharmGainLifeOnUse1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
+- `n`: 1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse1","n":"CharmGainLifeOnUse1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating","n":"1% increased [Attack] Damage per 200 of the lowest of [Armour] and [Evasion] Rating","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. CharmGainLifeOnUse2
+### 40. 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse2
-- `n`: CharmGainLifeOnUse2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `n`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse2","n":"CharmGainLifeOnUse2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","n":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. CharmGainLifeOnUse3
+### 41. [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse3
-- `n`: CharmGainLifeOnUse3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
+- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse3","n":"CharmGainLifeOnUse3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. CharmGainLifeOnUse4
+### 42. [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse4
-- `n`: CharmGainLifeOnUse4
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse4","n":"CharmGainLifeOnUse4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
+{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. CharmGainLifeOnUse5
+### 43. [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse5
-- `n`: CharmGainLifeOnUse5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
+- `n`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse5","n":"CharmGainLifeOnUse5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+{"k":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","n":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. CharmGainLifeOnUse6
+### 44. [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse6
-- `n`: CharmGainLifeOnUse6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `n`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse6","n":"CharmGainLifeOnUse6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":58}
+{"k":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. CharmGainLifeOnUse7
+### 45. [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse7
-- `n`: CharmGainLifeOnUse7
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `n`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse7","n":"CharmGainLifeOnUse7","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":67}
+{"k":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. CharmGainLifeOnUse8
+### 46. [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse8
-- `n`: CharmGainLifeOnUse8
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse8","n":"CharmGainLifeOnUse8","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":76}
+{"k":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. CitadelBossImproved
+### 47. [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `35`
-- `k`: CitadelBossImproved
-- `n`: CitadelBossImproved
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next [Melee] [Attack] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. ContainsMapBoss
+### 48. [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
 
-- Match score: `35`
-- `k`: ContainsMapBoss
-- `n`: ContainsMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
+- `n`: [Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform","n":"[Empowered|Empowers] the next [Melee] [Slam] [Attack] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. CooldownRecovery
+### 49. [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
 
-- Match score: `35`
-- `k`: CooldownRecovery
-- `n`: CooldownRecovery
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
+- `n`: [Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform","n":"[Empowered|Empowers] the next [Melee] [Strike] [Attack] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. CorruptedBoss
+### 50. [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
 
-- Match score: `35`
-- `k`: CorruptedBoss
-- `n`: CorruptedBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional [Attack] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. CrestShield
+### 51. [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
 
-- Match score: `35`
-- `k`: CrestShield
-- `n`: CrestShield
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CrestShield","n":"CrestShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","n":"[Empowered|Empowers] the next {0} [Melee] [Attack|Attacks] you perform, plus an additional {1} [Attack|Attacks] per [Charges|Endurance Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. CullingStrike
+### 52. [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
 
-- Match score: `35`
-- `k`: CullingStrike
-- `n`: CullingStrike
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CullingStrike","n":"CullingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform","n":"[Empowered|Empowers] the next {0} [Melee] [Slam] [Attack|Attacks] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. DeadlyMapBoss
+### 53. [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
 
-- Match score: `35`
-- `k`: DeadlyMapBoss
-- `n`: DeadlyMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
+- `n`: [Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform","n":"[Empowered|Empowers] the next {0} [Melee] [Strike] [Attack|Attacks] you perform","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. DecimatingStrike
+### 54. [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
 
-- Match score: `35`
-- `k`: DecimatingStrike
-- `n`: DecimatingStrike
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
+- `n`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DecimatingStrike","n":"DecimatingStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","n":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. DefaultAttack
+### 55. [ESRecharge|Energy Shield Recharge] starts when you are Stunned
 
-- Match score: `35`
-- `k`: DefaultAttack
-- `n`: DefaultAttack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
+- `n`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DefaultAttack","n":"DefaultAttack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","n":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. DefaultAttackDamage
+### 56. [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
 
-- Match score: `35`
-- `k`: DefaultAttackDamage
-- `n`: DefaultAttackDamage
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
+- `n`: [FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DefaultAttackDamage","n":"DefaultAttackDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt","n":"[FinalStrike|Final Strikes] of Supported Skills [ArmourBreak|Break Armour] equal to {0}% of [Attack] Damage dealt","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. DivineStrikes
+### 57. [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
 
-- Match score: `35`
-- `k`: DivineStrikes
-- `n`: DivineStrikes
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `n`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DivineStrikes","n":"DivineStrikes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","n":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. EnemyStunThreshold
+### 58. [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
 
-- Match score: `35`
-- `k`: EnemyStunThreshold
-- `n`: EnemyStunThreshold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
+- `n`: [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EnemyStunThreshold","n":"EnemyStunThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances","n":"[LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life from Explosions with at least 10 Bloodstone Lances","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. EnergyShield
+### 59. [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
 
-- Match score: `35`
-- `k`: EnergyShield
-- `n`: EnergyShield
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
+- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EnergyShield","n":"EnergyShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage against Bleeding Enemies as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. Enraged
+### 60. [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life against [Ignite|Ignited] Enemies
 
-- Match score: `35`
-- `k`: Enraged
-- `n`: Enraged
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life against [Ignite|Ignited] Enemies
+- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life against [Ignite|Ignited] Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Enraged","n":"Enraged","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life against [Ignite|Ignited] Enemies","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life against [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. EquipArmour
+### 61. [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
 
-- Match score: `35`
-- `k`: EquipArmour
-- `n`: EquipArmour
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
+- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EquipArmour","n":"EquipArmour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage as Life during Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. ESRecharge
+### 62. [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
 
-- Match score: `35`
-- `k`: ESRecharge
-- `n`: ESRecharge
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
+- `n`: [LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRecharge","n":"ESRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","n":"[LifeLeech|Leech] {0}% of Physical [Attack] Damage from Supported Skills as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. ESRechargeRate
+### 63. [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
 
-- Match score: `35`
-- `k`: ESRechargeRate
-- `n`: ESRechargeRate
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `n`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRechargeRate","n":"ESRechargeRate","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","n":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. Evasion
+### 64. [OpeningBlow|Opening Blows] [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
 
-- Match score: `35`
-- `k`: Evasion
-- `n`: Evasion
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [OpeningBlow|Opening Blows] [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `n`: [OpeningBlow|Opening Blows] [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Evasion","n":"Evasion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[OpeningBlow|Opening Blows] [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","n":"[OpeningBlow|Opening Blows] [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. EviscerateAdditionalStrikes
+### 65. [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
 
-- Match score: `35`
-- `k`: EviscerateAdditionalStrikes
-- `n`: EviscerateAdditionalStrikes
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
+- `n`: [Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EviscerateAdditionalStrikes","n":"EviscerateAdditionalStrikes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets","n":"[Shield] Skills fully [ArmourBreak|Break Armour] when they [HeavyStun|Heavy Stun] targets","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. FasterESRechargeStart
+### 66. [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
 
-- Match score: `35`
-- `k`: FasterESRechargeStart
-- `n`: FasterESRechargeStart
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+- `n`: [Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FasterESRechargeStart","n":"FasterESRechargeStart","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","n":"[Strike] Skills using [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. FinalStrike
+### 67. [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
 
-- Match score: `35`
-- `k`: FinalStrike
-- `n`: FinalStrike
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+- `n`: [Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FinalStrike","n":"FinalStrike","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","n":"[Strike] Skills you use yourself with [Mace|Maces] have {0}% chance to deal [MeleeSplash|Splash Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. FlaskChanceRechargeOnKill1
+### 68. [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
+- `n`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
+{"k":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. FlaskChanceRechargeOnKill1
+### 69. [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
+- `n`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
+{"k":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. FlaskChanceRechargeOnKill2
+### 70. Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
+- `n`: Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]","n":"Added Chaos Damage equal to {0}% of [Flask|Flask's] Recovery Amount if Charges were consumed from a Life [Flask]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. FlaskChanceRechargeOnKill2
+### 71. Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
+- `n`: Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
+{"k":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","n":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. FlaskChanceRechargeOnKill3
+### 72. Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
+- `n`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
+{"k":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","n":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. FlaskChanceRechargeOnKill3
+### 73. Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
+- `n`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
+{"k":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","n":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. FlaskChargesAddedIncreasePercent1
+### 74. Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]
+Can only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]
+Cannot use Skills granted by [Equipment]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]
+Can only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]
+Cannot use Skills granted by [Equipment]
+- `n`: Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]
+Can only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]
+Cannot use Skills granted by [Equipment]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]\nCan only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]\nCannot use Skills granted by [Equipment]","n":"Can only use Non-Talisman [Melee] [MartialWeapon|Martial Weapons]\nCan only use [Melee] [Attack|Attacks], [Warcry|Warcries] and [Mark|Marks]\nCannot use Skills granted by [Equipment]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. FlaskChargesAddedIncreasePercent1
+### 75. Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
+- `n`: Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]","n":"Deal your [Thorns] Damage to Enemies you [Stun] with [Melee] [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. FlaskChargesAddedIncreasePercent2_
+### 76. Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
+- `n`: Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":13}
+{"k":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","n":"Enemies [Mark|Marked] by Supported Skills cause you to [LifeLeech|Leech Life] equal to {0}% of [Physical] [Attack] [Hit|Damage] they take from your Hits","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. FlaskChargesAddedIncreasePercent2_
+### 77. Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
+- `n`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","n":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. FlaskChargesAddedIncreasePercent3_
+### 78. Every [Rage] also grants you {0}% increased Minion Attack Speed
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Every [Rage] also grants you {0}% increased Minion Attack Speed
+- `n`: Every [Rage] also grants you {0}% increased Minion Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":33}
+{"k":"Every [Rage] also grants you {0}% increased Minion Attack Speed","n":"Every [Rage] also grants you {0}% increased Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. FlaskChargesAddedIncreasePercent3_
+### 79. Every [Rage] also grants you {0}% reduced Minion Attack Speed
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every [Rage] also grants you {0}% reduced Minion Attack Speed
+- `n`: Every [Rage] also grants you {0}% reduced Minion Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":33}
+{"k":"Every [Rage] also grants you {0}% reduced Minion Attack Speed","n":"Every [Rage] also grants you {0}% reduced Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. FlaskChargesAddedIncreasePercent4_
+### 80. Every [Rage] also grants {0} to {1} Added Physical Damage to [Melee] [Attack|Attacks]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Every [Rage] also grants {0} to {1} Added Physical Damage to [Melee] [Attack|Attacks]
+- `n`: Every [Rage] also grants {0} to {1} Added Physical Damage to [Melee] [Attack|Attacks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
+{"k":"Every [Rage] also grants {0} to {1} Added Physical Damage to [Melee] [Attack|Attacks]","n":"Every [Rage] also grants {0} to {1} Added Physical Damage to [Melee] [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. FlaskChargesAddedIncreasePercent4_
+### 81. Every five [Rage] also grants you {0}% increased Minion Attack Speed
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every five [Rage] also grants you {0}% increased Minion Attack Speed
+- `n`: Every five [Rage] also grants you {0}% increased Minion Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":48}
+{"k":"Every five [Rage] also grants you {0}% increased Minion Attack Speed","n":"Every five [Rage] also grants you {0}% increased Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. FlaskChargesAddedIncreasePercent5__
+### 82. Every five [Rage] also grants you {0}% reduced Minion Attack Speed
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Every five [Rage] also grants you {0}% reduced Minion Attack Speed
+- `n`: Every five [Rage] also grants you {0}% reduced Minion Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":63}
+{"k":"Every five [Rage] also grants you {0}% reduced Minion Attack Speed","n":"Every five [Rage] also grants you {0}% reduced Minion Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. FlaskChargesAddedIncreasePercent5__
+### 83. Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
+- `n`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","n":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. FlaskChargesAddedIncreasePercent6
+### 84. Gain a Frenzy Charge when you Block [Attack] Damage
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Gain a Frenzy Charge when you Block [Attack] Damage
+- `n`: Gain a Frenzy Charge when you Block [Attack] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":82}
+{"k":"Gain a Frenzy Charge when you Block [Attack] Damage","n":"Gain a Frenzy Charge when you Block [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. FlaskChargesAddedIncreasePercent6
+### 85. Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
+- `n`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","n":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. FlaskChargesUsed1
+### 86. Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
 
-- Match score: `35`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
+- `n`: Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit","n":"Gain an Endurance Charge when this Skill Stuns an Enemy with a [Melee] Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. FlaskChargesUsed1
+### 87. Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
 
-- Match score: `35`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
+- `n`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit","n":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. FlaskChargesUsed2
+### 88. Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
 
-- Match score: `35`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
+- `n`: Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills","n":"Gain an Endurance Charge when you Stun an Enemy with a [Melee] Hit from Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. FlaskChargesUsed2
+### 89. Gain {0} [Rage] on [Melee] [Hit] if you've spent a [Charges|Frenzy Charge] [Recently]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain {0} [Rage] on [Melee] [Hit] if you've spent a [Charges|Frenzy Charge] [Recently]
+- `n`: Gain {0} [Rage] on [Melee] [Hit] if you've spent a [Charges|Frenzy Charge] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":14}
+{"k":"Gain {0} [Rage] on [Melee] [Hit] if you've spent a [Charges|Frenzy Charge] [Recently]","n":"Gain {0} [Rage] on [Melee] [Hit] if you've spent a [Charges|Frenzy Charge] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. FlaskChargesUsed3__
+### 90. Ground Slam grants an Endurance Charge on Stun
 
-- Match score: `35`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Ground Slam grants an Endurance Charge on Stun
+- `n`: Ground Slam grants an Endurance Charge on Stun
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":34}
+{"k":"Ground Slam grants an Endurance Charge on Stun","n":"Ground Slam grants an Endurance Charge on Stun","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. FlaskChargesUsed3__
+### 91. Ground Slam has a {0}% chance to grant an Endurance Charge when
+you Stun an Enemy
 
-- Match score: `35`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Ground Slam has a {0}% chance to grant an Endurance Charge when
+you Stun an Enemy
+- `n`: Ground Slam has a {0}% chance to grant an Endurance Charge when
+you Stun an Enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
+{"k":"Ground Slam has a {0}% chance to grant an Endurance Charge when\nyou Stun an Enemy","n":"Ground Slam has a {0}% chance to grant an Endurance Charge when\nyou Stun an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. FlaskChargesUsed4__
+### 92. Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
+[ESRechargeRate|Recharge Rate] at {0}% of their value
 
-- Match score: `35`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
+[ESRechargeRate|Recharge Rate] at {0}% of their value
+- `n`: Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]
+[ESRechargeRate|Recharge Rate] at {0}% of their value
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":49}
+{"k":"Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]\n[ESRechargeRate|Recharge Rate] at {0}% of their value","n":"Increases and Reductions to [Armour] also apply to [EnergyShield|Energy Shield]\n[ESRechargeRate|Recharge Rate] at {0}% of their value","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 93. FlaskChargesUsed4__
+### 93. Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
+- `n`: Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":49}
+{"k":"Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]","n":"Increases and Reductions to [Armour] also apply to [ESRechargeRate|Energy Shield Recharge Rate]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 94. FlaskChargesUsed5
+### 94. Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
 
-- Match score: `35`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
+- `n`: Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":64}
+{"k":"Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant","n":"Life [LifeLeech|Leeched] from [Empowered] Attacks is Instant","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 95. FlaskChargesUsed5
+### 95. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
+- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 96. FlaskChargesUsed6
+### 96. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
 
-- Match score: `35`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
+- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":83}
+{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 97. FlaskChargesUsed6
+### 97. Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
+- `n`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
+{"k":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","n":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 98. FlaskExtraCharges1
+### 98. Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost
 
-- Match score: `35`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost
+- `n`: Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost","n":"Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. FlaskExtraCharges1
+### 99. Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `n`: Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. FlaskExtraCharges2__
+### 100. Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `n`: Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":12}
+{"k":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 101. FlaskExtraCharges2__
+### 101. More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
 
-- Match score: `35`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
+- `n`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":12}
+{"k":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","n":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. FlaskExtraCharges3_
+### 102. Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
 
-- Match score: `35`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+- `n`: Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":32}
+{"k":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. FlaskExtraCharges3_
+### 103. Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
 
-- Match score: `35`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+- `n`: Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":32}
+{"k":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. FlaskExtraCharges4__
+### 104. Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+{"k":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. FlaskExtraCharges4__
+### 105. Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. FlaskExtraCharges5
+### 106. Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":62}
+{"k":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. FlaskExtraCharges5
+### 107. Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":62}
+{"k":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. FlaskExtraCharges6
+### 108. Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":81}
+{"k":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. FlaskExtraCharges6
+### 109. Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+- `n`: Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. FlaskExtraLifeCostsMana1
+### 110. Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana1
-- `n`: FlaskExtraLifeCostsMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
+- `n`: Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana1","n":"FlaskExtraLifeCostsMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","n":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. FlaskExtraLifeCostsMana2
+### 111. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana2
-- `n`: FlaskExtraLifeCostsMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
+- `n`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana2","n":"FlaskExtraLifeCostsMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+{"k":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]","n":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. FlaskExtraLifeCostsMana3
+### 112. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana3
-- `n`: FlaskExtraLifeCostsMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
+- `n`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana3","n":"FlaskExtraLifeCostsMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","n":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. FlaskExtraLifeCostsMana4
+### 113. Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana4
-- `n`: FlaskExtraLifeCostsMana4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
+- `n`: Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana4","n":"FlaskExtraLifeCostsMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]","n":"Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. FlaskExtraLifeCostsMana5_
+### 114. Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana5_
-- `n`: FlaskExtraLifeCostsMana5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
+- `n`: Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana5_","n":"FlaskExtraLifeCostsMana5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","n":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. FlaskExtraManaCostsLife1
+### 115. Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife1
-- `n`: FlaskExtraManaCostsLife1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
+- `n`: Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife1","n":"FlaskExtraManaCostsLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]","n":"Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. FlaskExtraManaCostsLife2
+### 116. Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife2
-- `n`: FlaskExtraManaCostsLife2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
+- `n`: Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife2","n":"FlaskExtraManaCostsLife2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+{"k":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","n":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. FlaskExtraManaCostsLife3_
+### 117. Regenerate {0}% of your [Armour] as Life over 1 second when you Block
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife3_
-- `n`: FlaskExtraManaCostsLife3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+- `n`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife3_","n":"FlaskExtraManaCostsLife3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","n":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. FlaskExtraManaCostsLife4
+### 118. Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife4
-- `n`: FlaskExtraManaCostsLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
+- `n`: Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife4","n":"FlaskExtraManaCostsLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 119. FlaskExtraManaCostsLife5_
+### 119. Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife5_
-- `n`: FlaskExtraManaCostsLife5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
+- `n`: Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife5_","n":"FlaskExtraManaCostsLife5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 120. FlaskFillChargesPerMinute1
+### 120. Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
 
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute1
-- `n`: FlaskFillChargesPerMinute1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
+- `n`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
+{"k":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","n":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

@@ -1,6 +1,6 @@
 # Build Idea Pack — Fire Ignite Build
 
-- Generated UTC: `2026-12-20T15:41:40+00:00`
+- Generated UTC: `2026-12-21T19:48:49+00:00`
 - Idea slug: `fire-ignite-build`
 - Purpose: Engineer a fire/ignite build with strong map clear and boss damage-over-time scaling.
 - Keywords: `fire, ignite, burn, burning, flammability, exposure, penetration, ailment, elemental, damage over time, dot, area, aoe, spell, attack, projectile, spirit, support, resistance, infernalist, sorceress`
@@ -8027,1447 +8027,1510 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
+### 1. [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+
+- Match score: `175`
+- `k`: [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+- `n`: [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] Area [Spell|Spells] summon a Spirit on use\n[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]","n":"[Fire] Area [Spell|Spells] summon a Spirit on use\n[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 2. [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+
+- Match score: `175`
+- `k`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `n`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","n":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 3. Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `175`
+- `k`: Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 4. {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `175`
+- `k`: {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"{0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 5. [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+
+- Match score: `140`
+- `k`: [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+- `n`: [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]\n[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]\n[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage","n":"[Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]\n[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]\n[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 6. [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+
+- Match score: `140`
+- `k`: [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+- `n`: [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","n":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 7. Adds {0} to {1} [Fire] damage to [Attack|Attacks] for {2} seconds on Killing Enemies [Ignite|Ignited] by Supported Skills
+
+- Match score: `140`
+- `k`: Adds {0} to {1} [Fire] damage to [Attack|Attacks] for {2} seconds on Killing Enemies [Ignite|Ignited] by Supported Skills
+- `n`: Adds {0} to {1} [Fire] damage to [Attack|Attacks] for {2} seconds on Killing Enemies [Ignite|Ignited] by Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Adds {0} to {1} [Fire] damage to [Attack|Attacks] for {2} seconds on Killing Enemies [Ignite|Ignited] by Supported Skills","n":"Adds {0} to {1} [Fire] damage to [Attack|Attacks] for {2} seconds on Killing Enemies [Ignite|Ignited] by Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 8. Burning Ground deals {0}% of Fire Damage per second of Ignite affecting Enemy
+
+- Match score: `140`
+- `k`: Burning Ground deals {0}% of Fire Damage per second of Ignite affecting Enemy
+- `n`: Burning Ground deals {0}% of Fire Damage per second of Ignite affecting Enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Burning Ground deals {0}% of Fire Damage per second of Ignite affecting Enemy","n":"Burning Ground deals {0}% of Fire Damage per second of Ignite affecting Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 9. Enemies [Ignite|Ignited] by Supported Skills have {0}% to Fire [Resistances|Resistance]
+
+- Match score: `140`
+- `k`: Enemies [Ignite|Ignited] by Supported Skills have {0}% to Fire [Resistances|Resistance]
+- `n`: Enemies [Ignite|Ignited] by Supported Skills have {0}% to Fire [Resistances|Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Enemies [Ignite|Ignited] by Supported Skills have {0}% to Fire [Resistances|Resistance]","n":"Enemies [Ignite|Ignited] by Supported Skills have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 10. Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
+
+- Match score: `140`
+- `k`: Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
+- `n`: Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage","n":"Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 11. Gain immunity to an [ElementalAilments|Elemental Ailment] if you have more socketed Support Gems of one colour than any other:
+• Red: [Ignite]
+• Green: [Shock]
+• Blue: [Chill]
+
+- Match score: `140`
+- `k`: Gain immunity to an [ElementalAilments|Elemental Ailment] if you have more socketed Support Gems of one colour than any other:
+• Red: [Ignite]
+• Green: [Shock]
+• Blue: [Chill]
+- `n`: Gain immunity to an [ElementalAilments|Elemental Ailment] if you have more socketed Support Gems of one colour than any other:
+• Red: [Ignite]
+• Green: [Shock]
+• Blue: [Chill]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Gain immunity to an [ElementalAilments|Elemental Ailment] if you have more socketed Support Gems of one colour than any other:\n• Red: [Ignite]\n• Green: [Shock]\n• Blue: [Chill]","n":"Gain immunity to an [ElementalAilments|Elemental Ailment] if you have more socketed Support Gems of one colour than any other:\n• Red: [Ignite]\n• Green: [Shock]\n• Blue: [Chill]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 12. Passives granting Fire Resistance or all Elemental Resistances in Radius
+also grant Chance to Block [Attack] Damage at {0}% of its value
+
+- Match score: `140`
+- `k`: Passives granting Fire Resistance or all Elemental Resistances in Radius
+also grant Chance to Block [Attack] Damage at {0}% of its value
+- `n`: Passives granting Fire Resistance or all Elemental Resistances in Radius
+also grant Chance to Block [Attack] Damage at {0}% of its value
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block [Attack] Damage at {0}% of its value","n":"Passives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant Chance to Block [Attack] Damage at {0}% of its value","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 13. Spell damage [Penetration|Penetrates] {0}% of enemy [ElementalDamage|Elemental] [Resistances] while on [LowWard|Low Runic Ward]
+
+- Match score: `140`
+- `k`: Spell damage [Penetration|Penetrates] {0}% of enemy [ElementalDamage|Elemental] [Resistances] while on [LowWard|Low Runic Ward]
+- `n`: Spell damage [Penetration|Penetrates] {0}% of enemy [ElementalDamage|Elemental] [Resistances] while on [LowWard|Low Runic Ward]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Spell damage [Penetration|Penetrates] {0}% of enemy [ElementalDamage|Elemental] [Resistances] while on [LowWard|Low Runic Ward]","n":"Spell damage [Penetration|Penetrates] {0}% of enemy [ElementalDamage|Elemental] [Resistances] while on [LowWard|Low Runic Ward]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 14. Supported [Attack|Attacks] [Gain] {0}% of Damage as extra [Fire|Fire] Damage against [Ignite|Ignited] enemies
+
+- Match score: `140`
+- `k`: Supported [Attack|Attacks] [Gain] {0}% of Damage as extra [Fire|Fire] Damage against [Ignite|Ignited] enemies
+- `n`: Supported [Attack|Attacks] [Gain] {0}% of Damage as extra [Fire|Fire] Damage against [Ignite|Ignited] enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported [Attack|Attacks] [Gain] {0}% of Damage as extra [Fire|Fire] Damage against [Ignite|Ignited] enemies","n":"Supported [Attack|Attacks] [Gain] {0}% of Damage as extra [Fire|Fire] Damage against [Ignite|Ignited] enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 15. Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
+
+- Match score: `140`
+- `k`: Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
+- `n`: Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]","n":"Supported Skills [Penetration|Penetrate] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 16. Supported Skills [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]
+
+- Match score: `140`
+- `k`: Supported Skills [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]
+- `n`: Supported Skills [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]","n":"Supported Skills [Penetration|Penetrate] {0}% [Resistances|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 17. Supported Skills [Penetration|Penetrate] {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
+
+- Match score: `140`
+- `k`: Supported Skills [Penetration|Penetrate] {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
+- `n`: Supported Skills [Penetration|Penetrate] {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills [Penetration|Penetrate] {0}% of Enemy [ElementalDamage|Elemental] [Resistances]","n":"Supported Skills [Penetration|Penetrate] {0}% of Enemy [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 18. Supported Skills deal {0} to {1} added Fire Damage against Burning Enemies
+
+- Match score: `140`
+- `k`: Supported Skills deal {0} to {1} added Fire Damage against Burning Enemies
+- `n`: Supported Skills deal {0} to {1} added Fire Damage against Burning Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills deal {0} to {1} added Fire Damage against Burning Enemies","n":"Supported Skills deal {0} to {1} added Fire Damage against Burning Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 19. Supported Skills deal {0}% less [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+
+- Match score: `140`
+- `k`: Supported Skills deal {0}% less [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+- `n`: Supported Skills deal {0}% less [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills deal {0}% less [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]","n":"Supported Skills deal {0}% less [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 20. Supported Skills deal {0}% more [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+
+- Match score: `140`
+- `k`: Supported Skills deal {0}% more [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+- `n`: Supported Skills deal {0}% more [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills deal {0}% more [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]","n":"Supported Skills deal {0}% more [Attack] Damage for each [ElementalAilments|Elemental Ailment] on Enemies they [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 21. Supported Skills fire {0} additional [Projectile|Projectiles] when [Attack|Attacking] in indicated direction
+
+- Match score: `140`
+- `k`: Supported Skills fire {0} additional [Projectile|Projectiles] when [Attack|Attacking] in indicated direction
+- `n`: Supported Skills fire {0} additional [Projectile|Projectiles] when [Attack|Attacking] in indicated direction
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills fire {0} additional [Projectile|Projectiles] when [Attack|Attacking] in indicated direction","n":"Supported Skills fire {0} additional [Projectile|Projectiles] when [Attack|Attacking] in indicated direction","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 22. Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire 1 fewer Projectile per Intensity
+
+- Match score: `140`
+- `k`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire 1 fewer Projectile per Intensity
+- `n`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire 1 fewer Projectile per Intensity
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire 1 fewer Projectile per Intensity","n":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire 1 fewer Projectile per Intensity","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 23. Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire an additional Projectile per Intensity
+
+- Match score: `140`
+- `k`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire an additional Projectile per Intensity
+- `n`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire an additional Projectile per Intensity
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire an additional Projectile per Intensity","n":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire an additional Projectile per Intensity","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 24. Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} additional Projectiles per Intensity
+
+- Match score: `140`
+- `k`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} additional Projectiles per Intensity
+- `n`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} additional Projectiles per Intensity
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire {0} additional Projectiles per Intensity","n":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire {0} additional Projectiles per Intensity","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 25. Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} fewer Projectiles per Intensity
+
+- Match score: `140`
+- `k`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} fewer Projectiles per Intensity
+- `n`: Supported Spells gain Intensity when you Cast them, to a maximum of 3
+Supported Skills fire {0} fewer Projectiles per Intensity
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire {0} fewer Projectiles per Intensity","n":"Supported Spells gain Intensity when you Cast them, to a maximum of 3\nSupported Skills fire {0} fewer Projectiles per Intensity","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 26. Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 27. {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"{0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 28. {0}% to Fire Damage over Time Multiplier while Burning
+
+- Match score: `140`
+- `k`: {0}% to Fire Damage over Time Multiplier while Burning
+- `n`: {0}% to Fire Damage over Time Multiplier while Burning
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% to Fire Damage over Time Multiplier while Burning","n":"{0}% to Fire Damage over Time Multiplier while Burning","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 29. +1% to [MaximumResistances|Maximum Fire Resistance] per Red [SupportGem|Support Gem] Socketed
 
 - Match score: `105`
-- `k`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
-- `n`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- `k`: +1% to [MaximumResistances|Maximum Fire Resistance] per Red [SupportGem|Support Gem] Socketed
+- `n`: +1% to [MaximumResistances|Maximum Fire Resistance] per Red [SupportGem|Support Gem] Socketed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","n":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+1% to [MaximumResistances|Maximum Fire Resistance] per Red [SupportGem|Support Gem] Socketed","n":"+1% to [MaximumResistances|Maximum Fire Resistance] per Red [SupportGem|Support Gem] Socketed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 2. Burning
+### 30. +1% to [MaximumResistances|Maximum Fire Resistance] per {0} Red [SupportGem|Support Gems] Socketed
 
-- Match score: `70`
-- `k`: Burning
-- `n`: Burning
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +1% to [MaximumResistances|Maximum Fire Resistance] per {0} Red [SupportGem|Support Gems] Socketed
+- `n`: +1% to [MaximumResistances|Maximum Fire Resistance] per {0} Red [SupportGem|Support Gems] Socketed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Burning","n":"Burning","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+1% to [MaximumResistances|Maximum Fire Resistance] per {0} Red [SupportGem|Support Gems] Socketed","n":"+1% to [MaximumResistances|Maximum Fire Resistance] per {0} Red [SupportGem|Support Gems] Socketed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 3. CraftedJewelRadiusFireResistance
+### 31. [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
 
-- Match score: `70`
-- `k`: CraftedJewelRadiusFireResistance
-- `n`: CraftedJewelRadiusFireResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
+- `n`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","n":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 4. ElementalAilments
+### 32. [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
 
-- Match score: `70`
-- `k`: ElementalAilments
-- `n`: ElementalAilments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
+- `n`: [Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalAilments","n":"ElementalAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","n":"[Attack] [Critical|Critical Hits] ignore Enemy Monster [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 5. GenesisTreeFireSpellBaseCriticalChanceCrafted
+### 33. [Attack] Damage Penetrates {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
 
-- Match score: `70`
-- `k`: GenesisTreeFireSpellBaseCriticalChanceCrafted
-- `n`: GenesisTreeFireSpellBaseCriticalChanceCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack] Damage Penetrates {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
+- `n`: [Attack] Damage Penetrates {0}% of Enemy [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeFireSpellBaseCriticalChanceCrafted","n":"GenesisTreeFireSpellBaseCriticalChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack] Damage Penetrates {0}% of Enemy [ElementalDamage|Elemental] [Resistances]","n":"[Attack] Damage Penetrates {0}% of Enemy [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 6. GenesisTreeRingSpellDamageAsExtraFireCrafted
+### 34. [Attack] Damage Penetrates {0}% of Enemy Fire Resistance
 
-- Match score: `70`
-- `k`: GenesisTreeRingSpellDamageAsExtraFireCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraFireCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack] Damage Penetrates {0}% of Enemy Fire Resistance
+- `n`: [Attack] Damage Penetrates {0}% of Enemy Fire Resistance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraFireCrafted","n":"GenesisTreeRingSpellDamageAsExtraFireCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack] Damage Penetrates {0}% of Enemy Fire Resistance","n":"[Attack] Damage Penetrates {0}% of Enemy Fire Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 7. JewelElementalAilmentDuration
+### 35. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
 
-- Match score: `70`
-- `k`: JewelElementalAilmentDuration
-- `n`: JewelElementalAilmentDuration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
+- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelElementalAilmentDuration","n":"JewelElementalAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 8. JewelFirePenetration
+### 36. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
 
-- Match score: `70`
-- `k`: JewelFirePenetration
-- `n`: JewelFirePenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
+- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFirePenetration","n":"JewelFirePenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 9. JewelMaximumFireResistance
+### 37. [Attack|Attacks] fire an additional Projectile
 
-- Match score: `70`
-- `k`: JewelMaximumFireResistance
-- `n`: JewelMaximumFireResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Attack|Attacks] fire an additional Projectile
+- `n`: [Attack|Attacks] fire an additional Projectile
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMaximumFireResistance","n":"JewelMaximumFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Attack|Attacks] fire an additional Projectile","n":"[Attack|Attacks] fire an additional Projectile","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. JewelRadiusElementalAilmentDuration
+### 38. [Attack|Attacks] fire an additional Projectile when in Off Hand
 
-- Match score: `70`
-- `k`: JewelRadiusElementalAilmentDuration
-- `n`: JewelRadiusElementalAilmentDuration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Attack|Attacks] fire an additional Projectile when in Off Hand
+- `n`: [Attack|Attacks] fire an additional Projectile when in Off Hand
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusElementalAilmentDuration","n":"JewelRadiusElementalAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Attack|Attacks] fire an additional Projectile when in Off Hand","n":"[Attack|Attacks] fire an additional Projectile when in Off Hand","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 11. JewelRadiusFirePenetration
+### 39. [Attack|Attacks] fire {0} additional Projectiles
 
-- Match score: `70`
-- `k`: JewelRadiusFirePenetration
-- `n`: JewelRadiusFirePenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Attack|Attacks] fire {0} additional Projectiles
+- `n`: [Attack|Attacks] fire {0} additional Projectiles
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFirePenetration","n":"JewelRadiusFirePenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Attack|Attacks] fire {0} additional Projectiles","n":"[Attack|Attacks] fire {0} additional Projectiles","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. KeystoneFireSpellsBecomeChaosSpells
+### 40. [Attack|Attacks] fire {0} additional Projectiles when in Off Hand
 
-- Match score: `70`
-- `k`: KeystoneFireSpellsBecomeChaosSpells
-- `n`: KeystoneFireSpellsBecomeChaosSpells
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack|Attacks] fire {0} additional Projectiles when in Off Hand
+- `n`: [Attack|Attacks] fire {0} additional Projectiles when in Off Hand
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"KeystoneFireSpellsBecomeChaosSpells","n":"KeystoneFireSpellsBecomeChaosSpells","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack|Attacks] fire {0} additional Projectiles when in Off Hand","n":"[Attack|Attacks] fire {0} additional Projectiles when in Off Hand","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 13. MonsterFireResistance1
+### 41. [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shard
 
-- Match score: `70`
-- `k`: MonsterFireResistance1
-- `n`: MonsterFireResistance1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shard
+- `n`: [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shard
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MonsterFireResistance1","n":"MonsterFireResistance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shard","n":"[Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shard","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. TheBurningMonolith
+### 42. [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shards
 
-- Match score: `70`
-- `k`: TheBurningMonolith
-- `n`: TheBurningMonolith
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shards
+- `n`: [Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shards
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"TheBurningMonolith","n":"TheBurningMonolith","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shards","n":"[Attack|Attacks] that Fire Projectiles Consume up to {0} additional Steel Shards","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 15. Sorceress
+### 43. [Attack|Attacks] with Supported Skills create a Spectral Projectile
 
-- Match score: `55`
-- `k`: 7
-- `n`: Sorceress
-- `cat`: repoe_characters
-- `src`: repoe_poe2/characters.json
-- `desc`: I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run.
+- Match score: `105`
+- `k`: [Attack|Attacks] with Supported Skills create a Spectral Projectile
+- `n`: [Attack|Attacks] with Supported Skills create a Spectral Projectile
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"7","n":"Sorceress","cat":"repoe_characters","src":"repoe_poe2/characters.json","desc":"I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run."}
+{"k":"[Attack|Attacks] with Supported Skills create a Spectral Projectile","n":"[Attack|Attacks] with Supported Skills create a Spectral Projectile","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. JewelIgniteChance
+### 44. [Attack|Attacks] with this Weapon Penetrate {0}% Elemental Resistances
 
-- Match score: `45`
-- `k`: JewelIgniteChance
-- `n`: JewelIgniteChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Attack|Attacks] with this Weapon Penetrate {0}% Elemental Resistances
+- `n`: [Attack|Attacks] with this Weapon Penetrate {0}% Elemental Resistances
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelIgniteChance","n":"JewelIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Attack|Attacks] with this Weapon Penetrate {0}% Elemental Resistances","n":"[Attack|Attacks] with this Weapon Penetrate {0}% Elemental Resistances","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 17. JewelRadiusIgniteChance
+### 45. [Burning] Enemies you kill have a {0}% chance to Explode, dealing a
+tenth of their maximum Life as [Fire] Damage
 
-- Match score: `45`
-- `k`: JewelRadiusIgniteChance
-- `n`: JewelRadiusIgniteChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Burning] Enemies you kill have a {0}% chance to Explode, dealing a
+tenth of their maximum Life as [Fire] Damage
+- `n`: [Burning] Enemies you kill have a {0}% chance to Explode, dealing a
+tenth of their maximum Life as [Fire] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIgniteChance","n":"JewelRadiusIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Burning] Enemies you kill have a {0}% chance to Explode, dealing a\ntenth of their maximum Life as [Fire] Damage","n":"[Burning] Enemies you kill have a {0}% chance to Explode, dealing a\ntenth of their maximum Life as [Fire] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. AddedAttackCastTime
+### 46. [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% less Area of Effect
 
-- Match score: `35`
-- `k`: AddedAttackCastTime
-- `n`: AddedAttackCastTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% less Area of Effect
+- `n`: [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% less Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AddedAttackCastTime","n":"AddedAttackCastTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Cascadable|Echoes] from Supported [Spell|Spells] have {0}% less Area of Effect","n":"[Cascadable|Echoes] from Supported [Spell|Spells] have {0}% less Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 19. AddedAttackTime
+### 47. [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% more Area of Effect
 
-- Match score: `35`
-- `k`: AddedAttackTime
-- `n`: AddedAttackTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% more Area of Effect
+- `n`: [Cascadable|Echoes] from Supported [Spell|Spells] have {0}% more Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AddedAttackTime","n":"AddedAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Cascadable|Echoes] from Supported [Spell|Spells] have {0}% more Area of Effect","n":"[Cascadable|Echoes] from Supported [Spell|Spells] have {0}% more Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. AggravateIgnite
+### 48. [Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
-- Match score: `35`
-- `k`: AggravateIgnite
-- `n`: AggravateIgnite
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `n`: [Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AggravateIgnite","n":"AggravateIgnite","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"[Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 21. AilmentApplication
+### 49. [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
 
-- Match score: `35`
-- `k`: AilmentApplication
-- `n`: AilmentApplication
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
+- `n`: [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentApplication","n":"AilmentApplication","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill","n":"[DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. Ailments
+### 50. [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
 
-- Match score: `35`
-- `k`: Ailments
-- `n`: Ailments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
+- `n`: [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Ailments","n":"Ailments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness","n":"[DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. AilmentSpread
+### 51. [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
 
-- Match score: `35`
-- `k`: AilmentSpread
-- `n`: AilmentSpread
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
+- `n`: [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentSpread","n":"AilmentSpread","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral","n":"[DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. AilmentThreshold
+### 52. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
-- Match score: `35`
-- `k`: AilmentThreshold
-- `n`: AilmentThreshold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentThreshold","n":"AilmentThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. Ancestral Spirit Turtle
+### 53. [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
 
-- Match score: `35`
-- `k`: AncestralSpiritTurtle
-- `n`: Ancestral Spirit Turtle
-- `cat`: pob_minions
-- `src`: pob_data_poe2/Minions.json
+- Match score: `105`
+- `k`: [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
+- `n`: [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AncestralSpiritTurtle","n":"Ancestral Spirit Turtle","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+{"k":"[ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]","n":"[ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. AoESkill
+### 54. [Exposure] lowers Total [ElementalDamage|Elemental]
+[Resistances] by an additional {0}%
 
-- Match score: `35`
-- `k`: AoESkill
-- `n`: AoESkill
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Exposure] lowers Total [ElementalDamage|Elemental]
+[Resistances] by an additional {0}%
+- `n`: [Exposure] lowers Total [ElementalDamage|Elemental]
+[Resistances] by an additional {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AoESkill","n":"AoESkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","n":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. Attack
+### 55. [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
 
-- Match score: `35`
-- `k`: Attack
-- `n`: Attack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
+- `n`: [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Attack","n":"Attack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]","n":"[Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. AvatarOfFire
+### 56. [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
 
-- Match score: `35`
-- `k`: AvatarOfFire
-- `n`: AvatarOfFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
+- `n`: [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AvatarOfFire","n":"AvatarOfFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%","n":"[Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. AzmeriSpirit
+### 57. [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
-- Match score: `35`
-- `k`: AzmeriSpirit
-- `n`: AzmeriSpirit
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `n`: [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpirit","n":"AzmeriSpirit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. AzmeriSpiritPrimal
+### 58. [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
 
-- Match score: `35`
-- `k`: AzmeriSpiritPrimal
-- `n`: AzmeriSpiritPrimal
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
+- `n`: [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritPrimal","n":"AzmeriSpiritPrimal","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]","n":"[Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. AzmeriSpiritVivid
+### 59. [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
 
-- Match score: `35`
-- `k`: AzmeriSpiritVivid
-- `n`: AzmeriSpiritVivid
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
+- `n`: [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritVivid","n":"AzmeriSpiritVivid","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%","n":"[Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. AzmeriSpiritWild
+### 60. [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
 
-- Match score: `35`
-- `k`: AzmeriSpiritWild
-- `n`: AzmeriSpiritWild
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
+- `n`: [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritWild","n":"AzmeriSpiritWild","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]","n":"[Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. BaseSkillAttackTime
+### 61. [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
 
-- Match score: `35`
-- `k`: BaseSkillAttackTime
-- `n`: BaseSkillAttackTime
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
+- `n`: [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BaseSkillAttackTime","n":"BaseSkillAttackTime","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills","n":"[Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. CompoundIgnite
+### 62. [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
 
-- Match score: `35`
-- `k`: CompoundIgnite
-- `n`: CompoundIgnite
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+- `n`: [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CompoundIgnite","n":"CompoundIgnite","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","n":"[GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. ConquerorsDamageFire
+### 63. [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
 
-- Match score: `35`
-- `k`: ConquerorsDamageFire
-- `n`: ConquerorsDamageFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
+- `n`: [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ConquerorsDamageFire","n":"ConquerorsDamageFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]","n":"[Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
+### 64. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
 
-- Match score: `35`
-- `k`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
-- `n`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+- `n`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","n":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. CraftedJewelMaximumChaosResistance
+### 65. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
 
-- Match score: `35`
-- `k`: CraftedJewelMaximumChaosResistance
-- `n`: CraftedJewelMaximumChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+- `n`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelMaximumChaosResistance","n":"CraftedJewelMaximumChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. CraftedJewelRadiusChaosResistance
+### 66. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusChaosResistance
-- `n`: CraftedJewelRadiusChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+- `n`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. CraftedJewelRadiusColdResistance
+### 67. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusColdResistance
-- `n`: CraftedJewelRadiusColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+- `n`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. CraftedJewelRadiusLightningResistance
+### 68. [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusLightningResistance
-- `n`: CraftedJewelRadiusLightningResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+- `n`: [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","n":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. DamagingAilments
+### 69. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metre for 0.5 seconds
 
-- Match score: `35`
-- `k`: DamagingAilments
-- `n`: DamagingAilments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metre for 0.5 seconds
+- `n`: [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metre for 0.5 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DamagingAilments","n":"DamagingAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metre for 0.5 seconds","n":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metre for 0.5 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. DefaultAttack
+### 70. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metres for 0.5 seconds
 
-- Match score: `35`
-- `k`: DefaultAttack
-- `n`: DefaultAttack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metres for 0.5 seconds
+- `n`: [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+enemies that stay within {0} metres for 0.5 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DefaultAttack","n":"DefaultAttack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metres for 0.5 seconds","n":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metres for 0.5 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. DefaultAttackDamage
+### 71. [Melee] [Attack|Attacks] fire an additional [Projectile]
 
-- Match score: `35`
-- `k`: DefaultAttackDamage
-- `n`: DefaultAttackDamage
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Melee] [Attack|Attacks] fire an additional [Projectile]
+- `n`: [Melee] [Attack|Attacks] fire an additional [Projectile]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DefaultAttackDamage","n":"DefaultAttackDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Melee] [Attack|Attacks] fire an additional [Projectile]","n":"[Melee] [Attack|Attacks] fire an additional [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. display_indexable_non_active_support
+### 72. [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
 
-- Match score: `35`
-- `k`: display_indexable_non_active_support
-- `n`: display_indexable_non_active_support
-- `cat`: repoe_stat_value_handlers
-- `src`: repoe_poe2/stat_value_handlers.json
+- Match score: `105`
+- `k`: [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
+- `n`: [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"display_indexable_non_active_support","n":"display_indexable_non_active_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
+{"k":"[Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]","n":"[Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. display_indexable_support
+### 73. [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
 
-- Match score: `35`
-- `k`: display_indexable_support
-- `n`: display_indexable_support
-- `cat`: repoe_stat_value_handlers
-- `src`: repoe_poe2/stat_value_handlers.json
+- Match score: `105`
+- `k`: [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
+- `n`: [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"display_indexable_support","n":"display_indexable_support","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
+{"k":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","n":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. ElementalArchon
+### 74. [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
 
-- Match score: `35`
-- `k`: ElementalArchon
-- `n`: ElementalArchon
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+- `n`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalArchon","n":"ElementalArchon","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. ElementalDamage
+### 75. [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
 
-- Match score: `35`
-- `k`: ElementalDamage
-- `n`: ElementalDamage
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
+- `n`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalDamage","n":"ElementalDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. ElementalEquilibrium
+### 76. [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
 
-- Match score: `35`
-- `k`: ElementalEquilibrium
-- `n`: ElementalEquilibrium
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
+- `n`: [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalEquilibrium","n":"ElementalEquilibrium","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","n":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. ElementalGround
+### 77. [Oil] applies [Exposure], lowering Total
+[ElementalDamage|Elemental] [Resistances] by {0}%
 
-- Match score: `35`
-- `k`: ElementalGround
-- `n`: ElementalGround
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Oil] applies [Exposure], lowering Total
+[ElementalDamage|Elemental] [Resistances] by {0}%
+- `n`: [Oil] applies [Exposure], lowering Total
+[ElementalDamage|Elemental] [Resistances] by {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalGround","n":"ElementalGround","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","n":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. ElementalInfusion
+### 78. [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
 
-- Match score: `35`
-- `k`: ElementalInfusion
-- `n`: ElementalInfusion
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+- `n`: [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalInfusion","n":"ElementalInfusion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. ElementalWeakness
+### 79. [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
 
-- Match score: `35`
-- `k`: ElementalWeakness
-- `n`: ElementalWeakness
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+- `n`: [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalWeakness","n":"ElementalWeakness","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","n":"[Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. Exposure
+### 80. [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
 
-- Match score: `35`
-- `k`: Exposure
-- `n`: Exposure
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
+- `n`: [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Exposure","n":"Exposure","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving","n":"[Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. FaerieFire
+### 81. [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
 
-- Match score: `35`
-- `k`: FaerieFire
-- `n`: FaerieFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
+- `n`: [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FaerieFire","n":"FaerieFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving","n":"[Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. Fire
+### 82. [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
 
-- Match score: `35`
-- `k`: Fire
-- `n`: Fire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
+- `n`: [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Fire","n":"Fire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random","n":"[Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. FireRune
+### 83. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
 
-- Match score: `35`
-- `k`: FireRune
-- `n`: FireRune
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
+- `n`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FireRune","n":"FireRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre","n":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. Flammability
+### 84. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
 
-- Match score: `35`
-- `k`: Flammability
-- `n`: Flammability
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
+- `n`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Flammability","n":"Flammability","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres","n":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. FlaskIgniteImmunity1
+### 85. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
 
-- Match score: `35`
-- `k`: FlaskIgniteImmunity1
-- `n`: FlaskIgniteImmunity1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
+- `n`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIgniteImmunity1","n":"FlaskIgniteImmunity1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":6}
+{"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. FlaskIgniteImmunityDuringEffect_
+### 86. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
 
-- Match score: `35`
-- `k`: FlaskIgniteImmunityDuringEffect_
-- `n`: FlaskIgniteImmunityDuringEffect_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
+- `n`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIgniteImmunityDuringEffect_","n":"FlaskIgniteImmunityDuringEffect_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":6}
+{"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
+### 87. [Projectile|Projectiles] from Supported Skills are
+fired in random directions
 
-- Match score: `35`
-- `k`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
-- `n`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from Supported Skills are
+fired in random directions
+- `n`: [Projectile|Projectiles] from Supported Skills are
+fired in random directions
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile|Projectiles] from Supported Skills are\nfired in random directions","n":"[Projectile|Projectiles] from Supported Skills are\nfired in random directions","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
+### 88. [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
 
-- Match score: `35`
-- `k`: GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
-- `n`: GenesisTreeBeltMinionAdditionalProjectileChanceCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
+- `n`: [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeBeltMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. GenesisTreeRingExposureEffectCrafted
+### 89. [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
 
-- Match score: `35`
-- `k`: GenesisTreeRingExposureEffectCrafted
-- `n`: GenesisTreeRingExposureEffectCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
+- `n`: [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingExposureEffectCrafted","n":"GenesisTreeRingExposureEffectCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]","n":"[Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. GenesisTreeRingMaximumElementalInfusionCrafted
+### 90. [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
 
-- Match score: `35`
-- `k`: GenesisTreeRingMaximumElementalInfusionCrafted
-- `n`: GenesisTreeRingMaximumElementalInfusionCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
+- `n`: [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMaximumElementalInfusionCrafted","n":"GenesisTreeRingMaximumElementalInfusionCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]","n":"[Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. GenesisTreeRingMinionAdditionalProjectileChanceCrafted
+### 91. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
 
-- Match score: `35`
-- `k`: GenesisTreeRingMinionAdditionalProjectileChanceCrafted
-- `n`: GenesisTreeRingMinionAdditionalProjectileChanceCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
+- `n`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","n":"GenesisTreeRingMinionAdditionalProjectileChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]","n":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. GenesisTreeRingMinionAilmentMagnitudeCrafted
+### 92. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
 
-- Match score: `35`
-- `k`: GenesisTreeRingMinionAilmentMagnitudeCrafted
-- `n`: GenesisTreeRingMinionAilmentMagnitudeCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
+- `n`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMinionAilmentMagnitudeCrafted","n":"GenesisTreeRingMinionAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]","n":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. GenesisTreeRingSpellDamageAsExtraChaosCrafted
+### 93. [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
 
-- Match score: `35`
-- `k`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
+- `n`: [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","n":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","n":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. GenesisTreeRingSpellDamageAsExtraColdCrafted
+### 94. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way
 
-- Match score: `35`
-- `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way
+- `n`: [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way","n":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. GenesisTreeRingSpellDamageAsExtraLightningCrafted
+### 95. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way
 
-- Match score: `35`
-- `k`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way
+- `n`: [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","n":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way","n":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. GenesisTreeRingSpellImpaleEffectCrafted
+### 96. [Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres
+[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]
 
-- Match score: `35`
-- `k`: GenesisTreeRingSpellImpaleEffectCrafted
-- `n`: GenesisTreeRingSpellImpaleEffectCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres
+[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]
+- `n`: [Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres
+[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellImpaleEffectCrafted","n":"GenesisTreeRingSpellImpaleEffectCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres\n[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]","n":"[Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres\n[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. GreaterEssenceAttack
+### 97. [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
 
-- Match score: `35`
-- `k`: GreaterEssenceAttack
-- `n`: GreaterEssenceAttack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
+- `n`: [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceAttack","n":"GreaterEssenceAttack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Totem|Totems] only use Skills when you fire an [Attack] [Projectile]","n":"[Totem|Totems] only use Skills when you fire an [Attack] [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. GreaterEssenceFire
+### 98. [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
 
-- Match score: `35`
-- `k`: GreaterEssenceFire
-- `n`: GreaterEssenceFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
+- `n`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceFire","n":"GreaterEssenceFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","n":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. GreaterEssenceFireResist
+### 99. [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
 
-- Match score: `35`
-- `k`: GreaterEssenceFireResist
-- `n`: GreaterEssenceFireResist
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+- `n`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceFireResist","n":"GreaterEssenceFireResist","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. HonourResistance
+### 100. Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
 
-- Match score: `35`
-- `k`: HonourResistance
-- `n`: HonourResistance
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
+- `n`: Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"HonourResistance","n":"HonourResistance","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies","n":"Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. Ignite
+### 101. Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
 
-- Match score: `35`
-- `k`: Ignite
-- `n`: Ignite
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
+- `n`: Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Ignite","n":"Ignite","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]","n":"Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. IgnitedGround
+### 102. All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
-- Match score: `35`
-- `k`: IgnitedGround
-- `n`: IgnitedGround
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `n`: All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"IgnitedGround","n":"IgnitedGround","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. IgnoreResistances
+### 103. Area has patches of Burning Ground
 
-- Match score: `35`
-- `k`: IgnoreResistances
-- `n`: IgnoreResistances
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Area has patches of Burning Ground
+- `n`: Area has patches of Burning Ground
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"IgnoreResistances","n":"IgnoreResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Area has patches of Burning Ground","n":"Area has patches of Burning Ground","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. Infernalist
+### 104. Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
 
-- Match score: `35`
-- `k`: Witch1
-- `n`: Infernalist
-- `cat`: repoe_ascendancies
-- `src`: repoe_poe2/ascendancies.json
+- Match score: `105`
+- `k`: Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+- `n`: Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Witch1","n":"Infernalist","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+{"k":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","n":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. JewelAilmentChance
+### 105. Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
 
-- Match score: `35`
-- `k`: JewelAilmentChance
-- `n`: JewelAilmentChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
+- `n`: Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAilmentChance","n":"JewelAilmentChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]","n":"Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. JewelAilmentEffect
+### 106. Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
 
-- Match score: `35`
-- `k`: JewelAilmentEffect
-- `n`: JewelAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
+- `n`: Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAilmentEffect","n":"JewelAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","n":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. JewelAilmentThreshold
+### 107. Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
 
-- Match score: `35`
-- `k`: JewelAilmentThreshold
-- `n`: JewelAilmentThreshold
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+- `n`: Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAilmentThreshold","n":"JewelAilmentThreshold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. JewelAilmentThresholdfromEnergyShield
+### 108. Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
 
-- Match score: `35`
-- `k`: JewelAilmentThresholdfromEnergyShield
-- `n`: JewelAilmentThresholdfromEnergyShield
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+- `n`: Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAilmentThresholdfromEnergyShield","n":"JewelAilmentThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","n":"Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. JewelAreaofEffect
+### 109. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
 
-- Match score: `35`
-- `k`: JewelAreaofEffect
-- `n`: JewelAreaofEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
+- `n`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAreaofEffect","n":"JewelAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","n":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. JewelAttackCriticalChance
+### 110. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
 
-- Match score: `35`
-- `k`: JewelAttackCriticalChance
-- `n`: JewelAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
+- `n`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalChance","n":"JewelAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]","n":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. JewelAttackCriticalDamage
+### 111. Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
 
-- Match score: `35`
-- `k`: JewelAttackCriticalDamage
-- `n`: JewelAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
+- `n`: Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","n":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. JewelAttackDamage
+### 112. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
 
-- Match score: `35`
-- `k`: JewelAttackDamage
-- `n`: JewelAttackDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
+- `n`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackDamage","n":"JewelAttackDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second","n":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. JewelAttackSpeed
+### 113. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
 
-- Match score: `35`
-- `k`: JewelAttackSpeed
-- `n`: JewelAttackSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
+- `n`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackSpeed","n":"JewelAttackSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds","n":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. JewelBannerArea
+### 114. Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
 
-- Match score: `35`
-- `k`: JewelBannerArea
-- `n`: JewelBannerArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
+- `n`: Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelBannerArea","n":"JewelBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect","n":"Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. JewelColdPenetration
+### 115. Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
 
-- Match score: `35`
-- `k`: JewelColdPenetration
-- `n`: JewelColdPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
+- `n`: Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelColdPenetration","n":"JewelColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect","n":"Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. JewelCriticalAilmentEffect
+### 116. Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
 
-- Match score: `35`
-- `k`: JewelCriticalAilmentEffect
-- `n`: JewelCriticalAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
+- `n`: Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalAilmentEffect","n":"JewelCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]","n":"Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. JewelCurseArea
+### 117. Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
 
-- Match score: `35`
-- `k`: JewelCurseArea
-- `n`: JewelCurseArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
+- `n`: Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCurseArea","n":"JewelCurseArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]","n":"Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. JewelDamagingAilmentDuration
+### 118. Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
 
-- Match score: `35`
-- `k`: JewelDamagingAilmentDuration
-- `n`: JewelDamagingAilmentDuration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
+- `n`: Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelDamagingAilmentDuration","n":"JewelDamagingAilmentDuration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","n":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. JewelElementalDamage
+### 119. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
 
-- Match score: `35`
-- `k`: JewelElementalDamage
-- `n`: JewelElementalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
+- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelElementalDamage","n":"JewelElementalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. JewelEmpoweredAttackDamage
+### 120. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
 
-- Match score: `35`
-- `k`: JewelEmpoweredAttackDamage
-- `n`: JewelEmpoweredAttackDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
+- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelEmpoweredAttackDamage","n":"JewelEmpoweredAttackDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 93. JewelFasterAilments
-
-- Match score: `35`
-- `k`: JewelFasterAilments
-- `n`: JewelFasterAilments
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelFasterAilments","n":"JewelFasterAilments","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 94. JewelFireDamage
-
-- Match score: `35`
-- `k`: JewelFireDamage
-- `n`: JewelFireDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelFireDamage","n":"JewelFireDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 95. JewelForkingProjectiles
-
-- Match score: `35`
-- `k`: JewelForkingProjectiles
-- `n`: JewelForkingProjectiles
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelForkingProjectiles","n":"JewelForkingProjectiles","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 96. JewelIgniteEffect
-
-- Match score: `35`
-- `k`: JewelIgniteEffect
-- `n`: JewelIgniteEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelIgniteEffect","n":"JewelIgniteEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 97. JewelleryQualityAttack
-
-- Match score: `35`
-- `k`: JewelleryQualityAttack
-- `n`: JewelleryQualityAttack
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"JewelleryQualityAttack","n":"JewelleryQualityAttack","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 98. JewelleryQualityFire
-
-- Match score: `35`
-- `k`: JewelleryQualityFire
-- `n`: JewelleryQualityFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"JewelleryQualityFire","n":"JewelleryQualityFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 99. JewelLightningPenetration
-
-- Match score: `35`
-- `k`: JewelLightningPenetration
-- `n`: JewelLightningPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelLightningPenetration","n":"JewelLightningPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 100. JewelMaximumColdResistance
-
-- Match score: `35`
-- `k`: JewelMaximumColdResistance
-- `n`: JewelMaximumColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMaximumColdResistance","n":"JewelMaximumColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 101. JewelMaximumLightningResistance
-
-- Match score: `35`
-- `k`: JewelMaximumLightningResistance
-- `n`: JewelMaximumLightningResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMaximumLightningResistance","n":"JewelMaximumLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 102. JewelMeleeDamageIfProjectileHitRecently
-
-- Match score: `35`
-- `k`: JewelMeleeDamageIfProjectileHitRecently
-- `n`: JewelMeleeDamageIfProjectileHitRecently
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMeleeDamageIfProjectileHitRecently","n":"JewelMeleeDamageIfProjectileHitRecently","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 103. JewelMinionArea
-
-- Match score: `35`
-- `k`: JewelMinionArea
-- `n`: JewelMinionArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMinionArea","n":"JewelMinionArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 104. JewelMinionAttackandCastSpeed
-
-- Match score: `35`
-- `k`: JewelMinionAttackandCastSpeed
-- `n`: JewelMinionAttackandCastSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMinionAttackandCastSpeed","n":"JewelMinionAttackandCastSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 105. JewelMinionChaosResistance
-
-- Match score: `35`
-- `k`: JewelMinionChaosResistance
-- `n`: JewelMinionChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMinionChaosResistance","n":"JewelMinionChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 106. JewelMinionResistances
-
-- Match score: `35`
-- `k`: JewelMinionResistances
-- `n`: JewelMinionResistances
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelMinionResistances","n":"JewelMinionResistances","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 107. JewelPiercingProjectiles
-
-- Match score: `35`
-- `k`: JewelPiercingProjectiles
-- `n`: JewelPiercingProjectiles
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelPiercingProjectiles","n":"JewelPiercingProjectiles","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 108. JewelProjectileDamage
-
-- Match score: `35`
-- `k`: JewelProjectileDamage
-- `n`: JewelProjectileDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelProjectileDamage","n":"JewelProjectileDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 109. JewelProjectileDamageIfMeleeHitRecently
-
-- Match score: `35`
-- `k`: JewelProjectileDamageIfMeleeHitRecently
-- `n`: JewelProjectileDamageIfMeleeHitRecently
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelProjectileDamageIfMeleeHitRecently","n":"JewelProjectileDamageIfMeleeHitRecently","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 110. JewelProjectileSpeed
-
-- Match score: `35`
-- `k`: JewelProjectileSpeed
-- `n`: JewelProjectileSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelProjectileSpeed","n":"JewelProjectileSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 111. JewelRadiusAilmentChance
-
-- Match score: `35`
-- `k`: JewelRadiusAilmentChance
-- `n`: JewelRadiusAilmentChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAilmentChance","n":"JewelRadiusAilmentChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 112. JewelRadiusAilmentEffect
-
-- Match score: `35`
-- `k`: JewelRadiusAilmentEffect
-- `n`: JewelRadiusAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAilmentEffect","n":"JewelRadiusAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 113. JewelRadiusAilmentThreshold
-
-- Match score: `35`
-- `k`: JewelRadiusAilmentThreshold
-- `n`: JewelRadiusAilmentThreshold
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAilmentThreshold","n":"JewelRadiusAilmentThreshold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 114. JewelRadiusAilmentThresholdfromEnergyShield
-
-- Match score: `35`
-- `k`: JewelRadiusAilmentThresholdfromEnergyShield
-- `n`: JewelRadiusAilmentThresholdfromEnergyShield
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAilmentThresholdfromEnergyShield","n":"JewelRadiusAilmentThresholdfromEnergyShield","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 115. JewelRadiusAreaofEffect
-
-- Match score: `35`
-- `k`: JewelRadiusAreaofEffect
-- `n`: JewelRadiusAreaofEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAreaofEffect","n":"JewelRadiusAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 116. JewelRadiusAttackCriticalChance
-
-- Match score: `35`
-- `k`: JewelRadiusAttackCriticalChance
-- `n`: JewelRadiusAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAttackCriticalChance","n":"JewelRadiusAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 117. JewelRadiusAttackCriticalDamage
-
-- Match score: `35`
-- `k`: JewelRadiusAttackCriticalDamage
-- `n`: JewelRadiusAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAttackCriticalDamage","n":"JewelRadiusAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 118. JewelRadiusAttackDamage
-
-- Match score: `35`
-- `k`: JewelRadiusAttackDamage
-- `n`: JewelRadiusAttackDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAttackDamage","n":"JewelRadiusAttackDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 119. JewelRadiusAttackSpeed
-
-- Match score: `35`
-- `k`: JewelRadiusAttackSpeed
-- `n`: JewelRadiusAttackSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAttackSpeed","n":"JewelRadiusAttackSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 120. JewelRadiusBannerArea
-
-- Match score: `35`
-- `k`: JewelRadiusBannerArea
-- `n`: JewelRadiusBannerArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusBannerArea","n":"JewelRadiusBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

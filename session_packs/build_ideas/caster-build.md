@@ -1,6 +1,6 @@
 # Build Idea Pack — Caster Build
 
-- Generated UTC: `2026-12-20T15:41:36+00:00`
+- Generated UTC: `2026-12-21T19:48:41+00:00`
 - Idea slug: `caster-build`
 - Purpose: Engineer a high-damage spellcaster with strong map clear, bossing, sustain, and PS5-friendly execution.
 - Keywords: `spell, caster, cast speed, critical, crit, mana, energy shield, spirit, lightning, cold, fire, chaos, projectile, area, aoe, exposure, penetration, shock, freeze, ignite, wand, staff, focus, sorceress, witch, chronomancer, stormweaver, blood mage`
@@ -8412,7 +8412,190 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. GenesisTreeFireSpellBaseCriticalChanceCrafted
+### 1. [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+
+- Match score: `175`
+- `k`: [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+- `n`: [Fire] Area [Spell|Spells] summon a Spirit on use
+[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] Area [Spell|Spells] summon a Spirit on use\n[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]","n":"[Fire] Area [Spell|Spells] summon a Spirit on use\n[Fire] [Projectile] [Spell|Spells] summon a Spirit on first target [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 2. [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+
+- Match score: `175`
+- `k`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `n`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","n":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 3. Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+
+- Match score: `175`
+- `k`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+- `n`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","n":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 4. Cannot Ignite, Chill, Freeze or Shock
+[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
+
+- Match score: `175`
+- `k`: Cannot Ignite, Chill, Freeze or Shock
+[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
+- `n`: Cannot Ignite, Chill, Freeze or Shock
+[Critical|Critical Hits] inflict Scorch, Brittle and Sapped
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Cannot Ignite, Chill, Freeze or Shock\n[Critical|Critical Hits] inflict Scorch, Brittle and Sapped","n":"Cannot Ignite, Chill, Freeze or Shock\n[Critical|Critical Hits] inflict Scorch, Brittle and Sapped","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 5. Regenerate {0}% of maximum Mana and [EnergyShield|Energy Shield] per second for 2 seconds when you Freeze, Shock or Ignite an Enemy
+
+- Match score: `175`
+- `k`: Regenerate {0}% of maximum Mana and [EnergyShield|Energy Shield] per second for 2 seconds when you Freeze, Shock or Ignite an Enemy
+- `n`: Regenerate {0}% of maximum Mana and [EnergyShield|Energy Shield] per second for 2 seconds when you Freeze, Shock or Ignite an Enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Regenerate {0}% of maximum Mana and [EnergyShield|Energy Shield] per second for 2 seconds when you Freeze, Shock or Ignite an Enemy","n":"Regenerate {0}% of maximum Mana and [EnergyShield|Energy Shield] per second for 2 seconds when you Freeze, Shock or Ignite an Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 6. Your [Critical|Critical Hits] cannot Freeze, Shock, or Ignite Enemies
+
+- Match score: `175`
+- `k`: Your [Critical|Critical Hits] cannot Freeze, Shock, or Ignite Enemies
+- `n`: Your [Critical|Critical Hits] cannot Freeze, Shock, or Ignite Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Your [Critical|Critical Hits] cannot Freeze, Shock, or Ignite Enemies","n":"Your [Critical|Critical Hits] cannot Freeze, Shock, or Ignite Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 7. [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
+
+- Match score: `140`
+- `k`: [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
+- `n`: [Exposure] on [Cold] [Critical|Critical Hit]@{0}s
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Exposure] on [Cold] [Critical|Critical Hit]@{0}s","n":"[Exposure] on [Cold] [Critical|Critical Hit]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 8. [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+
+- Match score: `140`
+- `k`: [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+- `n`: [Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]
+[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]\n[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]\n[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage","n":"[Fire] [Spell|Spells] [Conversion|Convert] 100% of Fire Damage to [Chaos|Chaos Damage]\n[Chaos|Chaos Damage] from [Fire] [Spell|Spells] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]\n[Ignite] inflicted with [Fire] [Spell|Spells] deals [Chaos|Chaos Damage] instead of Fire Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 9. [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+
+- Match score: `140`
+- `k`: [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+- `n`: [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']","n":"[GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 10. [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+
+- Match score: `140`
+- `k`: [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+- `n`: [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","n":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 11. Birthed Items have {0}% chance to be crafted with [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+
+- Match score: `140`
+- `k`: Birthed Items have {0}% chance to be crafted with [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+- `n`: Birthed Items have {0}% chance to be crafted with [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Birthed Items have {0}% chance to be crafted with [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']","n":"Birthed Items have {0}% chance to be crafted with [GenesisTreeFireSpellBaseCriticalChanceCrafted|''of Xoph'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 12. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+
+- Match score: `140`
+- `k`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `n`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
+```
+
+### 13. Enemies near your Linked targets have Fire, Cold and Lightning Exposure
+
+- Match score: `140`
+- `k`: Enemies near your Linked targets have Fire, Cold and Lightning Exposure
+- `n`: Enemies near your Linked targets have Fire, Cold and Lightning Exposure
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Enemies near your Linked targets have Fire, Cold and Lightning Exposure","n":"Enemies near your Linked targets have Fire, Cold and Lightning Exposure","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 14. GenesisTreeFireSpellBaseCriticalChanceCrafted
 
 - Match score: `140`
 - `k`: GenesisTreeFireSpellBaseCriticalChanceCrafted
@@ -8424,1439 +8607,1309 @@ _No keyword matches in this index._
 {"k":"GenesisTreeFireSpellBaseCriticalChanceCrafted","n":"GenesisTreeFireSpellBaseCriticalChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
 ```
 
-### 2. JewelRadiusIncLightningColdToFire
+### 15. Inflict Fire, Cold and Lightning Exposure on nearby Enemies when used
+
+- Match score: `140`
+- `k`: Inflict Fire, Cold and Lightning Exposure on nearby Enemies when used
+- `n`: Inflict Fire, Cold and Lightning Exposure on nearby Enemies when used
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Inflict Fire, Cold and Lightning Exposure on nearby Enemies when used","n":"Inflict Fire, Cold and Lightning Exposure on nearby Enemies when used","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 16. Inflict Fire, Cold, and Lightning Exposure on Hit
+
+- Match score: `140`
+- `k`: Inflict Fire, Cold, and Lightning Exposure on Hit
+- `n`: Inflict Fire, Cold, and Lightning Exposure on Hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Inflict Fire, Cold, and Lightning Exposure on Hit","n":"Inflict Fire, Cold, and Lightning Exposure on Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 17. Inflict Lightning [Exposure|Exposure] on [Critical|Critical Hit]
+
+- Match score: `140`
+- `k`: Inflict Lightning [Exposure|Exposure] on [Critical|Critical Hit]
+- `n`: Inflict Lightning [Exposure|Exposure] on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Inflict Lightning [Exposure|Exposure] on [Critical|Critical Hit]","n":"Inflict Lightning [Exposure|Exposure] on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 18. Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing
+
+- Match score: `140`
+- `k`: Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing
+- `n`: Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing","n":"Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 19. Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing, lowering those Total Resistances by {0}%
+
+- Match score: `140`
+- `k`: Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing, lowering those Total Resistances by {0}%
+- `n`: Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing, lowering those Total Resistances by {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing, lowering those Total Resistances by {0}%","n":"Nearby Enemies have Fire, Cold and Lightning Exposure while you have Phasing, lowering those Total Resistances by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 20. Non-[Channelling] Skills have {0}% increased [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+
+- Match score: `140`
+- `k`: Non-[Channelling] Skills have {0}% increased [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+- `n`: Non-[Channelling] Skills have {0}% increased [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Non-[Channelling] Skills have {0}% increased [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana","n":"Non-[Channelling] Skills have {0}% increased [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 21. Non-[Channelling] Skills have {0}% reduced [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+
+- Match score: `140`
+- `k`: Non-[Channelling] Skills have {0}% reduced [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+- `n`: Non-[Channelling] Skills have {0}% reduced [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Non-[Channelling] Skills have {0}% reduced [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana","n":"Non-[Channelling] Skills have {0}% reduced [Spell] [Critical|Critical Hit Chance] per 100 maximum Mana","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 22. Non-[Channelling] Spells cost Double Mana and [Critical|Critically Hit]
+
+- Match score: `140`
+- `k`: Non-[Channelling] Spells cost Double Mana and [Critical|Critically Hit]
+- `n`: Non-[Channelling] Spells cost Double Mana and [Critical|Critically Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Non-[Channelling] Spells cost Double Mana and [Critical|Critically Hit]","n":"Non-[Channelling] Spells cost Double Mana and [Critical|Critically Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 23. Non-[Channelling] Spells have {0}% chance to cost Double Mana and [Critical|Critically Hit]
+
+- Match score: `140`
+- `k`: Non-[Channelling] Spells have {0}% chance to cost Double Mana and [Critical|Critically Hit]
+- `n`: Non-[Channelling] Spells have {0}% chance to cost Double Mana and [Critical|Critically Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Non-[Channelling] Spells have {0}% chance to cost Double Mana and [Critical|Critically Hit]","n":"Non-[Channelling] Spells have {0}% chance to cost Double Mana and [Critical|Critically Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 24. Socketed Skills apply Fire, Cold and Lightning Exposure on Hit
+
+- Match score: `140`
+- `k`: Socketed Skills apply Fire, Cold and Lightning Exposure on Hit
+- `n`: Socketed Skills apply Fire, Cold and Lightning Exposure on Hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Socketed Skills apply Fire, Cold and Lightning Exposure on Hit","n":"Socketed Skills apply Fire, Cold and Lightning Exposure on Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 25. Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
+
+- Match score: `140`
+- `k`: Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
+- `n`: Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]","n":"Supported Skills inflict [Exposure] for {0} second on [Critical|Critical Hit] with [Cold|Cold Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 26. Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
+
+- Match score: `140`
+- `k`: Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
+- `n`: Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]","n":"Supported Skills inflict [Exposure] for {0} seconds on [Critical|Critical Hit] with [Cold|Cold Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 27. Transforms all [Fire], [Cold] and [Lightning] modifiers on the item into equivalent [Chaos] modifiers
+
+- Match score: `140`
+- `k`: Transforms all [Fire], [Cold] and [Lightning] modifiers on the item into equivalent [Chaos] modifiers
+- `n`: Transforms all [Fire], [Cold] and [Lightning] modifiers on the item into equivalent [Chaos] modifiers
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Transforms all [Fire], [Cold] and [Lightning] modifiers on the item into equivalent [Chaos] modifiers","n":"Transforms all [Fire], [Cold] and [Lightning] modifiers on the item into equivalent [Chaos] modifiers","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 28. Trigger a Socketed Cold Spell on [Melee] [Critical|Critical Hit], with a 0.25 second Cooldown
+
+- Match score: `140`
+- `k`: Trigger a Socketed Cold Spell on [Melee] [Critical|Critical Hit], with a 0.25 second Cooldown
+- `n`: Trigger a Socketed Cold Spell on [Melee] [Critical|Critical Hit], with a 0.25 second Cooldown
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Trigger a Socketed Cold Spell on [Melee] [Critical|Critical Hit], with a 0.25 second Cooldown","n":"Trigger a Socketed Cold Spell on [Melee] [Critical|Critical Hit], with a 0.25 second Cooldown","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 29. Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 30. Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 31. You gain {0}% to Spell [Critical|Critical Hit] Chance per Stage while in Area
+
+- Match score: `140`
+- `k`: You gain {0}% to Spell [Critical|Critical Hit] Chance per Stage while in Area
+- `n`: You gain {0}% to Spell [Critical|Critical Hit] Chance per Stage while in Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"You gain {0}% to Spell [Critical|Critical Hit] Chance per Stage while in Area","n":"You gain {0}% to Spell [Critical|Critical Hit] Chance per Stage while in Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 32. {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: {0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"{0}% chance to Trigger Supported Spells when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 33. {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+
+- Match score: `140`
+- `k`: {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `n`: {0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","n":"{0}% chance to Trigger this Spell when you fire Projectiles from a Non-Triggered Wand [Attack]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 34. {0}% increased [Critical|Critical Hit] Chance for Spells while wielding a Staff
+
+- Match score: `140`
+- `k`: {0}% increased [Critical|Critical Hit] Chance for Spells while wielding a Staff
+- `n`: {0}% increased [Critical|Critical Hit] Chance for Spells while wielding a Staff
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased [Critical|Critical Hit] Chance for Spells while wielding a Staff","n":"{0}% increased [Critical|Critical Hit] Chance for Spells while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 35. {0}% increased [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+
+- Match score: `140`
+- `k`: {0}% increased [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+- `n`: {0}% increased [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]","n":"{0}% increased [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 36. {0}% reduced [Critical|Critical Hit] Chance for Spells while wielding a Staff
+
+- Match score: `140`
+- `k`: {0}% reduced [Critical|Critical Hit] Chance for Spells while wielding a Staff
+- `n`: {0}% reduced [Critical|Critical Hit] Chance for Spells while wielding a Staff
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced [Critical|Critical Hit] Chance for Spells while wielding a Staff","n":"{0}% reduced [Critical|Critical Hit] Chance for Spells while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 37. {0}% reduced [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+
+- Match score: `140`
+- `k`: {0}% reduced [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+- `n`: {0}% reduced [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]","n":"{0}% reduced [Exposure|Exposure] Effect if you have Fire, Cold and Lightning [Infusion]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 38. {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Spells while wielding a Staff
+
+- Match score: `140`
+- `k`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Spells while wielding a Staff
+- `n`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] for Spells while wielding a Staff
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] for Spells while wielding a Staff","n":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] for Spells while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 39. {0}% to Fire Spell [Critical|Critical Hit] Chance
+
+- Match score: `140`
+- `k`: {0}% to Fire Spell [Critical|Critical Hit] Chance
+- `n`: {0}% to Fire Spell [Critical|Critical Hit] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% to Fire Spell [Critical|Critical Hit] Chance","n":"{0}% to Fire Spell [Critical|Critical Hit] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 40. 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
+100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
+100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
 
 - Match score: `105`
-- `k`: JewelRadiusIncLightningColdToFire
-- `n`: JewelRadiusIncLightningColdToFire
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
+100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
+100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
+- `n`: 100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments
+100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped
+100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIncLightningColdToFire","n":"JewelRadiusIncLightningColdToFire","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments\n100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped\n100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle","n":"100% of Physical Damage Converted to Cold Damage while Sphere has no Ailments\n100% of Physical Damage Converted to Lightning Damage while sphere is Shocked or Sapped\n100% of Physical Damage Converted to Cold Damage while Sphere is Frozen or Brittle","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 3. JewelRadiusIncLightningFireToCold
-
-- Match score: `105`
-- `k`: JewelRadiusIncLightningFireToCold
-- `n`: JewelRadiusIncLightningFireToCold
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusIncLightningFireToCold","n":"JewelRadiusIncLightningFireToCold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 4. JewelRadiusSpellCriticalChance
+### 41. 50% of Cold and Lightning Damage taken as Fire Damage
+50% less Cold Resistance
+50% less Lightning Resistance
 
 - Match score: `105`
-- `k`: JewelRadiusSpellCriticalChance
-- `n`: JewelRadiusSpellCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 50% of Cold and Lightning Damage taken as Fire Damage
+50% less Cold Resistance
+50% less Lightning Resistance
+- `n`: 50% of Cold and Lightning Damage taken as Fire Damage
+50% less Cold Resistance
+50% less Lightning Resistance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSpellCriticalChance","n":"JewelRadiusSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"50% of Cold and Lightning Damage taken as Fire Damage\n50% less Cold Resistance\n50% less Lightning Resistance","n":"50% of Cold and Lightning Damage taken as Fire Damage\n50% less Cold Resistance\n50% less Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 5. JewelRadiusSpellCriticalDamage
-
-- Match score: `105`
-- `k`: JewelRadiusSpellCriticalDamage
-- `n`: JewelRadiusSpellCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusSpellCriticalDamage","n":"JewelRadiusSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 6. JewelSpellCriticalChance
+### 42. [ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to {0}% of [Physical|Physical] Damage dealt
 
 - Match score: `105`
-- `k`: JewelSpellCriticalChance
-- `n`: JewelSpellCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: [ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to {0}% of [Physical|Physical] Damage dealt
+- `n`: [ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to {0}% of [Physical|Physical] Damage dealt
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelSpellCriticalChance","n":"JewelSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to {0}% of [Physical|Physical] Damage dealt","n":"[ArmourBreak|Break] [Armour] on [Critical|Critical Hit] with [Spell|Spells] equal to {0}% of [Physical|Physical] Damage dealt","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 7. JewelSpellCriticalDamage
-
-- Match score: `105`
-- `k`: JewelSpellCriticalDamage
-- `n`: JewelSpellCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelSpellCriticalDamage","n":"JewelSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 8. KeystoneFireSpellsBecomeChaosSpells
+### 43. [ArmourBreak|Break] {0}% of [Armour] on [Critical|Critical Hit] with [Spell|Spells]
 
 - Match score: `105`
-- `k`: KeystoneFireSpellsBecomeChaosSpells
-- `n`: KeystoneFireSpellsBecomeChaosSpells
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- `k`: [ArmourBreak|Break] {0}% of [Armour] on [Critical|Critical Hit] with [Spell|Spells]
+- `n`: [ArmourBreak|Break] {0}% of [Armour] on [Critical|Critical Hit] with [Spell|Spells]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"KeystoneFireSpellsBecomeChaosSpells","n":"KeystoneFireSpellsBecomeChaosSpells","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ArmourBreak|Break] {0}% of [Armour] on [Critical|Critical Hit] with [Spell|Spells]","n":"[ArmourBreak|Break] {0}% of [Armour] on [Critical|Critical Hit] with [Spell|Spells]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 9. JewelFreezeAmount
+### 44. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
 
-- Match score: `75`
-- `k`: JewelFreezeAmount
-- `n`: JewelFreezeAmount
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
+- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFreezeAmount","n":"JewelFreezeAmount","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} second on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. JewelIgniteChance
+### 45. [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
 
-- Match score: `75`
-- `k`: JewelIgniteChance
-- `n`: JewelIgniteChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
+- `n`: [Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelIgniteChance","n":"JewelIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","n":"[Attack|Attacks] [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Critical|Critically Hitting] with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 11. JewelRadiusFreezeAmount
+### 46. [BoneSkill|Bone Spells] remove 1 [Defiler] if able to gain {0}% increased Critical Hit Chance
 
-- Match score: `75`
-- `k`: JewelRadiusFreezeAmount
-- `n`: JewelRadiusFreezeAmount
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [BoneSkill|Bone Spells] remove 1 [Defiler] if able to gain {0}% increased Critical Hit Chance
+- `n`: [BoneSkill|Bone Spells] remove 1 [Defiler] if able to gain {0}% increased Critical Hit Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFreezeAmount","n":"JewelRadiusFreezeAmount","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[BoneSkill|Bone Spells] remove 1 [Defiler] if able to gain {0}% increased Critical Hit Chance","n":"[BoneSkill|Bone Spells] remove 1 [Defiler] if able to gain {0}% increased Critical Hit Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. JewelRadiusIgniteChance
+### 47. [Chaos] Damage from [Hit|Hits] also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Chill] Magnitude, and [Shock] Chance
 
-- Match score: `75`
-- `k`: JewelRadiusIgniteChance
-- `n`: JewelRadiusIgniteChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Chaos] Damage from [Hit|Hits] also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Chill] Magnitude, and [Shock] Chance
+- `n`: [Chaos] Damage from [Hit|Hits] also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Chill] Magnitude, and [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIgniteChance","n":"JewelRadiusIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Chaos] Damage from [Hit|Hits] also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Chill] Magnitude, and [Shock] Chance","n":"[Chaos] Damage from [Hit|Hits] also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Chill] Magnitude, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 13. JewelRadiusShockChance
+### 48. [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
 
-- Match score: `75`
-- `k`: JewelRadiusShockChance
-- `n`: JewelRadiusShockChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
+- `n`: [Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusShockChance","n":"JewelRadiusShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup","n":"[Cold] Damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes] instead of [Chill] Magnitude or [Freeze] Buildup","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. JewelShockChance
+### 49. [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
 
-- Match score: `75`
-- `k`: JewelShockChance
-- `n`: JewelShockChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"]
+- Match score: `105`
+- `k`: [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
+- `n`: [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelShockChance","n":"JewelShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"[Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge","n":"[Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 15. Sorceress
+### 50. [Critical|Critical Hit] Chance is increased by Lightning Resistance
 
-- Match score: `75`
-- `k`: 7
-- `n`: Sorceress
-- `cat`: repoe_characters
-- `src`: repoe_poe2/characters.json
-- `desc`: I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run.
+- Match score: `105`
+- `k`: [Critical|Critical Hit] Chance is increased by Lightning Resistance
+- `n`: [Critical|Critical Hit] Chance is increased by Lightning Resistance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"7","n":"Sorceress","cat":"repoe_characters","src":"repoe_poe2/characters.json","desc":"I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. My vengeance will find those who have transgressed, no matter where they run."}
+{"k":"[Critical|Critical Hit] Chance is increased by Lightning Resistance","n":"[Critical|Critical Hit] Chance is increased by Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. Critical
+### 51. [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
 
-- Match score: `70`
-- `k`: Critical
-- `n`: Critical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
+- `n`: [Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Critical","n":"Critical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance","n":"[Critical|Critical Hit] Chance is increased by Overcapped Lightning Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 17. CriticalDamageBonus
+### 52. [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
 
-- Match score: `70`
-- `k`: CriticalDamageBonus
-- `n`: CriticalDamageBonus
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
+- `n`: [Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CriticalDamageBonus","n":"CriticalDamageBonus","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]","n":"[Critical|Critical Hits] [IgnoreResistances|Ignore] Enemy Monster [Resistances|Lightning Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. CriticalWeakness
+### 53. [Critical|Critical Hits] do not inherently Ignite
 
-- Match score: `70`
-- `k`: CriticalWeakness
-- `n`: CriticalWeakness
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] do not inherently Ignite
+- `n`: [Critical|Critical Hits] do not inherently Ignite
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CriticalWeakness","n":"CriticalWeakness","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] do not inherently Ignite","n":"[Critical|Critical Hits] do not inherently Ignite","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 19. GenesisTreeRingSpellDamageAsExtraChaosCrafted
+### 54. [Critical|Critical Hits] with [Spell|Spells] apply {0} Stack of [CriticalWeakness|Critical Weakness]
 
-- Match score: `70`
-- `k`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraChaosCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] with [Spell|Spells] apply {0} Stack of [CriticalWeakness|Critical Weakness]
+- `n`: [Critical|Critical Hits] with [Spell|Spells] apply {0} Stack of [CriticalWeakness|Critical Weakness]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","n":"GenesisTreeRingSpellDamageAsExtraChaosCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] with [Spell|Spells] apply {0} Stack of [CriticalWeakness|Critical Weakness]","n":"[Critical|Critical Hits] with [Spell|Spells] apply {0} Stack of [CriticalWeakness|Critical Weakness]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. GenesisTreeRingSpellDamageAsExtraColdCrafted
+### 55. [Critical|Critical Hits] with [Spell|Spells] apply {0} Stacks of [CriticalWeakness|Critical Weakness]
 
-- Match score: `70`
-- `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] with [Spell|Spells] apply {0} Stacks of [CriticalWeakness|Critical Weakness]
+- `n`: [Critical|Critical Hits] with [Spell|Spells] apply {0} Stacks of [CriticalWeakness|Critical Weakness]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] with [Spell|Spells] apply {0} Stacks of [CriticalWeakness|Critical Weakness]","n":"[Critical|Critical Hits] with [Spell|Spells] apply {0} Stacks of [CriticalWeakness|Critical Weakness]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 21. GenesisTreeRingSpellDamageAsExtraFireCrafted
+### 56. [Critical|Critical Hits] with [Spell|Spells] deal no extra damage
 
-- Match score: `70`
-- `k`: GenesisTreeRingSpellDamageAsExtraFireCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraFireCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] with [Spell|Spells] deal no extra damage
+- `n`: [Critical|Critical Hits] with [Spell|Spells] deal no extra damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraFireCrafted","n":"GenesisTreeRingSpellDamageAsExtraFireCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] with [Spell|Spells] deal no extra damage","n":"[Critical|Critical Hits] with [Spell|Spells] deal no extra damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. GenesisTreeRingSpellDamageAsExtraLightningCrafted
+### 57. [Critical|Critical Hits] with Lightning Skills Sap the Enemy
 
-- Match score: `70`
-- `k`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraLightningCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Critical|Critical Hits] with Lightning Skills Sap the Enemy
+- `n`: [Critical|Critical Hits] with Lightning Skills Sap the Enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","n":"GenesisTreeRingSpellDamageAsExtraLightningCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Critical|Critical Hits] with Lightning Skills Sap the Enemy","n":"[Critical|Critical Hits] with Lightning Skills Sap the Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. GreaterEssenceCritical
+### 58. [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
-- Match score: `70`
-- `k`: GreaterEssenceCritical
-- `n`: GreaterEssenceCritical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `n`: [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceCritical","n":"GreaterEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. InevitableCriticalHits
+### 59. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
-- Match score: `70`
-- `k`: InevitableCriticalHits
-- `n`: InevitableCriticalHits
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"InevitableCriticalHits","n":"InevitableCriticalHits","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. JewelAttackCriticalChance
+### 60. [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
-- Match score: `70`
-- `k`: JewelAttackCriticalChance
-- `n`: JewelAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `n`: [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalChance","n":"JewelAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. JewelAttackCriticalDamage
+### 61. [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] targets
 
-- Match score: `70`
-- `k`: JewelAttackCriticalDamage
-- `n`: JewelAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] targets
+- `n`: [Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] targets
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] targets","n":"[Gain] {0}% of [Cold] Damage as Extra [Fire] Damage against [Freeze|Frozen] targets","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. JewelColdPenetration
+### 62. [Gain] {0}% of [Physical] Damage as Extra [Fire] Damage if you've dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `70`
-- `k`: JewelColdPenetration
-- `n`: JewelColdPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Gain] {0}% of [Physical] Damage as Extra [Fire] Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `n`: [Gain] {0}% of [Physical] Damage as Extra [Fire] Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelColdPenetration","n":"JewelColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Gain] {0}% of [Physical] Damage as Extra [Fire] Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"[Gain] {0}% of [Physical] Damage as Extra [Fire] Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. JewelCriticalAilmentEffect
+### 63. [Hit|Hits] with this weapon [Penetration|Penetrate] infinite [Lightning] [Resistances|Resistance] of [Shock|Shocked] monsters
 
-- Match score: `70`
-- `k`: JewelCriticalAilmentEffect
-- `n`: JewelCriticalAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Hit|Hits] with this weapon [Penetration|Penetrate] infinite [Lightning] [Resistances|Resistance] of [Shock|Shocked] monsters
+- `n`: [Hit|Hits] with this weapon [Penetration|Penetrate] infinite [Lightning] [Resistances|Resistance] of [Shock|Shocked] monsters
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalAilmentEffect","n":"JewelCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Hit|Hits] with this weapon [Penetration|Penetrate] infinite [Lightning] [Resistances|Resistance] of [Shock|Shocked] monsters","n":"[Hit|Hits] with this weapon [Penetration|Penetrate] infinite [Lightning] [Resistances|Resistance] of [Shock|Shocked] monsters","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. JewelCriticalChance
+### 64. [Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]
 
-- Match score: `70`
-- `k`: JewelCriticalChance
-- `n`: JewelCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]
+- `n`: [Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalChance","n":"JewelCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]","n":"[Ignite] you inflict deals [Chaos|Chaos Damage] instead of [Fire|Fire Damage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. JewelCriticalDamage
+### 65. [Invoke|Invocated] [Spell|Spells] have {0}% increased [Critical|Critical Hit Chance]
 
-- Match score: `70`
-- `k`: JewelCriticalDamage
-- `n`: JewelCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Invoke|Invocated] [Spell|Spells] have {0}% increased [Critical|Critical Hit Chance]
+- `n`: [Invoke|Invocated] [Spell|Spells] have {0}% increased [Critical|Critical Hit Chance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalDamage","n":"JewelCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Invoke|Invocated] [Spell|Spells] have {0}% increased [Critical|Critical Hit Chance]","n":"[Invoke|Invocated] [Spell|Spells] have {0}% increased [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. JewelDaggerCriticalChance
+### 66. [Invoke|Invocated] [Spell|Spells] have {0}% reduced [Critical|Critical Hit Chance]
 
-- Match score: `70`
-- `k`: JewelDaggerCriticalChance
-- `n`: JewelDaggerCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Invoke|Invocated] [Spell|Spells] have {0}% reduced [Critical|Critical Hit Chance]
+- `n`: [Invoke|Invocated] [Spell|Spells] have {0}% reduced [Critical|Critical Hit Chance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelDaggerCriticalChance","n":"JewelDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Invoke|Invocated] [Spell|Spells] have {0}% reduced [Critical|Critical Hit Chance]","n":"[Invoke|Invocated] [Spell|Spells] have {0}% reduced [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. JewelFirePenetration
+### 67. [Invoke|Invocation] [Spell|Spells] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus]
 
-- Match score: `70`
-- `k`: JewelFirePenetration
-- `n`: JewelFirePenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Invoke|Invocation] [Spell|Spells] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus]
+- `n`: [Invoke|Invocation] [Spell|Spells] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFirePenetration","n":"JewelFirePenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Invoke|Invocation] [Spell|Spells] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus]","n":"[Invoke|Invocation] [Spell|Spells] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. JewelFlailCriticalChance
+### 68. [Invoke|Invocation] [Spell|Spells] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus]
 
-- Match score: `70`
-- `k`: JewelFlailCriticalChance
-- `n`: JewelFlailCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Invoke|Invocation] [Spell|Spells] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus]
+- `n`: [Invoke|Invocation] [Spell|Spells] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFlailCriticalChance","n":"JewelFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Invoke|Invocation] [Spell|Spells] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus]","n":"[Invoke|Invocation] [Spell|Spells] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. JewelLightningPenetration
+### 69. [KeystoneFireSpellsBecomeChaosSpells|Blackflame Covenant]
 
-- Match score: `70`
-- `k`: JewelLightningPenetration
-- `n`: JewelLightningPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [KeystoneFireSpellsBecomeChaosSpells|Blackflame Covenant]
+- `n`: [KeystoneFireSpellsBecomeChaosSpells|Blackflame Covenant]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLightningPenetration","n":"JewelLightningPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[KeystoneFireSpellsBecomeChaosSpells|Blackflame Covenant]","n":"[KeystoneFireSpellsBecomeChaosSpells|Blackflame Covenant]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. JewelMinionCriticalChance
+### 70. [Knockback|Knocks Back] Enemies if you get a [Critical|Critical Hit] with a [Quarterstaff|Quarterstaff]
 
-- Match score: `70`
-- `k`: JewelMinionCriticalChance
-- `n`: JewelMinionCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Knockback|Knocks Back] Enemies if you get a [Critical|Critical Hit] with a [Quarterstaff|Quarterstaff]
+- `n`: [Knockback|Knocks Back] Enemies if you get a [Critical|Critical Hit] with a [Quarterstaff|Quarterstaff]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMinionCriticalChance","n":"JewelMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Knockback|Knocks Back] Enemies if you get a [Critical|Critical Hit] with a [Quarterstaff|Quarterstaff]","n":"[Knockback|Knocks Back] Enemies if you get a [Critical|Critical Hit] with a [Quarterstaff|Quarterstaff]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. JewelMinionCriticalMultiplier
+### 71. [Lightning] Damage from [Hit|Hits] [Contributes|Contributes] to [Freeze] Buildup instead of [Shock] Chance
 
-- Match score: `70`
-- `k`: JewelMinionCriticalMultiplier
-- `n`: JewelMinionCriticalMultiplier
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Lightning] Damage from [Hit|Hits] [Contributes|Contributes] to [Freeze] Buildup instead of [Shock] Chance
+- `n`: [Lightning] Damage from [Hit|Hits] [Contributes|Contributes] to [Freeze] Buildup instead of [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMinionCriticalMultiplier","n":"JewelMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Lightning] Damage from [Hit|Hits] [Contributes|Contributes] to [Freeze] Buildup instead of [Shock] Chance","n":"[Lightning] Damage from [Hit|Hits] [Contributes|Contributes] to [Freeze] Buildup instead of [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. JewelQuarterstaffFreezeBuildup
+### 72. [Lightning] Damage with [Critical|Non-Critical Hits] is [Lucky]
 
-- Match score: `70`
-- `k`: JewelQuarterstaffFreezeBuildup
-- `n`: JewelQuarterstaffFreezeBuildup
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Lightning] Damage with [Critical|Non-Critical Hits] is [Lucky]
+- `n`: [Lightning] Damage with [Critical|Non-Critical Hits] is [Lucky]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelQuarterstaffFreezeBuildup","n":"JewelQuarterstaffFreezeBuildup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Lightning] Damage with [Critical|Non-Critical Hits] is [Lucky]","n":"[Lightning] Damage with [Critical|Non-Critical Hits] is [Lucky]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. JewelRadiusAttackCriticalChance
+### 73. [Meta] Skills gain {0}% increased [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
 
-- Match score: `70`
-- `k`: JewelRadiusAttackCriticalChance
-- `n`: JewelRadiusAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Meta] Skills gain {0}% increased [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
+- `n`: [Meta] Skills gain {0}% increased [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusAttackCriticalChance","n":"JewelRadiusAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Meta] Skills gain {0}% increased [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]","n":"[Meta] Skills gain {0}% increased [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. JewelRadiusAttackCriticalDamage
+### 74. [Meta] Skills gain {0}% reduced [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
 
-- Match score: `70`
-- `k`: JewelRadiusAttackCriticalDamage
-- `n`: JewelRadiusAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Meta] Skills gain {0}% reduced [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
+- `n`: [Meta] Skills gain {0}% reduced [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusAttackCriticalDamage","n":"JewelRadiusAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Meta] Skills gain {0}% reduced [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]","n":"[Meta] Skills gain {0}% reduced [Energy] for each [Critical] [Hit] you've dealt with [Spell|Spells] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. JewelRadiusColdPenetration
+### 75. [Penetration|Penetrates] {0}% [Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
 
-- Match score: `70`
-- `k`: JewelRadiusColdPenetration
-- `n`: JewelRadiusColdPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Penetration|Penetrates] {0}% [Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
+- `n`: [Penetration|Penetrates] {0}% [Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusColdPenetration","n":"JewelRadiusColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Penetration|Penetrates] {0}% [Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]","n":"[Penetration|Penetrates] {0}% [Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. JewelRadiusCriticalAilmentEffect
+### 76. [Physical] [Spell] [Critical] [Hit|Hits] build [Pinned|Pin]
 
-- Match score: `70`
-- `k`: JewelRadiusCriticalAilmentEffect
-- `n`: JewelRadiusCriticalAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Physical] [Spell] [Critical] [Hit|Hits] build [Pinned|Pin]
+- `n`: [Physical] [Spell] [Critical] [Hit|Hits] build [Pinned|Pin]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalAilmentEffect","n":"JewelRadiusCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Physical] [Spell] [Critical] [Hit|Hits] build [Pinned|Pin]","n":"[Physical] [Spell] [Critical] [Hit|Hits] build [Pinned|Pin]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. JewelRadiusCriticalChance
+### 77. [Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and
+[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
-- Match score: `70`
-- `k`: JewelRadiusCriticalChance
-- `n`: JewelRadiusCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and
+[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `n`: [Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and
+[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalChance","n":"JewelRadiusCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and\n[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and\n[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. JewelRadiusCriticalDamage
+### 78. [Projectile|Projectiles] from [Empowered] [Lightning|Lightning] [Spell|Spells] [Fork|Fork]
 
-- Match score: `70`
-- `k`: JewelRadiusCriticalDamage
-- `n`: JewelRadiusCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from [Empowered] [Lightning|Lightning] [Spell|Spells] [Fork|Fork]
+- `n`: [Projectile|Projectiles] from [Empowered] [Lightning|Lightning] [Spell|Spells] [Fork|Fork]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalDamage","n":"JewelRadiusCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] from [Empowered] [Lightning|Lightning] [Spell|Spells] [Fork|Fork]","n":"[Projectile|Projectiles] from [Empowered] [Lightning|Lightning] [Spell|Spells] [Fork|Fork]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. JewelRadiusDaggerCriticalChance
+### 79. [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
 
-- Match score: `70`
-- `k`: JewelRadiusDaggerCriticalChance
-- `n`: JewelRadiusDaggerCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+- `n`: [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusDaggerCriticalChance","n":"JewelRadiusDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","n":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. JewelRadiusFirePenetration
+### 80. [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
 
-- Match score: `70`
-- `k`: JewelRadiusFirePenetration
-- `n`: JewelRadiusFirePenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
+- `n`: [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFirePenetration","n":"JewelRadiusFirePenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. JewelRadiusFlailCriticalChance
+### 81. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
 
-- Match score: `70`
-- `k`: JewelRadiusFlailCriticalChance
-- `n`: JewelRadiusFlailCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+- `n`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFlailCriticalChance","n":"JewelRadiusFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. JewelRadiusIncColdFreToLightning
+### 82. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
 
-- Match score: `70`
-- `k`: JewelRadiusIncColdFreToLightning
-- `n`: JewelRadiusIncColdFreToLightning
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+- `n`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIncColdFreToLightning","n":"JewelRadiusIncColdFreToLightning","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","n":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. JewelRadiusLightningPenetration
+### 83. [Projectile|Projectiles] have {0}% increased [Critical|Critical Hit] chance for each time they have [Pierce|Pierced]
 
-- Match score: `70`
-- `k`: JewelRadiusLightningPenetration
-- `n`: JewelRadiusLightningPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% increased [Critical|Critical Hit] chance for each time they have [Pierce|Pierced]
+- `n`: [Projectile|Projectiles] have {0}% increased [Critical|Critical Hit] chance for each time they have [Pierce|Pierced]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLightningPenetration","n":"JewelRadiusLightningPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% increased [Critical|Critical Hit] chance for each time they have [Pierce|Pierced]","n":"[Projectile|Projectiles] have {0}% increased [Critical|Critical Hit] chance for each time they have [Pierce|Pierced]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. JewelRadiusMinionCriticalChance
+### 84. [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
 
-- Match score: `70`
-- `k`: JewelRadiusMinionCriticalChance
-- `n`: JewelRadiusMinionCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
+- `n`: [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusMinionCriticalChance","n":"JewelRadiusMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. JewelRadiusMinionCriticalMultiplier
+### 85. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
 
-- Match score: `70`
-- `k`: JewelRadiusMinionCriticalMultiplier
-- `n`: JewelRadiusMinionCriticalMultiplier
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+- `n`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusMinionCriticalMultiplier","n":"JewelRadiusMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. JewelRadiusQuarterstaffFreezeBuildup
+### 86. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
 
-- Match score: `70`
-- `k`: JewelRadiusQuarterstaffFreezeBuildup
-- `n`: JewelRadiusQuarterstaffFreezeBuildup
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+- `n`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusQuarterstaffFreezeBuildup","n":"JewelRadiusQuarterstaffFreezeBuildup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","n":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. JewelRadiusSpearCriticalDamage
+### 87. [Spell] [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance]
 
-- Match score: `70`
-- `k`: JewelRadiusSpearCriticalDamage
-- `n`: JewelRadiusSpearCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Spell] [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance]
+- `n`: [Spell] [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSpearCriticalDamage","n":"JewelRadiusSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Spell] [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance]","n":"[Spell] [Hit|Hits] against you have {0}% increased [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. JewelSpearCriticalDamage
+### 88. [Spell] [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance]
 
-- Match score: `70`
-- `k`: JewelSpearCriticalDamage
-- `n`: JewelSpearCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Spell] [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance]
+- `n`: [Spell] [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelSpearCriticalDamage","n":"JewelSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Spell] [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance]","n":"[Spell] [Hit|Hits] against you have {0}% reduced [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. MonsterCriticalStrikeChance1
+### 89. [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
 
-- Match score: `70`
-- `k`: MonsterCriticalStrikeChance1
-- `n`: MonsterCriticalStrikeChance1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
+- `n`: [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+[Spell|Spells] fire [Projectile|Projectiles] in a circle
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MonsterCriticalStrikeChance1","n":"MonsterCriticalStrikeChance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","n":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. PerfectEssenceCritical
+### 90. [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: PerfectEssenceCritical
-- `n`: PerfectEssenceCritical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
+- `n`: [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"PerfectEssenceCritical","n":"PerfectEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Trigger] Lightning Bolt Skill on [Critical|Critical Hit]","n":"[Trigger] Lightning Bolt Skill on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. Ancestral Jadecaster
+### 91. [Trigger|Triggers] the [Matching] Mana Flare skill on [Critical|Critical Hit]
 
-- Match score: `45`
-- `k`: AncestralSpiritCaster
-- `n`: Ancestral Jadecaster
-- `cat`: pob_minions
-- `src`: pob_data_poe2/Minions.json
+- Match score: `105`
+- `k`: [Trigger|Triggers] the [Matching] Mana Flare skill on [Critical|Critical Hit]
+- `n`: [Trigger|Triggers] the [Matching] Mana Flare skill on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AncestralSpiritCaster","n":"Ancestral Jadecaster","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+{"k":"[Trigger|Triggers] the [Matching] Mana Flare skill on [Critical|Critical Hit]","n":"[Trigger|Triggers] the [Matching] Mana Flare skill on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. Blood Mage
+### 92. Adds {0} to {1} Chaos Damage if you've dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `45`
-- `k`: Witch2
-- `n`: Blood Mage
-- `cat`: repoe_ascendancies
-- `src`: repoe_poe2/ascendancies.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Chaos Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `n`: Adds {0} to {1} Chaos Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Witch2","n":"Blood Mage","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+{"k":"Adds {0} to {1} Chaos Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Chaos Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. Chronomancer
+### 93. Adds {0} to {1} Chaos Damage if you've taken a [Critical|Critical Hit] [Recently]
 
-- Match score: `45`
-- `k`: Sorceress2
-- `n`: Chronomancer
-- `cat`: repoe_ascendancies
-- `src`: repoe_poe2/ascendancies.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Chaos Damage if you've taken a [Critical|Critical Hit] [Recently]
+- `n`: Adds {0} to {1} Chaos Damage if you've taken a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Sorceress2","n":"Chronomancer","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+{"k":"Adds {0} to {1} Chaos Damage if you've taken a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Chaos Damage if you've taken a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. Stormweaver
+### 94. Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `45`
-- `k`: Sorceress1
-- `n`: Stormweaver
-- `cat`: repoe_ascendancies
-- `src`: repoe_poe2/ascendancies.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `n`: Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Sorceress1","n":"Stormweaver","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+{"k":"Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Cold Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. Aftershock
+### 95. Adds {0} to {1} Fire Damage if you've dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `35`
-- `k`: Aftershock
-- `n`: Aftershock
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Fire Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `n`: Adds {0} to {1} Fire Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Aftershock","n":"Aftershock","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Adds {0} to {1} Fire Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Fire Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. AggravateIgnite
+### 96. Adds {0} to {1} Lightning Damage if you've dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `35`
-- `k`: AggravateIgnite
-- `n`: AggravateIgnite
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Adds {0} to {1} Lightning Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `n`: Adds {0} to {1} Lightning Damage if you've dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AggravateIgnite","n":"AggravateIgnite","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Adds {0} to {1} Lightning Damage if you've dealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Lightning Damage if you've dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. Ancestral Spirit Turtle
+### 97. Always [Critical|Critical Hit] Shocked Enemies
 
-- Match score: `35`
-- `k`: AncestralSpiritTurtle
-- `n`: Ancestral Spirit Turtle
-- `cat`: pob_minions
-- `src`: pob_data_poe2/Minions.json
+- Match score: `105`
+- `k`: Always [Critical|Critical Hit] Shocked Enemies
+- `n`: Always [Critical|Critical Hit] Shocked Enemies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AncestralSpiritTurtle","n":"Ancestral Spirit Turtle","cat":"pob_minions","src":"pob_data_poe2/Minions.json"}
+{"k":"Always [Critical|Critical Hit] Shocked Enemies","n":"Always [Critical|Critical Hit] Shocked Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. AoESkill
+### 98. Ball Lightning fires an additional [Projectile|Projectile]
 
-- Match score: `35`
-- `k`: AoESkill
-- `n`: AoESkill
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Ball Lightning fires an additional [Projectile|Projectile]
+- `n`: Ball Lightning fires an additional [Projectile|Projectile]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AoESkill","n":"AoESkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Ball Lightning fires an additional [Projectile|Projectile]","n":"Ball Lightning fires an additional [Projectile|Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. AvatarOfFire
+### 99. Ball Lightning fires {0} additional [Projectile|Projectiles]
 
-- Match score: `35`
-- `k`: AvatarOfFire
-- `n`: AvatarOfFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Ball Lightning fires {0} additional [Projectile|Projectiles]
+- `n`: Ball Lightning fires {0} additional [Projectile|Projectiles]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AvatarOfFire","n":"AvatarOfFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Ball Lightning fires {0} additional [Projectile|Projectiles]","n":"Ball Lightning fires {0} additional [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. AvoidUpfrontManaCost
+### 100. Base [Critical|Critical Hit Chance] for [Spell|Spells] is {0}%
 
-- Match score: `35`
-- `k`: AvoidUpfrontManaCost
-- `n`: AvoidUpfrontManaCost
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Base [Critical|Critical Hit Chance] for [Spell|Spells] is {0}%
+- `n`: Base [Critical|Critical Hit Chance] for [Spell|Spells] is {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AvoidUpfrontManaCost","n":"AvoidUpfrontManaCost","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Base [Critical|Critical Hit Chance] for [Spell|Spells] is {0}%","n":"Base [Critical|Critical Hit Chance] for [Spell|Spells] is {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. AzmeriSpirit
+### 101. Base Spell [Critical|Critical Hit] Chance of Spells is equal to that of Main Hand Weapon
 
-- Match score: `35`
-- `k`: AzmeriSpirit
-- `n`: AzmeriSpirit
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Base Spell [Critical|Critical Hit] Chance of Spells is equal to that of Main Hand Weapon
+- `n`: Base Spell [Critical|Critical Hit] Chance of Spells is equal to that of Main Hand Weapon
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpirit","n":"AzmeriSpirit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Base Spell [Critical|Critical Hit] Chance of Spells is equal to that of Main Hand Weapon","n":"Base Spell [Critical|Critical Hit] Chance of Spells is equal to that of Main Hand Weapon","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. AzmeriSpiritPrimal
+### 102. Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] an additional time
 
-- Match score: `35`
-- `k`: AzmeriSpiritPrimal
-- `n`: AzmeriSpiritPrimal
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] an additional time
+- `n`: Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] an additional time
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritPrimal","n":"AzmeriSpiritPrimal","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] an additional time","n":"Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] an additional time","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. AzmeriSpiritVivid
+### 103. Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] {0} additional times
 
-- Match score: `35`
-- `k`: AzmeriSpiritVivid
-- `n`: AzmeriSpiritVivid
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] {0} additional times
+- `n`: Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] {0} additional times
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritVivid","n":"AzmeriSpiritVivid","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] {0} additional times","n":"Buff causes [Lightning] [Spell|Spells] that cost Mana to [Chain] {0} additional times","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. AzmeriSpiritWild
+### 104. Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} target when [Chain|Chaining], but not [Chain|Chain] further from them
 
-- Match score: `35`
-- `k`: AzmeriSpiritWild
-- `n`: AzmeriSpiritWild
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} target when [Chain|Chaining], but not [Chain|Chain] further from them
+- `n`: Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} target when [Chain|Chaining], but not [Chain|Chain] further from them
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AzmeriSpiritWild","n":"AzmeriSpiritWild","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} target when [Chain|Chaining], but not [Chain|Chain] further from them","n":"Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} target when [Chain|Chaining], but not [Chain|Chain] further from them","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. CasterWeapon
+### 105. Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} targets when [Chain|Chaining], but not [Chain|Chain] further from them
 
-- Match score: `35`
-- `k`: CasterWeapon
-- `n`: CasterWeapon
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} targets when [Chain|Chaining], but not [Chain|Chain] further from them
+- `n`: Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} targets when [Chain|Chaining], but not [Chain|Chain] further from them
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CasterWeapon","n":"CasterWeapon","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} targets when [Chain|Chaining], but not [Chain|Chain] further from them","n":"Buff causes [Lightning|Lightning] [Spell|Spells] that cost Mana to also [Chain|Chain] to {0} targets when [Chain|Chaining], but not [Chain|Chain] further from them","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. Chaos
+### 106. Cannot Ignite, Chill, Freeze or Shock
 
-- Match score: `35`
-- `k`: Chaos
-- `n`: Chaos
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Cannot Ignite, Chill, Freeze or Shock
+- `n`: Cannot Ignite, Chill, Freeze or Shock
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Chaos","n":"Chaos","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Cannot Ignite, Chill, Freeze or Shock","n":"Cannot Ignite, Chill, Freeze or Shock","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. ChaosInoculation
+### 107. Cannot inflict [Freeze], [Shock] or [Ignite]
 
-- Match score: `35`
-- `k`: ChaosInoculation
-- `n`: ChaosInoculation
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Cannot inflict [Freeze], [Shock] or [Ignite]
+- `n`: Cannot inflict [Freeze], [Shock] or [Ignite]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChaosInoculation","n":"ChaosInoculation","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Cannot inflict [Freeze], [Shock] or [Ignite]","n":"Cannot inflict [Freeze], [Shock] or [Ignite]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. ChaosOrb
+### 108. Cannot Regenerate Mana if you haven't dealt a [Critical|Critical Hit] [Recently]
 
-- Match score: `35`
-- `k`: ChaosOrb
-- `n`: ChaosOrb
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Cannot Regenerate Mana if you haven't dealt a [Critical|Critical Hit] [Recently]
+- `n`: Cannot Regenerate Mana if you haven't dealt a [Critical|Critical Hit] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChaosOrb","n":"ChaosOrb","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Cannot Regenerate Mana if you haven't dealt a [Critical|Critical Hit] [Recently]","n":"Cannot Regenerate Mana if you haven't dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. ChaosOrbGreater
+### 109. Caster [Critical] Modifiers on Birthed Items have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
 
-- Match score: `35`
-- `k`: ChaosOrbGreater
-- `n`: ChaosOrbGreater
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Caster [Critical] Modifiers on Birthed Items have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `n`: Caster [Critical] Modifiers on Birthed Items have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChaosOrbGreater","n":"ChaosOrbGreater","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Caster [Critical] Modifiers on Birthed Items have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","n":"Caster [Critical] Modifiers on Birthed Items have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. ChaosOrbPerfect
+### 110. Causes [Lightning|Lightning] [Spell] [Projectile|Projectiles] to [Fork|Fork]
 
-- Match score: `35`
-- `k`: ChaosOrbPerfect
-- `n`: ChaosOrbPerfect
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Causes [Lightning|Lightning] [Spell] [Projectile|Projectiles] to [Fork|Fork]
+- `n`: Causes [Lightning|Lightning] [Spell] [Projectile|Projectiles] to [Fork|Fork]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChaosOrbPerfect","n":"ChaosOrbPerfect","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Causes [Lightning|Lightning] [Spell] [Projectile|Projectiles] to [Fork|Fork]","n":"Causes [Lightning|Lightning] [Spell] [Projectile|Projectiles] to [Fork|Fork]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. ChaosSurge
+### 111. Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: ChaosSurge
-- `n`: ChaosSurge
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
+- `n`: Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChaosSurge","n":"ChaosSurge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","n":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. CharmGainManaOnUse1
+### 112. Create [IgnitedGround|Ignited Ground], Igniting enemies as though dealing [Fire|Fire Damage] equal to {0}% of your Maximum Mana
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse1
-- `n`: CharmGainManaOnUse1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Create [IgnitedGround|Ignited Ground], Igniting enemies as though dealing [Fire|Fire Damage] equal to {0}% of your Maximum Mana
+- `n`: Create [IgnitedGround|Ignited Ground], Igniting enemies as though dealing [Fire|Fire Damage] equal to {0}% of your Maximum Mana
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse1","n":"CharmGainManaOnUse1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Create [IgnitedGround|Ignited Ground], Igniting enemies as though dealing [Fire|Fire Damage] equal to {0}% of your Maximum Mana","n":"Create [IgnitedGround|Ignited Ground], Igniting enemies as though dealing [Fire|Fire Damage] equal to {0}% of your Maximum Mana","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. CharmGainManaOnUse2
+### 113. Create [Lightning] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Fire]
+Create [Cold] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Lightning]
+Create [Fire] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Cold]
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse2
-- `n`: CharmGainManaOnUse2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Create [Lightning] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Fire]
+Create [Cold] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Lightning]
+Create [Fire] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Cold]
+- `n`: Create [Lightning] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Fire]
+Create [Cold] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Lightning]
+Create [Fire] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Cold]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse2","n":"CharmGainManaOnUse2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"Create [Lightning] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Fire]\nCreate [Cold] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Lightning]\nCreate [Fire] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Cold]","n":"Create [Lightning] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Fire]\nCreate [Cold] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Lightning]\nCreate [Fire] [ElementalInfusion|Infusion] [Remnant|Remnants] instead of [Cold]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. CharmGainManaOnUse3
+### 114. Damage [Penetration|Penetrates] {0}% [Lightning|Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse3
-- `n`: CharmGainManaOnUse3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Damage [Penetration|Penetrates] {0}% [Lightning|Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
+- `n`: Damage [Penetration|Penetrates] {0}% [Lightning|Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse3","n":"CharmGainManaOnUse3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"Damage [Penetration|Penetrates] {0}% [Lightning|Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]","n":"Damage [Penetration|Penetrates] {0}% [Lightning|Lightning] [Resistances|Resistance] if on [LowMana|Low Mana]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. CharmGainManaOnUse4
+### 115. Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse4
-- `n`: CharmGainManaOnUse4
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
+- `n`: Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse4","n":"CharmGainManaOnUse4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
+{"k":"Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%","n":"Drenched Enemies have Cold and Lightning Exposure, lowering Total Resistances by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. CharmGainManaOnUse5
+### 116. Fire Resistance and Cold Resistance in Radius are Transformed to increased Spell Damage
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse5
-- `n`: CharmGainManaOnUse5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Fire Resistance and Cold Resistance in Radius are Transformed to increased Spell Damage
+- `n`: Fire Resistance and Cold Resistance in Radius are Transformed to increased Spell Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse5","n":"CharmGainManaOnUse5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+{"k":"Fire Resistance and Cold Resistance in Radius are Transformed to increased Spell Damage","n":"Fire Resistance and Cold Resistance in Radius are Transformed to increased Spell Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. CharmGainManaOnUse6
+### 117. Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse6
-- `n`: CharmGainManaOnUse6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
+- `n`: Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse6","n":"CharmGainManaOnUse6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":58}
+{"k":"Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage","n":"Fire Resistance and Lightning Resistance in Radius are Transformed to increased Projectile [Attack] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. CharmGainManaOnUse7
+### 118. Fireball Projectiles gain Area as they travel farther, up to {0}% increased Area of Effect
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse7
-- `n`: CharmGainManaOnUse7
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Fireball Projectiles gain Area as they travel farther, up to {0}% increased Area of Effect
+- `n`: Fireball Projectiles gain Area as they travel farther, up to {0}% increased Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse7","n":"CharmGainManaOnUse7","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":67}
+{"k":"Fireball Projectiles gain Area as they travel farther, up to {0}% increased Area of Effect","n":"Fireball Projectiles gain Area as they travel farther, up to {0}% increased Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. CharmGainManaOnUse8
+### 119. Fireball Projectiles gain Area as they travel farther, up to {0}% reduced Area of Effect
 
-- Match score: `35`
-- `k`: CharmGainManaOnUse8
-- `n`: CharmGainManaOnUse8
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: Fireball Projectiles gain Area as they travel farther, up to {0}% reduced Area of Effect
+- `n`: Fireball Projectiles gain Area as they travel farther, up to {0}% reduced Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainManaOnUse8","n":"CharmGainManaOnUse8","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":76}
+{"k":"Fireball Projectiles gain Area as they travel farther, up to {0}% reduced Area of Effect","n":"Fireball Projectiles gain Area as they travel farther, up to {0}% reduced Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. Cold
+### 120. Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy
+Maximum 100 Unbound Fury
+Cannot gain Unbound Fury while Unbound
+[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound
 
-- Match score: `35`
-- `k`: Cold
-- `n`: Cold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy
+Maximum 100 Unbound Fury
+Cannot gain Unbound Fury while Unbound
+[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound
+- `n`: Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy
+Maximum 100 Unbound Fury
+Cannot gain Unbound Fury while Unbound
+[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Cold","n":"Cold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 86. ColdRune
-
-- Match score: `35`
-- `k`: ColdRune
-- `n`: ColdRune
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ColdRune","n":"ColdRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 87. CompoundIgnite
-
-- Match score: `35`
-- `k`: CompoundIgnite
-- `n`: CompoundIgnite
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"CompoundIgnite","n":"CompoundIgnite","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 88. ConquerorsDamageCold
-
-- Match score: `35`
-- `k`: ConquerorsDamageCold
-- `n`: ConquerorsDamageCold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 89. ConquerorsDamageFire
-
-- Match score: `35`
-- `k`: ConquerorsDamageFire
-- `n`: ConquerorsDamageFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ConquerorsDamageFire","n":"ConquerorsDamageFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 90. ConquerorsDamageLightning
-
-- Match score: `35`
-- `k`: ConquerorsDamageLightning
-- `n`: ConquerorsDamageLightning
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ConquerorsDamageLightning","n":"ConquerorsDamageLightning","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 91. ContainsWanderingTrader
-
-- Match score: `35`
-- `k`: ContainsWanderingTrader
-- `n`: ContainsWanderingTrader
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ContainsWanderingTrader","n":"ContainsWanderingTrader","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 92. CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
-
-- Match score: `35`
-- `k`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
-- `n`: CraftedJewelExposureOnHitWhileRubyEmeraldSocketed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","n":"CraftedJewelExposureOnHitWhileRubyEmeraldSocketed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 93. CraftedJewelMaximumChaosResistance
-
-- Match score: `35`
-- `k`: CraftedJewelMaximumChaosResistance
-- `n`: CraftedJewelMaximumChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelMaximumChaosResistance","n":"CraftedJewelMaximumChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 94. CraftedJewelRadiusChaosResistance
-
-- Match score: `35`
-- `k`: CraftedJewelRadiusChaosResistance
-- `n`: CraftedJewelRadiusChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 95. CraftedJewelRadiusColdResistance
-
-- Match score: `35`
-- `k`: CraftedJewelRadiusColdResistance
-- `n`: CraftedJewelRadiusColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 96. CraftedJewelRadiusFireResistance
-
-- Match score: `35`
-- `k`: CraftedJewelRadiusFireResistance
-- `n`: CraftedJewelRadiusFireResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 97. CraftedJewelRadiusLightningResistance
-
-- Match score: `35`
-- `k`: CraftedJewelRadiusLightningResistance
-- `n`: CraftedJewelRadiusLightningResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 98. ESProtectsMana
-
-- Match score: `35`
-- `k`: ESProtectsMana
-- `n`: ESProtectsMana
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"ESProtectsMana","n":"ESProtectsMana","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 99. Exposure
-
-- Match score: `35`
-- `k`: Exposure
-- `n`: Exposure
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"Exposure","n":"Exposure","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 100. FaerieFire
-
-- Match score: `35`
-- `k`: FaerieFire
-- `n`: FaerieFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"FaerieFire","n":"FaerieFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 101. Fire
-
-- Match score: `35`
-- `k`: Fire
-- `n`: Fire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"Fire","n":"Fire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 102. FireRune
-
-- Match score: `35`
-- `k`: FireRune
-- `n`: FireRune
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"FireRune","n":"FireRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 103. FlaskChillFreezeImmunity1
-
-- Match score: `35`
-- `k`: FlaskChillFreezeImmunity1
-- `n`: FlaskChillFreezeImmunity1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskChillFreezeImmunity1","n":"FlaskChillFreezeImmunity1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":4}
-```
-
-### 104. FlaskExtraLifeCostsMana1
-
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana1
-- `n`: FlaskExtraLifeCostsMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraLifeCostsMana1","n":"FlaskExtraLifeCostsMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
-```
-
-### 105. FlaskExtraLifeCostsMana2
-
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana2
-- `n`: FlaskExtraLifeCostsMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraLifeCostsMana2","n":"FlaskExtraLifeCostsMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
-```
-
-### 106. FlaskExtraLifeCostsMana3
-
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana3
-- `n`: FlaskExtraLifeCostsMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraLifeCostsMana3","n":"FlaskExtraLifeCostsMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
-```
-
-### 107. FlaskExtraLifeCostsMana4
-
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana4
-- `n`: FlaskExtraLifeCostsMana4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraLifeCostsMana4","n":"FlaskExtraLifeCostsMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
-```
-
-### 108. FlaskExtraLifeCostsMana5_
-
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana5_
-- `n`: FlaskExtraLifeCostsMana5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraLifeCostsMana5_","n":"FlaskExtraLifeCostsMana5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
-```
-
-### 109. FlaskExtraManaCostsLife1
-
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife1
-- `n`: FlaskExtraManaCostsLife1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraManaCostsLife1","n":"FlaskExtraManaCostsLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
-```
-
-### 110. FlaskExtraManaCostsLife2
-
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife2
-- `n`: FlaskExtraManaCostsLife2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraManaCostsLife2","n":"FlaskExtraManaCostsLife2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
-```
-
-### 111. FlaskExtraManaCostsLife3_
-
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife3_
-- `n`: FlaskExtraManaCostsLife3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraManaCostsLife3_","n":"FlaskExtraManaCostsLife3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
-```
-
-### 112. FlaskExtraManaCostsLife4
-
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife4
-- `n`: FlaskExtraManaCostsLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraManaCostsLife4","n":"FlaskExtraManaCostsLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
-```
-
-### 113. FlaskExtraManaCostsLife5_
-
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife5_
-- `n`: FlaskExtraManaCostsLife5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraManaCostsLife5_","n":"FlaskExtraManaCostsLife5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
-```
-
-### 114. FlaskFreezeAndChillImmunityDuringEffect
-
-- Match score: `35`
-- `k`: FlaskFreezeAndChillImmunityDuringEffect
-- `n`: FlaskFreezeAndChillImmunityDuringEffect
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskFreezeAndChillImmunityDuringEffect","n":"FlaskFreezeAndChillImmunityDuringEffect","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":4}
-```
-
-### 115. FlaskIgniteImmunity1
-
-- Match score: `35`
-- `k`: FlaskIgniteImmunity1
-- `n`: FlaskIgniteImmunity1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIgniteImmunity1","n":"FlaskIgniteImmunity1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":6}
-```
-
-### 116. FlaskIgniteImmunityDuringEffect_
-
-- Match score: `35`
-- `k`: FlaskIgniteImmunityDuringEffect_
-- `n`: FlaskIgniteImmunityDuringEffect_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIgniteImmunityDuringEffect_","n":"FlaskIgniteImmunityDuringEffect_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":6}
-```
-
-### 117. FlaskIncreasedRecoveryOnLowMana1
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana1
-- `n`: FlaskIncreasedRecoveryOnLowMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana1","n":"FlaskIncreasedRecoveryOnLowMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
-```
-
-### 118. FlaskIncreasedRecoveryOnLowMana2
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana2
-- `n`: FlaskIncreasedRecoveryOnLowMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana2","n":"FlaskIncreasedRecoveryOnLowMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
-```
-
-### 119. FlaskIncreasedRecoveryOnLowMana3
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana3
-- `n`: FlaskIncreasedRecoveryOnLowMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana3","n":"FlaskIncreasedRecoveryOnLowMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
-```
-
-### 120. FlaskIncreasedRecoveryOnLowMana4
-
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana4
-- `n`: FlaskIncreasedRecoveryOnLowMana4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskIncreasedRecoveryOnLowMana4","n":"FlaskIncreasedRecoveryOnLowMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy\nMaximum 100 Unbound Fury\nCannot gain Unbound Fury while Unbound\n[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound","n":"Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy\nMaximum 100 Unbound Fury\nCannot gain Unbound Fury while Unbound\n[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

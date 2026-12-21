@@ -1,6 +1,6 @@
 # Build Idea Pack — Charge-Stacking Build
 
-- Generated UTC: `2026-12-20T15:41:42+00:00`
+- Generated UTC: `2026-12-21T19:48:52+00:00`
 - Idea slug: `charge-stacking-build`
 - Purpose: Engineer around power, frenzy, endurance, charge generation, charge consumption, and charge scaling.
 - Keywords: `charge, charges, power charge, frenzy charge, endurance charge, gain charge, consume charge, maximum charge, critical, crit, duration, killing palm, charge profusion, overflowing power, damage, speed, boss, clear`
@@ -7844,1444 +7844,1534 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. CriticalDamageBonus
+### 1. You take {0}% increased Extra Damage from [Critical|Critical Hits] while you have no Power Charges
 
-- Match score: `105`
-- `k`: CriticalDamageBonus
-- `n`: CriticalDamageBonus
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `210`
+- `k`: You take {0}% increased Extra Damage from [Critical|Critical Hits] while you have no Power Charges
+- `n`: You take {0}% increased Extra Damage from [Critical|Critical Hits] while you have no Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CriticalDamageBonus","n":"CriticalDamageBonus","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"You take {0}% increased Extra Damage from [Critical|Critical Hits] while you have no Power Charges","n":"You take {0}% increased Extra Damage from [Critical|Critical Hits] while you have no Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 2. JewelAttackCriticalDamage
+### 2. You take {0}% reduced Extra Damage from [Critical|Critical Hits] while you have no Power Charges
 
-- Match score: `105`
-- `k`: JewelAttackCriticalDamage
-- `n`: JewelAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: You take {0}% reduced Extra Damage from [Critical|Critical Hits] while you have no Power Charges
+- `n`: You take {0}% reduced Extra Damage from [Critical|Critical Hits] while you have no Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalDamage","n":"JewelAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"You take {0}% reduced Extra Damage from [Critical|Critical Hits] while you have no Power Charges","n":"You take {0}% reduced Extra Damage from [Critical|Critical Hits] while you have no Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 3. JewelCriticalDamage
+### 3. {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have no Frenzy Charges
 
-- Match score: `105`
-- `k`: JewelCriticalDamage
-- `n`: JewelCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have no Frenzy Charges
+- `n`: {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have no Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalDamage","n":"JewelCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have no Frenzy Charges","n":"{0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have no Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 4. JewelRadiusAttackCriticalDamage
+### 4. {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
 
-- Match score: `105`
-- `k`: JewelRadiusAttackCriticalDamage
-- `n`: JewelRadiusAttackCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
+- `n`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusAttackCriticalDamage","n":"JewelRadiusAttackCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]","n":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 5. JewelRadiusCriticalDamage
+### 5. {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
 
-- Match score: `105`
-- `k`: JewelRadiusCriticalDamage
-- `n`: JewelRadiusCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
+- `n`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalDamage","n":"JewelRadiusCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds","n":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 6. JewelRadiusSpearCriticalDamage
+### 6. {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
 
-- Match score: `105`
-- `k`: JewelRadiusSpearCriticalDamage
-- `n`: JewelRadiusSpearCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
+- `n`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSpearCriticalDamage","n":"JewelRadiusSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]","n":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 7. JewelRadiusSpellCriticalDamage
+### 7. {0}% increased [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
 
-- Match score: `105`
-- `k`: JewelRadiusSpellCriticalDamage
-- `n`: JewelRadiusSpellCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
+- `n`: {0}% increased [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSpellCriticalDamage","n":"JewelRadiusSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]","n":"{0}% increased [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 8. JewelSpearCriticalDamage
+### 8. {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
 
-- Match score: `105`
-- `k`: JewelSpearCriticalDamage
-- `n`: JewelSpearCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
+- `n`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelSpearCriticalDamage","n":"JewelSpearCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]","n":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 9. JewelSpellCriticalDamage
+### 9. {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
 
-- Match score: `105`
-- `k`: JewelSpellCriticalDamage
-- `n`: JewelSpellCriticalDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `210`
+- `k`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
+- `n`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelSpellCriticalDamage","n":"JewelSpellCriticalDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds","n":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've consumed a [Charges|Power Charge] in the past 8 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. Charges
+### 10. {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
 
-- Match score: `70`
-- `k`: Charges
-- `n`: Charges
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `210`
+- `k`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
+- `n`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Charges","n":"Charges","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]","n":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] if you've gained a [Charges|Power Charge] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 11. Critical
+### 11. {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: Critical
-- `n`: Critical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `210`
+- `k`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
+- `n`: {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Critical","n":"Critical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]","n":"{0}% reduced [CriticalDamageBonus|Critical Damage Bonus] per [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. CriticalWeakness
+### 12. 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
 
-- Match score: `70`
-- `k`: CriticalWeakness
-- `n`: CriticalWeakness
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `175`
+- `k`: 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+- `n`: 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CriticalWeakness","n":"CriticalWeakness","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"3% more [Spell|Spell] Damage per [Charges|Power Charge]\nGain [Charges|Power Charges] instead of [Charges|Frenzy Charges]","n":"3% more [Spell|Spell] Damage per [Charges|Power Charge]\nGain [Charges|Power Charges] instead of [Charges|Frenzy Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 13. FasterESRechargeStart
+### 13. [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
 
-- Match score: `70`
-- `k`: FasterESRechargeStart
-- `n`: FasterESRechargeStart
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `175`
+- `k`: [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `n`: [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FasterESRechargeStart","n":"FasterESRechargeStart","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","n":"[Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. FlaskChargesAddedIncreasePercent1
+### 14. [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `n`: [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"[Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","n":"[Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 15. FlaskChargesAddedIncreasePercent1
+### 15. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
+- `n`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]","n":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. FlaskChargesAddedIncreasePercent2_
+### 16. Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+Gain [Charges|Frenzy Charges] instead of [Charges|Endurance Charges]
+Gain [Charges|Endurance Charges] instead of [Charges|Power Charges]
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+Gain [Charges|Frenzy Charges] instead of [Charges|Endurance Charges]
+Gain [Charges|Endurance Charges] instead of [Charges|Power Charges]
+- `n`: Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+Gain [Charges|Frenzy Charges] instead of [Charges|Endurance Charges]
+Gain [Charges|Endurance Charges] instead of [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":13}
+{"k":"Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]\nGain [Charges|Frenzy Charges] instead of [Charges|Endurance Charges]\nGain [Charges|Endurance Charges] instead of [Charges|Power Charges]","n":"Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]\nGain [Charges|Frenzy Charges] instead of [Charges|Endurance Charges]\nGain [Charges|Endurance Charges] instead of [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 17. FlaskChargesAddedIncreasePercent2_
+### 17. Gain a [Charges|Power Charge] on [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Gain a [Charges|Power Charge] on [Critical|Critical Hit]
+- `n`: Gain a [Charges|Power Charge] on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Gain a [Charges|Power Charge] on [Critical|Critical Hit]","n":"Gain a [Charges|Power Charge] on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. FlaskChargesAddedIncreasePercent3_
+### 18. Gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
+- `n`: Gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":33}
+{"k":"Gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges","n":"Gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 19. FlaskChargesAddedIncreasePercent3_
+### 19. Gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
+- `n`: Gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":33}
+{"k":"Gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]","n":"Gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. FlaskChargesAddedIncreasePercent4_
+### 20. Increased [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Increased [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `n`: Increased [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
+{"k":"Increased [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","n":"Increased [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 21. FlaskChargesAddedIncreasePercent4_
+### 21. Lose all Power Charges on [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Lose all Power Charges on [Critical|Critical Hit]
+- `n`: Lose all Power Charges on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":48}
+{"k":"Lose all Power Charges on [Critical|Critical Hit]","n":"Lose all Power Charges on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. FlaskChargesAddedIncreasePercent5__
+### 22. Minimum Endurance Charges equal to Maximum while stationary
+Minimum Frenzy Charges equal to Maximum while stationary
+Minimum Power Charges equal to Maximum while stationary
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Minimum Endurance Charges equal to Maximum while stationary
+Minimum Frenzy Charges equal to Maximum while stationary
+Minimum Power Charges equal to Maximum while stationary
+- `n`: Minimum Endurance Charges equal to Maximum while stationary
+Minimum Frenzy Charges equal to Maximum while stationary
+Minimum Power Charges equal to Maximum while stationary
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":63}
+{"k":"Minimum Endurance Charges equal to Maximum while stationary\nMinimum Frenzy Charges equal to Maximum while stationary\nMinimum Power Charges equal to Maximum while stationary","n":"Minimum Endurance Charges equal to Maximum while stationary\nMinimum Frenzy Charges equal to Maximum while stationary\nMinimum Power Charges equal to Maximum while stationary","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. FlaskChargesAddedIncreasePercent5__
+### 23. More [Critical|Critical Hit] chance on [Charges|Power Charge] Consumption@{0}%
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: More [Critical|Critical Hit] chance on [Charges|Power Charge] Consumption@{0}%
+- `n`: More [Critical|Critical Hit] chance on [Charges|Power Charge] Consumption@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"More [Critical|Critical Hit] chance on [Charges|Power Charge] Consumption@{0}%","n":"More [Critical|Critical Hit] chance on [Charges|Power Charge] Consumption@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. FlaskChargesAddedIncreasePercent6
+### 24. More [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: More [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `n`: More [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":82}
+{"k":"More [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","n":"More [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. FlaskChargesAddedIncreasePercent6
+### 25. Reduced [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
 
-- Match score: `70`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Reduced [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `n`: Reduced [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"Reduced [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","n":"Reduced [Critical|Critical Hit] Chance with [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. FlaskChargesUsed1
+### 26. Supported Skills have {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
 
-- Match score: `70`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Supported Skills have {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
+- `n`: Supported Skills have {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Supported Skills have {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps","n":"Supported Skills have {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. FlaskChargesUsed1
+### 27. Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% less chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% less chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
+- `n`: Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% less chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Supported Skills will consume a [Charges|Power Charge] on use if possible\nSupported Skills have {0}% less chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]","n":"Supported Skills will consume a [Charges|Power Charge] on use if possible\nSupported Skills have {0}% less chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. FlaskChargesUsed2
+### 28. Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% more chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% more chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
+- `n`: Supported Skills will consume a [Charges|Power Charge] on use if possible
+Supported Skills have {0}% more chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"Supported Skills will consume a [Charges|Power Charge] on use if possible\nSupported Skills have {0}% more chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]","n":"Supported Skills will consume a [Charges|Power Charge] on use if possible\nSupported Skills have {0}% more chance to [Critical|Critically Hit] when consuming [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. FlaskChargesUsed2
+### 29. You take {0}% increased Extra Damage from [Critical|Critical Hits] per Endurance Charge
 
-- Match score: `70`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: You take {0}% increased Extra Damage from [Critical|Critical Hits] per Endurance Charge
+- `n`: You take {0}% increased Extra Damage from [Critical|Critical Hits] per Endurance Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":14}
+{"k":"You take {0}% increased Extra Damage from [Critical|Critical Hits] per Endurance Charge","n":"You take {0}% increased Extra Damage from [Critical|Critical Hits] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. FlaskChargesUsed3__
+### 30. You take {0}% reduced Extra Damage from [Critical|Critical Hits] per Endurance Charge
 
-- Match score: `70`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: You take {0}% reduced Extra Damage from [Critical|Critical Hits] per Endurance Charge
+- `n`: You take {0}% reduced Extra Damage from [Critical|Critical Hits] per Endurance Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":34}
+{"k":"You take {0}% reduced Extra Damage from [Critical|Critical Hits] per Endurance Charge","n":"You take {0}% reduced Extra Damage from [Critical|Critical Hits] per Endurance Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. FlaskChargesUsed3__
+### 31. {0}% [Critical|Critical Hit] Chance while at maximum Power Charges
 
-- Match score: `70`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: {0}% [Critical|Critical Hit] Chance while at maximum Power Charges
+- `n`: {0}% [Critical|Critical Hit] Chance while at maximum Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
+{"k":"{0}% [Critical|Critical Hit] Chance while at maximum Power Charges","n":"{0}% [Critical|Critical Hit] Chance while at maximum Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. FlaskChargesUsed4__
+### 32. {0}% chance to gain a [Charges|Power Charge] on [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: {0}% chance to gain a [Charges|Power Charge] on [Critical|Critical Hit]
+- `n`: {0}% chance to gain a [Charges|Power Charge] on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":49}
+{"k":"{0}% chance to gain a [Charges|Power Charge] on [Critical|Critical Hit]","n":"{0}% chance to gain a [Charges|Power Charge] on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. FlaskChargesUsed4__
+### 33. {0}% chance to gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
 
-- Match score: `70`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: {0}% chance to gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
+- `n`: {0}% chance to gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":49}
+{"k":"{0}% chance to gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges","n":"{0}% chance to gain a [Flask] Charge when you deal a [Critical|Critical Hit] while at maximum Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. FlaskChargesUsed5
+### 34. {0}% Chance to gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: {0}% Chance to gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
+- `n`: {0}% Chance to gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":64}
+{"k":"{0}% Chance to gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]","n":"{0}% Chance to gain up to maximum [Charges|Endurance Charges] when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. FlaskChargesUsed5
+### 35. {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have a Frenzy Charge
 
-- Match score: `70`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have a Frenzy Charge
+- `n`: {0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have a Frenzy Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"{0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have a Frenzy Charge","n":"{0}% Global [CriticalDamageBonus|Critical Damage Bonus] while you have a Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. FlaskChargesUsed6
+### 36. {0}% increased [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: {0}% increased [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `n`: {0}% increased [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":83}
+{"k":"{0}% increased [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","n":"{0}% increased [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. FlaskChargesUsed6
+### 37. {0}% less [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: {0}% less [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `n`: {0}% less [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
+{"k":"{0}% less [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","n":"{0}% less [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. FlaskExtraCharges1
+### 38. {0}% more [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: {0}% more [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `n`: {0}% more [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"{0}% more [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","n":"{0}% more [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. FlaskExtraCharges1
+### 39. {0}% reduced [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `175`
+- `k`: {0}% reduced [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `n`: {0}% reduced [Critical|Critical Hit] Chance while
+you have a [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"{0}% reduced [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","n":"{0}% reduced [Critical|Critical Hit] Chance while\nyou have a [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. FlaskExtraCharges2__
+### 40. {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
 
-- Match score: `70`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `175`
+- `k`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
+- `n`: {0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":12}
+{"k":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps","n":"{0}% to [CriticalDamageBonus|Critical Damage Bonus] per Power Charge when used by Traps","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. FlaskExtraCharges2__
+### 41. [Bleeding] you inflict deals damage {0}% faster per [Charges|Frenzy Charge]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Bleeding] you inflict deals damage {0}% faster per [Charges|Frenzy Charge]
+- `n`: [Bleeding] you inflict deals damage {0}% faster per [Charges|Frenzy Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":12}
+{"k":"[Bleeding] you inflict deals damage {0}% faster per [Charges|Frenzy Charge]","n":"[Bleeding] you inflict deals damage {0}% faster per [Charges|Frenzy Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. FlaskExtraCharges3_
+### 42. [Buff] duration is {0} second per [Charges|Frenzy Charge] consumed
 
-- Match score: `70`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Buff] duration is {0} second per [Charges|Frenzy Charge] consumed
+- `n`: [Buff] duration is {0} second per [Charges|Frenzy Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":32}
+{"k":"[Buff] duration is {0} second per [Charges|Frenzy Charge] consumed","n":"[Buff] duration is {0} second per [Charges|Frenzy Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. FlaskExtraCharges3_
+### 43. [Buff] duration is {0} seconds per [Charges|Frenzy Charge] consumed
 
-- Match score: `70`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Buff] duration is {0} seconds per [Charges|Frenzy Charge] consumed
+- `n`: [Buff] duration is {0} seconds per [Charges|Frenzy Charge] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":32}
+{"k":"[Buff] duration is {0} seconds per [Charges|Frenzy Charge] consumed","n":"[Buff] duration is {0} seconds per [Charges|Frenzy Charge] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. FlaskExtraCharges4__
+### 44. [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
 
-- Match score: `70`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
+- `n`: [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+{"k":"[Buff] duration is {0} seconds per [Charges|Power Charge] Consumed","n":"[Buff] duration is {0} seconds per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. FlaskExtraCharges4__
+### 45. [Buff] duration per [Charges|Frenzy Charge]@{0}s
 
-- Match score: `70`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Buff] duration per [Charges|Frenzy Charge]@{0}s
+- `n`: [Buff] duration per [Charges|Frenzy Charge]@{0}s
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"[Buff] duration per [Charges|Frenzy Charge]@{0}s","n":"[Buff] duration per [Charges|Frenzy Charge]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. FlaskExtraCharges5
+### 46. [Buff] duration per [Charges|Power Charge]@{0}s
 
-- Match score: `70`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Buff] duration per [Charges|Power Charge]@{0}s
+- `n`: [Buff] duration per [Charges|Power Charge]@{0}s
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":62}
+{"k":"[Buff] duration per [Charges|Power Charge]@{0}s","n":"[Buff] duration per [Charges|Power Charge]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. FlaskExtraCharges5
+### 47. [Buff] grants {0} to {1} Added [Sword] [Attack|Attack] [Physical] damage per [Charges|Frenzy Charge] Consumed, up to your maximum [Charges|Frenzy Charges]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Buff] grants {0} to {1} Added [Sword] [Attack|Attack] [Physical] damage per [Charges|Frenzy Charge] Consumed, up to your maximum [Charges|Frenzy Charges]
+- `n`: [Buff] grants {0} to {1} Added [Sword] [Attack|Attack] [Physical] damage per [Charges|Frenzy Charge] Consumed, up to your maximum [Charges|Frenzy Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":62}
+{"k":"[Buff] grants {0} to {1} Added [Sword] [Attack|Attack] [Physical] damage per [Charges|Frenzy Charge] Consumed, up to your maximum [Charges|Frenzy Charges]","n":"[Buff] grants {0} to {1} Added [Sword] [Attack|Attack] [Physical] damage per [Charges|Frenzy Charge] Consumed, up to your maximum [Charges|Frenzy Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. FlaskExtraCharges6
+### 48. [Flask|Flasks] gain {1} Charges when you take a [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Flask|Flasks] gain {1} Charges when you take a [Critical|Critical Hit]
+- `n`: [Flask|Flasks] gain {1} Charges when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":81}
+{"k":"[Flask|Flasks] gain {1} Charges when you take a [Critical|Critical Hit]","n":"[Flask|Flasks] gain {1} Charges when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. FlaskExtraCharges6
+### 49. [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
 
-- Match score: `70`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
+- `n`: [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"[Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]","n":"[Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. FlaskFillChargesPerMinute1
+### 50. [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute1
-- `n`: FlaskFillChargesPerMinute1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
+- `n`: [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
+{"k":"[Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]","n":"[Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. FlaskFillChargesPerMinute1
+### 51. [Gain] {0}% of Damage as Extra [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute1
-- `n`: FlaskFillChargesPerMinute1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Gain] {0}% of Damage as Extra [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds
+- `n`: [Gain] {0}% of Damage as Extra [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
+{"k":"[Gain] {0}% of Damage as Extra [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds","n":"[Gain] {0}% of Damage as Extra [Fire] Damage if you've consumed an [Charges|Endurance Charge] in the past 8 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. FlaskFillChargesPerMinute2
+### 52. [Gain] {0}% of Damage as Extra [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute2
-- `n`: FlaskFillChargesPerMinute2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Gain] {0}% of Damage as Extra [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]
+- `n`: [Gain] {0}% of Damage as Extra [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"[Gain] {0}% of Damage as Extra [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]","n":"[Gain] {0}% of Damage as Extra [Fire] Damage per [Charges|Endurance Charge] consumed [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. FlaskFillChargesPerMinute2
+### 53. [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute2
-- `n`: FlaskFillChargesPerMinute2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
+- `n`: [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
+{"k":"[Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}","n":"[Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. FlaskFillChargesPerMinute3
+### 54. [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% less Damage
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute3
-- `n`: FlaskFillChargesPerMinute3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% less Damage
+- `n`: [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% less Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
+{"k":"[Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% less Damage","n":"[Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. FlaskFillChargesPerMinute3
+### 55. [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% more Damage
 
-- Match score: `70`
-- `k`: FlaskFillChargesPerMinute3
-- `n`: FlaskFillChargesPerMinute3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% more Damage
+- `n`: [Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% more Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
+{"k":"[Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% more Damage","n":"[Spell|Spells] which do not already consume [Charges|Power Charges] consume a [Charges|Power Charge] if able to deal {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. GenesisTreeFireSpellBaseCriticalChanceCrafted
+### 56. [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
 
-- Match score: `70`
-- `k`: GenesisTreeFireSpellBaseCriticalChanceCrafted
-- `n`: GenesisTreeFireSpellBaseCriticalChanceCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `n`: [Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeFireSpellBaseCriticalChanceCrafted","n":"GenesisTreeFireSpellBaseCriticalChanceCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","n":"[Strike|Strikes] {0} time per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. GreaterEssenceCritical
+### 57. [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
 
-- Match score: `70`
-- `k`: GreaterEssenceCritical
-- `n`: GreaterEssenceCritical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `n`: [Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceCritical","n":"GreaterEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","n":"[Strike|Strikes] {0} times per [Charges|Frenzy Charge] Consumed, with {1}% more Attack Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. InevitableCriticalHits
+### 58. Avoid Elemental Damage from Hits while you have Frenzy Charges
 
-- Match score: `70`
-- `k`: InevitableCriticalHits
-- `n`: InevitableCriticalHits
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Avoid Elemental Damage from Hits while you have Frenzy Charges
+- `n`: Avoid Elemental Damage from Hits while you have Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"InevitableCriticalHits","n":"InevitableCriticalHits","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Avoid Elemental Damage from Hits while you have Frenzy Charges","n":"Avoid Elemental Damage from Hits while you have Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. JewelAttackCriticalChance
+### 59. Buff duration is {0} seconds per [Charges|Power Charge] Consumed
 
-- Match score: `70`
-- `k`: JewelAttackCriticalChance
-- `n`: JewelAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Buff duration is {0} seconds per [Charges|Power Charge] Consumed
+- `n`: Buff duration is {0} seconds per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAttackCriticalChance","n":"JewelAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Buff duration is {0} seconds per [Charges|Power Charge] Consumed","n":"Buff duration is {0} seconds per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. JewelCharmChargesGained
+### 60. Buff duration per [Charges|Power Charge]@{0}s
 
-- Match score: `70`
-- `k`: JewelCharmChargesGained
-- `n`: JewelCharmChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Buff duration per [Charges|Power Charge]@{0}s
+- `n`: Buff duration per [Charges|Power Charge]@{0}s
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCharmChargesGained","n":"JewelCharmChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Buff duration per [Charges|Power Charge]@{0}s","n":"Buff duration per [Charges|Power Charge]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. JewelCriticalAilmentEffect
+### 61. Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
 
-- Match score: `70`
-- `k`: JewelCriticalAilmentEffect
-- `n`: JewelCriticalAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
+- `n`: Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalAilmentEffect","n":"JewelCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","n":"Buff grants {0} to {1} Added [Quarterstaff|Quarterstaff] [Attack|Attack] [Lightning|Lightning] damage per [Charges|Power Charge] Consumed, up to your maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. JewelCriticalChance
+### 62. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
 
-- Match score: `70`
-- `k`: JewelCriticalChance
-- `n`: JewelCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `n`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelCriticalChance","n":"JewelCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
 ```
 
-### 63. JewelDaggerCriticalChance
+### 63. Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
 
-- Match score: `70`
-- `k`: JewelDaggerCriticalChance
-- `n`: JewelDaggerCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `n`: Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelDaggerCriticalChance","n":"JewelDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nCold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","n":"Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nCold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. JewelFlailCriticalChance
+### 64. Consumes all [Charges|Endurance Charges] to increase [Warcry] duration by {0}% per charge
 
-- Match score: `70`
-- `k`: JewelFlailCriticalChance
-- `n`: JewelFlailCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Consumes all [Charges|Endurance Charges] to increase [Warcry] duration by {0}% per charge
+- `n`: Consumes all [Charges|Endurance Charges] to increase [Warcry] duration by {0}% per charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFlailCriticalChance","n":"JewelFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Consumes all [Charges|Endurance Charges] to increase [Warcry] duration by {0}% per charge","n":"Consumes all [Charges|Endurance Charges] to increase [Warcry] duration by {0}% per charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. JewelFlaskChargesGained
+### 65. Damage per [Charges|Power Charge] Consumed@{0}
 
-- Match score: `70`
-- `k`: JewelFlaskChargesGained
-- `n`: JewelFlaskChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Damage per [Charges|Power Charge] Consumed@{0}
+- `n`: Damage per [Charges|Power Charge] Consumed@{0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelFlaskChargesGained","n":"JewelFlaskChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damage per [Charges|Power Charge] Consumed@{0}","n":"Damage per [Charges|Power Charge] Consumed@{0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. JewelMinionCriticalChance
+### 66. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Gain] {0}% of damage as [Chaos] damage
 
-- Match score: `70`
-- `k`: JewelMinionCriticalChance
-- `n`: JewelMinionCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Gain] {0}% of damage as [Chaos] damage
+- `n`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Gain] {0}% of damage as [Chaos] damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMinionCriticalChance","n":"JewelMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Gain] {0}% of damage as [Chaos] damage","n":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Gain] {0}% of damage as [Chaos] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. JewelMinionCriticalMultiplier
+### 67. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% less Damage
 
-- Match score: `70`
-- `k`: JewelMinionCriticalMultiplier
-- `n`: JewelMinionCriticalMultiplier
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% less Damage
+- `n`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% less Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelMinionCriticalMultiplier","n":"JewelMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% less Damage","n":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% less Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. JewelRadiusAttackCriticalChance
+### 68. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% more Damage
 
-- Match score: `70`
-- `k`: JewelRadiusAttackCriticalChance
-- `n`: JewelRadiusAttackCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% more Damage
+- `n`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% more Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusAttackCriticalChance","n":"JewelRadiusAttackCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% more Damage","n":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to deal {0}% more Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. JewelRadiusCharmChargesGained
+### 69. Deals {0} to {1} base [Lightning|Lightning] Damage per [Charges|Power Charge] removed
 
-- Match score: `70`
-- `k`: JewelRadiusCharmChargesGained
-- `n`: JewelRadiusCharmChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Deals {0} to {1} base [Lightning|Lightning] Damage per [Charges|Power Charge] removed
+- `n`: Deals {0} to {1} base [Lightning|Lightning] Damage per [Charges|Power Charge] removed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCharmChargesGained","n":"JewelRadiusCharmChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Deals {0} to {1} base [Lightning|Lightning] Damage per [Charges|Power Charge] removed","n":"Deals {0} to {1} base [Lightning|Lightning] Damage per [Charges|Power Charge] removed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. JewelRadiusCriticalAilmentEffect
+### 70. Deals {0}% more damage when Consuming a [Charges|Frenzy Charge]
 
-- Match score: `70`
-- `k`: JewelRadiusCriticalAilmentEffect
-- `n`: JewelRadiusCriticalAilmentEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Deals {0}% more damage when Consuming a [Charges|Frenzy Charge]
+- `n`: Deals {0}% more damage when Consuming a [Charges|Frenzy Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalAilmentEffect","n":"JewelRadiusCriticalAilmentEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Deals {0}% more damage when Consuming a [Charges|Frenzy Charge]","n":"Deals {0}% more damage when Consuming a [Charges|Frenzy Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. JewelRadiusCriticalChance
+### 71. Duration per [Charges|Endurance Charge] Consumed@{0}%
 
-- Match score: `70`
-- `k`: JewelRadiusCriticalChance
-- `n`: JewelRadiusCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Duration per [Charges|Endurance Charge] Consumed@{0}%
+- `n`: Duration per [Charges|Endurance Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCriticalChance","n":"JewelRadiusCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Duration per [Charges|Endurance Charge] Consumed@{0}%","n":"Duration per [Charges|Endurance Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. JewelRadiusDaggerCriticalChance
+### 72. Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
 
-- Match score: `70`
-- `k`: JewelRadiusDaggerCriticalChance
-- `n`: JewelRadiusDaggerCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
+- `n`: Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusDaggerCriticalChance","n":"JewelRadiusDaggerCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges","n":"Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. JewelRadiusFlailCriticalChance
+### 73. For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
 
-- Match score: `70`
-- `k`: JewelRadiusFlailCriticalChance
-- `n`: JewelRadiusFlailCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
+- `n`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFlailCriticalChance","n":"JewelRadiusFlailCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","n":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. JewelRadiusFlaskChargesGained
+### 74. For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
 
-- Match score: `70`
-- `k`: JewelRadiusFlaskChargesGained
-- `n`: JewelRadiusFlaskChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
+- `n`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% less cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusFlaskChargesGained","n":"JewelRadiusFlaskChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% more Movement Speed Penalty from using Skills while Moving","n":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% less cost\n•Green: {2}% more Movement Speed Penalty from using Skills while Moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. JewelRadiusMinionCriticalChance
+### 75. For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
 
-- Match score: `70`
-- `k`: JewelRadiusMinionCriticalChance
-- `n`: JewelRadiusMinionCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
+- `n`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% less Movement Speed Penalty from using Skills while Moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusMinionCriticalChance","n":"JewelRadiusMinionCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% more cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","n":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% more cost\n•Green: {2}% less Movement Speed Penalty from using Skills while Moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. JewelRadiusMinionCriticalMultiplier
+### 76. For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
 
-- Match score: `70`
-- `k`: JewelRadiusMinionCriticalMultiplier
-- `n`: JewelRadiusMinionCriticalMultiplier
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
+- `n`: For each colour of Socketed Support Gem that is most numerous, gain:
+•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]
+•Blue: Skills have {1}% more cost
+•Green: {2}% more Movement Speed Penalty from using Skills while Moving
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusMinionCriticalMultiplier","n":"JewelRadiusMinionCriticalMultiplier","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% more cost\n•Green: {2}% more Movement Speed Penalty from using Skills while Moving","n":"For each colour of Socketed Support Gem that is most numerous, gain:\n•Red: [Hit|Hits] against you have no [CriticalDamageBonus|Critical Damage Bonus]\n•Blue: Skills have {1}% more cost\n•Green: {2}% more Movement Speed Penalty from using Skills while Moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. JewelRadiusSpellCriticalChance
+### 77. Gain a Frenzy Charge for each Enemy you hit with a [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: JewelRadiusSpellCriticalChance
-- `n`: JewelRadiusSpellCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Gain a Frenzy Charge for each Enemy you hit with a [Critical|Critical Hit]
+- `n`: Gain a Frenzy Charge for each Enemy you hit with a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSpellCriticalChance","n":"JewelRadiusSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Gain a Frenzy Charge for each Enemy you hit with a [Critical|Critical Hit]","n":"Gain a Frenzy Charge for each Enemy you hit with a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. JewelSpellCriticalChance
+### 78. Gain a Frenzy Charge on [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: JewelSpellCriticalChance
-- `n`: JewelSpellCriticalChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Gain a Frenzy Charge on [Critical|Critical Hit]
+- `n`: Gain a Frenzy Charge on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelSpellCriticalChance","n":"JewelSpellCriticalChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Gain a Frenzy Charge on [Critical|Critical Hit]","n":"Gain a Frenzy Charge on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. MonsterCriticalStrikeChance1
+### 79. Gain a Frenzy Charge on reaching Maximum Power Charges
 
-- Match score: `70`
-- `k`: MonsterCriticalStrikeChance1
-- `n`: MonsterCriticalStrikeChance1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain a Frenzy Charge on reaching Maximum Power Charges
+- `n`: Gain a Frenzy Charge on reaching Maximum Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MonsterCriticalStrikeChance1","n":"MonsterCriticalStrikeChance1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain a Frenzy Charge on reaching Maximum Power Charges","n":"Gain a Frenzy Charge on reaching Maximum Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. PerfectEssenceCritical
+### 80. Gain a Power Charge for each Enemy you hit with a [Critical|Critical Hit]
 
-- Match score: `70`
-- `k`: PerfectEssenceCritical
-- `n`: PerfectEssenceCritical
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain a Power Charge for each Enemy you hit with a [Critical|Critical Hit]
+- `n`: Gain a Power Charge for each Enemy you hit with a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"PerfectEssenceCritical","n":"PerfectEssenceCritical","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain a Power Charge for each Enemy you hit with a [Critical|Critical Hit]","n":"Gain a Power Charge for each Enemy you hit with a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. BooleanDamageRoll
+### 81. Gain a Power Charge on [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: BooleanDamageRoll
-- `n`: BooleanDamageRoll
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain a Power Charge on [Critical|Critical Hit]
+- `n`: Gain a Power Charge on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BooleanDamageRoll","n":"BooleanDamageRoll","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain a Power Charge on [Critical|Critical Hit]","n":"Gain a Power Charge on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. ChargeCycle
+### 82. Gain a Power Charge on [Melee] [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: ChargeCycle
-- `n`: ChargeCycle
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain a Power Charge on [Melee] [Critical|Critical Hit]
+- `n`: Gain a Power Charge on [Melee] [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargeCycle","n":"ChargeCycle","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain a Power Charge on [Melee] [Critical|Critical Hit]","n":"Gain a Power Charge on [Melee] [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. ChargedSparks
+### 83. Gain a Power Charge on Non-[Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: ChargedSparks
-- `n`: ChargedSparks
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain a Power Charge on Non-[Critical|Critical Hit]
+- `n`: Gain a Power Charge on Non-[Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargedSparks","n":"ChargedSparks","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain a Power Charge on Non-[Critical|Critical Hit]","n":"Gain a Power Charge on Non-[Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. CharmIncreasedDuration1
+### 84. Gain an Endurance Charge on [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: CharmIncreasedDuration1
-- `n`: CharmIncreasedDuration1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: Gain an Endurance Charge on [Critical|Critical Hit]
+- `n`: Gain an Endurance Charge on [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmIncreasedDuration1","n":"CharmIncreasedDuration1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"Gain an Endurance Charge on [Critical|Critical Hit]","n":"Gain an Endurance Charge on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. CharmIncreasedDuration2
+### 85. Gain an Endurance Charge on [Melee] [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: CharmIncreasedDuration2
-- `n`: CharmIncreasedDuration2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: Gain an Endurance Charge on [Melee] [Critical|Critical Hit]
+- `n`: Gain an Endurance Charge on [Melee] [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmIncreasedDuration2","n":"CharmIncreasedDuration2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":20}
+{"k":"Gain an Endurance Charge on [Melee] [Critical|Critical Hit]","n":"Gain an Endurance Charge on [Melee] [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. CharmIncreasedDuration3
+### 86. Gain an Endurance Charge on Bow [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: CharmIncreasedDuration3
-- `n`: CharmIncreasedDuration3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: Gain an Endurance Charge on Bow [Critical|Critical Hit]
+- `n`: Gain an Endurance Charge on Bow [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmIncreasedDuration3","n":"CharmIncreasedDuration3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":42}
+{"k":"Gain an Endurance Charge on Bow [Critical|Critical Hit]","n":"Gain an Endurance Charge on Bow [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. CharmIncreasedDuration4
+### 87. Gain an Endurance Charge when you take a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: CharmIncreasedDuration4
-- `n`: CharmIncreasedDuration4
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: Gain an Endurance Charge when you take a [Critical|Critical Hit]
+- `n`: Gain an Endurance Charge when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmIncreasedDuration4","n":"CharmIncreasedDuration4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":61}
+{"k":"Gain an Endurance Charge when you take a [Critical|Critical Hit]","n":"Gain an Endurance Charge when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. CharmIncreasedDuration5
+### 88. Gain an Endurance Charge, Frenzy Charge, and Power Charge when you use a Vaal Skill
 
-- Match score: `35`
-- `k`: CharmIncreasedDuration5
-- `n`: CharmIncreasedDuration5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: Gain an Endurance Charge, Frenzy Charge, and Power Charge when you use a Vaal Skill
+- `n`: Gain an Endurance Charge, Frenzy Charge, and Power Charge when you use a Vaal Skill
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmIncreasedDuration5","n":"CharmIncreasedDuration5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":78}
+{"k":"Gain an Endurance Charge, Frenzy Charge, and Power Charge when you use a Vaal Skill","n":"Gain an Endurance Charge, Frenzy Charge, and Power Charge when you use a Vaal Skill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. CitadelBossImproved
+### 89. Gain {0} [Flask] Charges when you deal a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: CitadelBossImproved
-- `n`: CitadelBossImproved
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Gain {0} [Flask] Charges when you deal a [Critical|Critical Hit]
+- `n`: Gain {0} [Flask] Charges when you deal a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Gain {0} [Flask] Charges when you deal a [Critical|Critical Hit]","n":"Gain {0} [Flask] Charges when you deal a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. ConquerorsDamageCold
+### 90. If Diamond [Flask] Charges are consumed, {0}% increased [Critical|Critical Hit] Chance
 
-- Match score: `35`
-- `k`: ConquerorsDamageCold
-- `n`: ConquerorsDamageCold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: If Diamond [Flask] Charges are consumed, {0}% increased [Critical|Critical Hit] Chance
+- `n`: If Diamond [Flask] Charges are consumed, {0}% increased [Critical|Critical Hit] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"If Diamond [Flask] Charges are consumed, {0}% increased [Critical|Critical Hit] Chance","n":"If Diamond [Flask] Charges are consumed, {0}% increased [Critical|Critical Hit] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. ConquerorsDamageFire
+### 91. If Diamond [Flask] Charges are consumed, {0}% reduced [Critical|Critical Hit] Chance
 
-- Match score: `35`
-- `k`: ConquerorsDamageFire
-- `n`: ConquerorsDamageFire
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: If Diamond [Flask] Charges are consumed, {0}% reduced [Critical|Critical Hit] Chance
+- `n`: If Diamond [Flask] Charges are consumed, {0}% reduced [Critical|Critical Hit] Chance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ConquerorsDamageFire","n":"ConquerorsDamageFire","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"If Diamond [Flask] Charges are consumed, {0}% reduced [Critical|Critical Hit] Chance","n":"If Diamond [Flask] Charges are consumed, {0}% reduced [Critical|Critical Hit] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. ConquerorsDamageLightning
+### 92. If Poisonous Concoction or Explosive Concoction consume Charges from a Sulphur Flask, Enemies Killed by their Hits have {0}% chance to Explode, dealing 10% of their Life as Physical Damage
 
-- Match score: `35`
-- `k`: ConquerorsDamageLightning
-- `n`: ConquerorsDamageLightning
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: If Poisonous Concoction or Explosive Concoction consume Charges from a Sulphur Flask, Enemies Killed by their Hits have {0}% chance to Explode, dealing 10% of their Life as Physical Damage
+- `n`: If Poisonous Concoction or Explosive Concoction consume Charges from a Sulphur Flask, Enemies Killed by their Hits have {0}% chance to Explode, dealing 10% of their Life as Physical Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ConquerorsDamageLightning","n":"ConquerorsDamageLightning","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"If Poisonous Concoction or Explosive Concoction consume Charges from a Sulphur Flask, Enemies Killed by their Hits have {0}% chance to Explode, dealing 10% of their Life as Physical Damage","n":"If Poisonous Concoction or Explosive Concoction consume Charges from a Sulphur Flask, Enemies Killed by their Hits have {0}% chance to Explode, dealing 10% of their Life as Physical Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 93. ContainsMapBoss
+### 93. Immortal Call increases Duration without removing Endurance Charges
 
-- Match score: `35`
-- `k`: ContainsMapBoss
-- `n`: ContainsMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Immortal Call increases Duration without removing Endurance Charges
+- `n`: Immortal Call increases Duration without removing Endurance Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Immortal Call increases Duration without removing Endurance Charges","n":"Immortal Call increases Duration without removing Endurance Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 94. CorruptedBoss
+### 94. Increased [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
 
-- Match score: `35`
-- `k`: CorruptedBoss
-- `n`: CorruptedBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Increased [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
+- `n`: Increased [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Increased [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%","n":"Increased [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 95. DamageAbsorption
+### 95. Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]
 
-- Match score: `35`
-- `k`: DamageAbsorption
-- `n`: DamageAbsorption
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]
+- `n`: Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DamageAbsorption","n":"DamageAbsorption","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]","n":"Increases to [Attack] Speed apply to [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 96. DamageTypes
+### 96. Less duration when consuming a [Charges|Power Charge]@{0}%
 
-- Match score: `35`
-- `k`: DamageTypes
-- `n`: DamageTypes
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Less duration when consuming a [Charges|Power Charge]@{0}%
+- `n`: Less duration when consuming a [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DamageTypes","n":"DamageTypes","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Less duration when consuming a [Charges|Power Charge]@{0}%","n":"Less duration when consuming a [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 97. DeadlyMapBoss
+### 97. Lose {0} [Charges|Endurance Charge] when you take Damage from a [Deflect|Deflected] [Hit]
 
-- Match score: `35`
-- `k`: DeadlyMapBoss
-- `n`: DeadlyMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Lose {0} [Charges|Endurance Charge] when you take Damage from a [Deflect|Deflected] [Hit]
+- `n`: Lose {0} [Charges|Endurance Charge] when you take Damage from a [Deflect|Deflected] [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Lose {0} [Charges|Endurance Charge] when you take Damage from a [Deflect|Deflected] [Hit]","n":"Lose {0} [Charges|Endurance Charge] when you take Damage from a [Deflect|Deflected] [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 98. DefaultAttackDamage
+### 98. Lose {0} [Charges|Endurance Charges] when you take Damage from a [Deflect|Deflected] [Hit]
 
-- Match score: `35`
-- `k`: DefaultAttackDamage
-- `n`: DefaultAttackDamage
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Lose {0} [Charges|Endurance Charges] when you take Damage from a [Deflect|Deflected] [Hit]
+- `n`: Lose {0} [Charges|Endurance Charges] when you take Damage from a [Deflect|Deflected] [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DefaultAttackDamage","n":"DefaultAttackDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Lose {0} [Charges|Endurance Charges] when you take Damage from a [Deflect|Deflected] [Hit]","n":"Lose {0} [Charges|Endurance Charges] when you take Damage from a [Deflect|Deflected] [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. DurationSkill
+### 99. More [ElementalDamage|Elemental Damage] granted per [Charges|Power Charge]@{0}%
 
-- Match score: `35`
-- `k`: DurationSkill
-- `n`: DurationSkill
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: More [ElementalDamage|Elemental Damage] granted per [Charges|Power Charge]@{0}%
+- `n`: More [ElementalDamage|Elemental Damage] granted per [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DurationSkill","n":"DurationSkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"More [ElementalDamage|Elemental Damage] granted per [Charges|Power Charge]@{0}%","n":"More [ElementalDamage|Elemental Damage] granted per [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. ElementalDamage
+### 100. More [SkillSpeed|Skill Speed] on [Charges|Frenzy Charge] Consumption@{0}%
 
-- Match score: `35`
-- `k`: ElementalDamage
-- `n`: ElementalDamage
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: More [SkillSpeed|Skill Speed] on [Charges|Frenzy Charge] Consumption@{0}%
+- `n`: More [SkillSpeed|Skill Speed] on [Charges|Frenzy Charge] Consumption@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalDamage","n":"ElementalDamage","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"More [SkillSpeed|Skill Speed] on [Charges|Frenzy Charge] Consumption@{0}%","n":"More [SkillSpeed|Skill Speed] on [Charges|Frenzy Charge] Consumption@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 101. ESRecharge
+### 101. More [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
 
-- Match score: `35`
-- `k`: ESRecharge
-- `n`: ESRecharge
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: More [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
+- `n`: More [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRecharge","n":"ESRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"More [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%","n":"More [SkillSpeed|Skill Speed] with [Charges|Frenzy Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. ESRechargeRate
+### 102. More Damage if [Charges|Frenzy Charge] Consumed@{0}%
 
-- Match score: `35`
-- `k`: ESRechargeRate
-- `n`: ESRechargeRate
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: More Damage if [Charges|Frenzy Charge] Consumed@{0}%
+- `n`: More Damage if [Charges|Frenzy Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRechargeRate","n":"ESRechargeRate","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"More Damage if [Charges|Frenzy Charge] Consumed@{0}%","n":"More Damage if [Charges|Frenzy Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. FlaskChanceRechargeOnKill1
+### 103. More Damage if [Charges|Power Charge] Consumed@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: More Damage if [Charges|Power Charge] Consumed@{0}%
+- `n`: More Damage if [Charges|Power Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
+{"k":"More Damage if [Charges|Power Charge] Consumed@{0}%","n":"More Damage if [Charges|Power Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. FlaskChanceRechargeOnKill1
+### 104. More Damage per [Charges|Frenzy Charge] Consumed@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: More Damage per [Charges|Frenzy Charge] Consumed@{0}%
+- `n`: More Damage per [Charges|Frenzy Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
+{"k":"More Damage per [Charges|Frenzy Charge] Consumed@{0}%","n":"More Damage per [Charges|Frenzy Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. FlaskChanceRechargeOnKill2
+### 105. More Damage per [Charges|Power Charge] Consumed@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: More Damage per [Charges|Power Charge] Consumed@{0}%
+- `n`: More Damage per [Charges|Power Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"More Damage per [Charges|Power Charge] Consumed@{0}%","n":"More Damage per [Charges|Power Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. FlaskChanceRechargeOnKill2
+### 106. More damage when Consuming [Charges|Frenzy Charge]@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: More damage when Consuming [Charges|Frenzy Charge]@{0}%
+- `n`: More damage when Consuming [Charges|Frenzy Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
+{"k":"More damage when Consuming [Charges|Frenzy Charge]@{0}%","n":"More damage when Consuming [Charges|Frenzy Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. FlaskChanceRechargeOnKill3
+### 107. More duration when consuming a [Charges|Power Charge]@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `140`
+- `k`: More duration when consuming a [Charges|Power Charge]@{0}%
+- `n`: More duration when consuming a [Charges|Power Charge]@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
+{"k":"More duration when consuming a [Charges|Power Charge]@{0}%","n":"More duration when consuming a [Charges|Power Charge]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. FlaskChanceRechargeOnKill3
+### 108. Phase Run increases Duration without removing Frenzy Charges
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Phase Run increases Duration without removing Frenzy Charges
+- `n`: Phase Run increases Duration without removing Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
+{"k":"Phase Run increases Duration without removing Frenzy Charges","n":"Phase Run increases Duration without removing Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. FlaskIncreasedRecoverySpeed1
+### 109. Recharges {0} Charge when you deal a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed1
-- `n`: FlaskIncreasedRecoverySpeed1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Recharges {0} Charge when you deal a [Critical|Critical Hit]
+- `n`: Recharges {0} Charge when you deal a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed1","n":"FlaskIncreasedRecoverySpeed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Recharges {0} Charge when you deal a [Critical|Critical Hit]","n":"Recharges {0} Charge when you deal a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. FlaskIncreasedRecoverySpeed2
+### 110. Recharges {0} Charge when you take a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed2
-- `n`: FlaskIncreasedRecoverySpeed2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Recharges {0} Charge when you take a [Critical|Critical Hit]
+- `n`: Recharges {0} Charge when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed2","n":"FlaskIncreasedRecoverySpeed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":15}
+{"k":"Recharges {0} Charge when you take a [Critical|Critical Hit]","n":"Recharges {0} Charge when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. FlaskIncreasedRecoverySpeed3_
+### 111. Recharges {0} Charges when you deal a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed3_
-- `n`: FlaskIncreasedRecoverySpeed3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Recharges {0} Charges when you deal a [Critical|Critical Hit]
+- `n`: Recharges {0} Charges when you deal a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed3_","n":"FlaskIncreasedRecoverySpeed3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":31}
+{"k":"Recharges {0} Charges when you deal a [Critical|Critical Hit]","n":"Recharges {0} Charges when you deal a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. FlaskIncreasedRecoverySpeed4
+### 112. Recharges {0} Charges when you take a [Critical|Critical Hit]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed4
-- `n`: FlaskIncreasedRecoverySpeed4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Recharges {0} Charges when you take a [Critical|Critical Hit]
+- `n`: Recharges {0} Charges when you take a [Critical|Critical Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed4","n":"FlaskIncreasedRecoverySpeed4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
+{"k":"Recharges {0} Charges when you take a [Critical|Critical Hit]","n":"Recharges {0} Charges when you take a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. FlaskIncreasedRecoverySpeed5
+### 113. Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Cold] Damage
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed5
-- `n`: FlaskIncreasedRecoverySpeed5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Cold] Damage
+- `n`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Cold] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed5","n":"FlaskIncreasedRecoverySpeed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":61}
+{"k":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Cold] Damage","n":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Cold] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. FlaskIncreasedRecoverySpeed6
+### 114. Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Fire] Damage
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed6
-- `n`: FlaskIncreasedRecoverySpeed6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Fire] Damage
+- `n`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Fire] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed6","n":"FlaskIncreasedRecoverySpeed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Fire] Damage","n":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Fire] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. ForksCrit
+### 115. Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Lightning] Damage
 
-- Match score: `35`
-- `k`: ForksCrit
-- `n`: ForksCrit
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Lightning] Damage
+- `n`: Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Lightning] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ForksCrit","n":"ForksCrit","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Lightning] Damage","n":"Skills that have consumed a [Charges|Frenzy Charge] [Gain] {0}% of Damage as Extra [Lightning] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
+### 116. Socketed Gems are Supported by Level {0} Power Charge On Critical
 
-- Match score: `35`
-- `k`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
-- `n`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Socketed Gems are Supported by Level {0} Power Charge On Critical
+- `n`: Socketed Gems are Supported by Level {0} Power Charge On Critical
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","n":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Socketed Gems are Supported by Level {0} Power Charge On Critical","n":"Socketed Gems are Supported by Level {0} Power Charge On Critical","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. GenesisTreeBeltArchonDurationCrafted
+### 117. Socketed Skills deal {0}% more
+damage per [Charges|Power Charge] Consumed
 
-- Match score: `35`
-- `k`: GenesisTreeBeltArchonDurationCrafted
-- `n`: GenesisTreeBeltArchonDurationCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Socketed Skills deal {0}% more
+damage per [Charges|Power Charge] Consumed
+- `n`: Socketed Skills deal {0}% more
+damage per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltArchonDurationCrafted","n":"GenesisTreeBeltArchonDurationCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Socketed Skills deal {0}% more\ndamage per [Charges|Power Charge] Consumed","n":"Socketed Skills deal {0}% more\ndamage per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
+### 118. Supported Skills [Consume] a [Charges|Frenzy Charge] on use to [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt
 
-- Match score: `35`
-- `k`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
-- `n`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Supported Skills [Consume] a [Charges|Frenzy Charge] on use to [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt
+- `n`: Supported Skills [Consume] a [Charges|Frenzy Charge] on use to [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Supported Skills [Consume] a [Charges|Frenzy Charge] on use to [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt","n":"Supported Skills [Consume] a [Charges|Frenzy Charge] on use to [ArmourBreak|Break Armour] equal to {0}% of [Physical|Physical Damage] dealt","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 119. GenesisTreeBeltDamageRemovedFromSpectresCrafted
+### 119. Supported Skills [Gain] {0}% of Damage as Extra [Cold] Damage if a [Charges|Frenzy Charge] was [Consume|Consumed]
 
-- Match score: `35`
-- `k`: GenesisTreeBeltDamageRemovedFromSpectresCrafted
-- `n`: GenesisTreeBeltDamageRemovedFromSpectresCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Supported Skills [Gain] {0}% of Damage as Extra [Cold] Damage if a [Charges|Frenzy Charge] was [Consume|Consumed]
+- `n`: Supported Skills [Gain] {0}% of Damage as Extra [Cold] Damage if a [Charges|Frenzy Charge] was [Consume|Consumed]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltDamageRemovedFromSpectresCrafted","n":"GenesisTreeBeltDamageRemovedFromSpectresCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Supported Skills [Gain] {0}% of Damage as Extra [Cold] Damage if a [Charges|Frenzy Charge] was [Consume|Consumed]","n":"Supported Skills [Gain] {0}% of Damage as Extra [Cold] Damage if a [Charges|Frenzy Charge] was [Consume|Consumed]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 120. GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
+### 120. Supported Skills consume a [Charges|Power Charge] on use
+Supported Skills have {0}% less duration when consuming a [Charges|Power Charge]
 
-- Match score: `35`
-- `k`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
-- `n`: GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Supported Skills consume a [Charges|Power Charge] on use
+Supported Skills have {0}% less duration when consuming a [Charges|Power Charge]
+- `n`: Supported Skills consume a [Charges|Power Charge] on use
+Supported Skills have {0}% less duration when consuming a [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Supported Skills consume a [Charges|Power Charge] on use\nSupported Skills have {0}% less duration when consuming a [Charges|Power Charge]","n":"Supported Skills consume a [Charges|Power Charge] on use\nSupported Skills have {0}% less duration when consuming a [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

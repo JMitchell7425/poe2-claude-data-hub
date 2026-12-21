@@ -1,6 +1,6 @@
 # Build Idea Pack — Flicker Strike Map Clear (CI Monk)
 
-- Generated UTC: `2026-12-20T15:41:44+00:00`
+- Generated UTC: `2026-12-21T19:48:56+00:00`
 - Idea slug: `flicker-strike-map-clear`
 - Purpose: Engineer and optimize Flicker Strike as a primary map-clear skill for a CI Energy Shield Monk, focused on charge-fed teleport-strike clear speed, AoE coverage, and support gem selection aligned to clearing rather than bossing.
 - Keywords: `flicker strike, teleport, charge, power charge, charge profusion, perpetual charge, combo, culmination, ailith's chimes, shattering palm, killing palm, monk, martial artist, cold, conversion, energy shield, chaos inoculation, area, aoe, radius, close combat, concentrated area, blindside, blind, cooldown, clear, map, controller, ps5`
@@ -7872,1446 +7872,1546 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. CraftedJewelRadiusColdResistance
+### 1. With at least 40 [Intelligence] in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+With at least 40 [Intelligence] in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+
+- Match score: `210`
+- `k`: With at least 40 [Intelligence] in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+With at least 40 [Intelligence] in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `n`: With at least 40 [Intelligence] in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+With at least 40 [Intelligence] in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"With at least 40 [Intelligence] in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nWith at least 40 [Intelligence] in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","n":"With at least 40 [Intelligence] in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nWith at least 40 [Intelligence] in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 2. Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+
+- Match score: `175`
+- `k`: Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `n`: Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area
+Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nCold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","n":"Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nCold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 3. Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
+
+- Match score: `140`
+- `k`: Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
+- `n`: Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges","n":"Flicker Strike and Vigilant Strike's Cooldown can be bypassed by Power Charges instead of Frenzy or Endurance Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 4. With at least 40 [Intelligence] in Radius, Cold Snap
+has a {0}% chance to grant a Power Charge on Killing Blow
+
+- Match score: `140`
+- `k`: With at least 40 [Intelligence] in Radius, Cold Snap
+has a {0}% chance to grant a Power Charge on Killing Blow
+- `n`: With at least 40 [Intelligence] in Radius, Cold Snap
+has a {0}% chance to grant a Power Charge on Killing Blow
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"With at least 40 [Intelligence] in Radius, Cold Snap\nhas a {0}% chance to grant a Power Charge on Killing Blow","n":"With at least 40 [Intelligence] in Radius, Cold Snap\nhas a {0}% chance to grant a Power Charge on Killing Blow","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 5. +{0} metre to explosion radius if a
+[Charges|Power Charge] was Consumed
+
+- Match score: `105`
+- `k`: +{0} metre to explosion radius if a
+[Charges|Power Charge] was Consumed
+- `n`: +{0} metre to explosion radius if a
+[Charges|Power Charge] was Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"+{0} metre to explosion radius if a\n[Charges|Power Charge] was Consumed","n":"+{0} metre to explosion radius if a\n[Charges|Power Charge] was Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 6. +{0} metres to explosion radius if a
+[Charges|Power Charge] was Consumed
+
+- Match score: `105`
+- `k`: +{0} metres to explosion radius if a
+[Charges|Power Charge] was Consumed
+- `n`: +{0} metres to explosion radius if a
+[Charges|Power Charge] was Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"+{0} metres to explosion radius if a\n[Charges|Power Charge] was Consumed","n":"+{0} metres to explosion radius if a\n[Charges|Power Charge] was Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 7. Adds {0} minimum Cold Damage to Spells per Power Charge
+
+- Match score: `105`
+- `k`: Adds {0} minimum Cold Damage to Spells per Power Charge
+- `n`: Adds {0} minimum Cold Damage to Spells per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Adds {0} minimum Cold Damage to Spells per Power Charge","n":"Adds {0} minimum Cold Damage to Spells per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 8. Adds {0} to {1} Cold Damage to Spells per Power Charge
+
+- Match score: `105`
+- `k`: Adds {0} to {1} Cold Damage to Spells per Power Charge
+- `n`: Adds {0} to {1} Cold Damage to Spells per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Adds {0} to {1} Cold Damage to Spells per Power Charge","n":"Adds {0} to {1} Cold Damage to Spells per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 9. Adds {1} maximum Cold Damage to Spells per Power Charge
+
+- Match score: `105`
+- `k`: Adds {1} maximum Cold Damage to Spells per Power Charge
+- `n`: Adds {1} maximum Cold Damage to Spells per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Adds {1} maximum Cold Damage to Spells per Power Charge","n":"Adds {1} maximum Cold Damage to Spells per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 10. Bonus radius if [Charges|Power Charge] Consumed@+{0}m
+
+- Match score: `105`
+- `k`: Bonus radius if [Charges|Power Charge] Consumed@+{0}m
+- `n`: Bonus radius if [Charges|Power Charge] Consumed@+{0}m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Bonus radius if [Charges|Power Charge] Consumed@+{0}m","n":"Bonus radius if [Charges|Power Charge] Consumed@+{0}m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 11. Charged Dash has {0} to Radius of each Wave's last damage Area
+
+- Match score: `105`
+- `k`: Charged Dash has {0} to Radius of each Wave's last damage Area
+- `n`: Charged Dash has {0} to Radius of each Wave's last damage Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Charged Dash has {0} to Radius of each Wave's last damage Area","n":"Charged Dash has {0} to Radius of each Wave's last damage Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 12. Cold Snap has a {0}% chance to grant a Power Charge on Killing Blow
+
+- Match score: `105`
+- `k`: Cold Snap has a {0}% chance to grant a Power Charge on Killing Blow
+- `n`: Cold Snap has a {0}% chance to grant a Power Charge on Killing Blow
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Cold Snap has a {0}% chance to grant a Power Charge on Killing Blow","n":"Cold Snap has a {0}% chance to grant a Power Charge on Killing Blow","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 13. Gain a [Charges|Power Charge] when expending [Combo] with
+Supported Skills
+
+- Match score: `105`
+- `k`: Gain a [Charges|Power Charge] when expending [Combo] with
+Supported Skills
+- `n`: Gain a [Charges|Power Charge] when expending [Combo] with
+Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Gain a [Charges|Power Charge] when expending [Combo] with\nSupported Skills","n":"Gain a [Charges|Power Charge] when expending [Combo] with\nSupported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 14. Gain a Power Charge when an Enemy Dies while in this Skill's Area
+
+- Match score: `105`
+- `k`: Gain a Power Charge when an Enemy Dies while in this Skill's Area
+- `n`: Gain a Power Charge when an Enemy Dies while in this Skill's Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Gain a Power Charge when an Enemy Dies while in this Skill's Area","n":"Gain a Power Charge when an Enemy Dies while in this Skill's Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 15. Gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in Skill's Area
+
+- Match score: `105`
+- `k`: Gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in Skill's Area
+- `n`: Gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in Skill's Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Gain a Power Charge when an Enemy Dies while in this Skill's Area\nEvery second, gain a Power Charge if an Enemy is in Skill's Area","n":"Gain a Power Charge when an Enemy Dies while in this Skill's Area\nEvery second, gain a Power Charge if an Enemy is in Skill's Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 16. More Area per [Charges|Power Charge] Consumed@{0}%
+
+- Match score: `105`
+- `k`: More Area per [Charges|Power Charge] Consumed@{0}%
+- `n`: More Area per [Charges|Power Charge] Consumed@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"More Area per [Charges|Power Charge] Consumed@{0}%","n":"More Area per [Charges|Power Charge] Consumed@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 17. Passives granting Cold Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Frenzy Charge on Kill
+
+- Match score: `105`
+- `k`: Passives granting Cold Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Frenzy Charge on Kill
+- `n`: Passives granting Cold Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Frenzy Charge on Kill
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Passives granting Cold Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Frenzy Charge on Kill","n":"Passives granting Cold Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Frenzy Charge on Kill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 18. Passives granting Lightning Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Power Charge on Kill
+
+- Match score: `105`
+- `k`: Passives granting Lightning Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Power Charge on Kill
+- `n`: Passives granting Lightning Resistance or all Elemental Resistances in Radius
+also grant an equal chance to gain a Power Charge on Kill
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Passives granting Lightning Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Power Charge on Kill","n":"Passives granting Lightning Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Power Charge on Kill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 19. Supported Skills have {0}% increased Trap Trigger Radius per Power Charge
+
+- Match score: `105`
+- `k`: Supported Skills have {0}% increased Trap Trigger Radius per Power Charge
+- `n`: Supported Skills have {0}% increased Trap Trigger Radius per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills have {0}% increased Trap Trigger Radius per Power Charge","n":"Supported Skills have {0}% increased Trap Trigger Radius per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 20. Supported Skills have {0}% reduced Trap Trigger Radius per Power Charge
+
+- Match score: `105`
+- `k`: Supported Skills have {0}% reduced Trap Trigger Radius per Power Charge
+- `n`: Supported Skills have {0}% reduced Trap Trigger Radius per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Supported Skills have {0}% reduced Trap Trigger Radius per Power Charge","n":"Supported Skills have {0}% reduced Trap Trigger Radius per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 21. Take {0} Cold Damage on reaching Maximum Power Charges
+
+- Match score: `105`
+- `k`: Take {0} Cold Damage on reaching Maximum Power Charges
+- `n`: Take {0} Cold Damage on reaching Maximum Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Take {0} Cold Damage on reaching Maximum Power Charges","n":"Take {0} Cold Damage on reaching Maximum Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 22. Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with {1}% more [Attack] Speed
+
+- Match score: `105`
+- `k`: Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with {1}% more [Attack] Speed
+- `n`: Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with {1}% more [Attack] Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with {1}% more [Attack] Speed","n":"Teleports and [Strike|Strikes] {0} additional time per [Charges|Power Charge], with {1}% more [Attack] Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 23. Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with {1}% more [Attack] Speed
+
+- Match score: `105`
+- `k`: Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with {1}% more [Attack] Speed
+- `n`: Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with {1}% more [Attack] Speed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with {1}% more [Attack] Speed","n":"Teleports and [Strike|Strikes] {0} additional times per [Charges|Power Charge], with {1}% more [Attack] Speed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 24. With at least 40 [Intelligence] in Radius, Discharge Cooldown is {0} ms
+
+- Match score: `105`
+- `k`: With at least 40 [Intelligence] in Radius, Discharge Cooldown is {0} ms
+- `n`: With at least 40 [Intelligence] in Radius, Discharge Cooldown is {0} ms
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"With at least 40 [Intelligence] in Radius, Discharge Cooldown is {0} ms","n":"With at least 40 [Intelligence] in Radius, Discharge Cooldown is {0} ms","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 25. With at least 40 [Intelligence] in Radius, Discharge has {0}% less Area of Effect
+
+- Match score: `105`
+- `k`: With at least 40 [Intelligence] in Radius, Discharge has {0}% less Area of Effect
+- `n`: With at least 40 [Intelligence] in Radius, Discharge has {0}% less Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"With at least 40 [Intelligence] in Radius, Discharge has {0}% less Area of Effect","n":"With at least 40 [Intelligence] in Radius, Discharge has {0}% less Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 26. With at least 40 [Intelligence] in Radius, Discharge has {0}% more Area of Effect
+
+- Match score: `105`
+- `k`: With at least 40 [Intelligence] in Radius, Discharge has {0}% more Area of Effect
+- `n`: With at least 40 [Intelligence] in Radius, Discharge has {0}% more Area of Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"With at least 40 [Intelligence] in Radius, Discharge has {0}% more Area of Effect","n":"With at least 40 [Intelligence] in Radius, Discharge has {0}% more Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 27. {0} second to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+
+- Match score: `105`
+- `k`: {0} second to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+- `n`: {0} second to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0} second to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills","n":"{0} second to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 28. {0} seconds to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+
+- Match score: `105`
+- `k`: {0} seconds to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+- `n`: {0} seconds to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0} seconds to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills","n":"{0} seconds to current [ESRecharge|Energy Shield Recharge] delay per [Combo] expended when using Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 29. {0}% chance to gain a [Charges|Power Charge] when expending [Combo] with Supported Skills per [Combo] expended
+
+- Match score: `105`
+- `k`: {0}% chance to gain a [Charges|Power Charge] when expending [Combo] with Supported Skills per [Combo] expended
+- `n`: {0}% chance to gain a [Charges|Power Charge] when expending [Combo] with Supported Skills per [Combo] expended
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to gain a [Charges|Power Charge] when expending [Combo] with Supported Skills per [Combo] expended","n":"{0}% chance to gain a [Charges|Power Charge] when expending [Combo] with Supported Skills per [Combo] expended","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 30. {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+
+- Match score: `105`
+- `k`: {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+- `n`: {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area","n":"{0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 31. {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in this Skill's Area
+
+- Match score: `105`
+- `k`: {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in this Skill's Area
+- `n`: {0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area
+Every second, gain a Power Charge if an Enemy is in this Skill's Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area\nEvery second, gain a Power Charge if an Enemy is in this Skill's Area","n":"{0}% chance to gain a Power Charge when an Enemy Dies while in this Skill's Area\nEvery second, gain a Power Charge if an Enemy is in this Skill's Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 32. {0}% increased [EnergyShield|Energy Shield] per Power Charge
+
+- Match score: `105`
+- `k`: {0}% increased [EnergyShield|Energy Shield] per Power Charge
+- `n`: {0}% increased [EnergyShield|Energy Shield] per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased [EnergyShield|Energy Shield] per Power Charge","n":"{0}% increased [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 33. {0}% increased Area of Effect per Power Charge
+
+- Match score: `105`
+- `k`: {0}% increased Area of Effect per Power Charge
+- `n`: {0}% increased Area of Effect per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased Area of Effect per Power Charge","n":"{0}% increased Area of Effect per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 34. {0}% increased Area of Effect per Power Charge, up to a maximum of 50%
+
+- Match score: `105`
+- `k`: {0}% increased Area of Effect per Power Charge, up to a maximum of 50%
+- `n`: {0}% increased Area of Effect per Power Charge, up to a maximum of 50%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased Area of Effect per Power Charge, up to a maximum of 50%","n":"{0}% increased Area of Effect per Power Charge, up to a maximum of 50%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 35. {0}% increased Cooldown Recovery Rate per Power Charge
+
+- Match score: `105`
+- `k`: {0}% increased Cooldown Recovery Rate per Power Charge
+- `n`: {0}% increased Cooldown Recovery Rate per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased Cooldown Recovery Rate per Power Charge","n":"{0}% increased Cooldown Recovery Rate per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 36. {0}% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+
+- Match score: `105`
+- `k`: {0}% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+- `n`: {0}% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]","n":"{0}% increased maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 37. {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+
+- Match score: `105`
+- `k`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `n`: {0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% increased Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 38. {0}% increased Trap Trigger Radius per Power Charge
+
+- Match score: `105`
+- `k`: {0}% increased Trap Trigger Radius per Power Charge
+- `n`: {0}% increased Trap Trigger Radius per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% increased Trap Trigger Radius per Power Charge","n":"{0}% increased Trap Trigger Radius per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 39. {0}% less Area of Effect per [Charges|Power Charge] Consumed
+
+- Match score: `105`
+- `k`: {0}% less Area of Effect per [Charges|Power Charge] Consumed
+- `n`: {0}% less Area of Effect per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% less Area of Effect per [Charges|Power Charge] Consumed","n":"{0}% less Area of Effect per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 40. {0}% more Area of Effect per [Charges|Power Charge] Consumed
+
+- Match score: `105`
+- `k`: {0}% more Area of Effect per [Charges|Power Charge] Consumed
+- `n`: {0}% more Area of Effect per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% more Area of Effect per [Charges|Power Charge] Consumed","n":"{0}% more Area of Effect per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 41. {0}% reduced Cooldown Recovery Rate per Power Charge
+
+- Match score: `105`
+- `k`: {0}% reduced Cooldown Recovery Rate per Power Charge
+- `n`: {0}% reduced Cooldown Recovery Rate per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced Cooldown Recovery Rate per Power Charge","n":"{0}% reduced Cooldown Recovery Rate per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 42. {0}% reduced maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+
+- Match score: `105`
+- `k`: {0}% reduced maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+- `n`: {0}% reduced maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]","n":"{0}% reduced maximum [EnergyShield|Energy Shield] if you've consumed a [Charges|Power Charge] [Recently|Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 43. {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+
+- Match score: `105`
+- `k`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `n`: {0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","n":"{0}% reduced Recovery rate of Life and [EnergyShield|Energy Shield] per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 44. {0}% reduced Trap Trigger Radius per Power Charge
+
+- Match score: `105`
+- `k`: {0}% reduced Trap Trigger Radius per Power Charge
+- `n`: {0}% reduced Trap Trigger Radius per Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"{0}% reduced Trap Trigger Radius per Power Charge","n":"{0}% reduced Trap Trigger Radius per Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 45. +1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
 
 - Match score: `70`
-- `k`: CraftedJewelRadiusColdResistance
-- `n`: CraftedJewelRadiusColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: +1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `n`: +1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"+1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","n":"+1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 2. JewelRadiusAreaofEffect
-
-- Match score: `70`
-- `k`: JewelRadiusAreaofEffect
-- `n`: JewelRadiusAreaofEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusAreaofEffect","n":"JewelRadiusAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 3. JewelRadiusBannerArea
+### 46. +{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
 
 - Match score: `70`
-- `k`: JewelRadiusBannerArea
-- `n`: JewelRadiusBannerArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: +{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `n`: +{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusBannerArea","n":"JewelRadiusBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"+{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","n":"+{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 4. JewelRadiusBlindEffect
-
-- Match score: `70`
-- `k`: JewelRadiusBlindEffect
-- `n`: JewelRadiusBlindEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusBlindEffect","n":"JewelRadiusBlindEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 5. JewelRadiusBlindonHit
+### 47. -1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
 
 - Match score: `70`
-- `k`: JewelRadiusBlindonHit
-- `n`: JewelRadiusBlindonHit
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: -1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `n`: -1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusBlindonHit","n":"JewelRadiusBlindonHit","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"-1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","n":"-1 second to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 6. JewelRadiusCharmChargesGained
-
-- Match score: `70`
-- `k`: JewelRadiusCharmChargesGained
-- `n`: JewelRadiusCharmChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusCharmChargesGained","n":"JewelRadiusCharmChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 7. JewelRadiusColdDamage
+### 48. -{0} second to base [ESRecharge|Energy Shield Recharge] delay
 
 - Match score: `70`
-- `k`: JewelRadiusColdDamage
-- `n`: JewelRadiusColdDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: -{0} second to base [ESRecharge|Energy Shield Recharge] delay
+- `n`: -{0} second to base [ESRecharge|Energy Shield Recharge] delay
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusColdDamage","n":"JewelRadiusColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"-{0} second to base [ESRecharge|Energy Shield Recharge] delay","n":"-{0} second to base [ESRecharge|Energy Shield Recharge] delay","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 8. JewelRadiusColdPenetration
-
-- Match score: `70`
-- `k`: JewelRadiusColdPenetration
-- `n`: JewelRadiusColdPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusColdPenetration","n":"JewelRadiusColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 9. JewelRadiusCooldownSpeed
+### 49. -{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
 
 - Match score: `70`
-- `k`: JewelRadiusCooldownSpeed
-- `n`: JewelRadiusCooldownSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: -{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `n`: -{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusCooldownSpeed","n":"JewelRadiusCooldownSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"-{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","n":"-{0} seconds to [EnergyShield|Energy Shield] [ESRecharge|Recharge Delay] when you enter [Stealth]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. JewelRadiusCurseArea
-
-- Match score: `70`
-- `k`: JewelRadiusCurseArea
-- `n`: JewelRadiusCurseArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusCurseArea","n":"JewelRadiusCurseArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 11. JewelRadiusEnergyShieldRecharge
+### 50. -{0} seconds to base [ESRecharge|Energy Shield Recharge] delay
 
 - Match score: `70`
-- `k`: JewelRadiusEnergyShieldRecharge
-- `n`: JewelRadiusEnergyShieldRecharge
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: -{0} seconds to base [ESRecharge|Energy Shield Recharge] delay
+- `n`: -{0} seconds to base [ESRecharge|Energy Shield Recharge] delay
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusEnergyShieldRecharge","n":"JewelRadiusEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"-{0} seconds to base [ESRecharge|Energy Shield Recharge] delay","n":"-{0} seconds to base [ESRecharge|Energy Shield Recharge] delay","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. JewelRadiusFlaskChargesGained
-
-- Match score: `70`
-- `k`: JewelRadiusFlaskChargesGained
-- `n`: JewelRadiusFlaskChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusFlaskChargesGained","n":"JewelRadiusFlaskChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 13. JewelRadiusIncColdFreToLightning
+### 51. 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas has {0}% chance to be replaced by a random [MapBoss|Map Boss]
 
 - Match score: `70`
-- `k`: JewelRadiusIncColdFreToLightning
-- `n`: JewelRadiusIncColdFreToLightning
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas has {0}% chance to be replaced by a random [MapBoss|Map Boss]
+- `n`: 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas has {0}% chance to be replaced by a random [MapBoss|Map Boss]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIncColdFreToLightning","n":"JewelRadiusIncColdFreToLightning","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"1 [Rarity|Rare] Monster in [Biome|Swamp] Areas has {0}% chance to be replaced by a random [MapBoss|Map Boss]","n":"1 [Rarity|Rare] Monster in [Biome|Swamp] Areas has {0}% chance to be replaced by a random [MapBoss|Map Boss]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. JewelRadiusIncLightningColdToFire
-
-- Match score: `70`
-- `k`: JewelRadiusIncLightningColdToFire
-- `n`: JewelRadiusIncLightningColdToFire
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusIncLightningColdToFire","n":"JewelRadiusIncLightningColdToFire","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 15. JewelRadiusIncLightningFireToCold
+### 52. 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas is replaced by a random [MapBoss|Map Boss]
 
 - Match score: `70`
-- `k`: JewelRadiusIncLightningFireToCold
-- `n`: JewelRadiusIncLightningFireToCold
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas is replaced by a random [MapBoss|Map Boss]
+- `n`: 1 [Rarity|Rare] Monster in [Biome|Swamp] Areas is replaced by a random [MapBoss|Map Boss]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIncLightningFireToCold","n":"JewelRadiusIncLightningFireToCold","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"1 [Rarity|Rare] Monster in [Biome|Swamp] Areas is replaced by a random [MapBoss|Map Boss]","n":"1 [Rarity|Rare] Monster in [Biome|Swamp] Areas is replaced by a random [MapBoss|Map Boss]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. JewelRadiusLifeFlaskChargeGen
-
-- Match score: `70`
-- `k`: JewelRadiusLifeFlaskChargeGen
-- `n`: JewelRadiusLifeFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusLifeFlaskChargeGen","n":"JewelRadiusLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 17. JewelRadiusManaFlaskChargeGen
+### 53. 1% [FasterESRechargeStart|faster start of Energy Shield Recharge] per {0} maximum [Ward|Runic Ward]
 
 - Match score: `70`
-- `k`: JewelRadiusManaFlaskChargeGen
-- `n`: JewelRadiusManaFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 1% [FasterESRechargeStart|faster start of Energy Shield Recharge] per {0} maximum [Ward|Runic Ward]
+- `n`: 1% [FasterESRechargeStart|faster start of Energy Shield Recharge] per {0} maximum [Ward|Runic Ward]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusManaFlaskChargeGen","n":"JewelRadiusManaFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"1% [FasterESRechargeStart|faster start of Energy Shield Recharge] per {0} maximum [Ward|Runic Ward]","n":"1% [FasterESRechargeStart|faster start of Energy Shield Recharge] per {0} maximum [Ward|Runic Ward]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. JewelRadiusMinionArea
-
-- Match score: `70`
-- `k`: JewelRadiusMinionArea
-- `n`: JewelRadiusMinionArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusMinionArea","n":"JewelRadiusMinionArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 19. JewelRadiusSanddiskArea
+### 54. 1% increased [ESRechargeRate|Energy Shield Recharge Rate] per {0} maximum [Ward|Runic Ward]
 
 - Match score: `70`
-- `k`: JewelRadiusSanddiskArea
-- `n`: JewelRadiusSanddiskArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 1% increased [ESRechargeRate|Energy Shield Recharge Rate] per {0} maximum [Ward|Runic Ward]
+- `n`: 1% increased [ESRechargeRate|Energy Shield Recharge Rate] per {0} maximum [Ward|Runic Ward]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusSanddiskArea","n":"JewelRadiusSanddiskArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"1% increased [ESRechargeRate|Energy Shield Recharge Rate] per {0} maximum [Ward|Runic Ward]","n":"1% increased [ESRechargeRate|Energy Shield Recharge Rate] per {0} maximum [Ward|Runic Ward]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. JewelRadiusTrapCooldownRecovery
-
-- Match score: `70`
-- `k`: JewelRadiusTrapCooldownRecovery
-- `n`: JewelRadiusTrapCooldownRecovery
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelRadiusTrapCooldownRecovery","n":"JewelRadiusTrapCooldownRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 21. JewelRadiusWarcryCooldown
+### 55. 25% chance for [AbyssalDepths|Abyssal Depths] in Level 78+ Areas to contain a Boss
+25% chance for an Ulaman pit near the [MapBoss|Map Boss] to have the Incubator Queen
 
 - Match score: `70`
-- `k`: JewelRadiusWarcryCooldown
-- `n`: JewelRadiusWarcryCooldown
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- `k`: 25% chance for [AbyssalDepths|Abyssal Depths] in Level 78+ Areas to contain a Boss
+25% chance for an Ulaman pit near the [MapBoss|Map Boss] to have the Incubator Queen
+- `n`: 25% chance for [AbyssalDepths|Abyssal Depths] in Level 78+ Areas to contain a Boss
+25% chance for an Ulaman pit near the [MapBoss|Map Boss] to have the Incubator Queen
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusWarcryCooldown","n":"JewelRadiusWarcryCooldown","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"25% chance for [AbyssalDepths|Abyssal Depths] in Level 78+ Areas to contain a Boss\n25% chance for an Ulaman pit near the [MapBoss|Map Boss] to have the Incubator Queen","n":"25% chance for [AbyssalDepths|Abyssal Depths] in Level 78+ Areas to contain a Boss\n25% chance for an Ulaman pit near the [MapBoss|Map Boss] to have the Incubator Queen","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. JewelRadiusIgniteChance
+### 56. 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
 
-- Match score: `45`
-- `k`: JewelRadiusIgniteChance
-- `n`: JewelRadiusIgniteChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"]
+- Match score: `70`
+- `k`: 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+- `n`: 3% more [Spell|Spell] Damage per [Charges|Power Charge]
+Gain [Charges|Power Charges] instead of [Charges|Frenzy Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusIgniteChance","n":"JewelRadiusIgniteChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_cold_spell_mods","no_lightning_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"3% more [Spell|Spell] Damage per [Charges|Power Charge]\nGain [Charges|Power Charges] instead of [Charges|Frenzy Charges]","n":"3% more [Spell|Spell] Damage per [Charges|Power Charge]\nGain [Charges|Power Charges] instead of [Charges|Frenzy Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. JewelRadiusShockChance
+### 57. 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
 
-- Match score: `45`
-- `k`: JewelRadiusShockChance
-- `n`: JewelRadiusShockChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-- `tags`: ["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"]
+- Match score: `70`
+- `k`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `n`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusShockChance","n":"JewelRadiusShockChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","tags":["no_fire_spell_mods","no_cold_spell_mods","no_chaos_spell_mods"],"level":1}
+{"k":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","n":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. Martial Artist
+### 58. 80% more Area Radius against Enemies affected by an Ailment of the chosen Element
 
-- Match score: `45`
-- `k`: Monk1
-- `n`: Martial Artist
-- `cat`: repoe_ascendancies
-- `src`: repoe_poe2/ascendancies.json
+- Match score: `70`
+- `k`: 80% more Area Radius against Enemies affected by an Ailment of the chosen Element
+- `n`: 80% more Area Radius against Enemies affected by an Ailment of the chosen Element
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Monk1","n":"Martial Artist","cat":"repoe_ascendancies","src":"repoe_poe2/ascendancies.json"}
+{"k":"80% more Area Radius against Enemies affected by an Ailment of the chosen Element","n":"80% more Area Radius against Enemies affected by an Ailment of the chosen Element","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. AbandonedCityMap
+### 59. [Aura] grants {0}% increased [ESRechargeRate|Energy Shield Recharge Rate]
 
-- Match score: `35`
-- `k`: AbandonedCityMap
-- `n`: AbandonedCityMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Aura] grants {0}% increased [ESRechargeRate|Energy Shield Recharge Rate]
+- `n`: [Aura] grants {0}% increased [ESRechargeRate|Energy Shield Recharge Rate]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AbandonedCityMap","n":"AbandonedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Aura] grants {0}% increased [ESRechargeRate|Energy Shield Recharge Rate]","n":"[Aura] grants {0}% increased [ESRechargeRate|Energy Shield Recharge Rate]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. AoESkill
+### 60. [Aura] grants {0}% reduced [ESRechargeRate|Energy Shield Recharge Rate]
 
-- Match score: `35`
-- `k`: AoESkill
-- `n`: AoESkill
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Aura] grants {0}% reduced [ESRechargeRate|Energy Shield Recharge Rate]
+- `n`: [Aura] grants {0}% reduced [ESRechargeRate|Energy Shield Recharge Rate]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AoESkill","n":"AoESkill","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Aura] grants {0}% reduced [ESRechargeRate|Energy Shield Recharge Rate]","n":"[Aura] grants {0}% reduced [ESRechargeRate|Energy Shield Recharge Rate]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. BasicMap
+### 61. [Biome|City] Areas have a {0}% chance to be [InvadedCityMap|Invaded] by another faction
 
-- Match score: `35`
-- `k`: BasicMap
-- `n`: BasicMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Biome|City] Areas have a {0}% chance to be [InvadedCityMap|Invaded] by another faction
+- `n`: [Biome|City] Areas have a {0}% chance to be [InvadedCityMap|Invaded] by another faction
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BasicMap","n":"BasicMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Biome|City] Areas have a {0}% chance to be [InvadedCityMap|Invaded] by another faction","n":"[Biome|City] Areas have a {0}% chance to be [InvadedCityMap|Invaded] by another faction","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. Blind
+### 62. [Biome|City] Areas have {0}% chance to be [AbandonedCityMap|Abandoned] and occupied by the Undead
 
-- Match score: `35`
-- `k`: Blind
-- `n`: Blind
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Biome|City] Areas have {0}% chance to be [AbandonedCityMap|Abandoned] and occupied by the Undead
+- `n`: [Biome|City] Areas have {0}% chance to be [AbandonedCityMap|Abandoned] and occupied by the Undead
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Blind","n":"Blind","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Biome|City] Areas have {0}% chance to be [AbandonedCityMap|Abandoned] and occupied by the Undead","n":"[Biome|City] Areas have {0}% chance to be [AbandonedCityMap|Abandoned] and occupied by the Undead","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. BonusMapEvent
+### 63. [Blind|Blinds] [Rarity|Unique] monsters within {0} metre radius
 
-- Match score: `35`
-- `k`: BonusMapEvent
-- `n`: BonusMapEvent
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Blind|Blinds] [Rarity|Unique] monsters within {0} metre radius
+- `n`: [Blind|Blinds] [Rarity|Unique] monsters within {0} metre radius
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BonusMapEvent","n":"BonusMapEvent","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Blind|Blinds] [Rarity|Unique] monsters within {0} metre radius","n":"[Blind|Blinds] [Rarity|Unique] monsters within {0} metre radius","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. ChargeCycle
+### 64. [Blind|Blinds] monsters within {0} metre radius
 
-- Match score: `35`
-- `k`: ChargeCycle
-- `n`: ChargeCycle
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Blind|Blinds] monsters within {0} metre radius
+- `n`: [Blind|Blinds] monsters within {0} metre radius
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargeCycle","n":"ChargeCycle","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Blind|Blinds] monsters within {0} metre radius","n":"[Blind|Blinds] monsters within {0} metre radius","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. ChargedSparks
+### 65. [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
 
-- Match score: `35`
-- `k`: ChargedSparks
-- `n`: ChargedSparks
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
+- `n`: [Buff] duration is {0} seconds per [Charges|Power Charge] Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChargedSparks","n":"ChargedSparks","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Buff] duration is {0} seconds per [Charges|Power Charge] Consumed","n":"[Buff] duration is {0} seconds per [Charges|Power Charge] Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. Charges
+### 66. [Buff] duration per [Charges|Power Charge]@{0}s
 
-- Match score: `35`
-- `k`: Charges
-- `n`: Charges
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Buff] duration per [Charges|Power Charge]@{0}s
+- `n`: [Buff] duration per [Charges|Power Charge]@{0}s
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Charges","n":"Charges","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Buff] duration per [Charges|Power Charge]@{0}s","n":"[Buff] duration per [Charges|Power Charge]@{0}s","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. CheckpointMaps
+### 67. [Buff] grants {0}% Increased [ESRecharge|Energy Shield Recharge Rate]
 
-- Match score: `35`
-- `k`: CheckpointMaps
-- `n`: CheckpointMaps
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Buff] grants {0}% Increased [ESRecharge|Energy Shield Recharge Rate]
+- `n`: [Buff] grants {0}% Increased [ESRecharge|Energy Shield Recharge Rate]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CheckpointMaps","n":"CheckpointMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Buff] grants {0}% Increased [ESRecharge|Energy Shield Recharge Rate]","n":"[Buff] grants {0}% Increased [ESRecharge|Energy Shield Recharge Rate]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. Cold
+### 68. [ChilledGround|Chilled Ground] conversion radius@{0}m
 
-- Match score: `35`
-- `k`: Cold
-- `n`: Cold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [ChilledGround|Chilled Ground] conversion radius@{0}m
+- `n`: [ChilledGround|Chilled Ground] conversion radius@{0}m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Cold","n":"Cold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ChilledGround|Chilled Ground] conversion radius@{0}m","n":"[ChilledGround|Chilled Ground] conversion radius@{0}m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. ColdRune
+### 69. [CoalescedCorruption|Coalesced Corruption] in your Maps have {0}% increased Merging Radius
 
-- Match score: `35`
-- `k`: ColdRune
-- `n`: ColdRune
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [CoalescedCorruption|Coalesced Corruption] in your Maps have {0}% increased Merging Radius
+- `n`: [CoalescedCorruption|Coalesced Corruption] in your Maps have {0}% increased Merging Radius
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ColdRune","n":"ColdRune","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[CoalescedCorruption|Coalesced Corruption] in your Maps have {0}% increased Merging Radius","n":"[CoalescedCorruption|Coalesced Corruption] in your Maps have {0}% increased Merging Radius","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. Combo
+### 70. [Cold|Cold] Resistance is unaffected by [Resistances|Area Penalties]
 
-- Match score: `35`
-- `k`: Combo
-- `n`: Combo
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Cold|Cold] Resistance is unaffected by [Resistances|Area Penalties]
+- `n`: [Cold|Cold] Resistance is unaffected by [Resistances|Area Penalties]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Combo","n":"Combo","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Cold|Cold] Resistance is unaffected by [Resistances|Area Penalties]","n":"[Cold|Cold] Resistance is unaffected by [Resistances|Area Penalties]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. ConquerorsDamageCold
+### 71. [ContainsBreach|Breaches] in your Maps expand to at least {0} metre in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
 
-- Match score: `35`
-- `k`: ConquerorsDamageCold
-- `n`: ConquerorsDamageCold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [ContainsBreach|Breaches] in your Maps expand to at least {0} metre in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
+- `n`: [ContainsBreach|Breaches] in your Maps expand to at least {0} metre in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ConquerorsDamageCold","n":"ConquerorsDamageCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ContainsBreach|Breaches] in your Maps expand to at least {0} metre in radius\n[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters","n":"[ContainsBreach|Breaches] in your Maps expand to at least {0} metre in radius\n[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. ContainsMapBoss
+### 72. [ContainsBreach|Breaches] in your Maps expand to at least {0} metres in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
 
-- Match score: `35`
-- `k`: ContainsMapBoss
-- `n`: ContainsMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [ContainsBreach|Breaches] in your Maps expand to at least {0} metres in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
+- `n`: [ContainsBreach|Breaches] in your Maps expand to at least {0} metres in radius
+[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ContainsBreach|Breaches] in your Maps expand to at least {0} metres in radius\n[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters","n":"[ContainsBreach|Breaches] in your Maps expand to at least {0} metres in radius\n[ContainsBreach|Breaches] in your Maps remain open while there are alive Breach Monsters","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. ContainsUniqueMap
+### 73. [ContainsIrradiated|Non-Irradiated] Areas with [PowerfulMapBoss|Powerful Map Bosses] have +1 Level
 
-- Match score: `35`
-- `k`: ContainsUniqueMap
-- `n`: ContainsUniqueMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [ContainsIrradiated|Non-Irradiated] Areas with [PowerfulMapBoss|Powerful Map Bosses] have +1 Level
+- `n`: [ContainsIrradiated|Non-Irradiated] Areas with [PowerfulMapBoss|Powerful Map Bosses] have +1 Level
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsUniqueMap","n":"ContainsUniqueMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ContainsIrradiated|Non-Irradiated] Areas with [PowerfulMapBoss|Powerful Map Bosses] have +1 Level","n":"[ContainsIrradiated|Non-Irradiated] Areas with [PowerfulMapBoss|Powerful Map Bosses] have +1 Level","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. Conversion
+### 74. [Conversion|Convert] {0}% of [Fire] Damage with [Mace] Skills to [Cold] Damage
 
-- Match score: `35`
-- `k`: Conversion
-- `n`: Conversion
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Conversion|Convert] {0}% of [Fire] Damage with [Mace] Skills to [Cold] Damage
+- `n`: [Conversion|Convert] {0}% of [Fire] Damage with [Mace] Skills to [Cold] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Conversion","n":"Conversion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Conversion|Convert] {0}% of [Fire] Damage with [Mace] Skills to [Cold] Damage","n":"[Conversion|Convert] {0}% of [Fire] Damage with [Mace] Skills to [Cold] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. CooldownRecovery
+### 75. [Conversion|Converts] {0}% of [Cold] damage to [Fire] damage
 
-- Match score: `35`
-- `k`: CooldownRecovery
-- `n`: CooldownRecovery
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [Conversion|Converts] {0}% of [Cold] damage to [Fire] damage
+- `n`: [Conversion|Converts] {0}% of [Cold] damage to [Fire] damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Conversion|Converts] {0}% of [Cold] damage to [Fire] damage","n":"[Conversion|Converts] {0}% of [Cold] damage to [Fire] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. CraftedJewelBlindOnHitWhileRubySapphireSocketed
+### 76. [Conversion|Converts] {0}% of [Physical|Physical] damage to [Cold|Cold] damage
 
-- Match score: `35`
-- `k`: CraftedJewelBlindOnHitWhileRubySapphireSocketed
-- `n`: CraftedJewelBlindOnHitWhileRubySapphireSocketed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `70`
+- `k`: [Conversion|Converts] {0}% of [Physical|Physical] damage to [Cold|Cold] damage
+- `n`: [Conversion|Converts] {0}% of [Physical|Physical] damage to [Cold|Cold] damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelBlindOnHitWhileRubySapphireSocketed","n":"CraftedJewelBlindOnHitWhileRubySapphireSocketed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Conversion|Converts] {0}% of [Physical|Physical] damage to [Cold|Cold] damage","n":"[Conversion|Converts] {0}% of [Physical|Physical] damage to [Cold|Cold] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. CraftedJewelRadiusChaosResistance
+### 77. [Corrupted] [Waystone|Waystones] open a Random Map Area when used on [BasicMap|Basic Maps]
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusChaosResistance
-- `n`: CraftedJewelRadiusChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `70`
+- `k`: [Corrupted] [Waystone|Waystones] open a Random Map Area when used on [BasicMap|Basic Maps]
+- `n`: [Corrupted] [Waystone|Waystones] open a Random Map Area when used on [BasicMap|Basic Maps]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Corrupted] [Waystone|Waystones] open a Random Map Area when used on [BasicMap|Basic Maps]","n":"[Corrupted] [Waystone|Waystones] open a Random Map Area when used on [BasicMap|Basic Maps]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. CraftedJewelRadiusExtraLargeSize
+### 78. [Curse|Cursed] Enemies grant a Power Charge when [Hit]
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusExtraLargeSize
-- `n`: CraftedJewelRadiusExtraLargeSize
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `70`
+- `k`: [Curse|Cursed] Enemies grant a Power Charge when [Hit]
+- `n`: [Curse|Cursed] Enemies grant a Power Charge when [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusExtraLargeSize","n":"CraftedJewelRadiusExtraLargeSize","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Curse|Cursed] Enemies grant a Power Charge when [Hit]","n":"[Curse|Cursed] Enemies grant a Power Charge when [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. CraftedJewelRadiusFireResistance
+### 79. [Curse|Cursed] Enemies have a {0}% chance to grant a Power Charge when [Hit]
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusFireResistance
-- `n`: CraftedJewelRadiusFireResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `70`
+- `k`: [Curse|Cursed] Enemies have a {0}% chance to grant a Power Charge when [Hit]
+- `n`: [Curse|Cursed] Enemies have a {0}% chance to grant a Power Charge when [Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Curse|Cursed] Enemies have a {0}% chance to grant a Power Charge when [Hit]","n":"[Curse|Cursed] Enemies have a {0}% chance to grant a Power Charge when [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. CraftedJewelRadiusLightningResistance
+### 80. [DeliriumSplinter|Simulacrum Splinters] can drop from [ContainsDelirium|Delirium] Monsters in level 75+ Map Areas
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusLightningResistance
-- `n`: CraftedJewelRadiusLightningResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `70`
+- `k`: [DeliriumSplinter|Simulacrum Splinters] can drop from [ContainsDelirium|Delirium] Monsters in level 75+ Map Areas
+- `n`: [DeliriumSplinter|Simulacrum Splinters] can drop from [ContainsDelirium|Delirium] Monsters in level 75+ Map Areas
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[DeliriumSplinter|Simulacrum Splinters] can drop from [ContainsDelirium|Delirium] Monsters in level 75+ Map Areas","n":"[DeliriumSplinter|Simulacrum Splinters] can drop from [ContainsDelirium|Delirium] Monsters in level 75+ Map Areas","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. DeadlyMapBoss
+### 81. [DNT-Unused] [Conversion|Convert] {0}% of [Physical] Damage with [Mace] Skills to [Cold] Damage
 
-- Match score: `35`
-- `k`: DeadlyMapBoss
-- `n`: DeadlyMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [DNT-Unused] [Conversion|Convert] {0}% of [Physical] Damage with [Mace] Skills to [Cold] Damage
+- `n`: [DNT-Unused] [Conversion|Convert] {0}% of [Physical] Damage with [Mace] Skills to [Cold] Damage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-Unused] [Conversion|Convert] {0}% of [Physical] Damage with [Mace] Skills to [Cold] Damage","n":"[DNT-Unused] [Conversion|Convert] {0}% of [Physical] Damage with [Mace] Skills to [Cold] Damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. DeliriumApexPredators
+### 82. [DNT-UNUSED] [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed@{0}
 
-- Match score: `35`
-- `k`: DeliriumApexPredators
-- `n`: DeliriumApexPredators
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [DNT-UNUSED] [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed@{0}
+- `n`: [DNT-UNUSED] [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed@{0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeliriumApexPredators","n":"DeliriumApexPredators","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed@{0}","n":"[DNT-UNUSED] [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed@{0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. ESRecharge
+### 83. [DNT-UNUSED] Fires {0} [Projectile|Projectile] if a [Charges|Power Charge] was Consumed
 
-- Match score: `35`
-- `k`: ESRecharge
-- `n`: ESRecharge
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [DNT-UNUSED] Fires {0} [Projectile|Projectile] if a [Charges|Power Charge] was Consumed
+- `n`: [DNT-UNUSED] Fires {0} [Projectile|Projectile] if a [Charges|Power Charge] was Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRecharge","n":"ESRecharge","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] Fires {0} [Projectile|Projectile] if a [Charges|Power Charge] was Consumed","n":"[DNT-UNUSED] Fires {0} [Projectile|Projectile] if a [Charges|Power Charge] was Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. ESRechargeRate
+### 84. [DNT-UNUSED] Fires {0} [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed
 
-- Match score: `35`
-- `k`: ESRechargeRate
-- `n`: ESRechargeRate
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [DNT-UNUSED] Fires {0} [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed
+- `n`: [DNT-UNUSED] Fires {0} [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ESRechargeRate","n":"ESRechargeRate","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED] Fires {0} [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed","n":"[DNT-UNUSED] Fires {0} [Projectile|Projectiles] if a [Charges|Power Charge] was Consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. FasterESRechargeStart
+### 85. [DNT-UNUSED]With at least 40 [Intelligence] in Radius, each Lightning Tendrils Repeat has {0}% increased Area of Effect per Enemy Hit
 
-- Match score: `35`
-- `k`: FasterESRechargeStart
-- `n`: FasterESRechargeStart
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `70`
+- `k`: [DNT-UNUSED]With at least 40 [Intelligence] in Radius, each Lightning Tendrils Repeat has {0}% increased Area of Effect per Enemy Hit
+- `n`: [DNT-UNUSED]With at least 40 [Intelligence] in Radius, each Lightning Tendrils Repeat has {0}% increased Area of Effect per Enemy Hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FasterESRechargeStart","n":"FasterESRechargeStart","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[DNT-UNUSED]With at least 40 [Intelligence] in Radius, each Lightning Tendrils Repeat has {0}% increased Area of Effect per Enemy Hit","n":"[DNT-UNUSED]With at least 40 [Intelligence] in Radius, each Lightning Tendrils Repeat has {0}% increased Area of Effect per Enemy Hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. FlaskChanceRechargeOnKill1
+### 86. [EnergyShield|Energy Shield] is increased by [UncappedResist|Uncapped] [Resistances|Cold Resistance]
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [EnergyShield|Energy Shield] is increased by [UncappedResist|Uncapped] [Resistances|Cold Resistance]
+- `n`: [EnergyShield|Energy Shield] is increased by [UncappedResist|Uncapped] [Resistances|Cold Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
+{"k":"[EnergyShield|Energy Shield] is increased by [UncappedResist|Uncapped] [Resistances|Cold Resistance]","n":"[EnergyShield|Energy Shield] is increased by [UncappedResist|Uncapped] [Resistances|Cold Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. FlaskChanceRechargeOnKill1
+### 87. [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill1
-- `n`: FlaskChanceRechargeOnKill1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
+- `n`: [EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill1","n":"FlaskChanceRechargeOnKill1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
+{"k":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","n":"[EnergyShield|Energy Shield] Recharge begins immediately and is not interrupted by Damage for {0} seconds when [Stun|Stunned] while using Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. FlaskChanceRechargeOnKill2
+### 88. [ESRechargeRate|Energy Shield Recharge Rate] granted@{0}%
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [ESRechargeRate|Energy Shield Recharge Rate] granted@{0}%
+- `n`: [ESRechargeRate|Energy Shield Recharge Rate] granted@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"[ESRechargeRate|Energy Shield Recharge Rate] granted@{0}%","n":"[ESRechargeRate|Energy Shield Recharge Rate] granted@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. FlaskChanceRechargeOnKill2
+### 89. [ESRecharge|Energy Shield Recharge] has no delay
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill2
-- `n`: FlaskChanceRechargeOnKill2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] has no delay
+- `n`: [ESRecharge|Energy Shield Recharge] has no delay
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill2","n":"FlaskChanceRechargeOnKill2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
+{"k":"[ESRecharge|Energy Shield Recharge] has no delay","n":"[ESRecharge|Energy Shield Recharge] has no delay","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. FlaskChanceRechargeOnKill3
+### 90. [ESRecharge|Energy Shield Recharge] is not interrupted by Damage if Recharge began [Recently]
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] is not interrupted by Damage if Recharge began [Recently]
+- `n`: [ESRecharge|Energy Shield Recharge] is not interrupted by Damage if Recharge began [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
+{"k":"[ESRecharge|Energy Shield Recharge] is not interrupted by Damage if Recharge began [Recently]","n":"[ESRecharge|Energy Shield Recharge] is not interrupted by Damage if Recharge began [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. FlaskChanceRechargeOnKill3
+### 91. [ESRecharge|Energy Shield Recharge] starts after spending a total of
+ 2000 Mana, no more than once every 2 seconds
 
-- Match score: `35`
-- `k`: FlaskChanceRechargeOnKill3
-- `n`: FlaskChanceRechargeOnKill3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] starts after spending a total of
+ 2000 Mana, no more than once every 2 seconds
+- `n`: [ESRecharge|Energy Shield Recharge] starts after spending a total of
+ 2000 Mana, no more than once every 2 seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChanceRechargeOnKill3","n":"FlaskChanceRechargeOnKill3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
+{"k":"[ESRecharge|Energy Shield Recharge] starts after spending a total of\n 2000 Mana, no more than once every 2 seconds","n":"[ESRecharge|Energy Shield Recharge] starts after spending a total of\n 2000 Mana, no more than once every 2 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. FlaskChargesAddedIncreasePercent1
+### 92. [ESRecharge|Energy Shield Recharge] starts on use
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] starts on use
+- `n`: [ESRecharge|Energy Shield Recharge] starts on use
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"[ESRecharge|Energy Shield Recharge] starts on use","n":"[ESRecharge|Energy Shield Recharge] starts on use","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. FlaskChargesAddedIncreasePercent1
+### 93. [ESRecharge|Energy Shield Recharge] starts when you are Stunned
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent1
-- `n`: FlaskChargesAddedIncreasePercent1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
+- `n`: [ESRecharge|Energy Shield Recharge] starts when you are Stunned
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent1","n":"FlaskChargesAddedIncreasePercent1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","n":"[ESRecharge|Energy Shield Recharge] starts when you are Stunned","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. FlaskChargesAddedIncreasePercent2_
+### 94. [ESRecharge|Energy Shield Recharge] starts when you use a Mana [Flask]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [ESRecharge|Energy Shield Recharge] starts when you use a Mana [Flask]
+- `n`: [ESRecharge|Energy Shield Recharge] starts when you use a Mana [Flask]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":13}
+{"k":"[ESRecharge|Energy Shield Recharge] starts when you use a Mana [Flask]","n":"[ESRecharge|Energy Shield Recharge] starts when you use a Mana [Flask]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. FlaskChargesAddedIncreasePercent2_
+### 95. [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent2_
-- `n`: FlaskChargesAddedIncreasePercent2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `n`: [Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius
+[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent2_","n":"FlaskChargesAddedIncreasePercent2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","n":"[Fire] Area [Spell|Spells] summon a Spirit per {0} metres of radius\n[Projectile|Projectiles] from [Fire] [Spell|Spells] summon a Spirit on hit","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. FlaskChargesAddedIncreasePercent3_
+### 96. [Gain] {0}% of [Cold] Damage as Extra [Chaos] Damage per Frenzy Charge
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Gain] {0}% of [Cold] Damage as Extra [Chaos] Damage per Frenzy Charge
+- `n`: [Gain] {0}% of [Cold] Damage as Extra [Chaos] Damage per Frenzy Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":33}
+{"k":"[Gain] {0}% of [Cold] Damage as Extra [Chaos] Damage per Frenzy Charge","n":"[Gain] {0}% of [Cold] Damage as Extra [Chaos] Damage per Frenzy Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. FlaskChargesAddedIncreasePercent3_
+### 97. [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent3_
-- `n`: FlaskChargesAddedIncreasePercent3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
+- `n`: [Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent3_","n":"FlaskChargesAddedIncreasePercent3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":33}
+{"k":"[Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]","n":"[Gain] {0}% of [Lightning|Lightning] Damage as [Chaos|Chaos] Damage per [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. FlaskChargesAddedIncreasePercent4_
+### 98. [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
+- `n`: [Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
+{"k":"[Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]","n":"[Gain] {0}% of [Physical] Damage as Extra [Chaos] Damage while at maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. FlaskChargesAddedIncreasePercent4_
+### 99. [Hit|Hits] and [Blind|Blinds] targets within {0} metre radius
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent4_
-- `n`: FlaskChargesAddedIncreasePercent4_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Hit|Hits] and [Blind|Blinds] targets within {0} metre radius
+- `n`: [Hit|Hits] and [Blind|Blinds] targets within {0} metre radius
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent4_","n":"FlaskChargesAddedIncreasePercent4_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":48}
+{"k":"[Hit|Hits] and [Blind|Blinds] targets within {0} metre radius","n":"[Hit|Hits] and [Blind|Blinds] targets within {0} metre radius","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. FlaskChargesAddedIncreasePercent5__
+### 100. [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `n`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":63}
+{"k":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","n":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. FlaskChargesAddedIncreasePercent5__
+### 101. [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent5__
-- `n`: FlaskChargesAddedIncreasePercent5__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
+- `n`: [Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent5__","n":"FlaskChargesAddedIncreasePercent5__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"[Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}","n":"[Lightning|Lightning] damage per [Charges|Power Charge]@{0}–{1}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. FlaskChargesAddedIncreasePercent6
+### 102. [MapBoss|Map Bosses] have {0}% increased [MonsterEffectiveness|Effectiveness] per 100 [Power] of Monsters slain in the Area
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [MapBoss|Map Bosses] have {0}% increased [MonsterEffectiveness|Effectiveness] per 100 [Power] of Monsters slain in the Area
+- `n`: [MapBoss|Map Bosses] have {0}% increased [MonsterEffectiveness|Effectiveness] per 100 [Power] of Monsters slain in the Area
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":82}
+{"k":"[MapBoss|Map Bosses] have {0}% increased [MonsterEffectiveness|Effectiveness] per 100 [Power] of Monsters slain in the Area","n":"[MapBoss|Map Bosses] have {0}% increased [MonsterEffectiveness|Effectiveness] per 100 [Power] of Monsters slain in the Area","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. FlaskChargesAddedIncreasePercent6
+### 103. [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
 
-- Match score: `35`
-- `k`: FlaskChargesAddedIncreasePercent6
-- `n`: FlaskChargesAddedIncreasePercent6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `n`: [Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesAddedIncreasePercent6","n":"FlaskChargesAddedIncreasePercent6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"[Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","n":"[Minion|Minions] have {0}% increased [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. FlaskChargesUsed1
+### 104. [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
 
-- Match score: `35`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `n`: [Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"[Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","n":"[Minion|Minions] have {0}% reduced [Critical|Critical Hit Chance] per Maximum [Charges|Power Charge] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. FlaskChargesUsed1
+### 105. [Offering|Offerings] from Supported Skills grant you a [Charges|Power Charge] every {0} seconds
 
-- Match score: `35`
-- `k`: FlaskChargesUsed1
-- `n`: FlaskChargesUsed1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Offering|Offerings] from Supported Skills grant you a [Charges|Power Charge] every {0} seconds
+- `n`: [Offering|Offerings] from Supported Skills grant you a [Charges|Power Charge] every {0} seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed1","n":"FlaskChargesUsed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"[Offering|Offerings] from Supported Skills grant you a [Charges|Power Charge] every {0} seconds","n":"[Offering|Offerings] from Supported Skills grant you a [Charges|Power Charge] every {0} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. FlaskChargesUsed2
+### 106. [Projectile|Projectiles] per [Charges|Power Charge] Consumed@{0}
 
-- Match score: `35`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Projectile|Projectiles] per [Charges|Power Charge] Consumed@{0}
+- `n`: [Projectile|Projectiles] per [Charges|Power Charge] Consumed@{0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"[Projectile|Projectiles] per [Charges|Power Charge] Consumed@{0}","n":"[Projectile|Projectiles] per [Charges|Power Charge] Consumed@{0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. FlaskChargesUsed2
+### 107. [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming an additional Power Charge
 
-- Match score: `35`
-- `k`: FlaskChargesUsed2
-- `n`: FlaskChargesUsed2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming an additional Power Charge
+- `n`: [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming an additional Power Charge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed2","n":"FlaskChargesUsed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":14}
+{"k":"[Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming an additional Power Charge","n":"[Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming an additional Power Charge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. FlaskChargesUsed3__
+### 108. [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming {0} additional Power Charges
 
-- Match score: `35`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming {0} additional Power Charges
+- `n`: [Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming {0} additional Power Charges
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":34}
+{"k":"[Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming {0} additional Power Charges","n":"[Quarterstaff|Quarterstaff] Skills that consume [Charges|Power Charges] count as consuming {0} additional Power Charges","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. FlaskChargesUsed3__
+### 109. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed3__
-- `n`: FlaskChargesUsed3__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed3__","n":"FlaskChargesUsed3__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. FlaskChargesUsed4__
+### 110. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":49}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. FlaskChargesUsed4__
+### 111. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed4__
-- `n`: FlaskChargesUsed4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed4__","n":"FlaskChargesUsed4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":49}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charge]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. FlaskChargesUsed5
+### 112. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":64}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. FlaskChargesUsed5
+### 113. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed5
-- `n`: FlaskChargesUsed5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charge]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed5","n":"FlaskChargesUsed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charge]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. FlaskChargesUsed6
+### 114. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":83}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. FlaskChargesUsed6
+### 115. [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskChargesUsed6
-- `n`: FlaskChargesUsed6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `n`: [Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]
+[Rarity|Rare] monsters grant {1} [Charges|Power Charges]
+[Rarity|Unique] monsters grant {2} [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskChargesUsed6","n":"FlaskChargesUsed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
+{"k":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","n":"[Rarity|Normal and Magic] monsters grant {0} [Charges|Power Charges]\n[Rarity|Rare] monsters grant {1} [Charges|Power Charges]\n[Rarity|Unique] monsters grant {2} [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. FlaskExtraCharges1
+### 116. [Rarity|Unique] monster [Blind] radius@{0}m
 
-- Match score: `35`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Rarity|Unique] monster [Blind] radius@{0}m
+- `n`: [Rarity|Unique] monster [Blind] radius@{0}m
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"[Rarity|Unique] monster [Blind] radius@{0}m","n":"[Rarity|Unique] monster [Blind] radius@{0}m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. FlaskExtraCharges1
+### 117. [Sacrifice|Sacrificing] [EnergyShield|Energy Shield] does not interrupt [ESRecharge|Recharge]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges1
-- `n`: FlaskExtraCharges1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Sacrifice|Sacrificing] [EnergyShield|Energy Shield] does not interrupt [ESRecharge|Recharge]
+- `n`: [Sacrifice|Sacrificing] [EnergyShield|Energy Shield] does not interrupt [ESRecharge|Recharge]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges1","n":"FlaskExtraCharges1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"[Sacrifice|Sacrificing] [EnergyShield|Energy Shield] does not interrupt [ESRecharge|Recharge]","n":"[Sacrifice|Sacrificing] [EnergyShield|Energy Shield] does not interrupt [ESRecharge|Recharge]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. FlaskExtraCharges2__
+### 118. [Shock|Shocks] you when you reach maximum [Charges|Power Charges]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [Shock|Shocks] you when you reach maximum [Charges|Power Charges]
+- `n`: [Shock|Shocks] you when you reach maximum [Charges|Power Charges]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":12}
+{"k":"[Shock|Shocks] you when you reach maximum [Charges|Power Charges]","n":"[Shock|Shocks] you when you reach maximum [Charges|Power Charges]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. FlaskExtraCharges2__
+### 119. [Shrine|Shrines] in your Maps have a 25% chance to enthrall monsters throughout the area
+Enthralled monsters gain Shrine's effect for a short time and count as [ShrineMonster|Shrine Worshippers]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges2__
-- `n`: FlaskExtraCharges2__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `70`
+- `k`: [Shrine|Shrines] in your Maps have a 25% chance to enthrall monsters throughout the area
+Enthralled monsters gain Shrine's effect for a short time and count as [ShrineMonster|Shrine Worshippers]
+- `n`: [Shrine|Shrines] in your Maps have a 25% chance to enthrall monsters throughout the area
+Enthralled monsters gain Shrine's effect for a short time and count as [ShrineMonster|Shrine Worshippers]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges2__","n":"FlaskExtraCharges2__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":12}
+{"k":"[Shrine|Shrines] in your Maps have a 25% chance to enthrall monsters throughout the area\nEnthralled monsters gain Shrine's effect for a short time and count as [ShrineMonster|Shrine Worshippers]","n":"[Shrine|Shrines] in your Maps have a 25% chance to enthrall monsters throughout the area\nEnthralled monsters gain Shrine's effect for a short time and count as [ShrineMonster|Shrine Worshippers]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. FlaskExtraCharges3_
+### 120. [SmallPassive|Small Passive] Skills in Radius also grant {0}% increased maximum [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `70`
+- `k`: [SmallPassive|Small Passive] Skills in Radius also grant {0}% increased maximum [EnergyShield|Energy Shield]
+- `n`: [SmallPassive|Small Passive] Skills in Radius also grant {0}% increased maximum [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":32}
-```
-
-### 87. FlaskExtraCharges3_
-
-- Match score: `35`
-- `k`: FlaskExtraCharges3_
-- `n`: FlaskExtraCharges3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraCharges3_","n":"FlaskExtraCharges3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":32}
-```
-
-### 88. FlaskExtraCharges4__
-
-- Match score: `35`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
-```
-
-### 89. FlaskExtraCharges4__
-
-- Match score: `35`
-- `k`: FlaskExtraCharges4__
-- `n`: FlaskExtraCharges4__
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraCharges4__","n":"FlaskExtraCharges4__","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
-```
-
-### 90. FlaskExtraCharges5
-
-- Match score: `35`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":62}
-```
-
-### 91. FlaskExtraCharges5
-
-- Match score: `35`
-- `k`: FlaskExtraCharges5
-- `n`: FlaskExtraCharges5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraCharges5","n":"FlaskExtraCharges5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":62}
-```
-
-### 92. FlaskExtraCharges6
-
-- Match score: `35`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":81}
-```
-
-### 93. FlaskExtraCharges6
-
-- Match score: `35`
-- `k`: FlaskExtraCharges6
-- `n`: FlaskExtraCharges6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskExtraCharges6","n":"FlaskExtraCharges6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
-```
-
-### 94. FlaskFillChargesPerMinute1
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute1
-- `n`: FlaskFillChargesPerMinute1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":8}
-```
-
-### 95. FlaskFillChargesPerMinute1
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute1
-- `n`: FlaskFillChargesPerMinute1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskFillChargesPerMinute1","n":"FlaskFillChargesPerMinute1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":8}
-```
-
-### 96. FlaskFillChargesPerMinute2
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute2
-- `n`: FlaskFillChargesPerMinute2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
-```
-
-### 97. FlaskFillChargesPerMinute2
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute2
-- `n`: FlaskFillChargesPerMinute2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskFillChargesPerMinute2","n":"FlaskFillChargesPerMinute2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":26}
-```
-
-### 98. FlaskFillChargesPerMinute3
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute3
-- `n`: FlaskFillChargesPerMinute3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
-
-```json
-{"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":45}
-```
-
-### 99. FlaskFillChargesPerMinute3
-
-- Match score: `35`
-- `k`: FlaskFillChargesPerMinute3
-- `n`: FlaskFillChargesPerMinute3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
-
-```json
-{"k":"FlaskFillChargesPerMinute3","n":"FlaskFillChargesPerMinute3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":45}
-```
-
-### 100. GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
-
-- Match score: `35`
-- `k`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
-- `n`: GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","n":"GenesisTreeAmuletColdDamageAsPortionOfDamageCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 101. GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
-
-- Match score: `35`
-- `k`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
-- `n`: GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","n":"GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8SecondsCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 102. GenesisTreeRingMinionCooldownRecoveryCrafted
-
-- Match score: `35`
-- `k`: GenesisTreeRingMinionCooldownRecoveryCrafted
-- `n`: GenesisTreeRingMinionCooldownRecoveryCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GenesisTreeRingMinionCooldownRecoveryCrafted","n":"GenesisTreeRingMinionCooldownRecoveryCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 103. GenesisTreeRingSpellDamageAsExtraColdCrafted
-
-- Match score: `35`
-- `k`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `n`: GenesisTreeRingSpellDamageAsExtraColdCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GenesisTreeRingSpellDamageAsExtraColdCrafted","n":"GenesisTreeRingSpellDamageAsExtraColdCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 104. GreaterEssenceCold
-
-- Match score: `35`
-- `k`: GreaterEssenceCold
-- `n`: GreaterEssenceCold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GreaterEssenceCold","n":"GreaterEssenceCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 105. GreaterEssenceColdResist
-
-- Match score: `35`
-- `k`: GreaterEssenceColdResist
-- `n`: GreaterEssenceColdResist
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"GreaterEssenceColdResist","n":"GreaterEssenceColdResist","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 106. HiddenMaps
-
-- Match score: `35`
-- `k`: HiddenMaps
-- `n`: HiddenMaps
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"HiddenMaps","n":"HiddenMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 107. InvadedCityMap
-
-- Match score: `35`
-- `k`: InvadedCityMap
-- `n`: InvadedCityMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"InvadedCityMap","n":"InvadedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 108. JewelAreaofEffect
-
-- Match score: `35`
-- `k`: JewelAreaofEffect
-- `n`: JewelAreaofEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelAreaofEffect","n":"JewelAreaofEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 109. JewelBannerArea
-
-- Match score: `35`
-- `k`: JewelBannerArea
-- `n`: JewelBannerArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelBannerArea","n":"JewelBannerArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 110. JewelBlindEffect
-
-- Match score: `35`
-- `k`: JewelBlindEffect
-- `n`: JewelBlindEffect
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelBlindEffect","n":"JewelBlindEffect","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 111. JewelBlindonHit
-
-- Match score: `35`
-- `k`: JewelBlindonHit
-- `n`: JewelBlindonHit
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelBlindonHit","n":"JewelBlindonHit","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 112. JewelCharmChargesGained
-
-- Match score: `35`
-- `k`: JewelCharmChargesGained
-- `n`: JewelCharmChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelCharmChargesGained","n":"JewelCharmChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 113. JewelColdDamage
-
-- Match score: `35`
-- `k`: JewelColdDamage
-- `n`: JewelColdDamage
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelColdDamage","n":"JewelColdDamage","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 114. JewelColdPenetration
-
-- Match score: `35`
-- `k`: JewelColdPenetration
-- `n`: JewelColdPenetration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelColdPenetration","n":"JewelColdPenetration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 115. JewelCooldownSpeed
-
-- Match score: `35`
-- `k`: JewelCooldownSpeed
-- `n`: JewelCooldownSpeed
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelCooldownSpeed","n":"JewelCooldownSpeed","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 116. JewelCurseArea
-
-- Match score: `35`
-- `k`: JewelCurseArea
-- `n`: JewelCurseArea
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelCurseArea","n":"JewelCurseArea","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 117. JewelEnergyShieldRecharge
-
-- Match score: `35`
-- `k`: JewelEnergyShieldRecharge
-- `n`: JewelEnergyShieldRecharge
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelEnergyShieldRecharge","n":"JewelEnergyShieldRecharge","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 118. JewelFlaskChargesGained
-
-- Match score: `35`
-- `k`: JewelFlaskChargesGained
-- `n`: JewelFlaskChargesGained
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelFlaskChargesGained","n":"JewelFlaskChargesGained","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
-```
-
-### 119. JewelleryQualityCold
-
-- Match score: `35`
-- `k`: JewelleryQualityCold
-- `n`: JewelleryQualityCold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
-
-```json
-{"k":"JewelleryQualityCold","n":"JewelleryQualityCold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
-```
-
-### 120. JewelLifeFlaskChargeGen
-
-- Match score: `35`
-- `k`: JewelLifeFlaskChargeGen
-- `n`: JewelLifeFlaskChargeGen
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
-
-```json
-{"k":"JewelLifeFlaskChargeGen","n":"JewelLifeFlaskChargeGen","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[SmallPassive|Small Passive] Skills in Radius also grant {0}% increased maximum [EnergyShield|Energy Shield]","n":"[SmallPassive|Small Passive] Skills in Radius also grant {0}% increased maximum [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

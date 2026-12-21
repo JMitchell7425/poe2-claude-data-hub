@@ -1,6 +1,6 @@
 # Build Idea Pack — Hardcore-Safe Build
 
-- Generated UTC: `2026-12-20T15:41:43+00:00`
+- Generated UTC: `2026-12-21T19:48:53+00:00`
 - Idea slug: `hardcore-safe-build`
 - Purpose: Engineer a conservative survival-first build with reliable damage and minimal mechanical risk.
 - Keywords: `hardcore, safe, survival, defense, life, maximum life, energy shield, armour, evasion, block, resistance, chaos resistance, recovery, regen, leech, recoup, ailment, stun, guard, boss, map, controller, ps5`
@@ -8891,1444 +8891,1513 @@ _No keyword matches in this index._
 - Source: `build_knowledge/compact/misc_index.json`
 - Matches included: `120`
 
-### 1. ContainsMapBoss
+### 1. 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
 
-- Match score: `70`
-- `k`: ContainsMapBoss
-- `n`: ContainsMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `n`: 5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]
+[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]
+You cannot Recover [EnergyShield|Energy Shield] from Regeneration
+You cannot Recover [EnergyShield|Energy Shield] to above [Armour]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsMapBoss","n":"ContainsMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","n":"5% of [Physical] Damage prevented [Recoup|Recouped] as [EnergyShield|Energy Shield] per monster [Power]\n[EnergyShield|Energy Shield] does not [ESRecharge|Recharge]\nYou cannot Recover [EnergyShield|Energy Shield] from Regeneration\nYou cannot Recover [EnergyShield|Energy Shield] to above [Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 2. DeadlyMapBoss
+### 2. [ContainsDelirium|Delirium] Bosses in your Maps have {0}% increased maximum Life
 
-- Match score: `70`
-- `k`: DeadlyMapBoss
-- `n`: DeadlyMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: [ContainsDelirium|Delirium] Bosses in your Maps have {0}% increased maximum Life
+- `n`: [ContainsDelirium|Delirium] Bosses in your Maps have {0}% increased maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeadlyMapBoss","n":"DeadlyMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[ContainsDelirium|Delirium] Bosses in your Maps have {0}% increased maximum Life","n":"[ContainsDelirium|Delirium] Bosses in your Maps have {0}% increased maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 3. FlaskIncreasedRecoveryOnLowLife1
+### 3. [ContainsDelirium|Delirium] Bosses in your Maps have {0}% reduced maximum Life
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife1
-- `n`: FlaskIncreasedRecoveryOnLowLife1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [ContainsDelirium|Delirium] Bosses in your Maps have {0}% reduced maximum Life
+- `n`: [ContainsDelirium|Delirium] Bosses in your Maps have {0}% reduced maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife1","n":"FlaskIncreasedRecoveryOnLowLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
+{"k":"[ContainsDelirium|Delirium] Bosses in your Maps have {0}% reduced maximum Life","n":"[ContainsDelirium|Delirium] Bosses in your Maps have {0}% reduced maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 4. FlaskIncreasedRecoveryOnLowLife2_
+### 4. [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife2_
-- `n`: FlaskIncreasedRecoveryOnLowLife2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
+- `n`: [ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]
+Barrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife2_","n":"FlaskIncreasedRecoveryOnLowLife2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
+{"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] is taken from the Barrier before your Life, Mana or [EnergyShield|Energy Shield]\nBarrier can take [ElementalDamage|Elemental Damage] equal to {0}% of your [Armour] and [Evasion|Evasion Rating], up to a maximum of 5000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 5. FlaskIncreasedRecoveryOnLowLife3
+### 5. [StatConversion|Convert] {0}% of Maximum Life to [Armour] per 1% maximum [Chaos] [Resistances|Resistance]
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife3
-- `n`: FlaskIncreasedRecoveryOnLowLife3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [StatConversion|Convert] {0}% of Maximum Life to [Armour] per 1% maximum [Chaos] [Resistances|Resistance]
+- `n`: [StatConversion|Convert] {0}% of Maximum Life to [Armour] per 1% maximum [Chaos] [Resistances|Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife3","n":"FlaskIncreasedRecoveryOnLowLife3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
+{"k":"[StatConversion|Convert] {0}% of Maximum Life to [Armour] per 1% maximum [Chaos] [Resistances|Resistance]","n":"[StatConversion|Convert] {0}% of Maximum Life to [Armour] per 1% maximum [Chaos] [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 6. FlaskIncreasedRecoveryOnLowLife4
+### 6. [StatConversion|Convert] {0}% of maximum Life to twice as much [Armour] per 1% [Chaos] [Resistances|Resistance] above 0%
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife4
-- `n`: FlaskIncreasedRecoveryOnLowLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: [StatConversion|Convert] {0}% of maximum Life to twice as much [Armour] per 1% [Chaos] [Resistances|Resistance] above 0%
+- `n`: [StatConversion|Convert] {0}% of maximum Life to twice as much [Armour] per 1% [Chaos] [Resistances|Resistance] above 0%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife4","n":"FlaskIncreasedRecoveryOnLowLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"[StatConversion|Convert] {0}% of maximum Life to twice as much [Armour] per 1% [Chaos] [Resistances|Resistance] above 0%","n":"[StatConversion|Convert] {0}% of maximum Life to twice as much [Armour] per 1% [Chaos] [Resistances|Resistance] above 0%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 7. FlaskIncreasedRecoveryOnLowLife5
+### 7. Body Armour grants regenerate {0}% of maximum Life per second
 
-- Match score: `70`
-- `k`: FlaskIncreasedRecoveryOnLowLife5
-- `n`: FlaskIncreasedRecoveryOnLowLife5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `140`
+- `k`: Body Armour grants regenerate {0}% of maximum Life per second
+- `n`: Body Armour grants regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowLife5","n":"FlaskIncreasedRecoveryOnLowLife5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"Body Armour grants regenerate {0}% of maximum Life per second","n":"Body Armour grants regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 8. JewelLifeFlaskRecovery
+### 8. Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
 
-- Match score: `70`
-- `k`: JewelLifeFlaskRecovery
-- `n`: JewelLifeFlaskRecovery
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
+- `n`: Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeFlaskRecovery","n":"JewelLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","n":"Every 4 seconds, Regenerate Life equal to {0}% of [Armour] and [Evasion] Rating over 1 second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 9. JewelLifeLeech
+### 9. Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
 
-- Match score: `70`
-- `k`: JewelLifeLeech
-- `n`: JewelLifeLeech
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
+- `n`: Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeLeech","n":"JewelLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","n":"Excess Life Recovery from [LifeLeech|Leech] is applied to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 10. JewelLifeRecoup
+### 10. Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
 
-- Match score: `70`
-- `k`: JewelLifeRecoup
-- `n`: JewelLifeRecoup
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
+- `n`: Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]
+[EnergyShield|Energy Shield] does not Recharge
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeRecoup","n":"JewelLifeRecoup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","n":"Excess Life Recovery from Regeneration is applied to [EnergyShield|Energy Shield]\n[EnergyShield|Energy Shield] does not Recharge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 11. JewelLifeRegeneration
+### 11. Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
 
-- Match score: `70`
-- `k`: JewelLifeRegeneration
-- `n`: JewelLifeRegeneration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
+- `n`: Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelLifeRegeneration","n":"JewelLifeRegeneration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","n":"Gain additional maximum Life equal to {0}% of the [ItemEnergyShield|Item Energy Shield] on [Equipped] Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 12. JewelRadiusLifeFlaskRecovery
+### 12. If you have Blocked Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
 
-- Match score: `70`
-- `k`: JewelRadiusLifeFlaskRecovery
-- `n`: JewelRadiusLifeFlaskRecovery
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: If you have Blocked Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `n`: If you have Blocked Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeFlaskRecovery","n":"JewelRadiusLifeFlaskRecovery","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"If you have Blocked Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","n":"If you have Blocked Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 13. JewelRadiusLifeLeech
+### 13. Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
+Shield per 1% Chaos Resistance they have
 
-- Match score: `70`
-- `k`: JewelRadiusLifeLeech
-- `n`: JewelRadiusLifeLeech
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
+Shield per 1% Chaos Resistance they have
+- `n`: Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy
+Shield per 1% Chaos Resistance they have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeLeech","n":"JewelRadiusLifeLeech","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have","n":"Minions [StatConversion|Convert] {0}% of their Maximum Life to Maximum Energy\nShield per 1% Chaos Resistance they have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 14. JewelRadiusLifeRecoup
+### 14. Minions Regenerate {0}% of maximum Life per Second if they have [Block|Blocked] [Recently]
 
-- Match score: `70`
-- `k`: JewelRadiusLifeRecoup
-- `n`: JewelRadiusLifeRecoup
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Minions Regenerate {0}% of maximum Life per Second if they have [Block|Blocked] [Recently]
+- `n`: Minions Regenerate {0}% of maximum Life per Second if they have [Block|Blocked] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeRecoup","n":"JewelRadiusLifeRecoup","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Minions Regenerate {0}% of maximum Life per Second if they have [Block|Blocked] [Recently]","n":"Minions Regenerate {0}% of maximum Life per Second if they have [Block|Blocked] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 15. JewelRadiusLifeRegeneration
+### 15. Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]
 
-- Match score: `70`
-- `k`: JewelRadiusLifeRegeneration
-- `n`: JewelRadiusLifeRegeneration
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]
+- `n`: Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelRadiusLifeRegeneration","n":"JewelRadiusLifeRegeneration","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]","n":"Regenerate {0}% of maximum Life over 1 second when [Stun|Stunned]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 16. LifeLeech
+### 16. Regenerate {0}% of maximum Life per second for each different Ailment affecting you
 
-- Match score: `70`
-- `k`: LifeLeech
-- `n`: LifeLeech
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per second for each different Ailment affecting you
+- `n`: Regenerate {0}% of maximum Life per second for each different Ailment affecting you
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"LifeLeech","n":"LifeLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of maximum Life per second for each different Ailment affecting you","n":"Regenerate {0}% of maximum Life per second for each different Ailment affecting you","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 17. MapBoss
+### 17. Regenerate {0}% of maximum Life per Second if you have [Block|Blocked] [Recently]
 
-- Match score: `70`
-- `k`: MapBoss
-- `n`: MapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per Second if you have [Block|Blocked] [Recently]
+- `n`: Regenerate {0}% of maximum Life per Second if you have [Block|Blocked] [Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MapBoss","n":"MapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of maximum Life per Second if you have [Block|Blocked] [Recently]","n":"Regenerate {0}% of maximum Life per Second if you have [Block|Blocked] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 18. MapBossAugment
+### 18. Regenerate {0}% of maximum Life per second if you have [Stun|Stunned] an Enemy [Recently|Recently]
 
-- Match score: `70`
-- `k`: MapBossAugment
-- `n`: MapBossAugment
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per second if you have [Stun|Stunned] an Enemy [Recently|Recently]
+- `n`: Regenerate {0}% of maximum Life per second if you have [Stun|Stunned] an Enemy [Recently|Recently]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MapBossAugment","n":"MapBossAugment","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of maximum Life per second if you have [Stun|Stunned] an Enemy [Recently|Recently]","n":"Regenerate {0}% of maximum Life per second if you have [Stun|Stunned] an Enemy [Recently|Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 19. MapBossMapDrop
+### 19. Regenerate {0}% of maximum Life per second per 500 Maximum [EnergyShield|Energy Shield]
 
-- Match score: `70`
-- `k`: MapBossMapDrop
-- `n`: MapBossMapDrop
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per second per 500 Maximum [EnergyShield|Energy Shield]
+- `n`: Regenerate {0}% of maximum Life per second per 500 Maximum [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MapBossMapDrop","n":"MapBossMapDrop","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of maximum Life per second per 500 Maximum [EnergyShield|Energy Shield]","n":"Regenerate {0}% of maximum Life per second per 500 Maximum [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 20. mapLevelLifeMult
+### 20. Regenerate {0}% of maximum Life per second while affected by a Guard Skill Buff
 
-- Match score: `70`
-- `k`: mapLevelLifeMult
-- `n`: mapLevelLifeMult
-- `cat`: pob_misc
-- `src`: pob_data_poe2/Misc.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per second while affected by a Guard Skill Buff
+- `n`: Regenerate {0}% of maximum Life per second while affected by a Guard Skill Buff
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"mapLevelLifeMult","n":"mapLevelLifeMult","cat":"pob_misc","src":"pob_data_poe2/Misc.json"}
+{"k":"Regenerate {0}% of maximum Life per second while affected by a Guard Skill Buff","n":"Regenerate {0}% of maximum Life per second while affected by a Guard Skill Buff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 21. MonsterLifeRegenerationRatePercentage1
+### 21. Regenerate {0}% of maximum Life per second while affected by any [DamagingAilments|Damaging Ailment]
 
-- Match score: `70`
-- `k`: MonsterLifeRegenerationRatePercentage1
-- `n`: MonsterLifeRegenerationRatePercentage1
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of maximum Life per second while affected by any [DamagingAilments|Damaging Ailment]
+- `n`: Regenerate {0}% of maximum Life per second while affected by any [DamagingAilments|Damaging Ailment]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"MonsterLifeRegenerationRatePercentage1","n":"MonsterLifeRegenerationRatePercentage1","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of maximum Life per second while affected by any [DamagingAilments|Damaging Ailment]","n":"Regenerate {0}% of maximum Life per second while affected by any [DamagingAilments|Damaging Ailment]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 22. PowerfulMapBoss
+### 22. Regenerate {0}% of your [Armour] as Life over 1 second when you Block
 
-- Match score: `70`
-- `k`: PowerfulMapBoss
-- `n`: PowerfulMapBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+- `n`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"PowerfulMapBoss","n":"PowerfulMapBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","n":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 23. StunRecovery
+### 23. {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
 
-- Match score: `70`
-- `k`: StunRecovery
-- `n`: StunRecovery
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `n`: {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"StunRecovery","n":"StunRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 24. AbandonedCityMap
+### 24. {0}% increased chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
 
-- Match score: `35`
-- `k`: AbandonedCityMap
-- `n`: AbandonedCityMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% increased chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
+- `n`: {0}% increased chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AbandonedCityMap","n":"AbandonedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% increased chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers","n":"{0}% increased chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 25. ActiveBlocking
+### 25. {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
 
-- Match score: `35`
-- `k`: ActiveBlocking
-- `n`: ActiveBlocking
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `n`: {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ActiveBlocking","n":"ActiveBlocking","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","n":"{0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] while on [LowLife|Low Life]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 26. AilmentApplication
+### 26. {0}% reduced chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
 
-- Match score: `35`
-- `k`: AilmentApplication
-- `n`: AilmentApplication
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `140`
+- `k`: {0}% reduced chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
+- `n`: {0}% reduced chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentApplication","n":"AilmentApplication","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"{0}% reduced chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers","n":"{0}% reduced chance for [Essence|Essences] found in your Maps to add [Armour], [Evasion] and [EnergyShield|Energy Shield] modifiers","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 27. Ailments
+### 27. +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
 
-- Match score: `35`
-- `k`: Ailments
-- `n`: Ailments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
+- `n`: +1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Ailments","n":"Ailments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","n":"+1 to Maximum [EnergyShield|Energy Shield] per {0} [ItemEvasion|Item Evasion] on Equipped Body Armour","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 28. AilmentSpread
+### 28. +1 to Maximum [EnergyShield|Energy Shield] per {0} Maximum Life
 
-- Match score: `35`
-- `k`: AilmentSpread
-- `n`: AilmentSpread
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: +1 to Maximum [EnergyShield|Energy Shield] per {0} Maximum Life
+- `n`: +1 to Maximum [EnergyShield|Energy Shield] per {0} Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentSpread","n":"AilmentSpread","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"+1 to Maximum [EnergyShield|Energy Shield] per {0} Maximum Life","n":"+1 to Maximum [EnergyShield|Energy Shield] per {0} Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 29. AilmentThreshold
+### 29. [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
 
-- Match score: `35`
-- `k`: AilmentThreshold
-- `n`: AilmentThreshold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
+- `n`: [AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"AilmentThreshold","n":"AilmentThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","n":"[AilmentThreshold|Elemental Ailment Threshold] is increased by [UncappedResist|Uncapped] [Resistances|Chaos Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 30. Armour
+### 30. [Allies] in your [Presence] Regenerate Life equal to {0}% of your maximum Life per second
 
-- Match score: `35`
-- `k`: Armour
-- `n`: Armour
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Allies] in your [Presence] Regenerate Life equal to {0}% of your maximum Life per second
+- `n`: [Allies] in your [Presence] Regenerate Life equal to {0}% of your maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Armour","n":"Armour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Allies] in your [Presence] Regenerate Life equal to {0}% of your maximum Life per second","n":"[Allies] in your [Presence] Regenerate Life equal to {0}% of your maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 31. ArmourBreak
+### 31. [Allies] in your [Presence] Regenerate {0}% of their Maximum Life per second
 
-- Match score: `35`
-- `k`: ArmourBreak
-- `n`: ArmourBreak
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Allies] in your [Presence] Regenerate {0}% of their Maximum Life per second
+- `n`: [Allies] in your [Presence] Regenerate {0}% of their Maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourBreak","n":"ArmourBreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Allies] in your [Presence] Regenerate {0}% of their Maximum Life per second","n":"[Allies] in your [Presence] Regenerate {0}% of their Maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 32. ArmouredShield
+### 32. [Allies] in your [Presence] Regenerate {0}% of your Maximum Life per second
 
-- Match score: `35`
-- `k`: ArmouredShield
-- `n`: ArmouredShield
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Allies] in your [Presence] Regenerate {0}% of your Maximum Life per second
+- `n`: [Allies] in your [Presence] Regenerate {0}% of your Maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmouredShield","n":"ArmouredShield","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Allies] in your [Presence] Regenerate {0}% of your Maximum Life per second","n":"[Allies] in your [Presence] Regenerate {0}% of your Maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 33. ArmourOverbreak
+### 33. [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
 
-- Match score: `35`
-- `k`: ArmourOverbreak
-- `n`: ArmourOverbreak
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
+- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] are zero
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourOverbreak","n":"ArmourOverbreak","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] are zero","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 34. ArmourPenalties
+### 34. [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
 
-- Match score: `35`
-- `k`: ArmourPenalties
-- `n`: ArmourPenalties
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `n`: [Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items
+have [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ArmourPenalties","n":"ArmourPenalties","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","n":"[Armour], [Evasion] and [EnergyShield|Energy Shield] Modifiers on Birthed Items\nhave [BetterCurrencyMinimumLevel|Minimum Modifier Level] {0}","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 35. BasicMap
+### 35. [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
 
-- Match score: `35`
-- `k`: BasicMap
-- `n`: BasicMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
+- `n`: [Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BasicMap","n":"BasicMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","n":"[Armour], [Evasion], & [EnergyShield|Energy Shield] per [Dexterity] Mote@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 36. Block
+### 36. [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
 
-- Match score: `35`
-- `k`: Block
-- `n`: Block
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
+- `n`: [Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Block","n":"Block","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","n":"[Bow] [Attack|Attacks] consume {0}% of your maximum Life [Flask] Charges if possible to deal added [Physical] damage equal to {1}% of [Flask]'s Life Recovery amount","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 37. BonusMapEvent
+### 37. [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
 
-- Match score: `35`
-- `k`: BonusMapEvent
-- `n`: BonusMapEvent
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `n`: [Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"BonusMapEvent","n":"BonusMapEvent","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 38. ChanceToBlock
+### 38. [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
 
-- Match score: `35`
-- `k`: ChanceToBlock
-- `n`: ChanceToBlock
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `n`: [Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ChanceToBlock","n":"ChanceToBlock","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","n":"[Buff] grants {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield] per Stage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 39. CharmGainLifeOnUse1
+### 39. [Channelling|Non-Channelling] [Spell|Spells] have {0}% increased [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse1
-- `n`: CharmGainLifeOnUse1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Channelling|Non-Channelling] [Spell|Spells] have {0}% increased [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
+- `n`: [Channelling|Non-Channelling] [Spell|Spells] have {0}% increased [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse1","n":"CharmGainLifeOnUse1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":1}
+{"k":"[Channelling|Non-Channelling] [Spell|Spells] have {0}% increased [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life","n":"[Channelling|Non-Channelling] [Spell|Spells] have {0}% increased [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 40. CharmGainLifeOnUse2
+### 40. [Channelling|Non-Channelling] [Spell|Spells] have {0}% reduced [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse2
-- `n`: CharmGainLifeOnUse2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Channelling|Non-Channelling] [Spell|Spells] have {0}% reduced [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
+- `n`: [Channelling|Non-Channelling] [Spell|Spells] have {0}% reduced [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse2","n":"CharmGainLifeOnUse2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":14}
+{"k":"[Channelling|Non-Channelling] [Spell|Spells] have {0}% reduced [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life","n":"[Channelling|Non-Channelling] [Spell|Spells] have {0}% reduced [BuffMagnitude|Magnitude] of [Ailments] per 100 maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 41. CharmGainLifeOnUse3
+### 41. [DNT-UNUSED] Select between:
+20% of Life Leech can Overflow Maximum Life
+15% increased Skill Speed if you've Hit a Close Range Enemy Recently
+Hitting a Bleeding Enemy causes the next 0.25 seconds of Bleeding Damage they would take to be dealt instantly instead
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse3
-- `n`: CharmGainLifeOnUse3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [DNT-UNUSED] Select between:
+20% of Life Leech can Overflow Maximum Life
+15% increased Skill Speed if you've Hit a Close Range Enemy Recently
+Hitting a Bleeding Enemy causes the next 0.25 seconds of Bleeding Damage they would take to be dealt instantly instead
+- `n`: [DNT-UNUSED] Select between:
+20% of Life Leech can Overflow Maximum Life
+15% increased Skill Speed if you've Hit a Close Range Enemy Recently
+Hitting a Bleeding Enemy causes the next 0.25 seconds of Bleeding Damage they would take to be dealt instantly instead
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse3","n":"CharmGainLifeOnUse3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":26}
+{"k":"[DNT-UNUSED] Select between:\n20% of Life Leech can Overflow Maximum Life\n15% increased Skill Speed if you've Hit a Close Range Enemy Recently\nHitting a Bleeding Enemy causes the next 0.25 seconds of Bleeding Damage they would take to be dealt instantly instead","n":"[DNT-UNUSED] Select between:\n20% of Life Leech can Overflow Maximum Life\n15% increased Skill Speed if you've Hit a Close Range Enemy Recently\nHitting a Bleeding Enemy causes the next 0.25 seconds of Bleeding Damage they would take to be dealt instantly instead","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 42. CharmGainLifeOnUse4
+### 42. [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse4
-- `n`: CharmGainLifeOnUse4
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
+- `n`: [IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse4","n":"CharmGainLifeOnUse4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
+{"k":"[IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have","n":"[IceCrystals|Ice Crystals] have {0}% increased maximum Life per 5% [Resistances|Cold Resistance] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 43. CharmGainLifeOnUse5
+### 43. [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse5
-- `n`: CharmGainLifeOnUse5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
+- `n`: [IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse5","n":"CharmGainLifeOnUse5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":47}
+{"k":"[IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have","n":"[IceCrystals|Ice Crystals] have {0}% reduced maximum Life per 5% [Resistances|Cold Resistance] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 44. CharmGainLifeOnUse6
+### 44. [InflictWeakness|Inflicts] a [Weakness] equal to {0}% of the target's maximum Life, or 16% if they are [HeavyStun|Heavy Stunned]
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse6
-- `n`: CharmGainLifeOnUse6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [InflictWeakness|Inflicts] a [Weakness] equal to {0}% of the target's maximum Life, or 16% if they are [HeavyStun|Heavy Stunned]
+- `n`: [InflictWeakness|Inflicts] a [Weakness] equal to {0}% of the target's maximum Life, or 16% if they are [HeavyStun|Heavy Stunned]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse6","n":"CharmGainLifeOnUse6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":58}
+{"k":"[InflictWeakness|Inflicts] a [Weakness] equal to {0}% of the target's maximum Life, or 16% if they are [HeavyStun|Heavy Stunned]","n":"[InflictWeakness|Inflicts] a [Weakness] equal to {0}% of the target's maximum Life, or 16% if they are [HeavyStun|Heavy Stunned]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 45. CharmGainLifeOnUse7
+### 45. [LifeLeech|Leeches] {0}% of maximum Life when you Cast a [Spell|Spell]
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse7
-- `n`: CharmGainLifeOnUse7
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [LifeLeech|Leeches] {0}% of maximum Life when you Cast a [Spell|Spell]
+- `n`: [LifeLeech|Leeches] {0}% of maximum Life when you Cast a [Spell|Spell]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse7","n":"CharmGainLifeOnUse7","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":67}
+{"k":"[LifeLeech|Leeches] {0}% of maximum Life when you Cast a [Spell|Spell]","n":"[LifeLeech|Leeches] {0}% of maximum Life when you Cast a [Spell|Spell]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. CharmGainLifeOnUse8
+### 46. [LifeLeech|Life Leech] can [Overflow|Overflow] maximum Life
 
-- Match score: `35`
-- `k`: CharmGainLifeOnUse8
-- `n`: CharmGainLifeOnUse8
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [LifeLeech|Life Leech] can [Overflow|Overflow] maximum Life
+- `n`: [LifeLeech|Life Leech] can [Overflow|Overflow] maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGainLifeOnUse8","n":"CharmGainLifeOnUse8","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":76}
+{"k":"[LifeLeech|Life Leech] can [Overflow|Overflow] maximum Life","n":"[LifeLeech|Life Leech] can [Overflow|Overflow] maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. CharmGuardWhileActive1
+### 47. [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive1
-- `n`: CharmGuardWhileActive1
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `n`: [LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive1","n":"CharmGuardWhileActive1","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":10}
+{"k":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","n":"[LifeLeech|Life Leech] is [StatConversion|Converted] to [EnergyShieldLeech|Energy Shield Leech]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. CharmGuardWhileActive2
+### 48. [LifeLoss|Lose] {0}% of maximum Life and [EnergyShield|Energy Shield] when you use a Chaos Skill
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive2
-- `n`: CharmGuardWhileActive2
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [LifeLoss|Lose] {0}% of maximum Life and [EnergyShield|Energy Shield] when you use a Chaos Skill
+- `n`: [LifeLoss|Lose] {0}% of maximum Life and [EnergyShield|Energy Shield] when you use a Chaos Skill
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive2","n":"CharmGuardWhileActive2","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":21}
+{"k":"[LifeLoss|Lose] {0}% of maximum Life and [EnergyShield|Energy Shield] when you use a Chaos Skill","n":"[LifeLoss|Lose] {0}% of maximum Life and [EnergyShield|Energy Shield] when you use a Chaos Skill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. CharmGuardWhileActive3
+### 49. [MapBoss|Map Bosses] are guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive3
-- `n`: CharmGuardWhileActive3
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [MapBoss|Map Bosses] are guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
+- `n`: [MapBoss|Map Bosses] are guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive3","n":"CharmGuardWhileActive3","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":36}
+{"k":"[MapBoss|Map Bosses] are guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby","n":"[MapBoss|Map Bosses] are guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. CharmGuardWhileActive4
+### 50. [MapBoss|Map Bosses] have {0}% chance to be guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive4
-- `n`: CharmGuardWhileActive4
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [MapBoss|Map Bosses] have {0}% chance to be guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
+- `n`: [MapBoss|Map Bosses] have {0}% chance to be guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive4","n":"CharmGuardWhileActive4","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":48}
+{"k":"[MapBoss|Map Bosses] have {0}% chance to be guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby","n":"[MapBoss|Map Bosses] have {0}% chance to be guarding a [PrecursorTerraformer|Precursor Terraformer] which can be used to change the biome of a group of maps nearby","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. CharmGuardWhileActive5
+### 51. [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive5
-- `n`: CharmGuardWhileActive5
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
+- `n`: [Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive5","n":"CharmGuardWhileActive5","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":60}
+{"k":"[Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]","n":"[Minion|Minions] gain {0}% of their maximum Life as Extra maximum [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. CharmGuardWhileActive6
+### 52. [Minion|Minions] Regenerate {0}% of maximum Life per second
 
-- Match score: `35`
-- `k`: CharmGuardWhileActive6
-- `n`: CharmGuardWhileActive6
-- `cat`: pob_mod_charm
-- `src`: pob_data_poe2/ModCharm.json
+- Match score: `105`
+- `k`: [Minion|Minions] Regenerate {0}% of maximum Life per second
+- `n`: [Minion|Minions] Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CharmGuardWhileActive6","n":"CharmGuardWhileActive6","cat":"pob_mod_charm","src":"pob_data_poe2/ModCharm.json","level":75}
+{"k":"[Minion|Minions] Regenerate {0}% of maximum Life per second","n":"[Minion|Minions] Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. CheckpointMaps
+### 53. [Sacrifice] {0}% of maximum Life to gain that much [EnergyShield|Energy Shield] when you Cast a [Spell]
 
-- Match score: `35`
-- `k`: CheckpointMaps
-- `n`: CheckpointMaps
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Sacrifice] {0}% of maximum Life to gain that much [EnergyShield|Energy Shield] when you Cast a [Spell]
+- `n`: [Sacrifice] {0}% of maximum Life to gain that much [EnergyShield|Energy Shield] when you Cast a [Spell]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CheckpointMaps","n":"CheckpointMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Sacrifice] {0}% of maximum Life to gain that much [EnergyShield|Energy Shield] when you Cast a [Spell]","n":"[Sacrifice] {0}% of maximum Life to gain that much [EnergyShield|Energy Shield] when you Cast a [Spell]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. CitadelBossImproved
+### 54. [Sacrifice] {0}% of maximum Life to gain that much [Guard] when you Dodge Roll
 
-- Match score: `35`
-- `k`: CitadelBossImproved
-- `n`: CitadelBossImproved
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [Sacrifice] {0}% of maximum Life to gain that much [Guard] when you Dodge Roll
+- `n`: [Sacrifice] {0}% of maximum Life to gain that much [Guard] when you Dodge Roll
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CitadelBossImproved","n":"CitadelBossImproved","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[Sacrifice] {0}% of maximum Life to gain that much [Guard] when you Dodge Roll","n":"[Sacrifice] {0}% of maximum Life to gain that much [Guard] when you Dodge Roll","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. ContainsUniqueMap
+### 55. [StatGain|Gain] {0}% of maximum Life as Extra maximum [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: ContainsUniqueMap
-- `n`: ContainsUniqueMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [StatGain|Gain] {0}% of maximum Life as Extra maximum [EnergyShield|Energy Shield]
+- `n`: [StatGain|Gain] {0}% of maximum Life as Extra maximum [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ContainsUniqueMap","n":"ContainsUniqueMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[StatGain|Gain] {0}% of maximum Life as Extra maximum [EnergyShield|Energy Shield]","n":"[StatGain|Gain] {0}% of maximum Life as Extra maximum [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. CooldownRecovery
+### 56. [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
 
-- Match score: `35`
-- `k`: CooldownRecovery
-- `n`: CooldownRecovery
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
+- `n`: [StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CooldownRecovery","n":"CooldownRecovery","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. CorruptedBoss
+### 57. [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
 
-- Match score: `35`
-- `k`: CorruptedBoss
-- `n`: CorruptedBoss
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
+- `n`: [StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CorruptedBoss","n":"CorruptedBoss","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","n":"[StunThreshold|Stun Threshold] is based on {0}% of your [EnergyShield|Energy Shield] instead of Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. CraftedJewelMaximumChaosResistance
+### 58. [Totem|Totems] created by supported Skills regenerate {0}% of maximum Life per second per allied [Totem] in effect radius
 
-- Match score: `35`
-- `k`: CraftedJewelMaximumChaosResistance
-- `n`: CraftedJewelMaximumChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Totem|Totems] created by supported Skills regenerate {0}% of maximum Life per second per allied [Totem] in effect radius
+- `n`: [Totem|Totems] created by supported Skills regenerate {0}% of maximum Life per second per allied [Totem] in effect radius
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelMaximumChaosResistance","n":"CraftedJewelMaximumChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Totem|Totems] created by supported Skills regenerate {0}% of maximum Life per second per allied [Totem] in effect radius","n":"[Totem|Totems] created by supported Skills regenerate {0}% of maximum Life per second per allied [Totem] in effect radius","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. CraftedJewelRadiusChaosResistance
+### 59. [Totem|Totems] Regenerate {0}% of maximum Life per second
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusChaosResistance
-- `n`: CraftedJewelRadiusChaosResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: [Totem|Totems] Regenerate {0}% of maximum Life per second
+- `n`: [Totem|Totems] Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusChaosResistance","n":"CraftedJewelRadiusChaosResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"[Totem|Totems] Regenerate {0}% of maximum Life per second","n":"[Totem|Totems] Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. CraftedJewelRadiusColdResistance
+### 60. All Damage taken bypasses Energy Shield
+50% of Elemental Damage taken as Chaos Damage
++5% to maximum Chaos Resistance
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusColdResistance
-- `n`: CraftedJewelRadiusColdResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: All Damage taken bypasses Energy Shield
+50% of Elemental Damage taken as Chaos Damage
++5% to maximum Chaos Resistance
+- `n`: All Damage taken bypasses Energy Shield
+50% of Elemental Damage taken as Chaos Damage
++5% to maximum Chaos Resistance
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusColdResistance","n":"CraftedJewelRadiusColdResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"All Damage taken bypasses Energy Shield\n50% of Elemental Damage taken as Chaos Damage\n+5% to maximum Chaos Resistance","n":"All Damage taken bypasses Energy Shield\n50% of Elemental Damage taken as Chaos Damage\n+5% to maximum Chaos Resistance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. CraftedJewelRadiusFireResistance
+### 61. Allies in your [Presence] gain [Guard] equal to 10% of your maximum Life for {0} seconds, every 6 seconds while
+a Supported Skill is active
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusFireResistance
-- `n`: CraftedJewelRadiusFireResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Allies in your [Presence] gain [Guard] equal to 10% of your maximum Life for {0} seconds, every 6 seconds while
+a Supported Skill is active
+- `n`: Allies in your [Presence] gain [Guard] equal to 10% of your maximum Life for {0} seconds, every 6 seconds while
+a Supported Skill is active
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusFireResistance","n":"CraftedJewelRadiusFireResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Allies in your [Presence] gain [Guard] equal to 10% of your maximum Life for {0} seconds, every 6 seconds while\na Supported Skill is active","n":"Allies in your [Presence] gain [Guard] equal to 10% of your maximum Life for {0} seconds, every 6 seconds while\na Supported Skill is active","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. CraftedJewelRadiusLightningResistance
+### 62. Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
 
-- Match score: `35`
-- `k`: CraftedJewelRadiusLightningResistance
-- `n`: CraftedJewelRadiusLightningResistance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
+- `n`: Attribute Passive Skills can instead grant 5% increased Damage
+Attribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+Attribute Passive Skills can instead grant 5% increased Cost [Efficiency]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"CraftedJewelRadiusLightningResistance","n":"CraftedJewelRadiusLightningResistance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","n":"Attribute Passive Skills can instead grant 5% increased Damage\nAttribute Passive Skills can instead grant 5% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]\nAttribute Passive Skills can instead grant 5% increased Cost [Efficiency]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. DamagingAilments
+### 63. Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
 
-- Match score: `35`
-- `k`: DamagingAilments
-- `n`: DamagingAilments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+- `n`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DamagingAilments","n":"DamagingAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","n":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. DeliriumApexPredators
+### 64. Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
 
-- Match score: `35`
-- `k`: DeliriumApexPredators
-- `n`: DeliriumApexPredators
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
+- `n`: Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"DeliriumApexPredators","n":"DeliriumApexPredators","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","n":"Birthed Items always have an [Armour], [Evasion] or [EnergyShield|Energy Shield] Modifier","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. elder_guardian_index
+### 65. Body Armour grants {0}% increased maximum Life
 
-- Match score: `35`
-- `k`: elder_guardian_index
-- `n`: elder_guardian_index
-- `cat`: repoe_stat_value_handlers
-- `src`: repoe_poe2/stat_value_handlers.json
+- Match score: `105`
+- `k`: Body Armour grants {0}% increased maximum Life
+- `n`: Body Armour grants {0}% increased maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"elder_guardian_index","n":"elder_guardian_index","cat":"repoe_stat_value_handlers","src":"repoe_poe2/stat_value_handlers.json"}
+{"k":"Body Armour grants {0}% increased maximum Life","n":"Body Armour grants {0}% increased maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. ElementalAilments
+### 66. Body Armour grants {0}% reduced maximum Life
 
-- Match score: `35`
-- `k`: ElementalAilments
-- `n`: ElementalAilments
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Body Armour grants {0}% reduced maximum Life
+- `n`: Body Armour grants {0}% reduced maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ElementalAilments","n":"ElementalAilments","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Body Armour grants {0}% reduced maximum Life","n":"Body Armour grants {0}% reduced maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. EnemyStunThreshold
+### 67. Breach Monsters in your Maps have {0}% increased Maximum Life
 
-- Match score: `35`
-- `k`: EnemyStunThreshold
-- `n`: EnemyStunThreshold
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Breach Monsters in your Maps have {0}% increased Maximum Life
+- `n`: Breach Monsters in your Maps have {0}% increased Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EnemyStunThreshold","n":"EnemyStunThreshold","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Breach Monsters in your Maps have {0}% increased Maximum Life","n":"Breach Monsters in your Maps have {0}% increased Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. EnergyShieldLeech
+### 68. Breach Monsters in your Maps have {0}% reduced Maximum Life
 
-- Match score: `35`
-- `k`: EnergyShieldLeech
-- `n`: EnergyShieldLeech
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Breach Monsters in your Maps have {0}% reduced Maximum Life
+- `n`: Breach Monsters in your Maps have {0}% reduced Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EnergyShieldLeech","n":"EnergyShieldLeech","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Breach Monsters in your Maps have {0}% reduced Maximum Life","n":"Breach Monsters in your Maps have {0}% reduced Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. EquipArmour
+### 69. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
 
-- Match score: `35`
-- `k`: EquipArmour
-- `n`: EquipArmour
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `n`: Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
+• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
+• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
+• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"EquipArmour","n":"EquipArmour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
 ```
 
-### 70. Evasion
+### 70. Cannot Recover [EnergyShield|Energy Shield] to above Armour
+3% of Physical Damage prevented from Hits Recently is Regenerated as [EnergyShield|Energy Shield] per second
 
-- Match score: `35`
-- `k`: Evasion
-- `n`: Evasion
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Cannot Recover [EnergyShield|Energy Shield] to above Armour
+3% of Physical Damage prevented from Hits Recently is Regenerated as [EnergyShield|Energy Shield] per second
+- `n`: Cannot Recover [EnergyShield|Energy Shield] to above Armour
+3% of Physical Damage prevented from Hits Recently is Regenerated as [EnergyShield|Energy Shield] per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Evasion","n":"Evasion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Cannot Recover [EnergyShield|Energy Shield] to above Armour\n3% of Physical Damage prevented from Hits Recently is Regenerated as [EnergyShield|Energy Shield] per second","n":"Cannot Recover [EnergyShield|Energy Shield] to above Armour\n3% of Physical Damage prevented from Hits Recently is Regenerated as [EnergyShield|Energy Shield] per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. FlaskExtraLifeCostsMana1
+### 71. Consecrated Ground you create causes Life Regeneration to
+also Recover [EnergyShield|Energy Shield] for you and Allies
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana1
-- `n`: FlaskExtraLifeCostsMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Consecrated Ground you create causes Life Regeneration to
+also Recover [EnergyShield|Energy Shield] for you and Allies
+- `n`: Consecrated Ground you create causes Life Regeneration to
+also Recover [EnergyShield|Energy Shield] for you and Allies
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana1","n":"FlaskExtraLifeCostsMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Consecrated Ground you create causes Life Regeneration to\nalso Recover [EnergyShield|Energy Shield] for you and Allies","n":"Consecrated Ground you create causes Life Regeneration to\nalso Recover [EnergyShield|Energy Shield] for you and Allies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. FlaskExtraLifeCostsMana2
+### 72. Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana2
-- `n`: FlaskExtraLifeCostsMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
+- `n`: Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana2","n":"FlaskExtraLifeCostsMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+{"k":"Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]","n":"Damage taken [Recoup|Recouped] as Life is also [Recoup|Recouped] as [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. FlaskExtraLifeCostsMana3
+### 73. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana3
-- `n`: FlaskExtraLifeCostsMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
+- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana3","n":"FlaskExtraLifeCostsMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. FlaskExtraLifeCostsMana4
+### 74. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana4
-- `n`: FlaskExtraLifeCostsMana4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
+- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana4","n":"FlaskExtraLifeCostsMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. FlaskExtraLifeCostsMana5_
+### 75. Enemies you [ArmourBreak|Fully Armour Break] cannot Regenerate Life
 
-- Match score: `35`
-- `k`: FlaskExtraLifeCostsMana5_
-- `n`: FlaskExtraLifeCostsMana5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Enemies you [ArmourBreak|Fully Armour Break] cannot Regenerate Life
+- `n`: Enemies you [ArmourBreak|Fully Armour Break] cannot Regenerate Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraLifeCostsMana5_","n":"FlaskExtraLifeCostsMana5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Enemies you [ArmourBreak|Fully Armour Break] cannot Regenerate Life","n":"Enemies you [ArmourBreak|Fully Armour Break] cannot Regenerate Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. FlaskExtraManaCostsLife1
+### 76. Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife1
-- `n`: FlaskExtraManaCostsLife1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second
+- `n`: Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife1","n":"FlaskExtraManaCostsLife1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":13}
+{"k":"Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second","n":"Every 4 seconds, [Runic] Monsters Regenerate {0}% of maximum Life over one second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. FlaskExtraManaCostsLife2
+### 77. Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife2
-- `n`: FlaskExtraManaCostsLife2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration
+- `n`: Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife2","n":"FlaskExtraManaCostsLife2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":30}
+{"k":"Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration","n":"Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. FlaskExtraManaCostsLife3_
+### 78. Every 4 seconds, Regenerate [EnergyShield|Energy Shield] equal to {0}% of [Evasion] Rating over 1 second
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife3_
-- `n`: FlaskExtraManaCostsLife3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every 4 seconds, Regenerate [EnergyShield|Energy Shield] equal to {0}% of [Evasion] Rating over 1 second
+- `n`: Every 4 seconds, Regenerate [EnergyShield|Energy Shield] equal to {0}% of [Evasion] Rating over 1 second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife3_","n":"FlaskExtraManaCostsLife3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":47}
+{"k":"Every 4 seconds, Regenerate [EnergyShield|Energy Shield] equal to {0}% of [Evasion] Rating over 1 second","n":"Every 4 seconds, Regenerate [EnergyShield|Energy Shield] equal to {0}% of [Evasion] Rating over 1 second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. FlaskExtraManaCostsLife4
+### 79. Every 4 seconds, Regenerate {0}% of maximum Life over one second
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife4
-- `n`: FlaskExtraManaCostsLife4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every 4 seconds, Regenerate {0}% of maximum Life over one second
+- `n`: Every 4 seconds, Regenerate {0}% of maximum Life over one second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife4","n":"FlaskExtraManaCostsLife4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":64}
+{"k":"Every 4 seconds, Regenerate {0}% of maximum Life over one second","n":"Every 4 seconds, Regenerate {0}% of maximum Life over one second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. FlaskExtraManaCostsLife5_
+### 80. Every [Rage] also grants {0}% of maximum Life Regenerated per second
 
-- Match score: `35`
-- `k`: FlaskExtraManaCostsLife5_
-- `n`: FlaskExtraManaCostsLife5_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Every [Rage] also grants {0}% of maximum Life Regenerated per second
+- `n`: Every [Rage] also grants {0}% of maximum Life Regenerated per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskExtraManaCostsLife5_","n":"FlaskExtraManaCostsLife5_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Every [Rage] also grants {0}% of maximum Life Regenerated per second","n":"Every [Rage] also grants {0}% of maximum Life Regenerated per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. FlaskFullInstantRecovery1
+### 81. Excess Life Recovery added as [Guard] for {0} seconds
 
-- Match score: `35`
-- `k`: FlaskFullInstantRecovery1
-- `n`: FlaskFullInstantRecovery1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Excess Life Recovery added as [Guard] for {0} seconds
+- `n`: Excess Life Recovery added as [Guard] for {0} seconds
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskFullInstantRecovery1","n":"FlaskFullInstantRecovery1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":42}
+{"k":"Excess Life Recovery added as [Guard] for {0} seconds","n":"Excess Life Recovery added as [Guard] for {0} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. FlaskIncreasedRecoveryAmount1
+### 82. Final Area Boss drops an additional Elder Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount1
-- `n`: FlaskIncreasedRecoveryAmount1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Area Boss drops an additional Elder Guardian Map (Tier 14+)
+- `n`: Final Area Boss drops an additional Elder Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount1","n":"FlaskIncreasedRecoveryAmount1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"Final Area Boss drops an additional Elder Guardian Map (Tier 14+)","n":"Final Area Boss drops an additional Elder Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. FlaskIncreasedRecoveryAmount2_
+### 83. Final Area Boss drops an additional Shaper Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount2_
-- `n`: FlaskIncreasedRecoveryAmount2_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Area Boss drops an additional Shaper Guardian Map (Tier 14+)
+- `n`: Final Area Boss drops an additional Shaper Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount2_","n":"FlaskIncreasedRecoveryAmount2_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":11}
+{"k":"Final Area Boss drops an additional Shaper Guardian Map (Tier 14+)","n":"Final Area Boss drops an additional Shaper Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. FlaskIncreasedRecoveryAmount3
+### 84. Final Map Boss in each Map drops an additional Elder Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount3
-- `n`: FlaskIncreasedRecoveryAmount3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Map Boss in each Map drops an additional Elder Guardian Map (Tier 14+)
+- `n`: Final Map Boss in each Map drops an additional Elder Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount3","n":"FlaskIncreasedRecoveryAmount3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":23}
+{"k":"Final Map Boss in each Map drops an additional Elder Guardian Map (Tier 14+)","n":"Final Map Boss in each Map drops an additional Elder Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. FlaskIncreasedRecoveryAmount4
+### 85. Final Map Boss in each Map drops an additional Shaper Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount4
-- `n`: FlaskIncreasedRecoveryAmount4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Map Boss in each Map drops an additional Shaper Guardian Map (Tier 14+)
+- `n`: Final Map Boss in each Map drops an additional Shaper Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount4","n":"FlaskIncreasedRecoveryAmount4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":34}
+{"k":"Final Map Boss in each Map drops an additional Shaper Guardian Map (Tier 14+)","n":"Final Map Boss in each Map drops an additional Shaper Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. FlaskIncreasedRecoveryAmount5
+### 86. Final Map Boss in each Map has {0}% chance to drop a Shaper Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount5
-- `n`: FlaskIncreasedRecoveryAmount5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Map Boss in each Map has {0}% chance to drop a Shaper Guardian Map (Tier 14+)
+- `n`: Final Map Boss in each Map has {0}% chance to drop a Shaper Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount5","n":"FlaskIncreasedRecoveryAmount5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
+{"k":"Final Map Boss in each Map has {0}% chance to drop a Shaper Guardian Map (Tier 14+)","n":"Final Map Boss in each Map has {0}% chance to drop a Shaper Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. FlaskIncreasedRecoveryAmount6
+### 87. Final Map Boss in each Map has {0}% chance to drop an Elder Guardian Map (Tier 14+)
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount6
-- `n`: FlaskIncreasedRecoveryAmount6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Final Map Boss in each Map has {0}% chance to drop an Elder Guardian Map (Tier 14+)
+- `n`: Final Map Boss in each Map has {0}% chance to drop an Elder Guardian Map (Tier 14+)
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount6","n":"FlaskIncreasedRecoveryAmount6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":56}
+{"k":"Final Map Boss in each Map has {0}% chance to drop an Elder Guardian Map (Tier 14+)","n":"Final Map Boss in each Map has {0}% chance to drop an Elder Guardian Map (Tier 14+)","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. FlaskIncreasedRecoveryAmount7
+### 88. For each nearby corpse, Regenerate {0}% maximum Life per second, up to 3%
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount7
-- `n`: FlaskIncreasedRecoveryAmount7
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: For each nearby corpse, Regenerate {0}% maximum Life per second, up to 3%
+- `n`: For each nearby corpse, Regenerate {0}% maximum Life per second, up to 3%
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount7","n":"FlaskIncreasedRecoveryAmount7","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":67}
+{"k":"For each nearby corpse, Regenerate {0}% maximum Life per second, up to 3%","n":"For each nearby corpse, Regenerate {0}% maximum Life per second, up to 3%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. FlaskIncreasedRecoveryAmount8
+### 89. Frost Shield Regenerates {0}% of its maximum Life per second
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryAmount8
-- `n`: FlaskIncreasedRecoveryAmount8
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Frost Shield Regenerates {0}% of its maximum Life per second
+- `n`: Frost Shield Regenerates {0}% of its maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryAmount8","n":"FlaskIncreasedRecoveryAmount8","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":83}
+{"k":"Frost Shield Regenerates {0}% of its maximum Life per second","n":"Frost Shield Regenerates {0}% of its maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. FlaskIncreasedRecoveryOnLowMana1
+### 90. Gain [AilmentThreshold|Ailment Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Boots
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana1
-- `n`: FlaskIncreasedRecoveryOnLowMana1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain [AilmentThreshold|Ailment Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Boots
+- `n`: Gain [AilmentThreshold|Ailment Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Boots
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowMana1","n":"FlaskIncreasedRecoveryOnLowMana1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":2}
+{"k":"Gain [AilmentThreshold|Ailment Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Boots","n":"Gain [AilmentThreshold|Ailment Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Boots","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. FlaskIncreasedRecoveryOnLowMana2
+### 91. Gain [Guard] equal to {0}% of maximum Life for 4 seconds on taking [SavageHit|Savage Hit]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana2
-- `n`: FlaskIncreasedRecoveryOnLowMana2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain [Guard] equal to {0}% of maximum Life for 4 seconds on taking [SavageHit|Savage Hit]
+- `n`: Gain [Guard] equal to {0}% of maximum Life for 4 seconds on taking [SavageHit|Savage Hit]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowMana2","n":"FlaskIncreasedRecoveryOnLowMana2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":25}
+{"k":"Gain [Guard] equal to {0}% of maximum Life for 4 seconds on taking [SavageHit|Savage Hit]","n":"Gain [Guard] equal to {0}% of maximum Life for 4 seconds on taking [SavageHit|Savage Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. FlaskIncreasedRecoveryOnLowMana3
+### 92. Gain [Guard] equal to {0}% of your maximum life per [Jade] consumed
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana3
-- `n`: FlaskIncreasedRecoveryOnLowMana3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain [Guard] equal to {0}% of your maximum life per [Jade] consumed
+- `n`: Gain [Guard] equal to {0}% of your maximum life per [Jade] consumed
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowMana3","n":"FlaskIncreasedRecoveryOnLowMana3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":44}
+{"k":"Gain [Guard] equal to {0}% of your maximum life per [Jade] consumed","n":"Gain [Guard] equal to {0}% of your maximum life per [Jade] consumed","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 93. FlaskIncreasedRecoveryOnLowMana4
+### 93. Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana4
-- `n`: FlaskIncreasedRecoveryOnLowMana4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
+- `n`: Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowMana4","n":"FlaskIncreasedRecoveryOnLowMana4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":63}
+{"k":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","n":"Gain [StunThreshold|Stun Threshold] equal to the lowest of [Evasion|Evasion] and [Armour|Armour] on your Helmet","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 94. FlaskIncreasedRecoveryOnLowMana5
+### 94. Gain {0}% of maximum Life as [Armour|Armour]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoveryOnLowMana5
-- `n`: FlaskIncreasedRecoveryOnLowMana5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Gain {0}% of maximum Life as [Armour|Armour]
+- `n`: Gain {0}% of maximum Life as [Armour|Armour]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoveryOnLowMana5","n":"FlaskIncreasedRecoveryOnLowMana5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":82}
+{"k":"Gain {0}% of maximum Life as [Armour|Armour]","n":"Gain {0}% of maximum Life as [Armour|Armour]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 95. FlaskIncreasedRecoverySpeed1
+### 95. If you Consumed a corpse Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed1
-- `n`: FlaskIncreasedRecoverySpeed1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: If you Consumed a corpse Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `n`: If you Consumed a corpse Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed1","n":"FlaskIncreasedRecoverySpeed1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":1}
+{"k":"If you Consumed a corpse Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","n":"If you Consumed a corpse Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 96. FlaskIncreasedRecoverySpeed2
+### 96. If you've Hit an Enemy Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed2
-- `n`: FlaskIncreasedRecoverySpeed2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: If you've Hit an Enemy Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `n`: If you've Hit an Enemy Recently, you and nearby Allies Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed2","n":"FlaskIncreasedRecoverySpeed2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":15}
+{"k":"If you've Hit an Enemy Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","n":"If you've Hit an Enemy Recently, you and nearby Allies Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 97. FlaskIncreasedRecoverySpeed3_
+### 97. Inflict [CorruptedBlood|Corrupted Blood] equal to {0}% of your maximum Life when you [Block]
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed3_
-- `n`: FlaskIncreasedRecoverySpeed3_
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Inflict [CorruptedBlood|Corrupted Blood] equal to {0}% of your maximum Life when you [Block]
+- `n`: Inflict [CorruptedBlood|Corrupted Blood] equal to {0}% of your maximum Life when you [Block]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed3_","n":"FlaskIncreasedRecoverySpeed3_","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":31}
+{"k":"Inflict [CorruptedBlood|Corrupted Blood] equal to {0}% of your maximum Life when you [Block]","n":"Inflict [CorruptedBlood|Corrupted Blood] equal to {0}% of your maximum Life when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 98. FlaskIncreasedRecoverySpeed4
+### 98. Infusion grants {0}% of maximum Life Regenerated per second
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed4
-- `n`: FlaskIncreasedRecoverySpeed4
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Infusion grants {0}% of maximum Life Regenerated per second
+- `n`: Infusion grants {0}% of maximum Life Regenerated per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed4","n":"FlaskIncreasedRecoverySpeed4","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
+{"k":"Infusion grants {0}% of maximum Life Regenerated per second","n":"Infusion grants {0}% of maximum Life Regenerated per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. FlaskIncreasedRecoverySpeed5
+### 99. Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery per Second they apply
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed5
-- `n`: FlaskIncreasedRecoverySpeed5
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery per Second they apply
+- `n`: Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery per Second they apply
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed5","n":"FlaskIncreasedRecoverySpeed5","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":61}
+{"k":"Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery per Second they apply","n":"Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery per Second they apply","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. FlaskIncreasedRecoverySpeed6
+### 100. Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery they apply
 
-- Match score: `35`
-- `k`: FlaskIncreasedRecoverySpeed6
-- `n`: FlaskIncreasedRecoverySpeed6
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery they apply
+- `n`: Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery they apply
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskIncreasedRecoverySpeed6","n":"FlaskIncreasedRecoverySpeed6","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":81}
+{"k":"Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery they apply","n":"Life [Flask|Flasks] applied to you grant [Guard] for 4 seconds equal to {0}% of the Life Recovery they apply","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 101. FlaskPartialInstantRecovery1
+### 101. Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
 
-- Match score: `35`
-- `k`: FlaskPartialInstantRecovery1
-- `n`: FlaskPartialInstantRecovery1
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
+- `n`: Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]
+50% less Life Recovery from [Flask|Flasks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskPartialInstantRecovery1","n":"FlaskPartialInstantRecovery1","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":3}
+{"k":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","n":"Life [LifeRecharge|Recharges] instead of [ESRecharge|Energy Shield]\n50% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. FlaskPartialInstantRecovery2
+### 102. Life [Recoup] Recovers [EnergyShield|Energy Shield] instead
 
-- Match score: `35`
-- `k`: FlaskPartialInstantRecovery2
-- `n`: FlaskPartialInstantRecovery2
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life [Recoup] Recovers [EnergyShield|Energy Shield] instead
+- `n`: Life [Recoup] Recovers [EnergyShield|Energy Shield] instead
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskPartialInstantRecovery2","n":"FlaskPartialInstantRecovery2","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":27}
+{"k":"Life [Recoup] Recovers [EnergyShield|Energy Shield] instead","n":"Life [Recoup] Recovers [EnergyShield|Energy Shield] instead","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. FlaskPartialInstantRecovery3
+### 103. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: FlaskPartialInstantRecovery3
-- `n`: FlaskPartialInstantRecovery3
-- `cat`: pob_mod_flask
-- `src`: pob_data_poe2/ModFlask.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
+- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"FlaskPartialInstantRecovery3","n":"FlaskPartialInstantRecovery3","cat":"pob_mod_flask","src":"pob_data_poe2/ModFlask.json","level":46}
+{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. ForetoldProliferation
+### 104. Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
 
-- Match score: `35`
-- `k`: ForetoldProliferation
-- `n`: ForetoldProliferation
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
+- `n`: Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ForetoldProliferation","n":"ForetoldProliferation","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","n":"Life Recovery from [Flask|Flasks] also applies to [EnergyShield|Energy Shield] during Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
+### 105. Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
 
-- Match score: `35`
-- `k`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
-- `n`: GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
+- `n`: Life Recovery from [Flask|Flasks] also applies to Energy Shield
+30% less Life Recovery from [Flask|Flasks]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","n":"GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","n":"Life Recovery from [Flask|Flasks] also applies to Energy Shield\n30% less Life Recovery from [Flask|Flasks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
+### 106. Life Recovery from [Flask|Flasks] can [Overflow|Overflow] Maximum Life
 
-- Match score: `35`
-- `k`: GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
-- `n`: GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Recovery from [Flask|Flasks] can [Overflow|Overflow] Maximum Life
+- `n`: Life Recovery from [Flask|Flasks] can [Overflow|Overflow] Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted","n":"GenesisTreeRingDamageTakenFromManaBeforeLifeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Recovery from [Flask|Flasks] can [Overflow|Overflow] Maximum Life","n":"Life Recovery from [Flask|Flasks] can [Overflow|Overflow] Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. GenesisTreeRingMinionAilmentMagnitudeCrafted
+### 107. Life Recovery from Regeneration is not applied
 
-- Match score: `35`
-- `k`: GenesisTreeRingMinionAilmentMagnitudeCrafted
-- `n`: GenesisTreeRingMinionAilmentMagnitudeCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Recovery from Regeneration is not applied
+- `n`: Life Recovery from Regeneration is not applied
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMinionAilmentMagnitudeCrafted","n":"GenesisTreeRingMinionAilmentMagnitudeCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Recovery from Regeneration is not applied","n":"Life Recovery from Regeneration is not applied","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. GenesisTreeRingMinionArmourBreakCrafted
+### 108. Life Regeneration also Recovers [EnergyShield|Energy Shield]
 
-- Match score: `35`
-- `k`: GenesisTreeRingMinionArmourBreakCrafted
-- `n`: GenesisTreeRingMinionArmourBreakCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Regeneration also Recovers [EnergyShield|Energy Shield]
+- `n`: Life Regeneration also Recovers [EnergyShield|Energy Shield]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMinionArmourBreakCrafted","n":"GenesisTreeRingMinionArmourBreakCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Regeneration also Recovers [EnergyShield|Energy Shield]","n":"Life Regeneration also Recovers [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. GenesisTreeRingMinionCooldownRecoveryCrafted
+### 109. Life Regeneration can [Overflow|Overflow] Maximum Life
 
-- Match score: `35`
-- `k`: GenesisTreeRingMinionCooldownRecoveryCrafted
-- `n`: GenesisTreeRingMinionCooldownRecoveryCrafted
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Regeneration can [Overflow|Overflow] Maximum Life
+- `n`: Life Regeneration can [Overflow|Overflow] Maximum Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GenesisTreeRingMinionCooldownRecoveryCrafted","n":"GenesisTreeRingMinionCooldownRecoveryCrafted","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Regeneration can [Overflow|Overflow] Maximum Life","n":"Life Regeneration can [Overflow|Overflow] Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. GreaterEssenceLife
+### 110. Life Regeneration is applied to [EnergyShield|Energy Shield] instead
 
-- Match score: `35`
-- `k`: GreaterEssenceLife
-- `n`: GreaterEssenceLife
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Life Regeneration is applied to [EnergyShield|Energy Shield] instead
+- `n`: Life Regeneration is applied to [EnergyShield|Energy Shield] instead
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"GreaterEssenceLife","n":"GreaterEssenceLife","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Life Regeneration is applied to [EnergyShield|Energy Shield] instead","n":"Life Regeneration is applied to [EnergyShield|Energy Shield] instead","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. Guard
+### 111. Lose {0}% of maximum Life when you [Block]
 
-- Match score: `35`
-- `k`: Guard
-- `n`: Guard
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Lose {0}% of maximum Life when you [Block]
+- `n`: Lose {0}% of maximum Life when you [Block]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"Guard","n":"Guard","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Lose {0}% of maximum Life when you [Block]","n":"Lose {0}% of maximum Life when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. HeavyStun
+### 112. Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
 
-- Match score: `35`
-- `k`: HeavyStun
-- `n`: HeavyStun
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
+- `n`: Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"HeavyStun","n":"HeavyStun","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills","n":"Lose {0}% of maximum Life, Mana, and [EnergyShield|Energy Shield] when you use Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. HeavyStunPlayer
+### 113. Magic Monsters in this Area Regenerate {0}% of maximum Life per second
 
-- Match score: `35`
-- `k`: HeavyStunPlayer
-- `n`: HeavyStunPlayer
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Magic Monsters in this Area Regenerate {0}% of maximum Life per second
+- `n`: Magic Monsters in this Area Regenerate {0}% of maximum Life per second
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"HeavyStunPlayer","n":"HeavyStunPlayer","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Magic Monsters in this Area Regenerate {0}% of maximum Life per second","n":"Magic Monsters in this Area Regenerate {0}% of maximum Life per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. HiddenMaps
+### 114. Map Bosses are accompanied by Bodyguards
 
-- Match score: `35`
-- `k`: HiddenMaps
-- `n`: HiddenMaps
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses are accompanied by Bodyguards
+- `n`: Map Bosses are accompanied by Bodyguards
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"HiddenMaps","n":"HiddenMaps","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses are accompanied by Bodyguards","n":"Map Bosses are accompanied by Bodyguards","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. HonourResistance
+### 115. Map Bosses have {0}% chance to be accompanied by two Rogue Exile Bodyguards
 
-- Match score: `35`
-- `k`: HonourResistance
-- `n`: HonourResistance
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses have {0}% chance to be accompanied by two Rogue Exile Bodyguards
+- `n`: Map Bosses have {0}% chance to be accompanied by two Rogue Exile Bodyguards
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"HonourResistance","n":"HonourResistance","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses have {0}% chance to be accompanied by two Rogue Exile Bodyguards","n":"Map Bosses have {0}% chance to be accompanied by two Rogue Exile Bodyguards","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. IgnoreResistances
+### 116. Map Bosses have {0}% increased Life
 
-- Match score: `35`
-- `k`: IgnoreResistances
-- `n`: IgnoreResistances
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses have {0}% increased Life
+- `n`: Map Bosses have {0}% increased Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"IgnoreResistances","n":"IgnoreResistances","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses have {0}% increased Life","n":"Map Bosses have {0}% increased Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. InvadedCityMap
+### 117. Map Bosses have {0}% less Life
 
-- Match score: `35`
-- `k`: InvadedCityMap
-- `n`: InvadedCityMap
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses have {0}% less Life
+- `n`: Map Bosses have {0}% less Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"InvadedCityMap","n":"InvadedCityMap","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses have {0}% less Life","n":"Map Bosses have {0}% less Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. ItemArmour
+### 118. Map Bosses have {0}% more Life
 
-- Match score: `35`
-- `k`: ItemArmour
-- `n`: ItemArmour
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses have {0}% more Life
+- `n`: Map Bosses have {0}% more Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ItemArmour","n":"ItemArmour","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses have {0}% more Life","n":"Map Bosses have {0}% more Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 119. ItemEvasion
+### 119. Map Bosses have {0}% reduced Life
 
-- Match score: `35`
-- `k`: ItemEvasion
-- `n`: ItemEvasion
-- `cat`: repoe_keywords
-- `src`: repoe_poe2/keywords.json
+- Match score: `105`
+- `k`: Map Bosses have {0}% reduced Life
+- `n`: Map Bosses have {0}% reduced Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"ItemEvasion","n":"ItemEvasion","cat":"repoe_keywords","src":"repoe_poe2/keywords.json"}
+{"k":"Map Bosses have {0}% reduced Life","n":"Map Bosses have {0}% reduced Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 120. JewelAilmentChance
+### 120. Minions Recover {0}% of their maximum Life when they Block
 
-- Match score: `35`
-- `k`: JewelAilmentChance
-- `n`: JewelAilmentChance
-- `cat`: pob_mod_jewel
-- `src`: pob_data_poe2/ModJewel.json
+- Match score: `105`
+- `k`: Minions Recover {0}% of their maximum Life when they Block
+- `n`: Minions Recover {0}% of their maximum Life when they Block
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
 
 ```json
-{"k":"JewelAilmentChance","n":"JewelAilmentChance","cat":"pob_mod_jewel","src":"pob_data_poe2/ModJewel.json","level":1}
+{"k":"Minions Recover {0}% of their maximum Life when they Block","n":"Minions Recover {0}% of their maximum Life when they Block","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary
