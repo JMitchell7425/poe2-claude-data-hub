@@ -1,6 +1,6 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-20T15:41:12+00:00`
+- Generated UTC: `2026-12-21T19:48:14+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
@@ -23,17 +23,17 @@
 | OK | `sources/repoe_poe2/characters.json` | 12 | 6,985 | https://repoe-fork.github.io/poe2/characters.json |
 | OK | `sources/repoe_poe2/ascendancies.json` | 37 | 7,438,663 | https://repoe-fork.github.io/poe2/ascendancies.json |
 | OK | `sources/repoe_poe2/uniques.json` | 517 | 197,402 | https://repoe-fork.github.io/poe2/uniques.json |
-| OK | `sources/repoe_poe2/stats_by_file.json` | 0 | 2 | https://repoe-fork.github.io/poe2/stats_by_file.json |
+| OK | `sources/repoe_poe2/stats_by_file.json` | 28,255 | 15,701,564 | https://repoe-fork.github.io/poe2/stats_by_file.json |
 | OK | `sources/repoe_poe2/stat_value_handlers.json` | 93 | 432,035 | https://repoe-fork.github.io/poe2/stat_value_handlers.json |
-| OK | `sources/pob_data_poe2/Gems.json` | 1,243 | 732,549 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
+| OK | `sources/pob_data_poe2/Gems.json` | 1,244 | 733,207 | https://repoe-fork.github.io/pob-data/poe2/Gems.json |
 | OK | `sources/pob_data_poe2/ModItem.json` | 2,672 | 1,211,379 | https://repoe-fork.github.io/pob-data/poe2/ModItem.json |
-| OK | `sources/pob_data_poe2/ModRunes.json` | 318 | 361,673 | https://repoe-fork.github.io/pob-data/poe2/ModRunes.json |
+| OK | `sources/pob_data_poe2/ModRunes.json` | 318 | 361,674 | https://repoe-fork.github.io/pob-data/poe2/ModRunes.json |
 | OK | `sources/pob_data_poe2/ModJewel.json` | 398 | 174,194 | https://repoe-fork.github.io/pob-data/poe2/ModJewel.json |
 | OK | `sources/pob_data_poe2/ModCharm.json` | 51 | 19,122 | https://repoe-fork.github.io/pob-data/poe2/ModCharm.json |
 | OK | `sources/pob_data_poe2/ModFlask.json` | 78 | 33,441 | https://repoe-fork.github.io/pob-data/poe2/ModFlask.json |
-| OK | `sources/pob_data_poe2/QueryMods.json` | 8 | 834,957 | https://repoe-fork.github.io/pob-data/poe2/QueryMods.json |
+| OK | `sources/pob_data_poe2/QueryMods.json` | 9 | 886,720 | https://repoe-fork.github.io/pob-data/poe2/QueryMods.json |
 | OK | `sources/pob_data_poe2/SkillStatMap.json` | 973 | 196,804 | https://repoe-fork.github.io/pob-data/poe2/SkillStatMap.json |
-| OK | `sources/pob_data_poe2/TradeSiteStats.json` | 10 | 1,279,802 | https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json |
+| OK | `sources/pob_data_poe2/TradeSiteStats.json` | 10 | 1,296,136 | https://repoe-fork.github.io/pob-data/poe2/TradeSiteStats.json |
 | OK | `sources/pob_data_poe2/Costs.json` | 19 | 2,437 | https://repoe-fork.github.io/pob-data/poe2/Costs.json |
 | OK | `sources/pob_data_poe2/Misc.json` | 23 | 26,855 | https://repoe-fork.github.io/pob-data/poe2/Misc.json |
 | OK | `sources/pob_data_poe2/Minions.json` | 32 | 36,250 | https://repoe-fork.github.io/pob-data/poe2/Minions.json |
@@ -43,11 +43,11 @@
 | Index | Records | Size | Recommended for Claude Project Knowledge? |
 |---|---:|---:|---|
 | `CLAUDE_DATA_HUB_INSTRUCTIONS.md` | 1 | 951 | YES |
-| `gem_index.json` | 14,076 | 2,682,790 | YES |
+| `gem_index.json` | 14,077 | 2,683,063 | YES |
 | `item_base_index.json` | 8,773 | 1,841,344 | YES |
 | `manifest_summary.md` | 1 | 5,588 | YES |
-| `misc_index.json` | 1,935 | 235,758 | OPTIONAL |
-| `mod_index.json` | 21,473 | 5,989,928 | YES, if size allows |
+| `misc_index.json` | 30,190 | 6,060,282 | OPTIONAL |
+| `mod_index.json` | 21,474 | 5,990,044 | YES, if size allows |
 | `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
 | `passive_tree_full_compact.json` | 5,593 | 763,637 | ONLY when exact small-node routing is needed |
 | `passive_tree_key_nodes.json` | 5,427 | 755,937 | YES |

@@ -86,7 +86,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6664],
+      "statOrder":[6667],
       "tradeHashes":{
         "1797890657":["When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"]
       },
@@ -97,7 +97,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6664],
+      "statOrder":[6667],
       "tradeHashes":{
         "1797890657":["When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"]
       },
@@ -108,7 +108,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6664],
+      "statOrder":[6667],
       "tradeHashes":{
         "1797890657":["When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"]
       },
@@ -125,7 +125,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[4723],
+      "statOrder":[4724],
       "tradeHashes":{
         "1197632982":["+2 to Armour per 1 Spirit"]
       },
@@ -140,7 +140,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[9730,9730.1],
+      "statOrder":[9735,9735.1],
       "tradeHashes":{
         "2703838669":["1% increased Movement Speed per 15 Spirit, up to a maximum of 40%","Other Modifiers to Movement Speed except for Sprinting do not apply"]
       },
@@ -156,7 +156,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10316],
+      "statOrder":[10322],
       "tradeHashes":{
         "594547430":["Remove a Damaging Ailment when you use a Command Skill"]
       },
@@ -177,7 +177,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[7177],
+      "statOrder":[7181],
       "tradeHashes":{
         "3444646646":["Gain 2 Druidic Prowess when you Heavy Stun a Rare or Unique Enemy"]
       },
@@ -188,7 +188,7 @@
   "Ancient Rune of Blades":{
     "sword":{
       "bonded":{
-        "statOrder":[10812],
+        "statOrder":[10818],
         "1":"Sword Skills used from Ready Stance have 10% chance to be Echoed"
       },
       "canSocketInChakraSlots":true,
@@ -198,7 +198,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[9737],
+      "statOrder":[9742],
       "tradeHashes":{
         "227374493":["20% reduced Movement Speed Penalty while Readied"]
       },
@@ -209,7 +209,7 @@
   "Ancient Rune of Control":{
     "quarterstaff":{
       "bonded":{
-        "statOrder":[6329],
+        "statOrder":[6332],
         "1":"30% increased Damage against Immobilised Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -219,7 +219,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[7713],
+      "statOrder":[7717],
       "tradeHashes":{
         "330530785":["50% increased Immobilisation Buildup"]
       },
@@ -230,7 +230,7 @@
   "Ancient Rune of Decay":{
     "wand":{
       "bonded":{
-        "statOrder":[6476],
+        "statOrder":[6479],
         "1":"15% increased Decay inflicted"
       },
       "canSocketInChakraSlots":true,
@@ -240,7 +240,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[11154],
+      "statOrder":[11160],
       "tradeHashes":{
         "3973629633":["25% increased Withered Magnitude"]
       },
@@ -251,7 +251,7 @@
   "Ancient Rune of Detonation":{
     "crossbow":{
       "bonded":{
-        "statOrder":[10298],
+        "statOrder":[10304],
         "1":"40% increased Crossbow Reload speed"
       },
       "canSocketInChakraSlots":true,
@@ -261,7 +261,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[7443],
+      "statOrder":[7447],
       "tradeHashes":{
         "538981065":["Grenades have 10% chance to activate a second time"]
       },
@@ -272,7 +272,7 @@
   "Ancient Rune of Discovery":{
     "staff":{
       "bonded":{
-        "statOrder":[9453],
+        "statOrder":[9458],
         "1":"+1 to maximum number of Elemental Infusions"
       },
       "canSocketInChakraSlots":true,
@@ -282,7 +282,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[5737],
+      "statOrder":[5739],
       "tradeHashes":{
         "2328443419":["30% chance to create an additional Remnant"]
       },
@@ -303,7 +303,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[9894],
+      "statOrder":[9899],
       "tradeHashes":{
         "818877178":["30% increased Parried Debuff Magnitude"]
       },
@@ -322,7 +322,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[9894],
+      "statOrder":[9899],
       "tradeHashes":{
         "818877178":["30% increased Parried Debuff Magnitude"]
       },
@@ -343,7 +343,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[10805],
+      "statOrder":[10811],
       "tradeHashes":{
         "2158964500":["30% Surpassing chance to extract an additional Impale"]
       },
@@ -364,7 +364,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[10919],
+      "statOrder":[10925],
       "tradeHashes":{
         "138409382":["Traps have 15% Surpassing Chance to Rearm"]
       },
@@ -385,7 +385,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[5848],
+      "statOrder":[5850],
       "tradeHashes":{
         "1555237944":["30% chance when you gain a Charge to gain an additional Charge"]
       },
@@ -406,7 +406,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[4899],
+      "statOrder":[4901],
       "tradeHashes":{
         "3203854378":["8% increased Attack Speed if you have Blocked Recently"]
       },
@@ -425,7 +425,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[4899],
+      "statOrder":[4901],
       "tradeHashes":{
         "3203854378":["8% increased Attack Speed if you have Blocked Recently"]
       },
@@ -444,7 +444,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[4899],
+      "statOrder":[4901],
       "tradeHashes":{
         "3203854378":["8% increased Attack Speed if you have Blocked Recently"]
       },
@@ -463,7 +463,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[4899],
+      "statOrder":[4901],
       "tradeHashes":{
         "3203854378":["8% increased Attack Speed if you have Blocked Recently"]
       },
@@ -505,7 +505,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[5843],
+      "statOrder":[5845],
       "tradeHashes":{
         "2463230181":["Bow Attacks have +50% Surpassing chance to fire an additional Projectile"]
       },
@@ -516,7 +516,7 @@
   "Ancient Rune of Witchcraft":{
     "focus":{
       "bonded":{
-        "statOrder":[6283],
+        "statOrder":[6286],
         "1":"15% faster Curse Activation"
       },
       "canSocketInChakraSlots":true,
@@ -547,7 +547,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[9578],
+      "statOrder":[9583],
       "tradeHashes":{
         "3091578504":["Minions have 8% increased Attack and Cast Speed"]
       },
@@ -558,7 +558,7 @@
   "Ancient Rune of the Titan":{
     "two hand mace":{
       "bonded":{
-        "statOrder":[4818],
+        "statOrder":[4820],
         "1":"15% increased Area of Effect for Attacks"
       },
       "canSocketInChakraSlots":true,
@@ -568,7 +568,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[11232],
+      "statOrder":[11238],
       "tradeHashes":{
         "2045949233":["10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"]
       },
@@ -625,7 +625,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6872],
+      "statOrder":[6876],
       "tradeHashes":{
         "3174700878":["40% increased Energy Shield from Equipped Focus"]
       },
@@ -639,7 +639,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9441],
+      "statOrder":[9446],
       "tradeHashes":{
         "1195319608":["30% increased Energy Shield from Equipped Body Armour"]
       },
@@ -656,7 +656,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10512,11253],
+      "statOrder":[10518,11259],
       "tradeHashes":{
         "2139847597":["Corrupting will always result in change"],
         "2203195791":["1% increased Skill Speed for each Corrupted Item Equipped"]
@@ -675,7 +675,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10676,11253],
+      "statOrder":[10682,11259],
       "tradeHashes":{
         "2139847597":["Corrupting will always result in change"],
         "2247017114":["1% increased Spirit for each Corrupted Item Equipped"]
@@ -694,7 +694,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5000,11253],
+      "statOrder":[5002,11259],
       "tradeHashes":{
         "138373935":["+2% to Chaos Resistance for each Corrupted Item Equipped"],
         "2139847597":["Corrupting will always result in change"]
@@ -713,7 +713,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[3107,11253],
+      "statOrder":[3107,11259],
       "tradeHashes":{
         "2139847597":["Corrupting will always result in change"],
         "4169430079":["1% increased Maximum Life for each Corrupted Item Equipped"]
@@ -726,7 +726,7 @@
   "Bear Idol":{
     "helmet":{
       "bonded":{
-        "statOrder":[10338],
+        "statOrder":[10344],
         "1":"12% increased Reservation Efficiency of Companion Skills"
       },
       "canSocketInCorruptedSanctified":true,
@@ -743,7 +743,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[4846],
+        "statOrder":[4848],
         "1":"40% increased Attack Damage while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -768,7 +768,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6658],
+      "statOrder":[6661],
       "tradeHashes":{
         "1624833382":["Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers"]
       },
@@ -783,7 +783,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6658],
+      "statOrder":[6661],
       "tradeHashes":{
         "1624833382":["Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers"]
       },
@@ -802,7 +802,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[7367],
+      "statOrder":[7371],
       "tradeHashes":{
         "2709367754":["Gain 1 Rage on Melee Hit"]
       },
@@ -811,7 +811,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[8039],
+        "statOrder":[8044],
         "1":"25% increased Life Regeneration rate while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -911,7 +911,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6659],
+      "statOrder":[6662],
       "tradeHashes":{
         "2390027291":["When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers"]
       },
@@ -926,7 +926,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6659],
+      "statOrder":[6662],
       "tradeHashes":{
         "2390027291":["When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers"]
       },
@@ -941,7 +941,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[6660],
+      "statOrder":[6663],
       "tradeHashes":{
         "1933674044":["Destroys all Augment Sockets on the item to create a Jewel Socket"]
       },
@@ -952,7 +952,7 @@
   "Carved Cunning":{
     "body armour":{
       "bonded":{
-        "statOrder":[6500],
+        "statOrder":[6503],
         "1":"8% increased Deflection Rating"
       },
       "canSocketInCorruptedSanctified":true,
@@ -962,7 +962,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[5008,5008.1],
+      "statOrder":[5010,5010.1],
       "tradeHashes":{
         "967155385":["Prevent +5% of Damage from Deflected Hits if you've","Deflected no Hits Recently"]
       },
@@ -972,7 +972,7 @@
     },
     "boots":{
       "bonded":{
-        "statOrder":[5570],
+        "statOrder":[5572],
         "1":"Buffs on you expire 10% slower"
       },
       "canSocketInCorruptedSanctified":true,
@@ -982,7 +982,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7312],
+      "statOrder":[7316],
       "tradeHashes":{
         "1811977226":["Gain Onslaught for 4 seconds when your Marks Activate"]
       },
@@ -1001,7 +1001,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[5639],
+      "statOrder":[5641],
       "tradeHashes":{
         "4111745607":["Enemies which are on Full Life cannot Evade your Hits"]
       },
@@ -1022,7 +1022,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[5093],
+      "statOrder":[5095],
       "tradeHashes":{
         "1073847159":["+3 to Spirit per Idol socketed in your Equipment"]
       },
@@ -1041,7 +1041,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10692],
+      "statOrder":[10698],
       "tradeHashes":{
         "3639405795":["1% increased Movement Speed while Sprinting per Persistent Minion"]
       },
@@ -1050,7 +1050,7 @@
     },
     "gloves":{
       "bonded":{
-        "statOrder":[6062],
+        "statOrder":[6064],
         "1":"Companions deal 30% increased Damage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1060,7 +1060,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6072],
+      "statOrder":[6074],
       "tradeHashes":{
         "226999623":["Companions gain Onslaught for 4 seconds on Hitting your Marked targets"]
       },
@@ -1109,7 +1109,7 @@
     },
     "helmet":{
       "bonded":{
-        "statOrder":[5570],
+        "statOrder":[5572],
         "1":"Buffs on you expire 10% slower"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1119,7 +1119,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7287],
+      "statOrder":[7291],
       "tradeHashes":{
         "3863682550":["Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit"]
       },
@@ -1130,7 +1130,7 @@
   "Carved Tenacity":{
     "boots":{
       "bonded":{
-        "statOrder":[10691],
+        "statOrder":[10697],
         "1":"8% increased Movement Speed while Sprinting"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1140,7 +1140,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10554],
+      "statOrder":[10560],
       "tradeHashes":{
         "3128773415":["Your speed is unaffected by Slows while Sprinting"]
       },
@@ -1159,7 +1159,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6173],
+      "statOrder":[6176],
       "tradeHashes":{
         "3370077792":["Enemies you Critically Hit get 100% reduced Life Regeneration Rate for 4 seconds"]
       },
@@ -1168,7 +1168,7 @@
     },
     "helmet":{
       "bonded":{
-        "statOrder":[5253],
+        "statOrder":[5255],
         "1":"20% increased Blind Effect"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1178,7 +1178,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6831],
+      "statOrder":[6835],
       "tradeHashes":{
         "25786091":["Enemies have no Critical Damage Bonus for 4 seconds after you Blind them"]
       },
@@ -1189,7 +1189,7 @@
   "Cat Idol":{
     "gloves":{
       "bonded":{
-        "statOrder":[5940],
+        "statOrder":[5942],
         "1":"30% increased Charm Charges gained"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1206,7 +1206,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6187],
+        "statOrder":[6190],
         "1":"25% increased Critical Hit Chance while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -1225,7 +1225,7 @@
   "Charging Rune":{
     "armour":{
       "bonded":{
-        "statOrder":[5103],
+        "statOrder":[5105],
         "1":"Regenerate 15 Runic Ward per second"
       },
       "canSocketInChakraSlots":true,
@@ -1234,7 +1234,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[11110],
+      "statOrder":[11116],
       "tradeHashes":{
         "2392260628":["12% increased Runic Ward Regeneration Rate"]
       },
@@ -1250,7 +1250,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10072],
+      "statOrder":[10078],
       "tradeHashes":{
         "4081947835":["Projectiles have 20% chance to Chain an additional time from terrain"]
       },
@@ -1283,7 +1283,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10247],
+      "statOrder":[10253],
       "tradeHashes":{
         "1937310173":["You Recoup 50% of Damage taken by your Offerings as Life"]
       },
@@ -1298,7 +1298,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10362],
+      "statOrder":[10368],
       "tradeHashes":{
         "1585886916":["Sacrifice 10% of maximum Life to gain that much Guard when you Dodge Roll"]
       },
@@ -1313,7 +1313,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10356],
+      "statOrder":[10362],
       "tradeHashes":{
         "1480688478":["One of your Persistent Minions revives when an Offering expires"]
       },
@@ -1345,7 +1345,7 @@
   "Courtesan Mannan's Rune of Cruelty":{
     "gloves":{
       "bonded":{
-        "statOrder":[6440],
+        "statOrder":[6443],
         "1":"15% increased Duration of Damaging Ailments on Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -1355,7 +1355,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6444],
+      "statOrder":[6447],
       "tradeHashes":{
         "1381474422":["20% increased Magnitude of Damaging Ailments you inflict"]
       },
@@ -1484,7 +1484,7 @@
   "Emergent Instinct":{
     "body armour":{
       "bonded":{
-        "statOrder":[10863],
+        "statOrder":[10869],
         "1":"30% increased Thorns damage"
       },
       "canSocketInChakraSlots":true,
@@ -1495,7 +1495,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10862],
+      "statOrder":[10868],
       "tradeHashes":{
         "1871622140":["Thorns Damage is Lucky against targets with Fully Broken Armour"]
       },
@@ -1515,7 +1515,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[8019],
+      "statOrder":[8024],
       "tradeHashes":{
         "445996047":["Regenerate 5% of maximum Life per Second if you have used a Command Skill Recently"]
       },
@@ -1524,7 +1524,7 @@
     },
     "helmet":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -1535,7 +1535,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7733],
+      "statOrder":[7737],
       "tradeHashes":{
         "2889034188":["Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits"]
       },
@@ -1566,7 +1566,7 @@
     },
     "boots":{
       "bonded":{
-        "statOrder":[5102],
+        "statOrder":[5104],
         "1":"15% increased Runic Ward Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -1577,7 +1577,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[11112],
+      "statOrder":[11118],
       "tradeHashes":{
         "2441825294":["50% increased Runic Ward Regeneration Rate while Sprinting"]
       },
@@ -1609,7 +1609,7 @@
   "Emergent Protection":{
     "boots":{
       "bonded":{
-        "statOrder":[7457],
+        "statOrder":[7461],
         "1":"20% increased Guard gained"
       },
       "canSocketInChakraSlots":true,
@@ -1620,7 +1620,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7288],
+      "statOrder":[7292],
       "tradeHashes":{
         "293832783":["When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds"]
       },
@@ -1640,7 +1640,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[4981],
+      "statOrder":[4983],
       "tradeHashes":{
         "119336587":["Banners also grant 2% of Life Regenerated per second to affected targets"]
       },
@@ -1660,7 +1660,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7262],
+      "statOrder":[7266],
       "tradeHashes":{
         "901336307":["Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds"]
       },
@@ -1682,7 +1682,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7298,7298.1],
+      "statOrder":[7302,7302.1],
       "tradeHashes":{
         "2444976134":["Gain Maximum Energy Shield equal to 50% of total","Strength Requirements of Equipped Armour Items"]
       },
@@ -1692,7 +1692,7 @@
     },
     "boots":{
       "bonded":{
-        "statOrder":[6087],
+        "statOrder":[6089],
         "1":"20% increased Effect of Consecrated Ground you create"
       },
       "canSocketInChakraSlots":true,
@@ -1703,7 +1703,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[10400],
+      "statOrder":[10406],
       "tradeHashes":{
         "1800433827":["Hits against you have no Critical Damage Bonus while on Consecrated Ground"]
       },
@@ -1723,7 +1723,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7194],
+      "statOrder":[7198],
       "tradeHashes":{
         "2785209416":["+1 to maximum Life per 8 Armour on Equipped Helmet"]
       },
@@ -1739,7 +1739,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10205],
+      "statOrder":[10211],
       "tradeHashes":{
         "2363593824":["15% increased speed of Recoup Effects"]
       },
@@ -1764,7 +1764,7 @@
   "Farrul's Rune of Grace":{
     "boots":{
       "bonded":{
-        "statOrder":[5007],
+        "statOrder":[5009],
         "1":"Prevent +3% of Damage from Deflected Hits"
       },
       "canSocketInChakraSlots":true,
@@ -1774,7 +1774,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6502],
+      "statOrder":[6505],
       "tradeHashes":{
         "1382805233":["8% increased Deflection Rating while moving"]
       },
@@ -1816,7 +1816,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[4842],
+      "statOrder":[4844],
       "tradeHashes":{
         "2077615515":["50% increased Attack Damage against Rare or Unique Enemies"]
       },
@@ -1896,7 +1896,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11154],
+      "statOrder":[11160],
       "tradeHashes":{
         "3973629633":["20% increased Withered Magnitude"]
       },
@@ -1907,7 +1907,7 @@
   "Fenumus' Rune of Spinning":{
     "gloves":{
       "bonded":{
-        "statOrder":[5055],
+        "statOrder":[5057],
         "1":"20% increased Mana Cost Efficiency while on Low Mana"
       },
       "canSocketInChakraSlots":true,
@@ -1937,7 +1937,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[8362],
+      "statOrder":[8367],
       "tradeHashes":{
         "3177172878":["Other Idols socketed in this item gain the benefits of their Bonded modifiers"],
         "3843204282":[""]
@@ -2199,7 +2199,7 @@
   "Greater Charging Rune":{
     "armour":{
       "bonded":{
-        "statOrder":[5103],
+        "statOrder":[5105],
         "1":"Regenerate 20 Runic Ward per second"
       },
       "canSocketInChakraSlots":true,
@@ -2208,7 +2208,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":30,
       "localMod":false,
-      "statOrder":[11110],
+      "statOrder":[11116],
       "tradeHashes":{
         "2392260628":["16% increased Runic Ward Regeneration Rate"]
       },
@@ -2388,7 +2388,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -2406,7 +2406,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -2424,7 +2424,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5081],
+        "statOrder":[5083],
         "1":"12% of Skill Mana Costs Converted to Life Costs"
       },
       "canSocketInChakraSlots":true,
@@ -2462,7 +2462,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -2479,7 +2479,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -2838,7 +2838,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6475],
+      "statOrder":[6478],
       "tradeHashes":{
         "1238227257":["Debuffs on you expire 8% faster"]
       },
@@ -2847,7 +2847,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[10339],
+        "statOrder":[10345],
         "1":"15% increased Reservation Efficiency of Herald Skills"
       },
       "canSocketInChakraSlots":true,
@@ -2876,7 +2876,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[9654],
+      "statOrder":[9659],
       "tradeHashes":{
         "889552744":["Minions take 10% of Physical Damage as Lightning Damage"]
       },
@@ -2894,7 +2894,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[9653],
+      "statOrder":[9658],
       "tradeHashes":{
         "1433756169":["Minions Gain 10% of their Physical Damage as Extra Lightning Damage"]
       },
@@ -2914,7 +2914,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[10450],
+      "statOrder":[10456],
       "tradeHashes":{
         "3801067695":["10% reduced effect of Shock on you"]
       },
@@ -2923,7 +2923,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[6989],
+        "statOrder":[6993],
         "1":"20% increased Exposure Effect"
       },
       "canSocketInChakraSlots":true,
@@ -2932,7 +2932,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8287],
+      "statOrder":[8292],
       "tradeHashes":{
         "3678845069":["Attacks with this Weapon have 10% chance to inflict Exposure"]
       },
@@ -2943,7 +2943,7 @@
   "Greater Rune of Tithing":{
     "armour":{
       "bonded":{
-        "statOrder":[10863],
+        "statOrder":[10869],
         "1":"15% increased Thorns damage"
       },
       "canSocketInChakraSlots":true,
@@ -2952,7 +2952,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[10869],
+      "statOrder":[10875],
       "tradeHashes":{
         "757050353":["1 to 100 Lightning Thorns damage"]
       },
@@ -2961,7 +2961,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[7907],
+        "statOrder":[7912],
         "1":"Invocated Spells have 25% chance to consume half as much Energy"
       },
       "canSocketInChakraSlots":true,
@@ -2970,7 +2970,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6861],
+      "statOrder":[6865],
       "tradeHashes":{
         "4236566306":["Meta Skills gain 10% increased Energy"]
       },
@@ -2991,7 +2991,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":30,
       "localMod":false,
-      "statOrder":[10733],
+      "statOrder":[10739],
       "tradeHashes":{
         "183811881":["+110 to Stun and Ailment Threshold"]
       },
@@ -3000,7 +3000,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -3018,7 +3018,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -3036,7 +3036,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[6329],
+        "statOrder":[6332],
         "1":"40% increased Damage against Immobilised Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -3075,7 +3075,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -3093,7 +3093,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -3111,7 +3111,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -3136,7 +3136,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":30,
       "localMod":false,
-      "statOrder":[10870],
+      "statOrder":[10876],
       "tradeHashes":{
         "2881298780":["31 to 52 Physical Thorns damage"]
       },
@@ -3171,7 +3171,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":30,
       "localMod":false,
-      "statOrder":[7100],
+      "statOrder":[7104],
       "tradeHashes":{
         "2310741722":["16% increased Life and Mana Recovery from Flasks"]
       },
@@ -3216,7 +3216,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[4789],
+        "statOrder":[4791],
         "1":"Attacks have +1% to Critical Hit Chance"
       },
       "canSocketInChakraSlots":true,
@@ -3260,7 +3260,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5849],
+      "statOrder":[5851],
       "tradeHashes":{
         "1228682002":["50% chance when you gain an Endurance Charge to gain an additional Endurance Charge"]
       },
@@ -3274,7 +3274,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5849],
+      "statOrder":[5851],
       "tradeHashes":{
         "1228682002":["50% chance when you gain an Endurance Charge to gain an additional Endurance Charge"]
       },
@@ -3288,7 +3288,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5849],
+      "statOrder":[5851],
       "tradeHashes":{
         "1228682002":["50% chance when you gain an Endurance Charge to gain an additional Endurance Charge"]
       },
@@ -3305,7 +3305,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[9968],
+      "statOrder":[9973],
       "tradeHashes":{
         "1374654984":["10% of Physical Damage prevented Recouped as Life"]
       },
@@ -3320,7 +3320,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7993,10691],
+      "statOrder":[7998,10697],
       "tradeHashes":{
         "3107707789":["25% increased Movement Speed while Sprinting"],
         "3473409233":["Lose 5% of maximum Life per second while Sprinting"]
@@ -3337,7 +3337,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7245],
+      "statOrder":[7249],
       "tradeHashes":{
         "3903510399":["Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds"]
       },
@@ -3358,7 +3358,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6500],
+      "statOrder":[6503],
       "tradeHashes":{
         "3040571529":["10% increased Deflection Rating"]
       },
@@ -3367,7 +3367,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[4891],
+        "statOrder":[4893],
         "1":"8% increased Attack Speed while your Companion is in your Presence"
       },
       "canSocketInChakraSlots":true,
@@ -3377,7 +3377,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6056],
+      "statOrder":[6058],
       "tradeHashes":{
         "666077204":["Companions have 12% increased Attack Speed"]
       },
@@ -3393,7 +3393,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[4970],
+      "statOrder":[4972],
       "tradeHashes":{
         "1947060170":["+40% of Armour also applies to Cold Damage"]
       },
@@ -3404,7 +3404,7 @@
   "Hedgewitch Assandra's Rune of Wisdom":{
     "staff":{
       "bonded":{
-        "statOrder":[4664],
+        "statOrder":[4665],
         "1":"Archon recovery period expires 30% faster"
       },
       "canSocketInChakraSlots":true,
@@ -3423,7 +3423,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[4664],
+        "statOrder":[4665],
         "1":"Archon recovery period expires 30% faster"
       },
       "canSocketInChakraSlots":true,
@@ -3453,7 +3453,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5851],
+      "statOrder":[5853],
       "tradeHashes":{
         "3537994888":["15% chance when you gain a Power Charge to gain an additional Power Charge"]
       },
@@ -3462,7 +3462,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6868],
+        "statOrder":[6872],
         "1":"40% increased maximum Energy Shield if you've consumed a Power Charge Recently"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3482,7 +3482,7 @@
   "Idol of Eeshta":{
     "helmet":{
       "bonded":{
-        "statOrder":[10340],
+        "statOrder":[10346],
         "1":"Meta Skills have 15% increased Reservation Efficiency"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3491,7 +3491,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5080],
+      "statOrder":[5082],
       "tradeHashes":{
         "263495202":["15% increased Cost Efficiency"]
       },
@@ -3500,7 +3500,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[8016],
+        "statOrder":[8021],
         "1":"8% increased Life Recovery Rate while your Companion is in your Presence"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3509,7 +3509,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[8570],
+      "statOrder":[8575],
       "tradeHashes":{
         "1779262102":["15% increased Mana Recovery rate while your Companion is in your Presence"]
       },
@@ -3538,7 +3538,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[5004],
+        "statOrder":[5006],
         "1":"Curse zones erupt after 20% reduced delay"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3558,7 +3558,7 @@
   "Idol of Eramir":{
     "body armour":{
       "bonded":{
-        "statOrder":[5973],
+        "statOrder":[5975],
         "1":"15% chance for Charms you use to not consume Charges"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3567,7 +3567,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5938],
+      "statOrder":[5940],
       "tradeHashes":{
         "2942439603":["Skills have 10% chance to not remove Charges but still count as consuming them"]
       },
@@ -3596,7 +3596,7 @@
   "Idol of Greust":{
     "buckler":{
       "bonded":{
-        "statOrder":[6323],
+        "statOrder":[6326],
         "1":"12% increased Damage for each type of Elemental Ailment on Enemy"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3614,7 +3614,7 @@
     },
     "crest shield":{
       "bonded":{
-        "statOrder":[6323],
+        "statOrder":[6326],
         "1":"12% increased Damage for each type of Elemental Ailment on Enemy"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3632,7 +3632,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[11202],
+        "statOrder":[11208],
         "1":"Recover 3% of maximum Life when one of your Minions is Revived"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3641,7 +3641,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6059],
+      "statOrder":[6061],
       "tradeHashes":{
         "2882351629":["Companions deal 10% more Damage for each different type of dead Companion you have"]
       },
@@ -3650,7 +3650,7 @@
     },
     "targe":{
       "bonded":{
-        "statOrder":[6323],
+        "statOrder":[6326],
         "1":"12% increased Damage for each type of Elemental Ailment on Enemy"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3668,7 +3668,7 @@
     },
     "tower shield":{
       "bonded":{
-        "statOrder":[6323],
+        "statOrder":[6326],
         "1":"12% increased Damage for each type of Elemental Ailment on Enemy"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3688,7 +3688,7 @@
   "Idol of Grold":{
     "boots":{
       "bonded":{
-        "statOrder":[7414],
+        "statOrder":[7418],
         "1":"30% increased Glory generation"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3697,7 +3697,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11101],
+      "statOrder":[11107],
       "tradeHashes":{
         "2663359259":["50% increased total Power counted by Warcries"]
       },
@@ -3706,7 +3706,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[10338],
+        "statOrder":[10344],
         "1":"15% increased Reservation Efficiency of Companion Skills"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3715,7 +3715,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6322],
+      "statOrder":[6325],
       "tradeHashes":{
         "3151560620":["15% increased Damage per each different Companion in your Presence"]
       },
@@ -3735,7 +3735,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5850],
+      "statOrder":[5852],
       "tradeHashes":{
         "2916861134":["15% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"]
       },
@@ -3744,7 +3744,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6938],
+        "statOrder":[6942],
         "1":"40% increased Evasion Rating if you've consumed a Frenzy Charge Recently"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3782,7 +3782,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[7100],
+        "statOrder":[7104],
         "1":"20% increased Life and Mana Recovery from Flasks"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3791,7 +3791,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7386],
+      "statOrder":[7390],
       "tradeHashes":{
         "731781020":["Flasks gain 0.3 charges per Second"]
       },
@@ -3811,7 +3811,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5849],
+      "statOrder":[5851],
       "tradeHashes":{
         "1228682002":["15% chance when you gain an Endurance Charge to gain an additional Endurance Charge"]
       },
@@ -3820,7 +3820,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[4712],
+        "statOrder":[4713],
         "1":"40% increased Armour if you've consumed an Endurance Charge Recently"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3840,7 +3840,7 @@
   "Idol of Ralakesh":{
     "helmet":{
       "bonded":{
-        "statOrder":[9664],
+        "statOrder":[9669],
         "1":"Minions Revive 8% faster"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3849,7 +3849,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10341],
+      "statOrder":[10347],
       "tradeHashes":{
         "1805633363":["8% increased Reservation Efficiency of Minion Skills"]
       },
@@ -3858,7 +3858,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6066],
+        "statOrder":[6068],
         "1":"Companions have 25% increased maximum Life"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3867,7 +3867,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7402],
+      "statOrder":[7406],
       "tradeHashes":{
         "2829985691":["40% increased Armour, Evasion and Energy Shield while your Companion is in your Presence"]
       },
@@ -3888,7 +3888,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5267],
+      "statOrder":[5269],
       "tradeHashes":{
         "2057883179":[""],
         "3087034595":["15% increased Block chance while your Companion is in your Presence"]
@@ -3907,7 +3907,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5267],
+      "statOrder":[5269],
       "tradeHashes":{
         "3087034595":["15% increased Block chance while your Companion is in your Presence"]
       },
@@ -3916,7 +3916,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6055],
+        "statOrder":[6057],
         "1":"Companions have 30% increased Area of Effect"
       },
       "canSocketInCorruptedSanctified":true,
@@ -3925,7 +3925,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6078],
+      "statOrder":[6080],
       "tradeHashes":{
         "2652394701":["Companions in your Presence gain 1 Rage on hit"]
       },
@@ -3943,7 +3943,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5267],
+      "statOrder":[5269],
       "tradeHashes":{
         "3087034595":["15% increased Block chance while your Companion is in your Presence"]
       },
@@ -3961,7 +3961,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5267],
+      "statOrder":[5269],
       "tradeHashes":{
         "3087034595":["15% increased Block chance while your Companion is in your Presence"]
       },
@@ -3972,7 +3972,7 @@
   "Idol of Sirrius":{
     "gloves":{
       "bonded":{
-        "statOrder":[5086],
+        "statOrder":[5088],
         "1":"20% reduced Slowing Potency of Debuffs on You"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4010,7 +4010,7 @@
   "Idol of Thruldana":{
     "sceptre":{
       "bonded":{
-        "statOrder":[11154],
+        "statOrder":[11160],
         "1":"15% increased Withered Magnitude"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4037,7 +4037,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[2639,9831],
+      "statOrder":[2639,9836],
       "tradeHashes":{
         "1755296234":["Targets can be affected by +1 of your Poisons at the same time"],
         "2907156609":["Poisons you inflict deal Damage 10% slower"]
@@ -4050,7 +4050,7 @@
   "Idol of Yeena":{
     "boots":{
       "bonded":{
-        "statOrder":[5691],
+        "statOrder":[5693],
         "1":"Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4059,7 +4059,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10013],
+      "statOrder":[10018],
       "tradeHashes":{
         "4065951768":["30% increased Skill Effect Duration for Plant Skills"]
       },
@@ -4068,7 +4068,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[10013],
+        "statOrder":[10018],
         "1":"30% increased Skill Effect Duration for Plant Skills"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4077,7 +4077,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5691],
+      "statOrder":[5693],
       "tradeHashes":{
         "2681952497":["Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time"]
       },
@@ -4109,7 +4109,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7906,10340],
+        "statOrder":[7911,10346],
         "1":"Invocated skills have 25% increased Maximum Energy",
         "2":"Meta Skills have 25% reduced Reservation Efficiency"
       },
@@ -4119,7 +4119,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[1641,6861],
+      "statOrder":[1641,6865],
       "tradeHashes":{
         "1416406066":["25% reduced Spirit"],
         "4236566306":["Meta Skills gain 40% increased Energy"]
@@ -4130,7 +4130,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7906,10340],
+        "statOrder":[7911,10346],
         "1":"Invocated skills have 25% increased Maximum Energy",
         "2":"Meta Skills have 25% reduced Reservation Efficiency"
       },
@@ -4140,7 +4140,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[1641,6861],
+      "statOrder":[1641,6865],
       "tradeHashes":{
         "1416406066":["25% reduced Spirit"],
         "4236566306":["Meta Skills gain 40% increased Energy"]
@@ -4151,7 +4151,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[7906,10340],
+        "statOrder":[7911,10346],
         "1":"Invocated skills have 25% increased Maximum Energy",
         "2":"Meta Skills have 25% reduced Reservation Efficiency"
       },
@@ -4161,7 +4161,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[1641,6861],
+      "statOrder":[1641,6865],
       "tradeHashes":{
         "1416406066":["25% reduced Spirit"],
         "4236566306":["Meta Skills gain 40% increased Energy"]
@@ -4174,7 +4174,7 @@
   "Idol of the Pharisee":{
     "sceptre":{
       "bonded":{
-        "statOrder":[4364,10341],
+        "statOrder":[4364,10347],
         "1":"Temporary Minion Skills have +2 to Limit of Minions summoned",
         "2":"25% reduced Reservation Efficiency of Minion Skills"
       },
@@ -4184,7 +4184,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5051,9601],
+      "statOrder":[5053,9606],
       "tradeHashes":{
         "553018427":["30% reduced Mana Cost Efficiency of Command Skills"],
         "3742865955":["Minions deal 60% increased Damage with Command Skills"]
@@ -4195,7 +4195,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[5049,10516],
+        "statOrder":[5051,10522],
         "1":"30% reduced Mana Cost Efficiency",
         "2":"12% increased Skill Speed while on Low Mana"
       },
@@ -4216,7 +4216,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[5049,10516],
+        "statOrder":[5051,10522],
         "1":"30% reduced Mana Cost Efficiency",
         "2":"12% increased Skill Speed while on Low Mana"
       },
@@ -4237,7 +4237,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5049,10516],
+        "statOrder":[5051,10522],
         "1":"30% reduced Mana Cost Efficiency",
         "2":"12% increased Skill Speed while on Low Mana"
       },
@@ -4260,7 +4260,7 @@
   "Idol of the Sycophant":{
     "sceptre":{
       "bonded":{
-        "statOrder":[4595,6075],
+        "statOrder":[4595,6077],
         "1":"Allies in your Presence Gain 20% of Damage as Extra Chaos Damage",
         "2":"Companions in your Presence have -20% to Chaos Resistance"
       },
@@ -4270,7 +4270,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6076,6081],
+      "statOrder":[6078,6083],
       "tradeHashes":{
         "1539508682":["Companions in your Presence have -20% to all Elemental Resistances"],
         "4200448078":["Companions in your Presence Gain 20% of Damage as Extra Damage of a random Element"]
@@ -4365,7 +4365,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -4383,7 +4383,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -4401,7 +4401,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5081],
+        "statOrder":[5083],
         "1":"12% of Skill Mana Costs Converted to Life Costs"
       },
       "canSocketInChakraSlots":true,
@@ -4427,7 +4427,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6663],
+      "statOrder":[6666],
       "tradeHashes":{
         "1433896639":["Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers"]
       },
@@ -4442,7 +4442,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6663],
+      "statOrder":[6666],
       "tradeHashes":{
         "1433896639":["Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers"]
       },
@@ -4471,7 +4471,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4488,7 +4488,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -4529,7 +4529,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10014],
+      "statOrder":[10019],
       "tradeHashes":{
         "2296009672":["+1 to Level of all Plant Skill Gems"]
       },
@@ -4543,7 +4543,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10014],
+      "statOrder":[10019],
       "tradeHashes":{
         "2296009672":["+1 to Level of all Plant Skill Gems"]
       },
@@ -4619,7 +4619,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7449],
+      "statOrder":[7453],
       "tradeHashes":{
         "3268281424":["+1 to Level of all Grenade Skill Gems"]
       },
@@ -4633,7 +4633,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7449],
+      "statOrder":[7453],
       "tradeHashes":{
         "3268281424":["+1 to Level of all Grenade Skill Gems"]
       },
@@ -4649,7 +4649,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10541],
+      "statOrder":[10547],
       "tradeHashes":{
         "1839315243":["+1 to Level of all Slam Skill Gems"]
       },
@@ -4663,7 +4663,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10541],
+      "statOrder":[10547],
       "tradeHashes":{
         "1839315243":["+1 to Level of all Slam Skill Gems"]
       },
@@ -4679,7 +4679,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7687],
+      "statOrder":[7691],
       "tradeHashes":{
         "776287420":["+1 to Level of all Herald Skill Gems"]
       },
@@ -4693,7 +4693,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7687],
+      "statOrder":[7691],
       "tradeHashes":{
         "776287420":["+1 to Level of all Herald Skill Gems"]
       },
@@ -4709,7 +4709,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11104],
+      "statOrder":[11110],
       "tradeHashes":{
         "2148999925":["+1 to Level of all Warcry Skill Gems"]
       },
@@ -4723,7 +4723,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11104],
+      "statOrder":[11110],
       "tradeHashes":{
         "2148999925":["+1 to Level of all Warcry Skill Gems"]
       },
@@ -4739,7 +4739,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9820],
+      "statOrder":[9825],
       "tradeHashes":{
         "3148103963":["+1 to Level of all Nova Skill Gems"]
       },
@@ -4753,7 +4753,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9820],
+      "statOrder":[9825],
       "tradeHashes":{
         "3148103963":["+1 to Level of all Nova Skill Gems"]
       },
@@ -4769,7 +4769,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10730],
+      "statOrder":[10736],
       "tradeHashes":{
         "2305301734":["+1 to Level of all Strike Skill Gems"]
       },
@@ -4783,7 +4783,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10730],
+      "statOrder":[10736],
       "tradeHashes":{
         "2305301734":["+1 to Level of all Strike Skill Gems"]
       },
@@ -4799,7 +4799,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7499],
+      "statOrder":[7503],
       "tradeHashes":{
         "1078570138":["+1 to Level of all Hazard Skill Gems"]
       },
@@ -4813,7 +4813,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7499],
+      "statOrder":[7503],
       "tradeHashes":{
         "1078570138":["+1 to Level of all Hazard Skill Gems"]
       },
@@ -4829,7 +4829,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11138],
+      "statOrder":[11144],
       "tradeHashes":{
         "653358410":["+1 to Level of all Wind Skill Gems"]
       },
@@ -4843,7 +4843,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[11138],
+      "statOrder":[11144],
       "tradeHashes":{
         "653358410":["+1 to Level of all Wind Skill Gems"]
       },
@@ -4859,7 +4859,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9398],
+      "statOrder":[9403],
       "tradeHashes":{
         "1992191903":["+1 to Level of all Mark Skills"]
       },
@@ -4873,7 +4873,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9398],
+      "statOrder":[9403],
       "tradeHashes":{
         "1992191903":["+1 to Level of all Mark Skills"]
       },
@@ -4889,7 +4889,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10724],
+      "statOrder":[10730],
       "tradeHashes":{
         "1062190843":["+1 to Level of all Storm Skill Gems"]
       },
@@ -4903,7 +4903,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10724],
+      "statOrder":[10730],
       "tradeHashes":{
         "1062190843":["+1 to Level of all Storm Skill Gems"]
       },
@@ -4920,7 +4920,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7846,7846.1],
+      "statOrder":[7851,7851.1],
       "tradeHashes":{
         "4282982513":["Increases and Reductions to Movement Speed also"," apply to Energy Shield Recharge Rate"]
       },
@@ -4936,7 +4936,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6898,6898.1],
+      "statOrder":[6902,6902.1],
       "tradeHashes":{
         "2241849004":["Energy Shield Recharge starts after spending a total of"," 2000 Mana, no more than once every 2 seconds"]
       },
@@ -4952,7 +4952,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[7196],
+      "statOrder":[7200],
       "tradeHashes":{
         "995044379":["+1 to maximum Mana per 3 Item Armour on Equipped Helmet"]
       },
@@ -4963,14 +4963,14 @@
   "Katla's Gloom":{
     "gloves":{
       "bonded":{
-        "statOrder":[9807],
+        "statOrder":[9812],
         "1":"25% reduced Effect of Non-Damaging Ailments on you"
       },
       "isSocketBound":true,
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11120],
+      "statOrder":[11126],
       "tradeHashes":{
         "2547063279":["Can roll Decay modifiers"]
       },
@@ -4988,7 +4988,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11119],
+      "statOrder":[11125],
       "tradeHashes":{
         "201332984":["Can roll Marksman modifiers"]
       },
@@ -5005,7 +5005,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[8540],
+      "statOrder":[8545],
       "tradeHashes":{
         "2876843277":["15% increased Mana Cost Efficiency if you haven't Dodge Rolled Recently"]
       },
@@ -5056,7 +5056,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9536],
+      "statOrder":[9541],
       "tradeHashes":{
         "3734640451":["Adds 19 to 28 Cold Damage against Chilled Enemies"]
       },
@@ -5166,7 +5166,7 @@
   "Legacy of Alkem Eira":{
     "buckler":{
       "bonded":{
-        "statOrder":[6337],
+        "statOrder":[6340],
         "1":"20% of damage Blocked is Recouped as Mana"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5176,7 +5176,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6337],
+      "statOrder":[6340],
       "tradeHashes":{
         "2875218423":["30% of damage Blocked is Recouped as Mana"]
       },
@@ -5185,7 +5185,7 @@
     },
     "crest shield":{
       "bonded":{
-        "statOrder":[6337],
+        "statOrder":[6340],
         "1":"20% of damage Blocked is Recouped as Mana"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5195,7 +5195,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6337],
+      "statOrder":[6340],
       "tradeHashes":{
         "2875218423":["30% of damage Blocked is Recouped as Mana"]
       },
@@ -5204,7 +5204,7 @@
     },
     "targe":{
       "bonded":{
-        "statOrder":[6337],
+        "statOrder":[6340],
         "1":"20% of damage Blocked is Recouped as Mana"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5214,7 +5214,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6337],
+      "statOrder":[6340],
       "tradeHashes":{
         "2875218423":["30% of damage Blocked is Recouped as Mana"]
       },
@@ -5223,7 +5223,7 @@
     },
     "tower shield":{
       "bonded":{
-        "statOrder":[6337],
+        "statOrder":[6340],
         "1":"20% of damage Blocked is Recouped as Mana"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5233,7 +5233,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6337],
+      "statOrder":[6340],
       "tradeHashes":{
         "2875218423":["30% of damage Blocked is Recouped as Mana"]
       },
@@ -5244,7 +5244,7 @@
   "Legacy of Amor Mandragora":{
     "talisman":{
       "bonded":{
-        "statOrder":[5021],
+        "statOrder":[5023],
         "1":"Enemies in your Presence are Hindered"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5254,7 +5254,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7257],
+      "statOrder":[7261],
       "tradeHashes":{
         "1273508088":["Gain 1 Druidic Prowess for every 20 total Rage spent"]
       },
@@ -5340,7 +5340,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":true,
-      "statOrder":[8147],
+      "statOrder":[8152],
       "tradeHashes":{
         "1910743684":["All damage with this Weapon causes Electrocution buildup"]
       },
@@ -5351,7 +5351,7 @@
   "Legacy of Bramblejack":{
     "body armour":{
       "bonded":{
-        "statOrder":[8047],
+        "statOrder":[8052],
         "1":"Regenerate 3% of maximum Life per second while Surrounded"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5372,7 +5372,7 @@
   "Legacy of Briarpatch":{
     "boots":{
       "bonded":{
-        "statOrder":[5098],
+        "statOrder":[5100],
         "1":"15% increased Thorns Critical Damage Bonus"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5382,7 +5382,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[5097],
+      "statOrder":[5099],
       "tradeHashes":{
         "2715190555":["+15% to Thorns Critical Hit Chance"]
       },
@@ -5414,7 +5414,7 @@
   "Legacy of Bristleboar":{
     "body armour":{
       "bonded":{
-        "statOrder":[10141],
+        "statOrder":[10147],
         "1":"+3 to Maximum Rage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5424,7 +5424,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[5045,7371],
+      "statOrder":[5047,7375],
       "tradeHashes":{
         "990861711":["Every Rage also grants 1 Life Regeneration per second"],
         "3292710273":["Gain 5 Rage when Hit by an Enemy"]
@@ -5447,7 +5447,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":true,
-      "statOrder":[8240],
+      "statOrder":[8245],
       "tradeHashes":{
         "769129523":["Causes Double Stun Buildup"]
       },
@@ -5468,7 +5468,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[5072],
+      "statOrder":[5074],
       "tradeHashes":{
         "2041668411":["Physical Damage is Pinning"]
       },
@@ -5489,7 +5489,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[1032,5876],
+      "statOrder":[1032,5878],
       "tradeHashes":{
         "1540254896":["Flammability Magnitude is doubled"],
         "3962278098":["40% increased Fire Damage"]
@@ -5580,7 +5580,7 @@
   "Legacy of Crown of Thorns":{
     "helmet":{
       "bonded":{
-        "statOrder":[10870],
+        "statOrder":[10876],
         "1":"17 to 26 Physical Thorns damage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5590,7 +5590,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11344],
+      "statOrder":[11350],
       "tradeHashes":{
         "98977150":["Pain Attunement"]
       },
@@ -5643,7 +5643,7 @@
   "Legacy of Deidbell":{
     "helmet":{
       "bonded":{
-        "statOrder":[11103],
+        "statOrder":[11109],
         "1":"Warcry Skills have 20% increased Area of Effect"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5653,7 +5653,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6122],
+      "statOrder":[6124],
       "tradeHashes":{
         "11014011":["Warcries Explode Corpses dealing 10% of their Life as Physical Damage"]
       },
@@ -5674,7 +5674,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[8385],
+      "statOrder":[8390],
       "tradeHashes":{
         "3686997387":["Stun Threshold is Doubled while Blocking"]
       },
@@ -5693,7 +5693,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[8385],
+      "statOrder":[8390],
       "tradeHashes":{
         "3686997387":["Stun Threshold is Doubled while Blocking"]
       },
@@ -5712,7 +5712,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[8385],
+      "statOrder":[8390],
       "tradeHashes":{
         "3686997387":["Stun Threshold is Doubled while Blocking"]
       },
@@ -5731,7 +5731,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[8385],
+      "statOrder":[8390],
       "tradeHashes":{
         "3686997387":["Stun Threshold is Doubled while Blocking"]
       },
@@ -5742,7 +5742,7 @@
   "Legacy of Duality":{
     "quarterstaff":{
       "bonded":{
-        "statOrder":[7268],
+        "statOrder":[7272],
         "1":"Gain Finality for 0.2 seconds per Combo expended when using Skills"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5752,7 +5752,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[10982],
+      "statOrder":[10988],
       "tradeHashes":{
         "2443032293":["Gain 250 Guard for 0.5 seconds per Combo expended when using Skills"]
       },
@@ -5763,7 +5763,7 @@
   "Legacy of Dunkelhalt":{
     "buckler":{
       "bonded":{
-        "statOrder":[9899],
+        "statOrder":[9904],
         "1":"50% increased Parry Damage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5773,7 +5773,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[9894],
+      "statOrder":[9899],
       "tradeHashes":{
         "818877178":["50% increased Parried Debuff Magnitude"]
       },
@@ -5784,7 +5784,7 @@
   "Legacy of Dusk Vigil":{
     "staff":{
       "bonded":{
-        "statOrder":[10936],
+        "statOrder":[10942],
         "1":"Triggered Spells deal 20% increased Spell Damage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5805,7 +5805,7 @@
   "Legacy of Edyrn's Tusks":{
     "body armour":{
       "bonded":{
-        "statOrder":[10863],
+        "statOrder":[10869],
         "1":"35% increased Thorns damage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5815,7 +5815,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[10870],
+      "statOrder":[10876],
       "tradeHashes":{
         "2881298780":["120 to 160 Physical Thorns damage"]
       },
@@ -5826,7 +5826,7 @@
   "Legacy of Elevore":{
     "helmet":{
       "bonded":{
-        "statOrder":[7387],
+        "statOrder":[7391],
         "1":"Charms gain 0.5 charges per Second"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5884,7 +5884,7 @@
   "Legacy of Ervig's Cane":{
     "staff":{
       "bonded":{
-        "statOrder":[5609],
+        "statOrder":[5611],
         "1":"Cannot be Light Stunned while Channeling"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5894,7 +5894,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6839],
+      "statOrder":[6843],
       "tradeHashes":{
         "3255641592":["Enemies you Heavy Stun are permanently Crushed"]
       },
@@ -5915,7 +5915,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11169],
+      "statOrder":[11175],
       "tradeHashes":{
         "3430033313":["Off-hand Hits inflict Runefather's Challenge"]
       },
@@ -5934,7 +5934,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11169],
+      "statOrder":[11175],
       "tradeHashes":{
         "3430033313":["Off-hand Hits inflict Runefather's Challenge"]
       },
@@ -5953,7 +5953,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11169],
+      "statOrder":[11175],
       "tradeHashes":{
         "3430033313":["Off-hand Hits inflict Runefather's Challenge"]
       },
@@ -5972,7 +5972,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11169],
+      "statOrder":[11175],
       "tradeHashes":{
         "3430033313":["Off-hand Hits inflict Runefather's Challenge"]
       },
@@ -5983,7 +5983,7 @@
   "Legacy of Ezomyte Peak":{
     "helmet":{
       "bonded":{
-        "statOrder":[5086],
+        "statOrder":[5088],
         "1":"50% reduced Slowing Potency of Debuffs on You"
       },
       "canSocketInCorruptedSanctified":true,
@@ -5993,7 +5993,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[1890,11352],
+      "statOrder":[1890,11358],
       "tradeHashes":{
         "280731498":["15% increased Area of Effect"],
         "1683578560":["Unwavering Stance"]
@@ -6006,7 +6006,7 @@
   "Legacy of Facebreaker":{
     "gloves":{
       "bonded":{
-        "statOrder":[6374],
+        "statOrder":[6377],
         "1":"1% increased Damage per 15 Strength"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6016,7 +6016,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7244],
+      "statOrder":[7248],
       "tradeHashes":{
         "1291132817":["+1 to Armour per Strength"]
       },
@@ -6037,7 +6037,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[1781,6965],
+      "statOrder":[1781,6969],
       "tradeHashes":{
         "88817332":["100% increased Evasion Rating when on Full Life"],
         "3393547195":["10% increased Movement Speed when on Full Life"]
@@ -6071,7 +6071,7 @@
   "Legacy of Greentusk":{
     "one hand sword":{
       "bonded":{
-        "statOrder":[9896],
+        "statOrder":[9901],
         "1":"20% increased Parry Hit Area of Effect"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6081,7 +6081,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[9900],
+      "statOrder":[9905],
       "tradeHashes":{
         "1156833964":["Parried Debuff lasts for an additional +1 second"]
       },
@@ -6092,7 +6092,7 @@
   "Legacy of Greymake":{
     "helmet":{
       "bonded":{
-        "statOrder":[8000],
+        "statOrder":[8005],
         "1":"+1 Maximum Life per Level"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6113,7 +6113,7 @@
   "Legacy of Hoghunt":{
     "two hand mace":{
       "bonded":{
-        "statOrder":[4856],
+        "statOrder":[4858],
         "1":"25% increased Attack Damage against Maimed Enemies"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6136,7 +6136,7 @@
   "Legacy of Horns of Brynden":{
     "helmet":{
       "bonded":{
-        "statOrder":[10141],
+        "statOrder":[10147],
         "1":"+3 to Maximum Rage"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6146,7 +6146,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7367,11255],
+      "statOrder":[7371,11261],
       "tradeHashes":{
         "2709367754":["Gain 1 Rage on Melee Hit"],
         "2995914769":["Every Rage also grants 1% increased Armour"]
@@ -6159,7 +6159,7 @@
   "Legacy of Hrimnor's Hymn":{
     "two hand mace":{
       "bonded":{
-        "statOrder":[11232],
+        "statOrder":[11238],
         "1":"15% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6169,7 +6169,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11232],
+      "statOrder":[11238],
       "tradeHashes":{
         "2045949233":["40% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"]
       },
@@ -6211,7 +6211,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7468],
+      "statOrder":[7472],
       "tradeHashes":{
         "998711981":["Runic Influx"]
       },
@@ -6232,7 +6232,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[10208],
+      "statOrder":[10214],
       "tradeHashes":{
         "939832726":["Recover 5% of maximum Life for each Endurance Charge consumed"]
       },
@@ -6264,7 +6264,7 @@
   "Legacy of Lifesprig":{
     "wand":{
       "bonded":{
-        "statOrder":[7988],
+        "statOrder":[7993],
         "1":"Leeches 1% of maximum Life when you Cast a Spell"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6274,7 +6274,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[9887],
+      "statOrder":[9892],
       "tradeHashes":{
         "4185805262":["After spending 200 mana your next Plant skill will be Overgrown"]
       },
@@ -6318,7 +6318,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[9891],
+      "statOrder":[9896],
       "tradeHashes":{
         "2635559734":["Base Critical Hit Chance for Attacks with Weapons is 7%"]
       },
@@ -6439,7 +6439,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":true,
-      "statOrder":[8352,8352.1],
+      "statOrder":[8357,8357.1],
       "tradeHashes":{
         "3538915253":["On Hitting an enemy, gains maximum added Lightning damage equal to","the enemy's Power for 20 seconds, up to a total of 120"]
       },
@@ -6495,7 +6495,7 @@
   "Legacy of Rondel de Ezo":{
     "buckler":{
       "bonded":{
-        "statOrder":[5263],
+        "statOrder":[5265],
         "1":"100% increased Block chance against Projectiles"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6505,7 +6505,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6293],
+      "statOrder":[6296],
       "tradeHashes":{
         "3830953767":["Curse Enemies with Enfeeble on Block"]
       },
@@ -6537,7 +6537,7 @@
   "Legacy of Serle's Grit":{
     "one hand mace":{
       "bonded":{
-        "statOrder":[5731],
+        "statOrder":[5733],
         "1":"Skills which Empower an Attack have 20% chance to not count that Attack"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6568,7 +6568,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[6454],
+      "statOrder":[6457],
       "tradeHashes":{
         "973826230":["Hits Daze enemies that are on full life"]
       },
@@ -6610,7 +6610,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11162],
+      "statOrder":[11168],
       "tradeHashes":{
         "1895552497":["Every 5 Rage also grants 5% of Damage taken Recouped as Life"]
       },
@@ -6621,7 +6621,7 @@
   "Legacy of Starkonja's Head":{
     "helmet":{
       "bonded":{
-        "statOrder":[6070],
+        "statOrder":[6072],
         "1":"5% of Damage from Hits is taken from your Damageable Companion's Life before you"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6631,7 +6631,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[2595,6070],
+      "statOrder":[2595,6072],
       "tradeHashes":{
         "1150343007":["5% of Damage from Hits is taken from your Damageable Companion's Life before you"],
         "2695354435":["100% increased Global Evasion Rating when on Low Life"]
@@ -6654,7 +6654,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[4987,4988],
+      "statOrder":[4989,4990],
       "tradeHashes":{
         "2905515354":["You take 20% of damage from Blocked Hits"],
         "2957287092":["Chance to Block Damage is Lucky"]
@@ -6675,7 +6675,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[4987,4988],
+      "statOrder":[4989,4990],
       "tradeHashes":{
         "2905515354":["You take 20% of damage from Blocked Hits"],
         "2957287092":["Chance to Block Damage is Lucky"]
@@ -6696,7 +6696,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[4987,4988],
+      "statOrder":[4989,4990],
       "tradeHashes":{
         "2905515354":["You take 20% of damage from Blocked Hits"],
         "2957287092":["Chance to Block Damage is Lucky"]
@@ -6717,7 +6717,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[4987,4988],
+      "statOrder":[4989,4990],
       "tradeHashes":{
         "2905515354":["You take 20% of damage from Blocked Hits"],
         "2957287092":["Chance to Block Damage is Lucky"]
@@ -6730,7 +6730,7 @@
   "Legacy of The Blood Thorn":{
     "quarterstaff":{
       "bonded":{
-        "statOrder":[5097],
+        "statOrder":[5099],
         "1":"+5% to Thorns Critical Hit Chance"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6784,7 +6784,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[11337],
+      "statOrder":[11343],
       "tradeHashes":{
         "326965591":["Iron Reflexes"]
       },
@@ -6839,7 +6839,7 @@
   "Legacy of The Unleashed":{
     "body armour":{
       "bonded":{
-        "statOrder":[4718],
+        "statOrder":[4719],
         "1":"20% increased Armour while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6870,7 +6870,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[10978],
+      "statOrder":[10984],
       "tradeHashes":{
         "4258409981":["Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%"]
       },
@@ -6891,7 +6891,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[9889],
+      "statOrder":[9894],
       "tradeHashes":{
         "1993713050":["Deal 10% of Overkill damage to enemies within 2 metres of the enemy killed"]
       },
@@ -6933,7 +6933,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":true,
-      "statOrder":[8165],
+      "statOrder":[8170],
       "tradeHashes":{
         "1699409732":["Attacks with this Weapon have Added Cold Damage equal to 0% to 10% of maximum Mana"],
         "3867147347":["Attacks with this Weapon have Added Cold Damage equal to 6% to 0% of maximum Mana"]
@@ -6976,7 +6976,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[5086],
+      "statOrder":[5088],
       "tradeHashes":{
         "924253255":["66% reduced Slowing Potency of Debuffs on You"]
       },
@@ -6987,7 +6987,7 @@
   "Legacy of Wings of Caelyn":{
     "helmet":{
       "bonded":{
-        "statOrder":[9722],
+        "statOrder":[9727],
         "1":"Every five Rage also grants you 1% increased Movement Speed"
       },
       "canSocketInCorruptedSanctified":true,
@@ -6997,7 +6997,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7367,11269],
+      "statOrder":[7371,11275],
       "tradeHashes":{
         "352044736":["Every Rage also grants 1% increased Stun Threshold"],
         "2709367754":["Gain 1 Rage on Melee Hit"]
@@ -7041,7 +7041,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7900],
+      "statOrder":[7905],
       "tradeHashes":{
         "3703496511":["Intimidate Enemies on Block for 8 seconds"]
       },
@@ -7060,7 +7060,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7900],
+      "statOrder":[7905],
       "tradeHashes":{
         "3703496511":["Intimidate Enemies on Block for 8 seconds"]
       },
@@ -7079,7 +7079,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7900],
+      "statOrder":[7905],
       "tradeHashes":{
         "3703496511":["Intimidate Enemies on Block for 8 seconds"]
       },
@@ -7098,7 +7098,7 @@
       "limit":1,
       "limitId":"AldursLegacyLimit1",
       "localMod":false,
-      "statOrder":[7900],
+      "statOrder":[7905],
       "tradeHashes":{
         "3703496511":["Intimidate Enemies on Block for 8 seconds"]
       },
@@ -7266,7 +7266,7 @@
   "Lesser Charging Rune":{
     "armour":{
       "bonded":{
-        "statOrder":[5103],
+        "statOrder":[5105],
         "1":"Regenerate 10 Runic Ward per second"
       },
       "canSocketInChakraSlots":true,
@@ -7275,7 +7275,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[11110],
+      "statOrder":[11116],
       "tradeHashes":{
         "2392260628":["8% increased Runic Ward Regeneration Rate"]
       },
@@ -7455,7 +7455,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -7473,7 +7473,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -7491,7 +7491,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5081],
+        "statOrder":[5083],
         "1":"12% of Skill Mana Costs Converted to Life Costs"
       },
       "canSocketInChakraSlots":true,
@@ -7529,7 +7529,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -7546,7 +7546,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -7906,7 +7906,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[10733],
+      "statOrder":[10739],
       "tradeHashes":{
         "183811881":["+50 to Stun and Ailment Threshold"]
       },
@@ -7915,7 +7915,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -7933,7 +7933,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -7951,7 +7951,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[6329],
+        "statOrder":[6332],
         "1":"40% increased Damage against Immobilised Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -7990,7 +7990,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -8008,7 +8008,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -8026,7 +8026,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -8051,7 +8051,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[10870],
+      "statOrder":[10876],
       "tradeHashes":{
         "2881298780":["6 to 9 Physical Thorns damage"]
       },
@@ -8086,7 +8086,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[7100],
+      "statOrder":[7104],
       "tradeHashes":{
         "2310741722":["8% increased Life and Mana Recovery from Flasks"]
       },
@@ -8131,7 +8131,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[4789],
+        "statOrder":[4791],
         "1":"Attacks have +1% to Critical Hit Chance"
       },
       "canSocketInChakraSlots":true,
@@ -8175,7 +8175,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6666],
+      "statOrder":[6669],
       "tradeHashes":{
         "4044077288":["Upgrades a socketed Rune"]
       },
@@ -8189,7 +8189,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6666],
+      "statOrder":[6669],
       "tradeHashes":{
         "4044077288":["Upgrades a socketed Rune"]
       },
@@ -8203,7 +8203,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6666],
+      "statOrder":[6669],
       "tradeHashes":{
         "4044077288":["Upgrades a socketed Rune"]
       },
@@ -8222,7 +8222,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11117],
+      "statOrder":[11123],
       "tradeHashes":{
         "1927467683":["Can roll Soul modifiers"]
       },
@@ -8313,7 +8313,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5850],
+      "statOrder":[5852],
       "tradeHashes":{
         "2916861134":["50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"]
       },
@@ -8327,7 +8327,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5850],
+      "statOrder":[5852],
       "tradeHashes":{
         "2916861134":["50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"]
       },
@@ -8341,7 +8341,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5850],
+      "statOrder":[5852],
       "tradeHashes":{
         "2916861134":["50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"]
       },
@@ -8352,7 +8352,7 @@
   "Owl Idol":{
     "focus":{
       "bonded":{
-        "statOrder":[4666],
+        "statOrder":[4667],
         "1":"20% increased effect of Archon Buffs on you"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8369,7 +8369,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[10517],
+        "statOrder":[10523],
         "1":"10% increased Skill Speed while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8388,7 +8388,7 @@
   "Ox Idol":{
     "buckler":{
       "bonded":{
-        "statOrder":[6853],
+        "statOrder":[6857],
         "1":"15% chance for Damage of Enemies Hitting you to be Unlucky"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8405,7 +8405,7 @@
     },
     "crest shield":{
       "bonded":{
-        "statOrder":[6853],
+        "statOrder":[6857],
         "1":"15% chance for Damage of Enemies Hitting you to be Unlucky"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8422,7 +8422,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[11166],
+        "statOrder":[11172],
         "1":"+20% of Armour also applies to Elemental Damage while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8439,7 +8439,7 @@
     },
     "targe":{
       "bonded":{
-        "statOrder":[6853],
+        "statOrder":[6857],
         "1":"15% chance for Damage of Enemies Hitting you to be Unlucky"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8456,7 +8456,7 @@
     },
     "tower shield":{
       "bonded":{
-        "statOrder":[6853],
+        "statOrder":[6857],
         "1":"15% chance for Damage of Enemies Hitting you to be Unlucky"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8485,7 +8485,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[4969],
+      "statOrder":[4971],
       "tradeHashes":{
         "3972229254":["+10% of Armour also applies to Chaos Damage"]
       },
@@ -8521,7 +8521,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6662],
+      "statOrder":[6665],
       "tradeHashes":{
         "602344904":["Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers"]
       },
@@ -8536,7 +8536,7 @@
       "isSocketBound":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[6662],
+      "statOrder":[6665],
       "tradeHashes":{
         "602344904":["Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers"]
       },
@@ -8704,7 +8704,7 @@
   "Perfect Charging Rune":{
     "armour":{
       "bonded":{
-        "statOrder":[5103],
+        "statOrder":[5105],
         "1":"Regenerate 25 Runic Ward per second"
       },
       "canSocketInChakraSlots":true,
@@ -8713,7 +8713,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":50,
       "localMod":false,
-      "statOrder":[11110],
+      "statOrder":[11116],
       "tradeHashes":{
         "2392260628":["20% increased Runic Ward Regeneration Rate"]
       },
@@ -8893,7 +8893,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -8911,7 +8911,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[5049],
+        "statOrder":[5051],
         "1":"16% increased Mana Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -8929,7 +8929,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5081],
+        "statOrder":[5083],
         "1":"12% of Skill Mana Costs Converted to Life Costs"
       },
       "canSocketInChakraSlots":true,
@@ -8967,7 +8967,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -8984,7 +8984,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"15% increased Immobilisation Buildup"
       },
       "canSocketInCorruptedSanctified":true,
@@ -9344,7 +9344,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":50,
       "localMod":false,
-      "statOrder":[10733],
+      "statOrder":[10739],
       "tradeHashes":{
         "183811881":["+140 to Stun and Ailment Threshold"]
       },
@@ -9353,7 +9353,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -9371,7 +9371,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -9389,7 +9389,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[6329],
+        "statOrder":[6332],
         "1":"40% increased Damage against Immobilised Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -9428,7 +9428,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -9446,7 +9446,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -9464,7 +9464,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -9494,7 +9494,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":50,
       "localMod":false,
-      "statOrder":[7100],
+      "statOrder":[7104],
       "tradeHashes":{
         "2310741722":["20% increased Life and Mana Recovery from Flasks"]
       },
@@ -9539,7 +9539,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[4789],
+        "statOrder":[4791],
         "1":"Attacks have +1% to Critical Hit Chance"
       },
       "canSocketInChakraSlots":true,
@@ -9578,7 +9578,7 @@
   "Primate Idol":{
     "helmet":{
       "bonded":{
-        "statOrder":[10302],
+        "statOrder":[10308],
         "1":"Remnants can be collected from 30% further away"
       },
       "canSocketInCorruptedSanctified":true,
@@ -9595,7 +9595,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6334],
+        "statOrder":[6337],
         "1":"40% increased Damage while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -9638,7 +9638,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[4708],
+      "statOrder":[4709],
       "tradeHashes":{
         "2191621386":["+75% of Armour also applies to Chaos Damage while on full Energy Shield"]
       },
@@ -9653,7 +9653,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6896],
+      "statOrder":[6900],
       "tradeHashes":{
         "1919509054":["Your Energy Shield Recharge starts when your Minions are Revived by the timer"]
       },
@@ -9668,7 +9668,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[9396],
+      "statOrder":[9401],
       "tradeHashes":{
         "2231410646":["A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate"]
       },
@@ -9679,7 +9679,7 @@
   "Rabbit Idol":{
     "body armour":{
       "bonded":{
-        "statOrder":[7419],
+        "statOrder":[7423],
         "1":"10% increased Quantity of Gold Dropped by Slain Enemies"
       },
       "canSocketInCorruptedSanctified":true,
@@ -9697,7 +9697,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[9598],
+        "statOrder":[9603],
         "1":"Minions have 30% increased Cooldown Recovery Rate for Command Skills"
       },
       "canSocketInCorruptedSanctified":true,
@@ -9721,7 +9721,7 @@
       "levelReq":60,
       "limit":1,
       "localMod":true,
-      "statOrder":[11389],
+      "statOrder":[11395],
       "tradeHashes":{
         "3198163869":["Raven-Touched"]
       },
@@ -9981,7 +9981,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":true,
-      "statOrder":[8351],
+      "statOrder":[8356],
       "tradeHashes":{
         "2616640048":["On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32"]
       },
@@ -10000,7 +10000,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":true,
-      "statOrder":[8351],
+      "statOrder":[8356],
       "tradeHashes":{
         "2616640048":["On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32"]
       },
@@ -10041,7 +10041,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":true,
-      "statOrder":[8351],
+      "statOrder":[8356],
       "tradeHashes":{
         "2616640048":["On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32"]
       },
@@ -10062,7 +10062,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[7367,10141],
+      "statOrder":[7371,10147],
       "tradeHashes":{
         "1181501418":["-10 to Maximum Rage"],
         "2709367754":["Gain 4 Rage on Melee Hit"]
@@ -10083,7 +10083,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[7367,10141],
+      "statOrder":[7371,10147],
       "tradeHashes":{
         "1181501418":["-10 to Maximum Rage"],
         "2709367754":["Gain 4 Rage on Melee Hit"]
@@ -10096,7 +10096,7 @@
   "Rune of Consistency":{
     "caster":{
       "bonded":{
-        "statOrder":[8570],
+        "statOrder":[8575],
         "1":"8% increased Mana Recovery rate while your Companion is in your Presence"
       },
       "canSocketInChakraSlots":true,
@@ -10106,7 +10106,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[10627],
+      "statOrder":[10633],
       "tradeHashes":{
         "4063732952":["50% increased Spell Damage while your Companion is in your Presence"]
       },
@@ -10157,7 +10157,7 @@
     },
     "one hand mace":{
       "bonded":{
-        "statOrder":[4984],
+        "statOrder":[4986],
         "1":"20% increased Bleeding Duration"
       },
       "canSocketInChakraSlots":true,
@@ -10167,7 +10167,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":true,
-      "statOrder":[8365],
+      "statOrder":[8370],
       "tradeHashes":{
         "103706408":["Rolls only the minimum or maximum Damage value for Physical Damage"]
       },
@@ -10176,7 +10176,7 @@
     },
     "quarterstaff":{
       "bonded":{
-        "statOrder":[4984],
+        "statOrder":[4986],
         "1":"20% increased Bleeding Duration"
       },
       "canSocketInChakraSlots":true,
@@ -10186,7 +10186,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":true,
-      "statOrder":[8365],
+      "statOrder":[8370],
       "tradeHashes":{
         "103706408":["Rolls only the minimum or maximum Damage value for Physical Damage"]
       },
@@ -10222,7 +10222,7 @@
   "Rune of Liberation":{
     "boots":{
       "bonded":{
-        "statOrder":[4715],
+        "statOrder":[4716],
         "1":"30% increased Armour if you haven't Dodge Rolled Recently"
       },
       "canSocketInChakraSlots":true,
@@ -10232,7 +10232,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[6600],
+      "statOrder":[6603],
       "tradeHashes":{
         "258119672":["+0.3 metres to Dodge Roll distance"]
       },
@@ -10241,7 +10241,7 @@
     },
     "caster":{
       "bonded":{
-        "statOrder":[7387],
+        "statOrder":[7391],
         "1":"Charms gain 0.25 charges per Second"
       },
       "canSocketInChakraSlots":true,
@@ -10260,7 +10260,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[7387],
+        "statOrder":[7391],
         "1":"Charms gain 0.25 charges per Second"
       },
       "canSocketInChakraSlots":true,
@@ -10281,7 +10281,7 @@
   "Rune of Reach":{
     "helmet":{
       "bonded":{
-        "statOrder":[10304],
+        "statOrder":[10310],
         "1":"Recover 3% of Maximum Mana when you collect a Remnant"
       },
       "canSocketInChakraSlots":true,
@@ -10291,7 +10291,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[10300],
+      "statOrder":[10306],
       "tradeHashes":{
         "1999910726":["Remnants you create have 15% increased effect"]
       },
@@ -10300,7 +10300,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[6989],
+        "statOrder":[6993],
         "1":"20% increased Exposure Effect"
       },
       "canSocketInChakraSlots":true,
@@ -10310,7 +10310,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[10300,10302],
+      "statOrder":[10306,10308],
       "tradeHashes":{
         "1999910726":["Remnants you create have 25% reduced effect"],
         "3482326075":["Remnants can be collected from 50% further away"]
@@ -10321,7 +10321,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[6989],
+        "statOrder":[6993],
         "1":"20% increased Exposure Effect"
       },
       "canSocketInChakraSlots":true,
@@ -10331,7 +10331,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[10300,10302],
+      "statOrder":[10306,10308],
       "tradeHashes":{
         "1999910726":["Remnants you create have 25% reduced effect"],
         "3482326075":["Remnants can be collected from 50% further away"]
@@ -10344,7 +10344,7 @@
   "Rune of Renown":{
     "caster":{
       "bonded":{
-        "statOrder":[4665],
+        "statOrder":[4666],
         "1":"30% increased Archon Buff duration"
       },
       "canSocketInChakraSlots":true,
@@ -10354,7 +10354,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[4664],
+      "statOrder":[4665],
       "tradeHashes":{
         "2586152168":["Archon recovery period expires 30% faster"]
       },
@@ -10373,7 +10373,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[7414],
+      "statOrder":[7418],
       "tradeHashes":{
         "3143918757":["50% increased Glory generation"]
       },
@@ -10394,7 +10394,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[832,5081],
+      "statOrder":[832,5083],
       "tradeHashes":{
         "709508406":["Adds 13 to 16 Fire Damage"],
         "2480498143":["15% of Skill Mana Costs Converted to Life Costs"]
@@ -10415,7 +10415,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[832,5081],
+      "statOrder":[832,5083],
       "tradeHashes":{
         "709508406":["Adds 13 to 16 Fire Damage"],
         "2480498143":["15% of Skill Mana Costs Converted to Life Costs"]
@@ -10436,7 +10436,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[832,5081],
+      "statOrder":[832,5083],
       "tradeHashes":{
         "709508406":["Adds 13 to 16 Fire Damage"],
         "2480498143":["15% of Skill Mana Costs Converted to Life Costs"]
@@ -10565,7 +10565,7 @@
   "Rune of the Blossom":{
     "body armour":{
       "bonded":{
-        "statOrder":[5094],
+        "statOrder":[5096],
         "1":"5% increased Spirit Reservation Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -10575,7 +10575,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[1057,10680],
+      "statOrder":[1057,10686],
       "tradeHashes":{
         "610569665":["-1 to Spirit per 2 Levels"],
         "2704225257":["+50 to Spirit"]
@@ -10598,7 +10598,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[10691],
+      "statOrder":[10697],
       "tradeHashes":{
         "3107707789":["8% increased Movement Speed while Sprinting"]
       },
@@ -10607,7 +10607,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[8570],
+        "statOrder":[8575],
         "1":"8% increased Mana Recovery rate while your Companion is in your Presence"
       },
       "canSocketInChakraSlots":true,
@@ -10617,7 +10617,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[6062],
+      "statOrder":[6064],
       "tradeHashes":{
         "234296660":["Companions deal 30% increased Damage"]
       },
@@ -10651,7 +10651,7 @@
   "Saqawal's Rune of Erosion":{
     "helmet":{
       "bonded":{
-        "statOrder":[9806],
+        "statOrder":[9811],
         "1":"15% increased Magnitude of Non-Damaging Ailments you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -10661,7 +10661,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6989],
+      "statOrder":[6993],
       "tradeHashes":{
         "2074866941":["25% increased Exposure Effect"]
       },
@@ -10733,7 +10733,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[5852],
+        "statOrder":[5854],
         "1":"8% chance to gain an additional random Charge when you gain a Charge"
       },
       "canSocketInChakraSlots":true,
@@ -10798,7 +10798,7 @@
   "Snake Idol":{
     "gloves":{
       "bonded":{
-        "statOrder":[10300],
+        "statOrder":[10306],
         "1":"Remnants you create have 15% increased effect"
       },
       "canSocketInCorruptedSanctified":true,
@@ -10815,7 +10815,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[10517],
+        "statOrder":[10523],
         "1":"10% increased Skill Speed while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -10838,7 +10838,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8375],
+      "statOrder":[8380],
       "tradeHashes":{
         "1556124492":["Convert 40% of Requirements to Strength"]
       },
@@ -10851,7 +10851,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8375],
+      "statOrder":[8380],
       "tradeHashes":{
         "1556124492":["Convert 40% of Requirements to Strength"]
       },
@@ -10866,7 +10866,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[7419],
+      "statOrder":[7423],
       "tradeHashes":{
         "3175163625":["10% increased Quantity of Gold Dropped by Slain Enemies"]
       },
@@ -10894,7 +10894,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8373],
+      "statOrder":[8378],
       "tradeHashes":{
         "1496740334":["Convert 40% of Requirements to Dexterity"]
       },
@@ -10907,7 +10907,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8373],
+      "statOrder":[8378],
       "tradeHashes":{
         "1496740334":["Convert 40% of Requirements to Dexterity"]
       },
@@ -10981,7 +10981,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[9996],
+      "statOrder":[10001],
       "tradeHashes":{
         "3985867204":["25% increased Pin Duration"]
       },
@@ -11041,7 +11041,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[5086],
+      "statOrder":[5088],
       "tradeHashes":{
         "924253255":["15% reduced Slowing Potency of Debuffs on You"]
       },
@@ -11083,7 +11083,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":false,
-      "statOrder":[10027],
+      "statOrder":[10032],
       "tradeHashes":{
         "2487305362":["25% increased Magnitude of Poison you inflict"]
       },
@@ -11185,7 +11185,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[9807],
+      "statOrder":[9812],
       "tradeHashes":{
         "1519474779":["25% reduced Effect of Non-Damaging Ailments on you"]
       },
@@ -11303,7 +11303,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[10436],
+      "statOrder":[10442],
       "tradeHashes":{
         "2527686725":["25% increased Magnitude of Shock you inflict"]
       },
@@ -11348,7 +11348,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8374],
+      "statOrder":[8379],
       "tradeHashes":{
         "2913012734":["Convert 40% of Requirements to Intelligence"]
       },
@@ -11361,7 +11361,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":0,
       "localMod":true,
-      "statOrder":[8374],
+      "statOrder":[8379],
       "tradeHashes":{
         "2913012734":["Convert 40% of Requirements to Intelligence"]
       },
@@ -11372,7 +11372,7 @@
   "Stag Idol":{
     "helmet":{
       "bonded":{
-        "statOrder":[5845],
+        "statOrder":[5847],
         "1":"Projectiles have 25% chance for an additional Projectile when Forking"
       },
       "canSocketInCorruptedSanctified":true,
@@ -11381,7 +11381,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":false,
-      "statOrder":[10073],
+      "statOrder":[10079],
       "tradeHashes":{
         "1549287843":["Projectiles have 15% chance to Fork"]
       },
@@ -11390,7 +11390,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[4846],
+        "statOrder":[4848],
         "1":"40% increased Attack Damage while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -11429,7 +11429,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6333],
+        "statOrder":[6336],
         "1":"25% increased Damage while your Companion is in your Presence"
       },
       "canSocketInChakraSlots":true,
@@ -11439,7 +11439,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[6066],
+      "statOrder":[6068],
       "tradeHashes":{
         "1805182458":["Companions have 25% increased maximum Life"]
       },
@@ -11460,7 +11460,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[10733],
+      "statOrder":[10739],
       "tradeHashes":{
         "183811881":["+80 to Stun and Ailment Threshold"]
       },
@@ -11469,7 +11469,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -11487,7 +11487,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[7713],
+        "statOrder":[7717],
         "1":"30% increased Immobilisation Buildup"
       },
       "canSocketInChakraSlots":true,
@@ -11505,7 +11505,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[6329],
+        "statOrder":[6332],
         "1":"40% increased Damage against Immobilised Enemies"
       },
       "canSocketInChakraSlots":true,
@@ -11544,7 +11544,7 @@
     },
     "staff":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -11562,7 +11562,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -11580,7 +11580,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[10436],
+        "statOrder":[10442],
         "1":"30% increased Magnitude of Shock you inflict"
       },
       "canSocketInChakraSlots":true,
@@ -11652,7 +11652,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[5037],
+      "statOrder":[5039],
       "tradeHashes":{
         "310945763":["25% increased Life Cost Efficiency"]
       },
@@ -11668,7 +11668,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[10870],
+      "statOrder":[10876],
       "tradeHashes":{
         "2881298780":["14 to 21 Physical Thorns damage"]
       },
@@ -11693,7 +11693,7 @@
   "Thane Girt's Rune of Wildness":{
     "staff":{
       "bonded":{
-        "statOrder":[10626],
+        "statOrder":[10632],
         "1":"Every Rage also grants 1% increased Spell Damage"
       },
       "canSocketInChakraSlots":true,
@@ -11703,7 +11703,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10651],
+      "statOrder":[10657],
       "tradeHashes":{
         "2910761524":["25% chance for Spell Skills to fire 2 additional Projectiles"]
       },
@@ -11712,7 +11712,7 @@
     },
     "wand":{
       "bonded":{
-        "statOrder":[10626],
+        "statOrder":[10632],
         "1":"Every Rage also grants 1% increased Spell Damage"
       },
       "canSocketInChakraSlots":true,
@@ -11722,7 +11722,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10651],
+      "statOrder":[10657],
       "tradeHashes":{
         "2910761524":["25% chance for Spell Skills to fire 2 additional Projectiles"]
       },
@@ -11743,7 +11743,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9806],
+      "statOrder":[9811],
       "tradeHashes":{
         "782230869":["30% increased Magnitude of Non-Damaging Ailments you inflict"]
       },
@@ -11764,7 +11764,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[7408],
+      "statOrder":[7412],
       "tradeHashes":{
         "90012347":["Adds 1 to 60 Lightning Damage against Shocked Enemies"]
       },
@@ -11817,7 +11817,7 @@
   "The Greatwolf's Rune of Willpower":{
     "body armour":{
       "bonded":{
-        "statOrder":[9462],
+        "statOrder":[9467],
         "1":"8% of Maximum Life Converted to Energy Shield"
       },
       "canSocketInChakraSlots":true,
@@ -11845,7 +11845,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11121],
+      "statOrder":[11127],
       "tradeHashes":{
         "1676950499":["Can roll Destruction modifiers"]
       },
@@ -11861,7 +11861,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11121],
+      "statOrder":[11127],
       "tradeHashes":{
         "1676950499":["Can roll Destruction modifiers"]
       },
@@ -11877,7 +11877,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[4971],
+      "statOrder":[4973],
       "tradeHashes":{
         "3897831687":["+40% of Armour also applies to Fire Damage"]
       },
@@ -11893,7 +11893,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[10141],
+      "statOrder":[10147],
       "tradeHashes":{
         "1181501418":["+4 to Maximum Rage"]
       },
@@ -11911,7 +11911,7 @@
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11116],
+      "statOrder":[11122],
       "tradeHashes":{
         "3132681620":["Can roll Chronomancy modifiers"]
       },
@@ -11928,7 +11928,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[5007],
+      "statOrder":[5009],
       "tradeHashes":{
         "3552135623":["Prevent +3% of Damage from Deflected Hits"]
       },
@@ -11943,7 +11943,7 @@
       "limit":1,
       "limitId":"AncientAugment",
       "localMod":false,
-      "statOrder":[6155],
+      "statOrder":[6157],
       "tradeHashes":{
         "935518591":["Critical Hit chance is Lucky against Parried enemies"]
       },
@@ -11997,7 +11997,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[7100],
+      "statOrder":[7104],
       "tradeHashes":{
         "2310741722":["12% increased Life and Mana Recovery from Flasks"]
       },
@@ -12042,7 +12042,7 @@
     },
     "weapon":{
       "bonded":{
-        "statOrder":[4789],
+        "statOrder":[4791],
         "1":"Attacks have +1% to Critical Hit Chance"
       },
       "canSocketInChakraSlots":true,
@@ -12062,14 +12062,14 @@
   "Vorana's Carnage":{
     "helmet":{
       "bonded":{
-        "statOrder":[7367],
+        "statOrder":[7371],
         "1":"Gain 2 Rage on Melee Hit"
       },
       "isSocketBound":true,
       "levelReq":0,
       "limit":1,
       "localMod":true,
-      "statOrder":[11118],
+      "statOrder":[11124],
       "tradeHashes":{
         "1770091046":["Can roll Berserking modifiers"]
       },
@@ -12099,7 +12099,7 @@
   "Warding Rune of Annihilation":{
     "weapon":{
       "bonded":{
-        "statOrder":[5102],
+        "statOrder":[5104],
         "1":"10% reduced Runic Ward Cost Efficiency"
       },
       "canSocketInChakraSlots":true,
@@ -12109,7 +12109,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[4914],
+      "statOrder":[4916],
       "tradeHashes":{
         "3035971497":["Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage"]
       },
@@ -12120,7 +12120,7 @@
   "Warding Rune of Armature":{
     "weapon":{
       "bonded":{
-        "statOrder":[4892],
+        "statOrder":[4894],
         "1":"5% increased Attack Speed while missing Runic Ward"
       },
       "canSocketInCorruptedSanctified":true,
@@ -12129,7 +12129,7 @@
       "levelReq":45,
       "limit":1,
       "localMod":true,
-      "statOrder":[8387],
+      "statOrder":[8392],
       "tradeHashes":{
         "1995345015":["Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage"]
       },
@@ -12140,7 +12140,7 @@
   "Warding Rune of Bodyguards":{
     "sceptre":{
       "bonded":{
-        "statOrder":[6415,6415.1],
+        "statOrder":[6418,6418.1],
         "1":"Damage of Enemies Hitting you is Unlucky if",
         "2":"your Runic Ward has been damaged Recently"
       },
@@ -12151,7 +12151,7 @@
       "levelReq":45,
       "limit":1,
       "localMod":false,
-      "statOrder":[9690],
+      "statOrder":[9695],
       "tradeHashes":{
         "540694930":["Minions in your Presence have Onslaught while you are on Low Runic Ward"]
       },
@@ -12171,7 +12171,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[4727],
+      "statOrder":[4728],
       "tradeHashes":{
         "1392112423":["25% increased Armour and Evasion Rating while on Low Runic Ward"]
       },
@@ -12191,7 +12191,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[10658],
+      "statOrder":[10664],
       "tradeHashes":{
         "267552601":["Spell damage Penetrates 25% of enemy Elemental Resistances while on Low Runic Ward"]
       },
@@ -12209,7 +12209,7 @@
       "canSocketInUniqueItems":true,
       "levelReq":15,
       "localMod":false,
-      "statOrder":[10658],
+      "statOrder":[10664],
       "tradeHashes":{
         "267552601":["Spell damage Penetrates 25% of enemy Elemental Resistances while on Low Runic Ward"]
       },
@@ -12240,7 +12240,7 @@
   "Warding Rune of Equinox":{
     "caster":{
       "bonded":{
-        "statOrder":[11111],
+        "statOrder":[11117],
         "1":"20% increased Runic Ward Regeneration Rate if you've dealt a Critical Hit Recently"
       },
       "canSocketInChakraSlots":true,
@@ -12250,7 +12250,7 @@
       "levelReq":45,
       "limit":1,
       "localMod":false,
-      "statOrder":[8574,10266],
+      "statOrder":[8579,10272],
       "tradeHashes":{
         "762761075":["60% less Mana Regeneration Rate"],
         "3145796865":["Mana Recovery from Regeneration is also applied to Runic Ward"]
@@ -12263,7 +12263,7 @@
   "Warding Rune of Glancing":{
     "body armour":{
       "bonded":{
-        "statOrder":[5007],
+        "statOrder":[5009],
         "1":"Prevent +1% of Damage from Deflected Hits"
       },
       "canSocketInChakraSlots":true,
@@ -12283,7 +12283,7 @@
   "Warding Rune of Heart":{
     "body armour":{
       "bonded":{
-        "statOrder":[11113],
+        "statOrder":[11119],
         "1":"1% more Runic Ward Regeneration rate per 2% of maximum Runic Ward lost from Hits Recently, up to 100% more"
       },
       "canSocketInChakraSlots":true,
@@ -12314,7 +12314,7 @@
       "levelReq":45,
       "limit":1,
       "localMod":false,
-      "statOrder":[1654,9456],
+      "statOrder":[1654,9461],
       "tradeHashes":{
         "386720106":["Gain 15% of maximum Life as Extra maximum Runic Ward"],
         "1020945697":["15% less maximum Life"]
@@ -12337,7 +12337,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[8005],
+      "statOrder":[8010],
       "tradeHashes":{
         "2650263616":["15% Life Recovery from Flasks also applies to Runic Ward"]
       },
@@ -12358,7 +12358,7 @@
       "levelReq":45,
       "limit":1,
       "localMod":false,
-      "statOrder":[6338,11115],
+      "statOrder":[6341,11121],
       "tradeHashes":{
         "2579974553":["Runic Ward Regeneration Rate is doubled"],
         "3814102597":["All damage taken bypasses Runic Ward"]
@@ -12371,7 +12371,7 @@
   "Warding Rune of Protection":{
     "armour":{
       "bonded":{
-        "statOrder":[7457],
+        "statOrder":[7461],
         "1":"8% increased Guard gained"
       },
       "canSocketInChakraSlots":true,
@@ -12381,7 +12381,7 @@
       "levelReq":15,
       "limit":1,
       "localMod":false,
-      "statOrder":[7286],
+      "statOrder":[7290],
       "tradeHashes":{
         "1963589548":["Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds"]
       },
@@ -12411,7 +12411,7 @@
   "Warding Rune of Salvaging":{
     "sceptre":{
       "bonded":{
-        "statOrder":[11202],
+        "statOrder":[11208],
         "1":"Recover 3% of maximum Life when one of your Minions is Revived"
       },
       "canSocketInChakraSlots":true,
@@ -12421,7 +12421,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[10269],
+      "statOrder":[10275],
       "tradeHashes":{
         "3515226849":["Recover 3% of maximum Runic Ward when one of your Reviving Minions is Killed"]
       },
@@ -12432,7 +12432,7 @@
   "Warding Rune of Stability":{
     "buckler":{
       "bonded":{
-        "statOrder":[7725],
+        "statOrder":[7729],
         "1":"15% increased Stun buildup while Shapeshifted"
       },
       "canSocketInChakraSlots":true,
@@ -12450,7 +12450,7 @@
     },
     "crest shield":{
       "bonded":{
-        "statOrder":[7725],
+        "statOrder":[7729],
         "1":"15% increased Stun buildup while Shapeshifted"
       },
       "canSocketInChakraSlots":true,
@@ -12468,7 +12468,7 @@
     },
     "targe":{
       "bonded":{
-        "statOrder":[7725],
+        "statOrder":[7729],
         "1":"15% increased Stun buildup while Shapeshifted"
       },
       "canSocketInChakraSlots":true,
@@ -12486,7 +12486,7 @@
     },
     "tower shield":{
       "bonded":{
-        "statOrder":[7725],
+        "statOrder":[7729],
         "1":"15% increased Stun buildup while Shapeshifted"
       },
       "canSocketInChakraSlots":true,
@@ -12516,7 +12516,7 @@
       "levelReq":30,
       "limit":1,
       "localMod":false,
-      "statOrder":[6891],
+      "statOrder":[6895],
       "tradeHashes":{
         "162036024":["1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward"]
       },
@@ -12527,7 +12527,7 @@
   "Wolf Idol":{
     "gloves":{
       "bonded":{
-        "statOrder":[4986],
+        "statOrder":[4988],
         "1":"25% reduced Magnitude of Bleeding on You"
       },
       "canSocketInCorruptedSanctified":true,
@@ -12544,7 +12544,7 @@
     },
     "sceptre":{
       "bonded":{
-        "statOrder":[6187],
+        "statOrder":[6190],
         "1":"25% increased Critical Hit Chance while Shapeshifted"
       },
       "canSocketInCorruptedSanctified":true,
@@ -12568,7 +12568,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9601],
+      "statOrder":[9606],
       "tradeHashes":{
         "3742865955":["Minions deal 40% increased Damage with Command Skills"]
       },
@@ -12582,7 +12582,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9601],
+      "statOrder":[9606],
       "tradeHashes":{
         "3742865955":["Minions deal 40% increased Damage with Command Skills"]
       },
@@ -12596,7 +12596,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[9601],
+      "statOrder":[9606],
       "tradeHashes":{
         "3742865955":["Minions deal 40% increased Damage with Command Skills"]
       },
@@ -12612,7 +12612,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5851],
+      "statOrder":[5853],
       "tradeHashes":{
         "3537994888":["50% chance when you gain a Power Charge to gain an additional Power Charge"]
       },
@@ -12626,7 +12626,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5851],
+      "statOrder":[5853],
       "tradeHashes":{
         "3537994888":["50% chance when you gain a Power Charge to gain an additional Power Charge"]
       },
@@ -12640,7 +12640,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[5851],
+      "statOrder":[5853],
       "tradeHashes":{
         "3537994888":["50% chance when you gain a Power Charge to gain an additional Power Charge"]
       },
@@ -12656,7 +12656,7 @@
       "levelReq":50,
       "limit":1,
       "localMod":false,
-      "statOrder":[4972],
+      "statOrder":[4974],
       "tradeHashes":{
         "2200571612":["+40% of Armour also applies to Lightning Damage"]
       },
