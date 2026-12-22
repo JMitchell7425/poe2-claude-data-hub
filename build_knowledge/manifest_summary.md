@@ -1,6 +1,6 @@
 # PoE2 Data Manifest Summary
 
-- Generated UTC: `2026-12-21T19:48:14+00:00`
+- Generated UTC: `2026-12-22T17:32:09+00:00`
 - Source priority: GGG passive tree -> RePoE PoE2 -> PoB-data PoE2 -> community sources only as benchmarks
 
 ## Download results
@@ -9,7 +9,7 @@
 |---|---|---:|---:|---|
 | OK | `sources/ggg/passive_tree_data.json` | 10 | 5,332,408 | https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json |
 | OK | `sources/repoe_poe2/skill_gems.json` | 1,492 | 1,758,806 | https://repoe-fork.github.io/poe2/skill_gems.json |
-| OK | `sources/repoe_poe2/skills.json` | 9,976 | 36,869,486 | https://repoe-fork.github.io/poe2/skills.json |
+| OK | `sources/repoe_poe2/skills.json` | 9,976 | 36,870,168 | https://repoe-fork.github.io/poe2/skills.json |
 | OK | `sources/repoe_poe2/gem_tags.json` | 72 | 1,883 | https://repoe-fork.github.io/poe2/gem_tags.json |
 | OK | `sources/repoe_poe2/active_skill_types.json` | 320 | 6,982 | https://repoe-fork.github.io/poe2/active_skill_types.json |
 | OK | `sources/repoe_poe2/cost_types.json` | 18 | 1,769 | https://repoe-fork.github.io/poe2/cost_types.json |
@@ -45,7 +45,7 @@
 | `CLAUDE_DATA_HUB_INSTRUCTIONS.md` | 1 | 951 | YES |
 | `gem_index.json` | 14,077 | 2,683,063 | YES |
 | `item_base_index.json` | 8,773 | 1,841,344 | YES |
-| `manifest_summary.md` | 1 | 5,588 | YES |
+| `manifest_summary.md` | 1 | 5,605 | YES |
 | `misc_index.json` | 30,190 | 6,060,282 | OPTIONAL |
 | `mod_index.json` | 21,474 | 5,990,044 | YES, if size allows |
 | `passive_tree_edges.json` | 5,570 | 256,245 | ONLY when exact pathing is needed |
