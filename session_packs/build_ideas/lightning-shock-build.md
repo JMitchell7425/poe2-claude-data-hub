@@ -1,6 +1,6 @@
 # Build Idea Pack — Lightning Shock Build
 
-- Generated UTC: `2026-12-23T17:14:51+00:00`
+- Generated UTC: `2026-12-24T17:16:14+00:00`
 - Idea slug: `lightning-shock-build`
 - Purpose: Engineer a lightning/shock build with high clear speed and strong damage amplification.
 - Keywords: `lightning, shock, shocked, electrocute, storm, spark, arc, exposure, penetration, ailment, elemental, critical, crit, cast speed, projectile, area, aoe, mana, energy shield, sorceress, stormweaver`
@@ -4463,13 +4463,13 @@ _No keyword matches in this index._
 ### 3. archer_boss_area
 
 - Match score: `70`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 4. archives_area
@@ -4487,13 +4487,13 @@ _No keyword matches in this index._
 ### 5. archives_area
 
 - Match score: `70`
-- `k`: 431
+- `k`: 430
 - `n`: archives_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"431","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
+{"k":"430","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
 ```
 
 ### 6. Avowed Inexorable Critical
@@ -4567,13 +4567,13 @@ _No keyword matches in this index._
 ### 11. caster_critical
 
 - Match score: `70`
-- `k`: 1308
+- `k`: 1307
 - `n`: caster_critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1308","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
+{"k":"1307","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
 ```
 
 ### 12. Critical
@@ -4591,13 +4591,13 @@ _No keyword matches in this index._
 ### 13. critical
 
 - Match score: `70`
-- `k`: 575
+- `k`: 574
 - `n`: critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"575","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
+{"k":"574","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
 ```
 
 ### 14. Critical Wand
@@ -4738,13 +4738,13 @@ _No keyword matches in this index._
 ### 24. lightning_area
 
 - Match score: `70`
-- `k`: 402
+- `k`: 401
 - `n`: lightning_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"402","n":"lightning_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"lightning_area"}
+{"k":"401","n":"lightning_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"lightning_area"}
 ```
 
 ### 25. Pinpoint Critical
@@ -4944,13 +4944,13 @@ _No keyword matches in this index._
 ### 39. act6_karui_area
 
 - Match score: `35`
-- `k`: 356
+- `k`: 355
 - `n`: act6_karui_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"356","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
+{"k":"355","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
 ```
 
 ### 40. act_boss_area
@@ -4968,13 +4968,13 @@ _No keyword matches in this index._
 ### 41. act_boss_area
 
 - Match score: `35`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 42. Advancing Storm
@@ -5048,13 +5048,13 @@ _No keyword matches in this index._
 ### 47. ailment
 
 - Match score: `35`
-- `k`: 589
+- `k`: 588
 - `n`: ailment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
+{"k":"588","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
 ### 48. alira_area
@@ -5072,13 +5072,13 @@ _No keyword matches in this index._
 ### 49. alira_area
 
 - Match score: `35`
-- `k`: 794
+- `k`: 793
 - `n`: alira_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"794","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
+{"k":"793","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
 ```
 
 ### 50. allows_additional_projectiles
@@ -5096,13 +5096,13 @@ _No keyword matches in this index._
 ### 51. allows_additional_projectiles
 
 - Match score: `35`
-- `k`: 728
+- `k`: 727
 - `n`: allows_additional_projectiles
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"728","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
+{"k":"727","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
 ```
 
 ### 52. allows_inc_aoe
@@ -5120,13 +5120,13 @@ _No keyword matches in this index._
 ### 53. allows_inc_aoe
 
 - Match score: `35`
-- `k`: 729
+- `k`: 728
 - `n`: allows_inc_aoe
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"729","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
+{"k":"728","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
 ```
 
 ### 54. Amanamu's Gaze
@@ -5172,13 +5172,13 @@ _No keyword matches in this index._
 ### 57. amanamu_mod
 
 - Match score: `35`
-- `k`: 1191
+- `k`: 1190
 - `n`: amanamu_mod
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1191","n":"amanamu_mod","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"amanamu_mod"}
+{"k":"1190","n":"amanamu_mod","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"amanamu_mod"}
 ```
 
 ### 58. anarchy_leaguestone
@@ -5196,13 +5196,13 @@ _No keyword matches in this index._
 ### 59. anarchy_leaguestone
 
 - Match score: `35`
-- `k`: 218
+- `k`: 217
 - `n`: anarchy_leaguestone
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"218","n":"anarchy_leaguestone","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"anarchy_leaguestone"}
+{"k":"217","n":"anarchy_leaguestone","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"anarchy_leaguestone"}
 ```
 
 ### 60. aqueduct_area
@@ -5220,13 +5220,13 @@ _No keyword matches in this index._
 ### 61. aqueduct_area
 
 - Match score: `35`
-- `k`: 377
+- `k`: 376
 - `n`: aqueduct_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"377","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
+{"k":"376","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
 ```
 
 ### 62. arachnid_tomb_map_area
@@ -5244,13 +5244,13 @@ _No keyword matches in this index._
 ### 63. arachnid_tomb_map_area
 
 - Match score: `35`
-- `k`: 434
+- `k`: 433
 - `n`: arachnid_tomb_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"434","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
+{"k":"433","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
 ```
 
 ### 64. arakaali_area
@@ -5268,13 +5268,13 @@ _No keyword matches in this index._
 ### 65. arakaali_area
 
 - Match score: `35`
-- `k`: 992
+- `k`: 991
 - `n`: arakaali_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"992","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
+{"k":"991","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
 ```
 
 ### 66. Arc
@@ -5313,11 +5313,11 @@ _No keyword matches in this index._
 - `cat`: repoe_base_items
 - `src`: repoe_poe2/base_items.json
 - `tags`: ["int_armour","body_armour","armour","default"]
-- `req`: {"dexterity":0,"intelligence":121,"level":67,"strength":0}
+- `req`: {"dexterity":0,"intelligence":116,"level":67,"strength":0}
 - `domain`: item
 
 ```json
-{"k":"Metadata/Items/Armours/BodyArmours/FourBodyInt14","n":"Arcane Raiment","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Body Armour","tags":["int_armour","body_armour","armour","default"],"req":{"dexterity":0,"intelligence":121,"level":67,"strength":0},"domain":"item"}
+{"k":"Metadata/Items/Armours/BodyArmours/FourBodyInt14","n":"Arcane Raiment","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Body Armour","tags":["int_armour","body_armour","armour","default"],"req":{"dexterity":0,"intelligence":116,"level":67,"strength":0},"domain":"item"}
 ```
 
 ### 69. Arcane Surge
@@ -5408,13 +5408,13 @@ _No keyword matches in this index._
 ### 75. archer_boss
 
 - Match score: `35`
-- `k`: 834
+- `k`: 833
 - `n`: archer_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"834","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
+{"k":"833","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
 ```
 
 ### 76. Architect's Orb
@@ -5656,13 +5656,13 @@ _No keyword matches in this index._
 ### 93. area_with_water
 
 - Match score: `35`
-- `k`: 170
+- `k`: 169
 - `n`: area_with_water
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"170","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
+{"k":"169","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
 ```
 
 ### 94. arena_area
@@ -5680,13 +5680,13 @@ _No keyword matches in this index._
 ### 95. arena_area
 
 - Match score: `35`
-- `k`: 401
+- `k`: 400
 - `n`: arena_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"401","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
+{"k":"400","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
 ```
 
 ### 96. Atmospheric Mana
@@ -5732,13 +5732,13 @@ _No keyword matches in this index._
 ### 99. atziri_area
 
 - Match score: `35`
-- `k`: 824
+- `k`: 823
 - `n`: atziri_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"824","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
+{"k":"823","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
 ```
 
 ### 100. Ball Lightning
@@ -5770,13 +5770,13 @@ _No keyword matches in this index._
 ### 102. bandit_area
 
 - Match score: `35`
-- `k`: 379
+- `k`: 378
 - `n`: bandit_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"379","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
+{"k":"378","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
 ```
 
 ### 103. beast_culture_area
@@ -5794,13 +5794,13 @@ _No keyword matches in this index._
 ### 104. beast_culture_area
 
 - Match score: `35`
-- `k`: 1362
+- `k`: 1361
 - `n`: beast_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1362","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
+{"k":"1361","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
 ```
 
 ### 105. belly_area
@@ -5818,13 +5818,13 @@ _No keyword matches in this index._
 ### 106. belly_area
 
 - Match score: `35`
-- `k`: 361
+- `k`: 360
 - `n`: belly_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"361","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
+{"k":"360","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
 ```
 
 ### 107. blight_death_lightning
@@ -5842,13 +5842,13 @@ _No keyword matches in this index._
 ### 108. blight_death_lightning
 
 - Match score: `35`
-- `k`: 466
+- `k`: 465
 - `n`: blight_death_lightning
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"466","n":"blight_death_lightning","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_lightning"}
+{"k":"465","n":"blight_death_lightning","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_lightning"}
 ```
 
 ### 109. Bonestorm
@@ -5880,13 +5880,13 @@ _No keyword matches in this index._
 ### 111. breach_monster_lightning
 
 - Match score: `35`
-- `k`: 1000
+- `k`: 999
 - `n`: breach_monster_lightning
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1000","n":"breach_monster_lightning","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_lightning"}
+{"k":"999","n":"breach_monster_lightning","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_lightning"}
 ```
 
 ### 112. bridge_area
@@ -5904,13 +5904,13 @@ _No keyword matches in this index._
 ### 113. bridge_area
 
 - Match score: `35`
-- `k`: 877
+- `k`: 876
 - `n`: bridge_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"877","n":"bridge_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bridge_area"}
+{"k":"876","n":"bridge_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bridge_area"}
 ```
 
 ### 114. cannot_be_archnemesis
@@ -5928,13 +5928,13 @@ _No keyword matches in this index._
 ### 115. cannot_be_archnemesis
 
 - Match score: `35`
-- `k`: 921
+- `k`: 920
 - `n`: cannot_be_archnemesis
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"921","n":"cannot_be_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_archnemesis"}
+{"k":"920","n":"cannot_be_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_archnemesis"}
 ```
 
 ### 116. cannot_be_map_archnemesis
@@ -5952,13 +5952,13 @@ _No keyword matches in this index._
 ### 117. cannot_be_map_archnemesis
 
 - Match score: `35`
-- `k`: 926
+- `k`: 925
 - `n`: cannot_be_map_archnemesis
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"926","n":"cannot_be_map_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_map_archnemesis"}
+{"k":"925","n":"cannot_be_map_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_map_archnemesis"}
 ```
 
 ### 118. carver_culture_area
@@ -5976,13 +5976,13 @@ _No keyword matches in this index._
 ### 119. carver_culture_area
 
 - Match score: `35`
-- `k`: 1239
+- `k`: 1238
 - `n`: carver_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1239","n":"carver_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"carver_culture_area"}
+{"k":"1238","n":"carver_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"carver_culture_area"}
 ```
 
 ### 120. Cast on Shock

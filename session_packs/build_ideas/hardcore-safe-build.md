@@ -1,6 +1,6 @@
 # Build Idea Pack — Hardcore-Safe Build
 
-- Generated UTC: `2026-12-23T17:14:54+00:00`
+- Generated UTC: `2026-12-24T17:16:16+00:00`
 - Idea slug: `hardcore-safe-build`
 - Purpose: Engineer a conservative survival-first build with reliable damage and minimal mechanical risk.
 - Keywords: `hardcore, safe, survival, defense, life, maximum life, energy shield, armour, evasion, block, resistance, chaos resistance, recovery, regen, leech, recoup, ailment, stun, guard, boss, map, controller, ps5`
@@ -4428,13 +4428,13 @@ _No keyword matches in this index._
 ### 3. bear_boss_map
 
 - Match score: `70`
-- `k`: 962
+- `k`: 961
 - `n`: bear_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"962","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
+{"k":"961","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
 ```
 
 ### 4. blood_mage_boss_map
@@ -4452,13 +4452,13 @@ _No keyword matches in this index._
 ### 5. blood_mage_boss_map
 
 - Match score: `70`
-- `k`: 944
+- `k`: 943
 - `n`: blood_mage_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"944","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
+{"k":"943","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
 ```
 
 ### 6. elder_guardian_boss
@@ -4476,13 +4476,13 @@ _No keyword matches in this index._
 ### 7. elder_guardian_boss
 
 - Match score: `70`
-- `k`: 861
+- `k`: 860
 - `n`: elder_guardian_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"861","n":"elder_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_guardian_boss"}
+{"k":"860","n":"elder_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_guardian_boss"}
 ```
 
 ### 8. elder_map_boss
@@ -4500,13 +4500,13 @@ _No keyword matches in this index._
 ### 9. elder_map_boss
 
 - Match score: `70`
-- `k`: 783
+- `k`: 782
 - `n`: elder_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"783","n":"elder_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_map_boss"}
+{"k":"782","n":"elder_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_map_boss"}
 ```
 
 ### 10. flat_life_regen
@@ -4524,13 +4524,13 @@ _No keyword matches in this index._
 ### 11. flat_life_regen
 
 - Match score: `70`
-- `k`: 327
+- `k`: 326
 - `n`: flat_life_regen
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"327","n":"flat_life_regen","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"flat_life_regen"}
+{"k":"326","n":"flat_life_regen","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"flat_life_regen"}
 ```
 
 ### 12. god_boss_map_area
@@ -4548,13 +4548,13 @@ _No keyword matches in this index._
 ### 13. god_boss_map_area
 
 - Match score: `70`
-- `k`: 879
+- `k`: 878
 - `n`: god_boss_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"879","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
+{"k":"878","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
 ```
 
 ### 14. king_boss_map
@@ -4572,13 +4572,13 @@ _No keyword matches in this index._
 ### 15. king_boss_map
 
 - Match score: `70`
-- `k`: 868
+- `k`: 867
 - `n`: king_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"868","n":"king_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_map"}
+{"k":"867","n":"king_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_map"}
 ```
 
 ### 16. kitava_map_boss
@@ -4596,13 +4596,13 @@ _No keyword matches in this index._
 ### 17. kitava_map_boss
 
 - Match score: `70`
-- `k`: 881
+- `k`: 880
 - `n`: kitava_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"881","n":"kitava_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"kitava_map_boss"}
+{"k":"880","n":"kitava_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"kitava_map_boss"}
 ```
 
 ### 18. Life Leech I
@@ -4662,13 +4662,13 @@ _No keyword matches in this index._
 ### 22. malachai_boss_map
 
 - Match score: `70`
-- `k`: 908
+- `k`: 907
 - `n`: malachai_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"908","n":"malachai_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"malachai_boss_map"}
+{"k":"907","n":"malachai_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"malachai_boss_map"}
 ```
 
 ### 23. non_unique_map_boss
@@ -4686,13 +4686,13 @@ _No keyword matches in this index._
 ### 24. non_unique_map_boss
 
 - Match score: `70`
-- `k`: 781
+- `k`: 780
 - `n`: non_unique_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"781","n":"non_unique_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"non_unique_map_boss"}
+{"k":"780","n":"non_unique_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"non_unique_map_boss"}
 ```
 
 ### 25. rhoa_map_boss
@@ -4710,13 +4710,13 @@ _No keyword matches in this index._
 ### 26. rhoa_map_boss
 
 - Match score: `70`
-- `k`: 913
+- `k`: 912
 - `n`: rhoa_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"913","n":"rhoa_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rhoa_map_boss"}
+{"k":"912","n":"rhoa_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rhoa_map_boss"}
 ```
 
 ### 27. rigwald_map_boss
@@ -4734,13 +4734,13 @@ _No keyword matches in this index._
 ### 28. rigwald_map_boss
 
 - Match score: `70`
-- `k`: 889
+- `k`: 888
 - `n`: rigwald_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"889","n":"rigwald_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rigwald_map_boss"}
+{"k":"888","n":"rigwald_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rigwald_map_boss"}
 ```
 
 ### 29. shaper_guardian_boss
@@ -4758,13 +4758,13 @@ _No keyword matches in this index._
 ### 30. shaper_guardian_boss
 
 - Match score: `70`
-- `k`: 858
+- `k`: 857
 - `n`: shaper_guardian_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"858","n":"shaper_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"shaper_guardian_boss"}
+{"k":"857","n":"shaper_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"shaper_guardian_boss"}
 ```
 
 ### 31. solaris_boss_map
@@ -4782,13 +4782,13 @@ _No keyword matches in this index._
 ### 32. solaris_boss_map
 
 - Match score: `70`
-- `k`: 849
+- `k`: 848
 - `n`: solaris_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"849","n":"solaris_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"solaris_boss_map"}
+{"k":"848","n":"solaris_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"solaris_boss_map"}
 ```
 
 ### 33. standalone_map_boss
@@ -4806,13 +4806,13 @@ _No keyword matches in this index._
 ### 34. standalone_map_boss
 
 - Match score: `70`
-- `k`: 782
+- `k`: 781
 - `n`: standalone_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"782","n":"standalone_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"standalone_map_boss"}
+{"k":"781","n":"standalone_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"standalone_map_boss"}
 ```
 
 ### 35. tower_augment_map_boss
@@ -4830,13 +4830,13 @@ _No keyword matches in this index._
 ### 36. tower_augment_map_boss
 
 - Match score: `70`
-- `k`: 1092
+- `k`: 1091
 - `n`: tower_augment_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1092","n":"tower_augment_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"tower_augment_map_boss"}
+{"k":"1091","n":"tower_augment_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"tower_augment_map_boss"}
 ```
 
 ### 37. triple_boss_map
@@ -4854,13 +4854,13 @@ _No keyword matches in this index._
 ### 38. triple_boss_map
 
 - Match score: `70`
-- `k`: 410
+- `k`: 409
 - `n`: triple_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"410","n":"triple_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"triple_boss_map"}
+{"k":"409","n":"triple_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"triple_boss_map"}
 ```
 
 ### 39. unholy_trio_boss_map
@@ -4878,13 +4878,13 @@ _No keyword matches in this index._
 ### 40. unholy_trio_boss_map
 
 - Match score: `70`
-- `k`: 1008
+- `k`: 1007
 - `n`: unholy_trio_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1008","n":"unholy_trio_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unholy_trio_boss_map"}
+{"k":"1007","n":"unholy_trio_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unholy_trio_boss_map"}
 ```
 
 ### 41. unholy_trio_combined_boss_map
@@ -4902,13 +4902,13 @@ _No keyword matches in this index._
 ### 42. unholy_trio_combined_boss_map
 
 - Match score: `70`
-- `k`: 855
+- `k`: 854
 - `n`: unholy_trio_combined_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"855","n":"unholy_trio_combined_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unholy_trio_combined_boss_map"}
+{"k":"854","n":"unholy_trio_combined_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unholy_trio_combined_boss_map"}
 ```
 
 ### 43. unique_map_boss
@@ -4926,13 +4926,13 @@ _No keyword matches in this index._
 ### 44. unique_map_boss
 
 - Match score: `70`
-- `k`: 780
+- `k`: 779
 - `n`: unique_map_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"780","n":"unique_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unique_map_boss"}
+{"k":"779","n":"unique_map_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"unique_map_boss"}
 ```
 
 ### 45. Bladeguard Buckler
@@ -5269,13 +5269,13 @@ _No keyword matches in this index._
 ### 68. abyss_lich_boss
 
 - Match score: `35`
-- `k`: 860
+- `k`: 859
 - `n`: abyss_lich_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"860","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
+{"k":"859","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
 ```
 
 ### 69. act_boss_area
@@ -5293,13 +5293,13 @@ _No keyword matches in this index._
 ### 70. act_boss_area
 
 - Match score: `35`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 71. adaptation_armour
@@ -5317,13 +5317,13 @@ _No keyword matches in this index._
 ### 72. adaptation_armour
 
 - Match score: `35`
-- `k`: 682
+- `k`: 681
 - `n`: adaptation_armour
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"682","n":"adaptation_armour","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"adaptation_armour"}
+{"k":"681","n":"adaptation_armour","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"adaptation_armour"}
 ```
 
 ### 73. affliction_boss
@@ -5341,13 +5341,13 @@ _No keyword matches in this index._
 ### 74. affliction_boss
 
 - Match score: `35`
-- `k`: 993
+- `k`: 992
 - `n`: affliction_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"993","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
+{"k":"992","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
 ```
 
 ### 75. Ailment
@@ -5365,13 +5365,13 @@ _No keyword matches in this index._
 ### 76. ailment
 
 - Match score: `35`
-- `k`: 589
+- `k`: 588
 - `n`: ailment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
+{"k":"588","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
 ### 77. arachnid_tomb_map_area
@@ -5389,13 +5389,13 @@ _No keyword matches in this index._
 ### 78. arachnid_tomb_map_area
 
 - Match score: `35`
-- `k`: 434
+- `k`: 433
 - `n`: arachnid_tomb_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"434","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
+{"k":"433","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
 ```
 
 ### 79. archer_boss
@@ -5413,13 +5413,13 @@ _No keyword matches in this index._
 ### 80. archer_boss
 
 - Match score: `35`
-- `k`: 834
+- `k`: 833
 - `n`: archer_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"834","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
+{"k":"833","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
 ```
 
 ### 81. archer_boss_area
@@ -5437,13 +5437,13 @@ _No keyword matches in this index._
 ### 82. archer_boss_area
 
 - Match score: `35`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 83. Arctic Armour
@@ -5625,13 +5625,13 @@ _No keyword matches in this index._
 ### 96. armour_divination
 
 - Match score: `35`
-- `k`: 306
+- `k`: 305
 - `n`: armour_divination
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"306","n":"armour_divination","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armour_divination"}
+{"k":"305","n":"armour_divination","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armour_divination"}
 ```
 
 ### 97. Armoured Claw
@@ -5678,13 +5678,13 @@ _No keyword matches in this index._
 ### 100. armourer_strongbox
 
 - Match score: `35`
-- `k`: 1121
+- `k`: 1120
 - `n`: armourer_strongbox
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1121","n":"armourer_strongbox","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armourer_strongbox"}
+{"k":"1120","n":"armourer_strongbox","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armourer_strongbox"}
 ```
 
 ### 101. armourer_strongbox_highertiermod
@@ -5702,13 +5702,13 @@ _No keyword matches in this index._
 ### 102. armourer_strongbox_highertiermod
 
 - Match score: `35`
-- `k`: 1288
+- `k`: 1287
 - `n`: armourer_strongbox_highertiermod
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1288","n":"armourer_strongbox_highertiermod","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armourer_strongbox_highertiermod"}
+{"k":"1287","n":"armourer_strongbox_highertiermod","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"armourer_strongbox_highertiermod"}
 ```
 
 ### 103. atziri_boss
@@ -5726,13 +5726,13 @@ _No keyword matches in this index._
 ### 104. atziri_boss
 
 - Match score: `35`
-- `k`: 899
+- `k`: 898
 - `n`: atziri_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"899","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
+{"k":"898","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
 ```
 
 ### 105. bestiary_beast_boss
@@ -5750,13 +5750,13 @@ _No keyword matches in this index._
 ### 106. bestiary_beast_boss
 
 - Match score: `35`
-- `k`: 293
+- `k`: 292
 - `n`: bestiary_beast_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"293","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
+{"k":"292","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
 ```
 
 ### 107. bestiary_spirit_boss
@@ -5774,13 +5774,13 @@ _No keyword matches in this index._
 ### 108. bestiary_spirit_boss
 
 - Match score: `35`
-- `k`: 833
+- `k`: 832
 - `n`: bestiary_spirit_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
+{"k":"832","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
 ### 109. Blackguard Personnel Files
@@ -5826,13 +5826,13 @@ _No keyword matches in this index._
 ### 112. blight_boss
 
 - Match score: `35`
-- `k`: 649
+- `k`: 648
 - `n`: blight_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"649","n":"blight_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_boss"}
+{"k":"648","n":"blight_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_boss"}
 ```
 
 ### 113. block
@@ -5850,13 +5850,13 @@ _No keyword matches in this index._
 ### 114. block
 
 - Match score: `35`
-- `k`: 588
+- `k`: 587
 - `n`: block
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"588","n":"block","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"block"}
+{"k":"587","n":"block","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"block"}
 ```
 
 ### 115. Body Armours
@@ -5910,13 +5910,13 @@ _No keyword matches in this index._
 ### 119. body_armour_adjudicator
 
 - Match score: `35`
-- `k`: 488
+- `k`: 487
 - `n`: body_armour_adjudicator
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"488","n":"body_armour_adjudicator","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"body_armour_adjudicator"}
+{"k":"487","n":"body_armour_adjudicator","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"body_armour_adjudicator"}
 ```
 
 ### 120. body_armour_basilisk
@@ -7376,7 +7376,23 @@ _No keyword matches in this index._
 {"k":"AmuletImplicitLifeRegeneration1","n":"AmuletImplicitLifeRegeneration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_regeneration_rate_per_minute","max":240,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 92. AmuletImplicitPercentLifeRegenerationRate1
+### 92. AmuletImplicitLifeRegenerationPercent1
+
+- Match score: `70`
+- `k`: AmuletImplicitLifeRegenerationPercent1
+- `n`: AmuletImplicitLifeRegenerationPercent1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 65
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"life_regeneration_rate_per_minute_%","max":180,"min":90}]
+
+```json
+{"k":"AmuletImplicitLifeRegenerationPercent1","n":"AmuletImplicitLifeRegenerationPercent1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":180,"min":90}],"domain":"item","gen":"unique","lvl":65}
+```
+
+### 93. AmuletImplicitPercentLifeRegenerationRate1
 
 - Match score: `70`
 - `k`: AmuletImplicitPercentLifeRegenerationRate1
@@ -7392,7 +7408,7 @@ _No keyword matches in this index._
 {"k":"AmuletImplicitPercentLifeRegenerationRate1","n":"AmuletImplicitPercentLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":30,"min":20}],"domain":"item","gen":"unique","lvl":75}
 ```
 
-### 93. ArcticArmourReservationCostUnique__1
+### 94. ArcticArmourReservationCostUnique__1
 
 - Match score: `70`
 - `k`: ArcticArmourReservationCostUnique__1
@@ -7408,7 +7424,7 @@ _No keyword matches in this index._
 {"k":"ArcticArmourReservationCostUnique__1","n":"ArcticArmourReservationCostUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"arctic_armour_no_reservation","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 94. ArmourAndEvasionPercentCrafted
+### 95. ArmourAndEvasionPercentCrafted
 
 - Match score: `70`
 - `k`: ArmourAndEvasionPercentCrafted
@@ -7424,7 +7440,7 @@ _No keyword matches in this index._
 {"k":"ArmourAndEvasionPercentCrafted","n":"ArmourAndEvasionPercentCrafted","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_armour_and_evasion_+%","max":78,"min":70}],"domain":"crafted","gen":"unique","lvl":1}
 ```
 
-### 95. ArmourIncreasedByUncappedFireResistanceUnique__1
+### 96. ArmourIncreasedByUncappedFireResistanceUnique__1
 
 - Match score: `70`
 - `k`: ArmourIncreasedByUncappedFireResistanceUnique__1
@@ -7440,7 +7456,7 @@ _No keyword matches in this index._
 {"k":"ArmourIncreasedByUncappedFireResistanceUnique__1","n":"ArmourIncreasedByUncappedFireResistanceUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"armour_increased_by_uncapped_fire_resistance","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 96. AssassinCoinPrefixLifeLeechAmount1
+### 97. AssassinCoinPrefixLifeLeechAmount1
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeLeechAmount1
@@ -7456,7 +7472,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeLeechAmount1","n":"AssassinCoinPrefixLifeLeechAmount1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 97. AssassinCoinPrefixLifeLeechAmount2
+### 98. AssassinCoinPrefixLifeLeechAmount2
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeLeechAmount2
@@ -7472,7 +7488,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeLeechAmount2","n":"AssassinCoinPrefixLifeLeechAmount2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_amount_+%","max":20,"min":14}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 98. AssassinCoinPrefixLifeRecoupForJewel1
+### 99. AssassinCoinPrefixLifeRecoupForJewel1
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeRecoupForJewel1
@@ -7488,7 +7504,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRecoupForJewel1","n":"AssassinCoinPrefixLifeRecoupForJewel1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":8,"min":4}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 99. AssassinCoinPrefixLifeRecoupForJewel2
+### 100. AssassinCoinPrefixLifeRecoupForJewel2
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeRecoupForJewel2
@@ -7504,7 +7520,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRecoupForJewel2","n":"AssassinCoinPrefixLifeRecoupForJewel2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":12,"min":7}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 100. AssassinCoinPrefixLifeRegenerationRate1
+### 101. AssassinCoinPrefixLifeRegenerationRate1
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeRegenerationRate1
@@ -7520,7 +7536,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 101. AssassinCoinPrefixLifeRegenerationRate2
+### 102. AssassinCoinPrefixLifeRegenerationRate2
 
 - Match score: `70`
 - `k`: AssassinCoinPrefixLifeRegenerationRate2
@@ -7536,7 +7552,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 102. AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
+### 103. AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
 
 - Match score: `70`
 - `k`: AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1
@@ -7552,7 +7568,7 @@ _No keyword matches in this index._
 {"k":"AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1","n":"AttackDamageLifeLeechAgainstBleedingEnemiesUnique_1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":100,"min":100}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 103. AttackDamagePerLowestArmourOrEvasionUnique__1
+### 104. AttackDamagePerLowestArmourOrEvasionUnique__1
 
 - Match score: `70`
 - `k`: AttackDamagePerLowestArmourOrEvasionUnique__1
@@ -7568,7 +7584,7 @@ _No keyword matches in this index._
 {"k":"AttackDamagePerLowestArmourOrEvasionUnique__1","n":"AttackDamagePerLowestArmourOrEvasionUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"attack_damage_+1%_per_300_of_min_of_armour_or_evasion","max":1,"min":1}],"domain":"item","gen":"unique","lvl":98}
 ```
 
-### 104. AviansFlightLifeRegenerationUnique__1
+### 105. AviansFlightLifeRegenerationUnique__1
 
 - Match score: `70`
 - `k`: AviansFlightLifeRegenerationUnique__1
@@ -7584,7 +7600,7 @@ _No keyword matches in this index._
 {"k":"AviansFlightLifeRegenerationUnique__1","n":"AviansFlightLifeRegenerationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_per_minute_while_you_have_avians_flight","max":6000,"min":6000}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 105. BeltFlaskLifeRecoveryRate1
+### 106. BeltFlaskLifeRecoveryRate1
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate1
@@ -7596,7 +7612,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate1","n":"BeltFlaskLifeRecoveryRate1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 106. BeltFlaskLifeRecoveryRate2
+### 107. BeltFlaskLifeRecoveryRate2
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate2
@@ -7608,7 +7624,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate2","n":"BeltFlaskLifeRecoveryRate2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":16}
 ```
 
-### 107. BeltFlaskLifeRecoveryRate3_
+### 108. BeltFlaskLifeRecoveryRate3_
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate3_
@@ -7620,7 +7636,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate3_","n":"BeltFlaskLifeRecoveryRate3_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":33}
 ```
 
-### 108. BeltFlaskLifeRecoveryRate4
+### 109. BeltFlaskLifeRecoveryRate4
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate4
@@ -7632,7 +7648,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate4","n":"BeltFlaskLifeRecoveryRate4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":46}
 ```
 
-### 109. BeltFlaskLifeRecoveryRate5
+### 110. BeltFlaskLifeRecoveryRate5
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate5
@@ -7644,7 +7660,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate5","n":"BeltFlaskLifeRecoveryRate5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":60}
 ```
 
-### 110. BeltFlaskLifeRecoveryRate6
+### 111. BeltFlaskLifeRecoveryRate6
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRate6
@@ -7656,7 +7672,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRate6","n":"BeltFlaskLifeRecoveryRate6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":75}
 ```
 
-### 111. BeltFlaskLifeRecoveryRateEssence1
+### 112. BeltFlaskLifeRecoveryRateEssence1
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence1
@@ -7668,7 +7684,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence1","n":"BeltFlaskLifeRecoveryRateEssence1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 112. BeltFlaskLifeRecoveryRateEssence2
+### 113. BeltFlaskLifeRecoveryRateEssence2
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence2
@@ -7680,7 +7696,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence2","n":"BeltFlaskLifeRecoveryRateEssence2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
 ```
 
-### 113. BeltFlaskLifeRecoveryRateEssence3
+### 114. BeltFlaskLifeRecoveryRateEssence3
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence3
@@ -7692,7 +7708,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence3","n":"BeltFlaskLifeRecoveryRateEssence3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":26}
 ```
 
-### 114. BeltFlaskLifeRecoveryRateEssence4
+### 115. BeltFlaskLifeRecoveryRateEssence4
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence4
@@ -7704,7 +7720,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence4","n":"BeltFlaskLifeRecoveryRateEssence4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":42}
 ```
 
-### 115. BeltFlaskLifeRecoveryRateEssence5
+### 116. BeltFlaskLifeRecoveryRateEssence5
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence5
@@ -7716,7 +7732,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence5","n":"BeltFlaskLifeRecoveryRateEssence5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":58}
 ```
 
-### 116. BeltFlaskLifeRecoveryRateEssence6
+### 117. BeltFlaskLifeRecoveryRateEssence6
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence6
@@ -7728,7 +7744,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence6","n":"BeltFlaskLifeRecoveryRateEssence6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 117. BeltFlaskLifeRecoveryRateEssence7
+### 118. BeltFlaskLifeRecoveryRateEssence7
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateEssence7
@@ -7740,7 +7756,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateEssence7","n":"BeltFlaskLifeRecoveryRateEssence7","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":82}
 ```
 
-### 118. BeltFlaskLifeRecoveryRateUniqueBelt4
+### 119. BeltFlaskLifeRecoveryRateUniqueBelt4
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryRateUniqueBelt4
@@ -7756,7 +7772,7 @@ _No keyword matches in this index._
 {"k":"BeltFlaskLifeRecoveryRateUniqueBelt4","n":"BeltFlaskLifeRecoveryRateUniqueBelt4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"flask_life_recovery_rate_+%","max":25,"min":25}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 119. BeltFlaskLifeRecoveryUnique__1
+### 120. BeltFlaskLifeRecoveryUnique__1
 
 - Match score: `70`
 - `k`: BeltFlaskLifeRecoveryUnique__1
@@ -7770,22 +7786,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"BeltFlaskLifeRecoveryUnique__1","n":"BeltFlaskLifeRecoveryUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"flask_life_to_recover_+%","max":40,"min":30}],"domain":"item","gen":"unique","lvl":1}
-```
-
-### 120. BeltFlaskLifeRecoveryUniqueDescentBelt1
-
-- Match score: `70`
-- `k`: BeltFlaskLifeRecoveryUniqueDescentBelt1
-- `n`: BeltFlaskLifeRecoveryUniqueDescentBelt1
-- `cat`: repoe_mods
-- `src`: repoe_poe2/mods.json
-- `lvl`: 1
-- `gen`: unique
-- `domain`: item
-- `stats`: [{"id":"flask_life_to_recover_+%","max":30,"min":30}]
-
-```json
-{"k":"BeltFlaskLifeRecoveryUniqueDescentBelt1","n":"BeltFlaskLifeRecoveryUniqueDescentBelt1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"flask_life_to_recover_+%","max":30,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
 ## Rune mods

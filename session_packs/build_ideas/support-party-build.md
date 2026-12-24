@@ -1,6 +1,6 @@
 # Build Idea Pack — Support / Party Build
 
-- Generated UTC: `2026-12-23T17:14:55+00:00`
+- Generated UTC: `2026-12-24T17:16:17+00:00`
 - Idea slug: `support-party-build`
 - Purpose: Engineer party support builds focused on curses, auras, control, debuffs, and ally amplification.
 - Keywords: `support, party, ally, aura, curse, blasphemy, temporal chains, enfeeble, exposure, shock, freeze, resistance, spirit, reservation, duration, cooldown, chronomancer, witch, sorceress, debuff, control`
@@ -5399,13 +5399,13 @@ _No keyword matches in this index._
 ### 65. aura
 
 - Match score: `35`
-- `k`: 323
+- `k`: 322
 - `n`: aura
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"323","n":"aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura"}
+{"k":"322","n":"aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura"}
 ```
 
 ### 66. aura_bearer
@@ -5423,13 +5423,13 @@ _No keyword matches in this index._
 ### 67. aura_bearer
 
 - Match score: `35`
-- `k`: 724
+- `k`: 723
 - `n`: aura_bearer
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"724","n":"aura_bearer","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura_bearer"}
+{"k":"723","n":"aura_bearer","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura_bearer"}
 ```
 
 ### 68. bestiary_spirit_boss
@@ -5447,13 +5447,13 @@ _No keyword matches in this index._
 ### 69. bestiary_spirit_boss
 
 - Match score: `35`
-- `k`: 833
+- `k`: 832
 - `n`: bestiary_spirit_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
+{"k":"832","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
 ### 70. Blasphemy
@@ -5527,13 +5527,13 @@ _No keyword matches in this index._
 ### 75. chaos_resistance
 
 - Match score: `35`
-- `k`: 1303
+- `k`: 1302
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1302","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
 ### 76. cold_resistance
@@ -5551,13 +5551,13 @@ _No keyword matches in this index._
 ### 77. cold_resistance
 
 - Match score: `35`
-- `k`: 1274
+- `k`: 1273
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1273","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
 ### 78. Curse
@@ -5575,13 +5575,13 @@ _No keyword matches in this index._
 ### 79. curse
 
 - Match score: `35`
-- `k`: 593
+- `k`: 592
 - `n`: curse
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"593","n":"curse","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"curse"}
+{"k":"592","n":"curse","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"curse"}
 ```
 
 ### 80. Curse on Block
@@ -5671,13 +5671,13 @@ _No keyword matches in this index._
 ### 86. elemental_resistance
 
 - Match score: `35`
-- `k`: 1272
+- `k`: 1271
 - `n`: elemental_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1272","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
+{"k":"1271","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
 ```
 
 ### 87. Enfeeble
@@ -5709,13 +5709,13 @@ _No keyword matches in this index._
 ### 89. fire_resistance
 
 - Match score: `35`
-- `k`: 1273
+- `k`: 1272
 - `n`: fire_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1273","n":"fire_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_resistance"}
+{"k":"1272","n":"fire_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_resistance"}
 ```
 
 ### 90. grants_2h_support
@@ -5733,13 +5733,13 @@ _No keyword matches in this index._
 ### 91. grants_2h_support
 
 - Match score: `35`
-- `k`: 567
+- `k`: 566
 - `n`: grants_2h_support
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"567","n":"grants_2h_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_2h_support"}
+{"k":"566","n":"grants_2h_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_2h_support"}
 ```
 
 ### 92. grants_crit_chance_support
@@ -5757,13 +5757,13 @@ _No keyword matches in this index._
 ### 93. grants_crit_chance_support
 
 - Match score: `35`
-- `k`: 291
+- `k`: 290
 - `n`: grants_crit_chance_support
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"291","n":"grants_crit_chance_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_crit_chance_support"}
+{"k":"290","n":"grants_crit_chance_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_crit_chance_support"}
 ```
 
 ### 94. Hedgewitch Assandra's Rune of Wisdom
@@ -5823,13 +5823,13 @@ _No keyword matches in this index._
 ### 98. lightning_resistance
 
 - Match score: `35`
-- `k`: 1275
+- `k`: 1274
 - `n`: lightning_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1275","n":"lightning_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"lightning_resistance"}
+{"k":"1274","n":"lightning_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"lightning_resistance"}
 ```
 
 ### 99. minion_resistance
@@ -5847,13 +5847,13 @@ _No keyword matches in this index._
 ### 100. minion_resistance
 
 - Match score: `35`
-- `k`: 1304
+- `k`: 1303
 - `n`: minion_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1304","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
+{"k":"1303","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
 ```
 
 ### 101. no_cannot_die_aura
@@ -5871,13 +5871,13 @@ _No keyword matches in this index._
 ### 102. no_cannot_die_aura
 
 - Match score: `35`
-- `k`: 299
+- `k`: 298
 - `n`: no_cannot_die_aura
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"299","n":"no_cannot_die_aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_cannot_die_aura"}
+{"k":"298","n":"no_cannot_die_aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_cannot_die_aura"}
 ```
 
 ### 103. no_spirit_walkers_archnemesis
@@ -5895,13 +5895,13 @@ _No keyword matches in this index._
 ### 104. no_spirit_walkers_archnemesis
 
 - Match score: `35`
-- `k`: 964
+- `k`: 963
 - `n`: no_spirit_walkers_archnemesis
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"964","n":"no_spirit_walkers_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_spirit_walkers_archnemesis"}
+{"k":"963","n":"no_spirit_walkers_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_spirit_walkers_archnemesis"}
 ```
 
 ### 105. Raging Spirits
@@ -5933,13 +5933,13 @@ _No keyword matches in this index._
 ### 107. resistance
 
 - Match score: `35`
-- `k`: 583
+- `k`: 582
 - `n`: resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"583","n":"resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"resistance"}
+{"k":"582","n":"resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"resistance"}
 ```
 
 ### 108. Runeforged Spiritbone Crown
@@ -6017,13 +6017,13 @@ _No keyword matches in this index._
 ### 113. sea_witch_boss_area
 
 - Match score: `35`
-- `k`: 805
+- `k`: 804
 - `n`: sea_witch_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"805","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
+{"k":"804","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
 ```
 
 ### 114. Shock and Awe

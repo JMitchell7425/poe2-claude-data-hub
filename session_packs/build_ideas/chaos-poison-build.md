@@ -1,6 +1,6 @@
 # Build Idea Pack — Chaos Poison Build
 
-- Generated UTC: `2026-12-23T17:14:52+00:00`
+- Generated UTC: `2026-12-24T17:16:15+00:00`
 - Idea slug: `chaos-poison-build`
 - Purpose: Engineer a chaos/poison build with strong damage-over-time scaling and boss reliability.
 - Keywords: `chaos, poison, poisoned, wither, damage over time, dot, ailment, duration, projectile, attack, spell, critical, crit, area, clear, boss, resistance, pathfinder, ranger, witch, blood mage`
@@ -4477,13 +4477,13 @@ _No keyword matches in this index._
 ### 2. chaos_golem_boss_area
 
 - Match score: `105`
-- `k`: 807
+- `k`: 806
 - `n`: chaos_golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"807","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
+{"k":"806","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
 ```
 
 ### 3. sea_witch_boss_area
@@ -4501,13 +4501,13 @@ _No keyword matches in this index._
 ### 4. sea_witch_boss_area
 
 - Match score: `105`
-- `k`: 805
+- `k`: 804
 - `n`: sea_witch_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"805","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
+{"k":"804","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
 ```
 
 ### 5. act_boss_area
@@ -4525,13 +4525,13 @@ _No keyword matches in this index._
 ### 6. act_boss_area
 
 - Match score: `70`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 7. archer_boss_area
@@ -4549,13 +4549,13 @@ _No keyword matches in this index._
 ### 8. archer_boss_area
 
 - Match score: `70`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 9. Avowed Inexorable Critical
@@ -4615,13 +4615,13 @@ _No keyword matches in this index._
 ### 13. caster_critical
 
 - Match score: `70`
-- `k`: 1308
+- `k`: 1307
 - `n`: caster_critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1308","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
+{"k":"1307","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
 ```
 
 ### 14. chaos_resistance
@@ -4639,13 +4639,13 @@ _No keyword matches in this index._
 ### 15. chaos_resistance
 
 - Match score: `70`
-- `k`: 1303
+- `k`: 1302
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1302","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
 ### 16. Critical
@@ -4663,13 +4663,13 @@ _No keyword matches in this index._
 ### 17. critical
 
 - Match score: `70`
-- `k`: 575
+- `k`: 574
 - `n`: critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"575","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
+{"k":"574","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
 ```
 
 ### 18. Critical Wand
@@ -4726,13 +4726,13 @@ _No keyword matches in this index._
 ### 22. goatman_boss_area
 
 - Match score: `70`
-- `k`: 844
+- `k`: 843
 - `n`: goatman_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"844","n":"goatman_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"goatman_boss_area"}
+{"k":"843","n":"goatman_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"goatman_boss_area"}
 ```
 
 ### 23. god_boss_map_area
@@ -4750,13 +4750,13 @@ _No keyword matches in this index._
 ### 24. god_boss_map_area
 
 - Match score: `70`
-- `k`: 879
+- `k`: 878
 - `n`: god_boss_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"879","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
+{"k":"878","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
 ```
 
 ### 25. golem_boss_area
@@ -4774,13 +4774,13 @@ _No keyword matches in this index._
 ### 26. golem_boss_area
 
 - Match score: `70`
-- `k`: 806
+- `k`: 805
 - `n`: golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"806","n":"golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"golem_boss_area"}
+{"k":"805","n":"golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"golem_boss_area"}
 ```
 
 ### 27. Inexorable Critical
@@ -4812,13 +4812,13 @@ _No keyword matches in this index._
 ### 29. king_boss_area
 
 - Match score: `70`
-- `k`: 869
+- `k`: 868
 - `n`: king_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"869","n":"king_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_area"}
+{"k":"868","n":"king_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_area"}
 ```
 
 ### 30. no_chaos_spell_mods
@@ -4836,13 +4836,13 @@ _No keyword matches in this index._
 ### 31. no_chaos_spell_mods
 
 - Match score: `70`
-- `k`: 1056
+- `k`: 1055
 - `n`: no_chaos_spell_mods
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1056","n":"no_chaos_spell_mods","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_chaos_spell_mods"}
+{"k":"1055","n":"no_chaos_spell_mods","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_chaos_spell_mods"}
 ```
 
 ### 32. Pinpoint Critical
@@ -4888,13 +4888,13 @@ _No keyword matches in this index._
 ### 35. rogue_exile_boss_area
 
 - Match score: `70`
-- `k`: 857
+- `k`: 856
 - `n`: rogue_exile_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"857","n":"rogue_exile_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rogue_exile_boss_area"}
+{"k":"856","n":"rogue_exile_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rogue_exile_boss_area"}
 ```
 
 ### 36. scavenger_boss_area
@@ -4912,13 +4912,13 @@ _No keyword matches in this index._
 ### 37. scavenger_boss_area
 
 - Match score: `70`
-- `k`: 843
+- `k`: 842
 - `n`: scavenger_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"843","n":"scavenger_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"scavenger_boss_area"}
+{"k":"842","n":"scavenger_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"scavenger_boss_area"}
 ```
 
 ### 38. spider_boss_area
@@ -4936,13 +4936,13 @@ _No keyword matches in this index._
 ### 39. spider_boss_area
 
 - Match score: `70`
-- `k`: 840
+- `k`: 839
 - `n`: spider_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"840","n":"spider_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"spider_boss_area"}
+{"k":"839","n":"spider_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"spider_boss_area"}
 ```
 
 ### 40. Supercritical
@@ -4974,13 +4974,13 @@ _No keyword matches in this index._
 ### 42. templar_boss_area
 
 - Match score: `70`
-- `k`: 809
+- `k`: 808
 - `n`: templar_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"809","n":"templar_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"templar_boss_area"}
+{"k":"808","n":"templar_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"templar_boss_area"}
 ```
 
 ### 43. totem_boss_area
@@ -4998,13 +4998,13 @@ _No keyword matches in this index._
 ### 44. totem_boss_area
 
 - Match score: `70`
-- `k`: 845
+- `k`: 844
 - `n`: totem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"845","n":"totem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"totem_boss_area"}
+{"k":"844","n":"totem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"totem_boss_area"}
 ```
 
 ### 45. undying_boss_area
@@ -5022,13 +5022,13 @@ _No keyword matches in this index._
 ### 46. undying_boss_area
 
 - Match score: `70`
-- `k`: 803
+- `k`: 802
 - `n`: undying_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"803","n":"undying_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"undying_boss_area"}
+{"k":"802","n":"undying_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"undying_boss_area"}
 ```
 
 ### 47. vaalsidearea_boss
@@ -5046,13 +5046,13 @@ _No keyword matches in this index._
 ### 48. vaalsidearea_boss
 
 - Match score: `70`
-- `k`: 939
+- `k`: 938
 - `n`: vaalsidearea_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"939","n":"vaalsidearea_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"vaalsidearea_boss"}
+{"k":"938","n":"vaalsidearea_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"vaalsidearea_boss"}
 ```
 
 ### 49. Withered Wand
@@ -5365,13 +5365,13 @@ _No keyword matches in this index._
 ### 71. abyss_lich_boss
 
 - Match score: `35`
-- `k`: 860
+- `k`: 859
 - `n`: abyss_lich_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"860","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
+{"k":"859","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
 ```
 
 ### 72. act6_karui_area
@@ -5389,13 +5389,13 @@ _No keyword matches in this index._
 ### 73. act6_karui_area
 
 - Match score: `35`
-- `k`: 356
+- `k`: 355
 - `n`: act6_karui_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"356","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
+{"k":"355","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
 ```
 
 ### 74. affliction_boss
@@ -5413,13 +5413,13 @@ _No keyword matches in this index._
 ### 75. affliction_boss
 
 - Match score: `35`
-- `k`: 993
+- `k`: 992
 - `n`: affliction_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"993","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
+{"k":"992","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
 ```
 
 ### 76. Ailment
@@ -5437,13 +5437,13 @@ _No keyword matches in this index._
 ### 77. ailment
 
 - Match score: `35`
-- `k`: 589
+- `k`: 588
 - `n`: ailment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
+{"k":"588","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
 ### 78. alira_area
@@ -5461,13 +5461,13 @@ _No keyword matches in this index._
 ### 79. alira_area
 
 - Match score: `35`
-- `k`: 794
+- `k`: 793
 - `n`: alira_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"794","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
+{"k":"793","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
 ```
 
 ### 80. allows_additional_projectiles
@@ -5485,13 +5485,13 @@ _No keyword matches in this index._
 ### 81. allows_additional_projectiles
 
 - Match score: `35`
-- `k`: 728
+- `k`: 727
 - `n`: allows_additional_projectiles
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"728","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
+{"k":"727","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
 ```
 
 ### 82. Ancient Rune of Witchcraft
@@ -5537,13 +5537,13 @@ _No keyword matches in this index._
 ### 85. aqueduct_area
 
 - Match score: `35`
-- `k`: 377
+- `k`: 376
 - `n`: aqueduct_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"377","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
+{"k":"376","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
 ```
 
 ### 86. arachnid_tomb_map_area
@@ -5561,13 +5561,13 @@ _No keyword matches in this index._
 ### 87. arachnid_tomb_map_area
 
 - Match score: `35`
-- `k`: 434
+- `k`: 433
 - `n`: arachnid_tomb_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"434","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
+{"k":"433","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
 ```
 
 ### 88. arakaali_area
@@ -5585,13 +5585,13 @@ _No keyword matches in this index._
 ### 89. arakaali_area
 
 - Match score: `35`
-- `k`: 992
+- `k`: 991
 - `n`: arakaali_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"992","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
+{"k":"991","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
 ```
 
 ### 90. archer_boss
@@ -5609,13 +5609,13 @@ _No keyword matches in this index._
 ### 91. archer_boss
 
 - Match score: `35`
-- `k`: 834
+- `k`: 833
 - `n`: archer_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"834","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
+{"k":"833","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
 ```
 
 ### 92. archives_area
@@ -5633,13 +5633,13 @@ _No keyword matches in this index._
 ### 93. archives_area
 
 - Match score: `35`
-- `k`: 431
+- `k`: 430
 - `n`: archives_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"431","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
+{"k":"430","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
 ```
 
 ### 94. area_with_water
@@ -5657,13 +5657,13 @@ _No keyword matches in this index._
 ### 95. area_with_water
 
 - Match score: `35`
-- `k`: 170
+- `k`: 169
 - `n`: area_with_water
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"170","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
+{"k":"169","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
 ```
 
 ### 96. arena_area
@@ -5681,13 +5681,13 @@ _No keyword matches in this index._
 ### 97. arena_area
 
 - Match score: `35`
-- `k`: 401
+- `k`: 400
 - `n`: arena_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"401","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
+{"k":"400","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
 ```
 
 ### 98. Attack
@@ -5705,13 +5705,13 @@ _No keyword matches in this index._
 ### 99. attack
 
 - Match score: `35`
-- `k`: 321
+- `k`: 320
 - `n`: attack
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"321","n":"attack","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack"}
+{"k":"320","n":"attack","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack"}
 ```
 
 ### 100. attack_catalyst
@@ -5729,13 +5729,13 @@ _No keyword matches in this index._
 ### 101. attack_catalyst
 
 - Match score: `35`
-- `k`: 1321
+- `k`: 1320
 - `n`: attack_catalyst
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1321","n":"attack_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_catalyst"}
+{"k":"1320","n":"attack_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_catalyst"}
 ```
 
 ### 102. attack_dagger
@@ -5753,13 +5753,13 @@ _No keyword matches in this index._
 ### 103. attack_dagger
 
 - Match score: `35`
-- `k`: 449
+- `k`: 448
 - `n`: attack_dagger
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"449","n":"attack_dagger","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_dagger"}
+{"k":"448","n":"attack_dagger","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_dagger"}
 ```
 
 ### 104. attack_staff
@@ -5777,13 +5777,13 @@ _No keyword matches in this index._
 ### 105. attack_staff
 
 - Match score: `35`
-- `k`: 448
+- `k`: 447
 - `n`: attack_staff
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"448","n":"attack_staff","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_staff"}
+{"k":"447","n":"attack_staff","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_staff"}
 ```
 
 ### 106. Atziri's Soul Core of Alacrity
@@ -5815,13 +5815,13 @@ _No keyword matches in this index._
 ### 108. atziri_area
 
 - Match score: `35`
-- `k`: 824
+- `k`: 823
 - `n`: atziri_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"824","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
+{"k":"823","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
 ```
 
 ### 109. atziri_boss
@@ -5839,13 +5839,13 @@ _No keyword matches in this index._
 ### 110. atziri_boss
 
 - Match score: `35`
-- `k`: 899
+- `k`: 898
 - `n`: atziri_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"899","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
+{"k":"898","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
 ```
 
 ### 111. bandit_area
@@ -5863,13 +5863,13 @@ _No keyword matches in this index._
 ### 112. bandit_area
 
 - Match score: `35`
-- `k`: 379
+- `k`: 378
 - `n`: bandit_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"379","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
+{"k":"378","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
 ```
 
 ### 113. bear_boss_map
@@ -5887,13 +5887,13 @@ _No keyword matches in this index._
 ### 114. bear_boss_map
 
 - Match score: `35`
-- `k`: 962
+- `k`: 961
 - `n`: bear_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"962","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
+{"k":"961","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
 ```
 
 ### 115. beast_culture_area
@@ -5911,13 +5911,13 @@ _No keyword matches in this index._
 ### 116. beast_culture_area
 
 - Match score: `35`
-- `k`: 1362
+- `k`: 1361
 - `n`: beast_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1362","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
+{"k":"1361","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
 ```
 
 ### 117. belly_area
@@ -5935,13 +5935,13 @@ _No keyword matches in this index._
 ### 118. belly_area
 
 - Match score: `35`
-- `k`: 361
+- `k`: 360
 - `n`: belly_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"361","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
+{"k":"360","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
 ```
 
 ### 119. bestiary_beast_boss
@@ -5959,13 +5959,13 @@ _No keyword matches in this index._
 ### 120. bestiary_beast_boss
 
 - Match score: `35`
-- `k`: 293
+- `k`: 292
 - `n`: bestiary_beast_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"293","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
+{"k":"292","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
 ```
 
 ## Mods and affixes

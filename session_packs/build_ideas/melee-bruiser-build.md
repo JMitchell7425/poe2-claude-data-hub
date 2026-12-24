@@ -1,6 +1,6 @@
 # Build Idea Pack — Melee Bruiser Build
 
-- Generated UTC: `2026-12-23T17:14:48+00:00`
+- Generated UTC: `2026-12-24T17:16:10+00:00`
 - Idea slug: `melee-bruiser-build`
 - Purpose: Engineer a close-range build with strong defenses, reliable recovery, and boss-capable damage.
 - Keywords: `melee, strike, slam, quarterstaff, mace, two handed, shield, attack, attack speed, stun, armour, evasion, block, life, leech, recovery, charge, rage, warcry, boss, clear, warrior, monk, mercenary`
@@ -5985,7 +5985,22 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
-### 106. Runemastered Effigial Tower Shield
+### 106. Runemastered Deified Crest Shield
+
+- Match score: `45`
+- `k`: Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1
+- `n`: Runemastered Deified Crest Shield
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["str_int_armour","str_int_shield","thebeast_basetype","runeforged","crest","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
+- `domain`: item
+
+```json
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1","n":"Runemastered Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","thebeast_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+```
+
+### 107. Runemastered Effigial Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1
@@ -6000,7 +6015,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1","n":"Runemastered Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
-### 107. Runemastered Emblem Crest Shield
+### 108. Runemastered Emblem Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1
@@ -6015,7 +6030,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1","n":"Runemastered Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
-### 108. Runemastered Embossed Boots
+### 109. Runemastered Embossed Boots
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1
@@ -6030,7 +6045,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1","n":"Runemastered Embossed Boots","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Boots","tags":["dex_armour","maraketh_basetype","runeforged","boots","armour","default"],"req":{"dexterity":51,"intelligence":0,"level":38,"strength":0},"domain":"item"}
 ```
 
-### 109. Runemastered Heraldric Tower Shield
+### 110. Runemastered Heraldric Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1
@@ -6045,7 +6060,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1","n":"Runemastered Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
 ```
 
-### 110. Runemastered Intricate Crest Shield
+### 111. Runemastered Intricate Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1
@@ -6060,7 +6075,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1","n":"Runemastered Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
 ```
 
-### 111. Runemastered Jingling Crest Shield
+### 112. Runemastered Jingling Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1
@@ -6075,7 +6090,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1","n":"Runemastered Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
-### 112. Runemastered Omen Crest Shield
+### 113. Runemastered Omen Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1
@@ -6090,7 +6105,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1","n":"Runemastered Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
 ```
 
-### 113. Runemastered Painted Tower Shield
+### 114. Runemastered Painted Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1
@@ -6105,7 +6120,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1","n":"Runemastered Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
-### 114. Runemastered Rampart Tower Shield
+### 115. Runemastered Rampart Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1
@@ -6120,7 +6135,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1","n":"Runemastered Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":40,"strength":58},"domain":"item"}
 ```
 
-### 115. Runemastered Shielded Helm
+### 116. Runemastered Shielded Helm
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1
@@ -6135,7 +6150,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1","n":"Runemastered Shielded Helm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Helmet","tags":["str_dex_armour","vaal_basetype","runeforged","helmet","armour","default"],"req":{"dexterity":43,"intelligence":0,"level":55,"strength":43},"domain":"item"}
 ```
 
-### 116. Runemastered Sigil Crest Shield
+### 117. Runemastered Sigil Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1
@@ -6150,7 +6165,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1","n":"Runemastered Sigil Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","ezomyte_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":32,"level":40,"strength":32},"domain":"item"}
 ```
 
-### 117. Runemastered Splintered Tower Shield
+### 118. Runemastered Splintered Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1
@@ -6165,7 +6180,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1","n":"Runemastered Splintered Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
-### 118. Runemastered Vaal Tower Shield
+### 119. Runemastered Vaal Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1
@@ -6180,7 +6195,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1","n":"Runemastered Vaal Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":75,"strength":107},"domain":"item"}
 ```
 
-### 119. Runemastered Warrior Greathelm
+### 120. Runemastered Warrior Greathelm
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Helmets/FourHelmetStr6VerisiumUnique1
@@ -6193,20 +6208,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Armours/Helmets/FourHelmetStr6VerisiumUnique1","n":"Runemastered Warrior Greathelm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Helmet","tags":["str_armour","vaal_basetype","runeforged","helmet","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":55,"strength":78},"domain":"item"}
-```
-
-### 120. Sacred Crystallised Lifeforce
-
-- Match score: `45`
-- `k`: Metadata/Items/Currency/HarvestSeedBoss
-- `n`: Sacred Crystallised Lifeforce
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["currency","default"]
-- `domain`: undefined
-
-```json
-{"k":"Metadata/Items/Currency/HarvestSeedBoss","n":"Sacred Crystallised Lifeforce","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"StackableCurrency","tags":["currency","default"],"domain":"undefined"}
 ```
 
 ## Mods and affixes
@@ -10716,7 +10717,19 @@ you Stun an Enemy
 {"k":"Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost","n":"Lose all [Rage] when you use a [Warcry] to empower 1 additional [Attack] per {0} [Rage] Lost","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 99. Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+
+- Match score: `105`
+- `k`: Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `n`: Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","n":"Minions [LifeLeech|Leech] {0}% of [Physical] [Attack] Damage as Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 100. Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]
@@ -10728,7 +10741,7 @@ you Stun an Enemy
 {"k":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 101. Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]
@@ -10740,7 +10753,7 @@ you Stun an Enemy
 {"k":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Monsters have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 101. More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
+### 102. More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
 
 - Match score: `105`
 - `k`: More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%
@@ -10752,7 +10765,7 @@ you Stun an Enemy
 {"k":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","n":"More [Armour], [Evasion] and [EnergyShield|Energy Shield] granted per stage@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+### 103. Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
 
 - Match score: `105`
 - `k`: Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
@@ -10764,7 +10777,7 @@ you Stun an Enemy
 {"k":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% increased [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
+### 104. Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
 
 - Match score: `105`
 - `k`: Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have
@@ -10776,7 +10789,7 @@ you Stun an Enemy
 {"k":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","n":"Nearby Allies have {0}% reduced [Armour], [Evasion] and [EnergyShield|Energy Shield] per 100 [Strength] you have","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 105. Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]
@@ -10788,7 +10801,7 @@ you Stun an Enemy
 {"k":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% less [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
+### 106. Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]
@@ -10800,7 +10813,7 @@ you Stun an Enemy
 {"k":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+### 107. Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
@@ -10812,7 +10825,7 @@ you Stun an Enemy
 {"k":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% less Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
+### 108. Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]
@@ -10824,7 +10837,7 @@ you Stun an Enemy
 {"k":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","n":"Players have {0}% more [Armour], [Evasion] and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
+### 109. Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]
@@ -10836,7 +10849,7 @@ you Stun an Enemy
 {"k":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
+### 110. Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
 
 - Match score: `105`
 - `k`: Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]
@@ -10848,7 +10861,7 @@ you Stun an Enemy
 {"k":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","n":"Players have {0}% more Recovery Rate of Life, Mana and [EnergyShield|Energy Shield]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
+### 111. Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
 
 - Match score: `105`
 - `k`: Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate
@@ -10860,7 +10873,7 @@ you Stun an Enemy
 {"k":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","n":"Raised Zombies' Slam [Attack] has {0}% increased Cooldown Recovery Rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
+### 112. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
 
 - Match score: `105`
 - `k`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]
@@ -10872,7 +10885,7 @@ you Stun an Enemy
 {"k":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]","n":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] over 4 seconds when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
+### 113. Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
 
 - Match score: `105`
 - `k`: Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]
@@ -10884,7 +10897,7 @@ you Stun an Enemy
 {"k":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","n":"Recover [EnergyShield|Energy Shield] equal to {0}% of [Armour] when you [Block]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
+### 114. Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
 
 - Match score: `105`
 - `k`: Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]
@@ -10896,7 +10909,7 @@ you Stun an Enemy
 {"k":"Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]","n":"Recover {0}% of maximum Life per maximum [Rage] over 4 seconds when you [Warcry] while at maximum [Rage]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
+### 115. Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
 
 - Match score: `105`
 - `k`: Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff
@@ -10908,7 +10921,7 @@ you Stun an Enemy
 {"k":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","n":"Recover {0}% of maximum Life when you Block [Attack] Damage while wielding a Staff","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
+### 116. Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
 
 - Match score: `105`
 - `k`: Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]
@@ -10920,7 +10933,7 @@ you Stun an Enemy
 {"k":"Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]","n":"Recover {0}% of the total [Evasion|Evasion Rating] on your [EquipArmour|Equipped Items] as Life over 4 seconds when you [Deflect] a [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
+### 117. Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
 
 - Match score: `105`
 - `k`: Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration
@@ -10932,7 +10945,7 @@ you Stun an Enemy
 {"k":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","n":"Regenerate 1 Rage per second for every {0} Life Recovery per second from Regeneration","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. Regenerate {0}% of your [Armour] as Life over 1 second when you Block
+### 118. Regenerate {0}% of your [Armour] as Life over 1 second when you Block
 
 - Match score: `105`
 - `k`: Regenerate {0}% of your [Armour] as Life over 1 second when you Block
@@ -10944,7 +10957,7 @@ you Stun an Enemy
 {"k":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","n":"Regenerate {0}% of your [Armour] as Life over 1 second when you Block","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
+### 119. Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
 
 - Match score: `105`
 - `k`: Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills
@@ -10956,7 +10969,7 @@ you Stun an Enemy
 {"k":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have has {0}% reduced [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 119. Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
+### 120. Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
 
 - Match score: `105`
 - `k`: Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills
@@ -10966,18 +10979,6 @@ you Stun an Enemy
 
 ```json
 {"k":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","n":"Shield Charge and Chain Hook have {0}% increased [Attack] Speed per 10 Rampage Kills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 120. Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
-
-- Match score: `105`
-- `k`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
-- `n`: Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","n":"Shield Crush and Spectral Shield Throw do not gain Added Physical Damage based on [Armour] or [Evasion] on shield","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

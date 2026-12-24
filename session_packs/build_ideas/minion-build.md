@@ -1,6 +1,6 @@
 # Build Idea Pack — Minion Build
 
-- Generated UTC: `2026-12-23T17:14:47+00:00`
+- Generated UTC: `2026-12-24T17:16:10+00:00`
 - Idea slug: `minion-build`
 - Purpose: Engineer a minion-focused build for safe clear, boss damage, and low mechanical strain.
 - Keywords: `minion, summon, skeleton, zombie, spirit, persistent, aura, command, revive, ally, damage, life, resistance, energy shield, curse, support, boss, clear, witch, infernalist, blood mage`
@@ -4498,13 +4498,13 @@ _No keyword matches in this index._
 ### 2. bestiary_spirit_boss
 
 - Match score: `70`
-- `k`: 833
+- `k`: 832
 - `n`: bestiary_spirit_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
+{"k":"832","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
 ### 3. minion_damage
@@ -4522,13 +4522,13 @@ _No keyword matches in this index._
 ### 4. minion_damage
 
 - Match score: `70`
-- `k`: 1306
+- `k`: 1305
 - `n`: minion_damage
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1306","n":"minion_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_damage"}
+{"k":"1305","n":"minion_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_damage"}
 ```
 
 ### 5. minion_resistance
@@ -4546,13 +4546,13 @@ _No keyword matches in this index._
 ### 6. minion_resistance
 
 - Match score: `70`
-- `k`: 1304
+- `k`: 1303
 - `n`: minion_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1304","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
+{"k":"1303","n":"minion_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"minion_resistance"}
 ```
 
 ### 7. sea_witch_boss_area
@@ -4570,13 +4570,13 @@ _No keyword matches in this index._
 ### 8. sea_witch_boss_area
 
 - Match score: `70`
-- `k`: 805
+- `k`: 804
 - `n`: sea_witch_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"805","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
+{"k":"804","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
 ```
 
 ### 9. Commandment
@@ -5308,13 +5308,13 @@ _No keyword matches in this index._
 ### 61. abyss_commander_monster
 
 - Match score: `35`
-- `k`: 847
+- `k`: 846
 - `n`: abyss_commander_monster
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"847","n":"abyss_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_commander_monster"}
+{"k":"846","n":"abyss_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_commander_monster"}
 ```
 
 ### 62. abyss_jewel_summoner
@@ -5332,13 +5332,13 @@ _No keyword matches in this index._
 ### 63. abyss_jewel_summoner
 
 - Match score: `35`
-- `k`: 238
+- `k`: 237
 - `n`: abyss_jewel_summoner
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"238","n":"abyss_jewel_summoner","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_jewel_summoner"}
+{"k":"237","n":"abyss_jewel_summoner","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_jewel_summoner"}
 ```
 
 ### 64. abyss_lich_boss
@@ -5356,13 +5356,13 @@ _No keyword matches in this index._
 ### 65. abyss_lich_boss
 
 - Match score: `35`
-- `k`: 860
+- `k`: 859
 - `n`: abyss_lich_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"860","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
+{"k":"859","n":"abyss_lich_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"abyss_lich_boss"}
 ```
 
 ### 66. act_boss_area
@@ -5380,13 +5380,13 @@ _No keyword matches in this index._
 ### 67. act_boss_area
 
 - Match score: `35`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 68. affliction_boss
@@ -5404,13 +5404,13 @@ _No keyword matches in this index._
 ### 69. affliction_boss
 
 - Match score: `35`
-- `k`: 993
+- `k`: 992
 - `n`: affliction_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"993","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
+{"k":"992","n":"affliction_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"affliction_boss"}
 ```
 
 ### 70. Ancestral Spirits
@@ -5456,13 +5456,13 @@ _No keyword matches in this index._
 ### 73. archer_boss
 
 - Match score: `35`
-- `k`: 834
+- `k`: 833
 - `n`: archer_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"834","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
+{"k":"833","n":"archer_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss"}
 ```
 
 ### 74. archer_boss_area
@@ -5480,13 +5480,13 @@ _No keyword matches in this index._
 ### 75. archer_boss_area
 
 - Match score: `35`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 76. atziri_boss
@@ -5504,13 +5504,13 @@ _No keyword matches in this index._
 ### 77. atziri_boss
 
 - Match score: `35`
-- `k`: 899
+- `k`: 898
 - `n`: atziri_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"899","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
+{"k":"898","n":"atziri_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_boss"}
 ```
 
 ### 78. Aura
@@ -5528,13 +5528,13 @@ _No keyword matches in this index._
 ### 79. aura
 
 - Match score: `35`
-- `k`: 323
+- `k`: 322
 - `n`: aura
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"323","n":"aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura"}
+{"k":"322","n":"aura","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura"}
 ```
 
 ### 80. aura_bearer
@@ -5552,13 +5552,13 @@ _No keyword matches in this index._
 ### 81. aura_bearer
 
 - Match score: `35`
-- `k`: 724
+- `k`: 723
 - `n`: aura_bearer
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"724","n":"aura_bearer","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura_bearer"}
+{"k":"723","n":"aura_bearer","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aura_bearer"}
 ```
 
 ### 82. bear_boss_map
@@ -5576,13 +5576,13 @@ _No keyword matches in this index._
 ### 83. bear_boss_map
 
 - Match score: `35`
-- `k`: 962
+- `k`: 961
 - `n`: bear_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"962","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
+{"k":"961","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
 ```
 
 ### 84. bestiary_beast_boss
@@ -5600,13 +5600,13 @@ _No keyword matches in this index._
 ### 85. bestiary_beast_boss
 
 - Match score: `35`
-- `k`: 293
+- `k`: 292
 - `n`: bestiary_beast_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"293","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
+{"k":"292","n":"bestiary_beast_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_beast_boss"}
 ```
 
 ### 86. beyond_commander_monster
@@ -5624,13 +5624,13 @@ _No keyword matches in this index._
 ### 87. beyond_commander_monster
 
 - Match score: `35`
-- `k`: 853
+- `k`: 852
 - `n`: beyond_commander_monster
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"853","n":"beyond_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beyond_commander_monster"}
+{"k":"852","n":"beyond_commander_monster","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beyond_commander_monster"}
 ```
 
 ### 88. blight_boss
@@ -5648,13 +5648,13 @@ _No keyword matches in this index._
 ### 89. blight_boss
 
 - Match score: `35`
-- `k`: 649
+- `k`: 648
 - `n`: blight_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"649","n":"blight_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_boss"}
+{"k":"648","n":"blight_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_boss"}
 ```
 
 ### 90. blood_mage_boss_map
@@ -5672,13 +5672,13 @@ _No keyword matches in this index._
 ### 91. blood_mage_boss_map
 
 - Match score: `35`
-- `k`: 944
+- `k`: 943
 - `n`: blood_mage_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"944","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
+{"k":"943","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
 ```
 
 ### 92. boss
@@ -5696,13 +5696,13 @@ _No keyword matches in this index._
 ### 93. boss
 
 - Match score: `35`
-- `k`: 1105
+- `k`: 1104
 - `n`: boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1105","n":"boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"boss"}
+{"k":"1104","n":"boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"boss"}
 ```
 
 ### 94. breach_commander
@@ -5720,13 +5720,13 @@ _No keyword matches in this index._
 ### 95. breach_commander
 
 - Match score: `35`
-- `k`: 200
+- `k`: 199
 - `n`: breach_commander
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"200","n":"breach_commander","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_commander"}
+{"k":"199","n":"breach_commander","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_commander"}
 ```
 
 ### 96. breachlord_boss_domain
@@ -5744,13 +5744,13 @@ _No keyword matches in this index._
 ### 97. breachlord_boss_domain
 
 - Match score: `35`
-- `k`: 887
+- `k`: 886
 - `n`: breachlord_boss_domain
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"887","n":"breachlord_boss_domain","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breachlord_boss_domain"}
+{"k":"886","n":"breachlord_boss_domain","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breachlord_boss_domain"}
 ```
 
 ### 98. brute_boss
@@ -5768,13 +5768,13 @@ _No keyword matches in this index._
 ### 99. brute_boss
 
 - Match score: `35`
-- `k`: 967
+- `k`: 966
 - `n`: brute_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"967","n":"brute_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"brute_boss"}
+{"k":"966","n":"brute_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"brute_boss"}
 ```
 
 ### 100. cannot_possess_boss
@@ -5792,13 +5792,13 @@ _No keyword matches in this index._
 ### 101. cannot_possess_boss
 
 - Match score: `35`
-- `k`: 948
+- `k`: 947
 - `n`: cannot_possess_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"948","n":"cannot_possess_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_possess_boss"}
+{"k":"947","n":"cannot_possess_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_possess_boss"}
 ```
 
 ### 102. Captured Soul of Captain Clayborne, The Accursed
@@ -5858,13 +5858,13 @@ _No keyword matches in this index._
 ### 106. caster_damage
 
 - Match score: `35`
-- `k`: 614
+- `k`: 613
 - `n`: caster_damage
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"614","n":"caster_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_damage"}
+{"k":"613","n":"caster_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_damage"}
 ```
 
 ### 107. chaos_damage
@@ -5882,13 +5882,13 @@ _No keyword matches in this index._
 ### 108. chaos_damage
 
 - Match score: `35`
-- `k`: 659
+- `k`: 658
 - `n`: chaos_damage
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"659","n":"chaos_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_damage"}
+{"k":"658","n":"chaos_damage","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_damage"}
 ```
 
 ### 109. chaos_golem_boss_area
@@ -5906,13 +5906,13 @@ _No keyword matches in this index._
 ### 110. chaos_golem_boss_area
 
 - Match score: `35`
-- `k`: 807
+- `k`: 806
 - `n`: chaos_golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"807","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
+{"k":"806","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
 ```
 
 ### 111. chaos_resistance
@@ -5930,13 +5930,13 @@ _No keyword matches in this index._
 ### 112. chaos_resistance
 
 - Match score: `35`
-- `k`: 1303
+- `k`: 1302
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1302","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
 ### 113. chayula_boss
@@ -5954,13 +5954,13 @@ _No keyword matches in this index._
 ### 114. chayula_boss
 
 - Match score: `35`
-- `k`: 862
+- `k`: 861
 - `n`: chayula_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"862","n":"chayula_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chayula_boss"}
+{"k":"861","n":"chayula_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chayula_boss"}
 ```
 
 ### 115. cold_resistance
@@ -5978,13 +5978,13 @@ _No keyword matches in this index._
 ### 116. cold_resistance
 
 - Match score: `35`
-- `k`: 1274
+- `k`: 1273
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1273","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
 ### 117. Colossal Life Flask

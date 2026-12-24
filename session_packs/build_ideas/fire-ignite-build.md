@@ -1,6 +1,6 @@
 # Build Idea Pack — Fire Ignite Build
 
-- Generated UTC: `2026-12-23T17:14:50+00:00`
+- Generated UTC: `2026-12-24T17:16:13+00:00`
 - Idea slug: `fire-ignite-build`
 - Purpose: Engineer a fire/ignite build with strong map clear and boss damage-over-time scaling.
 - Keywords: `fire, ignite, burn, burning, flammability, exposure, penetration, ailment, elemental, damage over time, dot, area, aoe, spell, attack, projectile, spirit, support, resistance, infernalist, sorceress`
@@ -407,18 +407,6 @@
 ### 33. Fire Penetration
 
 - Match score: `80`
-- `id`: 39228
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"39228","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
-```
-
-### 34. Fire Penetration
-
-- Match score: `80`
 - `id`: 39594
 - `n`: Fire Penetration
 - `t`: small
@@ -428,7 +416,7 @@
 {"id":"39594","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["51248","53294"]}
 ```
 
-### 35. Fire Penetration
+### 34. Fire Penetration
 
 - Match score: `80`
 - `id`: 40709
@@ -440,31 +428,7 @@
 {"id":"40709","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19391"]}
 ```
 
-### 36. Fire Penetration
-
-- Match score: `80`
-- `id`: 41573
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"41573","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
-```
-
-### 37. Fire Penetration
-
-- Match score: `80`
-- `id`: 42127
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"42127","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
-```
-
-### 38. Fire Penetration
+### 35. Fire Penetration
 
 - Match score: `80`
 - `id`: 43867
@@ -476,7 +440,7 @@
 {"id":"43867","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["10423"]}
 ```
 
-### 39. Fire Penetration
+### 36. Fire Penetration
 
 - Match score: `80`
 - `id`: 47753
@@ -488,19 +452,7 @@
 {"id":"47753","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["51868"]}
 ```
 
-### 40. Fire Penetration
-
-- Match score: `80`
-- `id`: 62603
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"62603","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
-```
-
-### 41. Fire Penetration
+### 37. Fire Penetration
 
 - Match score: `80`
 - `id`: 8145
@@ -510,6 +462,54 @@
 
 ```json
 {"id":"8145","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["23331"]}
+```
+
+### 38. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 39228
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"39228","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
+```
+
+### 39. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 41573
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"41573","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
+```
+
+### 40. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 42127
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"42127","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
+```
+
+### 41. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 62603
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"62603","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
 ```
 
 ### 42. Fire Penetration and Stun Buildup
@@ -1181,7 +1181,19 @@
 {"id":"56061","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"]}
 ```
 
-### 98. Elemental Attack Damage
+### 98. Echoed Spell Area of Effect
+
+- Match score: `70`
+- `id`: 52548
+- `n`: Echoed Spell Area of Effect
+- `t`: small
+- `sd`: ["Echoed [Spell|Spells] have 8% increased Area of Effect"]
+
+```json
+{"id":"52548","n":"Echoed Spell Area of Effect","t":"small","sd":["Echoed [Spell|Spells] have 8% increased Area of Effect"],"out":["64037"]}
+```
+
+### 99. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 21495
@@ -1193,7 +1205,7 @@
 {"id":"21495","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 99. Elemental Attack Damage
+### 100. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 28061
@@ -1205,7 +1217,7 @@
 {"id":"28061","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["35878"]}
 ```
 
-### 100. Elemental Attack Damage
+### 101. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 30905
@@ -1217,7 +1229,7 @@
 {"id":"30905","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","34201"]}
 ```
 
-### 101. Elemental Attack Damage
+### 102. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 35878
@@ -1229,7 +1241,7 @@
 {"id":"35878","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["50884"]}
 ```
 
-### 102. Elemental Attack Damage
+### 103. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 42794
@@ -1241,7 +1253,7 @@
 {"id":"42794","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["31433"]}
 ```
 
-### 103. Elemental Attack Damage
+### 104. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 51336
@@ -1253,7 +1265,7 @@
 {"id":"51336","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["56818","53965"]}
 ```
 
-### 104. Elemental Attack Damage
+### 105. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 56818
@@ -1265,7 +1277,7 @@
 {"id":"56818","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["43423","62510"]}
 ```
 
-### 105. Elemental Attack Damage
+### 106. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 62510
@@ -1277,7 +1289,7 @@
 {"id":"62510","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","17118"]}
 ```
 
-### 106. Elemental Attack Damage
+### 107. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 64140
@@ -1289,7 +1301,7 @@
 {"id":"64140","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["51336","30905"]}
 ```
 
-### 107. Elemental Attack Damage
+### 108. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 8697
@@ -1301,7 +1313,7 @@
 {"id":"8697","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 108. Elemental Damage and Flammability Magnitude
+### 109. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 33729
@@ -1313,7 +1325,7 @@
 {"id":"33729","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["45712"]}
 ```
 
-### 109. Elemental Damage and Flammability Magnitude
+### 110. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 44204
@@ -1325,7 +1337,7 @@
 {"id":"44204","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["33729"]}
 ```
 
-### 110. Elemental Damage and Flammability Magnitude
+### 111. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 45712
@@ -1337,7 +1349,7 @@
 {"id":"45712","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["65009"]}
 ```
 
-### 111. Elemental Resistances
+### 112. Elemental Resistances
 
 - Match score: `70`
 - `id`: 46654
@@ -1349,7 +1361,7 @@
 {"id":"46654","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["61983"]}
 ```
 
-### 112. Elemental Resistances
+### 113. Elemental Resistances
 
 - Match score: `70`
 - `id`: 61722
@@ -1361,7 +1373,7 @@
 {"id":"61722","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["58646"]}
 ```
 
-### 113. Faster Ignites and Flammability Magnitude
+### 114. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 13610
@@ -1373,7 +1385,7 @@
 {"id":"13610","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["41447"]}
 ```
 
-### 114. Faster Ignites and Flammability Magnitude
+### 115. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 59661
@@ -1385,7 +1397,7 @@
 {"id":"59661","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["12245"]}
 ```
 
-### 115. Fire Damage and Area
+### 116. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 45899
@@ -1397,7 +1409,7 @@
 {"id":"45899","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["968"]}
 ```
 
-### 116. Fire Damage and Area
+### 117. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 968
@@ -1409,7 +1421,7 @@
 {"id":"968","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["6752"]}
 ```
 
-### 117. Fire Damage and Attack Damage
+### 118. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 25990
@@ -1421,7 +1433,7 @@
 {"id":"25990","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["43461"]}
 ```
 
-### 118. Fire Damage and Attack Damage
+### 119. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 43461
@@ -1433,7 +1445,7 @@
 {"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"]}
 ```
 
-### 119. Fire Resistance
+### 120. Fire Resistance
 
 - Match score: `70`
 - `id`: 14960
@@ -1443,18 +1455,6 @@
 
 ```json
 {"id":"14960","n":"Fire Resistance","t":"small","sd":["+8% to [Resistances|Fire Resistance]"],"out":["57959"]}
-```
-
-### 120. Fire Resistance
-
-- Match score: `70`
-- `id`: 34818
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"34818","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["43250"]}
 ```
 
 ## Passive full compact
@@ -1849,18 +1849,6 @@
 ### 33. Fire Penetration
 
 - Match score: `80`
-- `id`: 39228
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"39228","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
-```
-
-### 34. Fire Penetration
-
-- Match score: `80`
 - `id`: 39594
 - `n`: Fire Penetration
 - `t`: small
@@ -1870,7 +1858,7 @@
 {"id":"39594","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["51248","53294"]}
 ```
 
-### 35. Fire Penetration
+### 34. Fire Penetration
 
 - Match score: `80`
 - `id`: 40709
@@ -1882,31 +1870,7 @@
 {"id":"40709","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19391"]}
 ```
 
-### 36. Fire Penetration
-
-- Match score: `80`
-- `id`: 41573
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"41573","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
-```
-
-### 37. Fire Penetration
-
-- Match score: `80`
-- `id`: 42127
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"42127","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
-```
-
-### 38. Fire Penetration
+### 35. Fire Penetration
 
 - Match score: `80`
 - `id`: 43867
@@ -1918,7 +1882,7 @@
 {"id":"43867","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["10423"]}
 ```
 
-### 39. Fire Penetration
+### 36. Fire Penetration
 
 - Match score: `80`
 - `id`: 47753
@@ -1930,19 +1894,7 @@
 {"id":"47753","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 8% [Resistances|Fire Resistance]"],"out":["51868"]}
 ```
 
-### 40. Fire Penetration
-
-- Match score: `80`
-- `id`: 62603
-- `n`: Fire Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
-
-```json
-{"id":"62603","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
-```
-
-### 41. Fire Penetration
+### 37. Fire Penetration
 
 - Match score: `80`
 - `id`: 8145
@@ -1952,6 +1904,54 @@
 
 ```json
 {"id":"8145","n":"Fire Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["23331"]}
+```
+
+### 38. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 39228
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"39228","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["62603","63021"]}
+```
+
+### 39. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 41573
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"41573","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["24655"]}
+```
+
+### 40. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 42127
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"42127","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["4456","41573"]}
+```
+
+### 41. Fire Penetration and Fire Damage
+
+- Match score: `80`
+- `id`: 62603
+- `n`: Fire Penetration and Fire Damage
+- `t`: small
+- `sd`: ["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"]
+
+```json
+{"id":"62603","n":"Fire Penetration and Fire Damage","t":"small","sd":["8% increased [Fire] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Fire Resistance]"],"out":["19715"]}
 ```
 
 ### 42. Fire Penetration and Stun Buildup
@@ -2623,7 +2623,19 @@
 {"id":"56061","n":"Damage against Burning Enemies","t":"small","sd":["14% increased Damage with [Hit|Hits] against [Burning|Burning] Enemies"]}
 ```
 
-### 98. Elemental Attack Damage
+### 98. Echoed Spell Area of Effect
+
+- Match score: `70`
+- `id`: 52548
+- `n`: Echoed Spell Area of Effect
+- `t`: small
+- `sd`: ["Echoed [Spell|Spells] have 8% increased Area of Effect"]
+
+```json
+{"id":"52548","n":"Echoed Spell Area of Effect","t":"small","sd":["Echoed [Spell|Spells] have 8% increased Area of Effect"],"out":["64037"]}
+```
+
+### 99. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 21495
@@ -2635,7 +2647,7 @@
 {"id":"21495","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 99. Elemental Attack Damage
+### 100. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 28061
@@ -2647,7 +2659,7 @@
 {"id":"28061","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["35878"]}
 ```
 
-### 100. Elemental Attack Damage
+### 101. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 30905
@@ -2659,7 +2671,7 @@
 {"id":"30905","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","34201"]}
 ```
 
-### 101. Elemental Attack Damage
+### 102. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 35878
@@ -2671,7 +2683,7 @@
 {"id":"35878","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["50884"]}
 ```
 
-### 102. Elemental Attack Damage
+### 103. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 42794
@@ -2683,7 +2695,7 @@
 {"id":"42794","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["31433"]}
 ```
 
-### 103. Elemental Attack Damage
+### 104. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 51336
@@ -2695,7 +2707,7 @@
 {"id":"51336","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["56818","53965"]}
 ```
 
-### 104. Elemental Attack Damage
+### 105. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 56818
@@ -2707,7 +2719,7 @@
 {"id":"56818","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["43423","62510"]}
 ```
 
-### 105. Elemental Attack Damage
+### 106. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 62510
@@ -2719,7 +2731,7 @@
 {"id":"62510","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["8697","17118"]}
 ```
 
-### 106. Elemental Attack Damage
+### 107. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 64140
@@ -2731,7 +2743,7 @@
 {"id":"64140","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"],"out":["51336","30905"]}
 ```
 
-### 107. Elemental Attack Damage
+### 108. Elemental Attack Damage
 
 - Match score: `70`
 - `id`: 8697
@@ -2743,7 +2755,7 @@
 {"id":"8697","n":"Elemental Attack Damage","t":"small","sd":["12% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"]}
 ```
 
-### 108. Elemental Damage and Flammability Magnitude
+### 109. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 33729
@@ -2755,7 +2767,7 @@
 {"id":"33729","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["45712"]}
 ```
 
-### 109. Elemental Damage and Flammability Magnitude
+### 110. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 44204
@@ -2767,7 +2779,7 @@
 {"id":"44204","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["33729"]}
 ```
 
-### 110. Elemental Damage and Flammability Magnitude
+### 111. Elemental Damage and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 45712
@@ -2779,7 +2791,7 @@
 {"id":"45712","n":"Elemental Damage and Flammability Magnitude","t":"small","sd":["20% increased [Flammability] [BuffMagnitude|Magnitude]","8% increased [ElementalDamage|Elemental Damage]"],"out":["65009"]}
 ```
 
-### 111. Elemental Resistances
+### 112. Elemental Resistances
 
 - Match score: `70`
 - `id`: 46654
@@ -2791,7 +2803,7 @@
 {"id":"46654","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["61983"]}
 ```
 
-### 112. Elemental Resistances
+### 113. Elemental Resistances
 
 - Match score: `70`
 - `id`: 61722
@@ -2803,7 +2815,7 @@
 {"id":"61722","n":"Elemental Resistances","t":"small","sd":["+3% to all [ElementalDamage|Elemental] [Resistances]"],"out":["58646"]}
 ```
 
-### 113. Faster Ignites and Flammability Magnitude
+### 114. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 13610
@@ -2815,7 +2827,7 @@
 {"id":"13610","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["41447"]}
 ```
 
-### 114. Faster Ignites and Flammability Magnitude
+### 115. Faster Ignites and Flammability Magnitude
 
 - Match score: `70`
 - `id`: 59661
@@ -2827,7 +2839,7 @@
 {"id":"59661","n":"Faster Ignites and Flammability Magnitude","t":"small","sd":["15% increased [Flammability] [BuffMagnitude|Magnitude]","[Ignite|Ignites] you inflict deal Damage 4% faster"],"out":["12245"]}
 ```
 
-### 115. Fire Damage and Area
+### 116. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 45899
@@ -2839,7 +2851,7 @@
 {"id":"45899","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["968"]}
 ```
 
-### 116. Fire Damage and Area
+### 117. Fire Damage and Area
 
 - Match score: `70`
 - `id`: 968
@@ -2851,7 +2863,7 @@
 {"id":"968","n":"Fire Damage and Area","t":"small","sd":["6% increased [Fire] Damage","5% increased Area of Effect"],"out":["6752"]}
 ```
 
-### 117. Fire Damage and Attack Damage
+### 118. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 25990
@@ -2863,7 +2875,7 @@
 {"id":"25990","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"],"out":["43461"]}
 ```
 
-### 118. Fire Damage and Attack Damage
+### 119. Fire Damage and Attack Damage
 
 - Match score: `70`
 - `id`: 43461
@@ -2875,7 +2887,7 @@
 {"id":"43461","n":"Fire Damage and Attack Damage","t":"small","sd":["8% increased [Fire] Damage","8% increased [Attack] Damage"]}
 ```
 
-### 119. Fire Resistance
+### 120. Fire Resistance
 
 - Match score: `70`
 - `id`: 14960
@@ -2885,18 +2897,6 @@
 
 ```json
 {"id":"14960","n":"Fire Resistance","t":"small","sd":["+8% to [Resistances|Fire Resistance]"],"out":["57959"]}
-```
-
-### 120. Fire Resistance
-
-- Match score: `70`
-- `id`: 34818
-- `n`: Fire Resistance
-- `t`: small
-- `sd`: ["+5% to [Resistances|Fire Resistance]"]
-
-```json
-{"id":"34818","n":"Fire Resistance","t":"small","sd":["+5% to [Resistances|Fire Resistance]"],"out":["43250"]}
 ```
 
 ## Passive edges
@@ -4670,13 +4670,13 @@ _No keyword matches in this index._
 ### 13. elemental_resistance
 
 - Match score: `70`
-- `k`: 1272
+- `k`: 1271
 - `n`: elemental_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1272","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
+{"k":"1271","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
 ```
 
 ### 14. Fire Spell on Hit
@@ -4708,13 +4708,13 @@ _No keyword matches in this index._
 ### 16. fire_area
 
 - Match score: `70`
-- `k`: 405
+- `k`: 404
 - `n`: fire_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"405","n":"fire_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_area"}
+{"k":"404","n":"fire_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_area"}
 ```
 
 ### 17. fire_prison_area
@@ -4732,13 +4732,13 @@ _No keyword matches in this index._
 ### 18. fire_prison_area
 
 - Match score: `70`
-- `k`: 446
+- `k`: 445
 - `n`: fire_prison_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"446","n":"fire_prison_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_prison_area"}
+{"k":"445","n":"fire_prison_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_prison_area"}
 ```
 
 ### 19. fire_resistance
@@ -4756,13 +4756,13 @@ _No keyword matches in this index._
 ### 20. fire_resistance
 
 - Match score: `70`
-- `k`: 1273
+- `k`: 1272
 - `n`: fire_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1273","n":"fire_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_resistance"}
+{"k":"1272","n":"fire_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"fire_resistance"}
 ```
 
 ### 21. no_fire_spell_mods
@@ -4780,13 +4780,13 @@ _No keyword matches in this index._
 ### 22. no_fire_spell_mods
 
 - Match score: `70`
-- `k`: 1053
+- `k`: 1052
 - `n`: no_fire_spell_mods
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1053","n":"no_fire_spell_mods","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_fire_spell_mods"}
+{"k":"1052","n":"no_fire_spell_mods","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"no_fire_spell_mods"}
 ```
 
 ### 23. Supporting Fire
@@ -5462,13 +5462,13 @@ _No keyword matches in this index._
 ### 71. act6_karui_area
 
 - Match score: `35`
-- `k`: 356
+- `k`: 355
 - `n`: act6_karui_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"356","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
+{"k":"355","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
 ```
 
 ### 72. act_boss_area
@@ -5486,13 +5486,13 @@ _No keyword matches in this index._
 ### 73. act_boss_area
 
 - Match score: `35`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 74. Ailment
@@ -5510,13 +5510,13 @@ _No keyword matches in this index._
 ### 75. ailment
 
 - Match score: `35`
-- `k`: 589
+- `k`: 588
 - `n`: ailment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
+{"k":"588","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
 ### 76. alira_area
@@ -5534,13 +5534,13 @@ _No keyword matches in this index._
 ### 77. alira_area
 
 - Match score: `35`
-- `k`: 794
+- `k`: 793
 - `n`: alira_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"794","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
+{"k":"793","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
 ```
 
 ### 78. allows_additional_projectiles
@@ -5558,13 +5558,13 @@ _No keyword matches in this index._
 ### 79. allows_additional_projectiles
 
 - Match score: `35`
-- `k`: 728
+- `k`: 727
 - `n`: allows_additional_projectiles
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"728","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
+{"k":"727","n":"allows_additional_projectiles","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_additional_projectiles"}
 ```
 
 ### 80. allows_inc_aoe
@@ -5582,13 +5582,13 @@ _No keyword matches in this index._
 ### 81. allows_inc_aoe
 
 - Match score: `35`
-- `k`: 729
+- `k`: 728
 - `n`: allows_inc_aoe
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"729","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
+{"k":"728","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
 ```
 
 ### 82. Ancestral Spirits
@@ -5634,13 +5634,13 @@ _No keyword matches in this index._
 ### 85. aqueduct_area
 
 - Match score: `35`
-- `k`: 377
+- `k`: 376
 - `n`: aqueduct_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"377","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
+{"k":"376","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
 ```
 
 ### 86. arachnid_tomb_map_area
@@ -5658,13 +5658,13 @@ _No keyword matches in this index._
 ### 87. arachnid_tomb_map_area
 
 - Match score: `35`
-- `k`: 434
+- `k`: 433
 - `n`: arachnid_tomb_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"434","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
+{"k":"433","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
 ```
 
 ### 88. arakaali_area
@@ -5682,13 +5682,13 @@ _No keyword matches in this index._
 ### 89. arakaali_area
 
 - Match score: `35`
-- `k`: 992
+- `k`: 991
 - `n`: arakaali_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"992","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
+{"k":"991","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
 ```
 
 ### 90. archer_boss_area
@@ -5706,13 +5706,13 @@ _No keyword matches in this index._
 ### 91. archer_boss_area
 
 - Match score: `35`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 92. archives_area
@@ -5730,13 +5730,13 @@ _No keyword matches in this index._
 ### 93. archives_area
 
 - Match score: `35`
-- `k`: 431
+- `k`: 430
 - `n`: archives_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"431","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
+{"k":"430","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
 ```
 
 ### 94. area_with_water
@@ -5754,13 +5754,13 @@ _No keyword matches in this index._
 ### 95. area_with_water
 
 - Match score: `35`
-- `k`: 170
+- `k`: 169
 - `n`: area_with_water
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"170","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
+{"k":"169","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
 ```
 
 ### 96. arena_area
@@ -5778,13 +5778,13 @@ _No keyword matches in this index._
 ### 97. arena_area
 
 - Match score: `35`
-- `k`: 401
+- `k`: 400
 - `n`: arena_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"401","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
+{"k":"400","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
 ```
 
 ### 98. Attack
@@ -5802,13 +5802,13 @@ _No keyword matches in this index._
 ### 99. attack
 
 - Match score: `35`
-- `k`: 321
+- `k`: 320
 - `n`: attack
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"321","n":"attack","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack"}
+{"k":"320","n":"attack","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack"}
 ```
 
 ### 100. attack_catalyst
@@ -5826,13 +5826,13 @@ _No keyword matches in this index._
 ### 101. attack_catalyst
 
 - Match score: `35`
-- `k`: 1321
+- `k`: 1320
 - `n`: attack_catalyst
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1321","n":"attack_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_catalyst"}
+{"k":"1320","n":"attack_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_catalyst"}
 ```
 
 ### 102. attack_dagger
@@ -5850,13 +5850,13 @@ _No keyword matches in this index._
 ### 103. attack_dagger
 
 - Match score: `35`
-- `k`: 449
+- `k`: 448
 - `n`: attack_dagger
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"449","n":"attack_dagger","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_dagger"}
+{"k":"448","n":"attack_dagger","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_dagger"}
 ```
 
 ### 104. attack_staff
@@ -5874,13 +5874,13 @@ _No keyword matches in this index._
 ### 105. attack_staff
 
 - Match score: `35`
-- `k`: 448
+- `k`: 447
 - `n`: attack_staff
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"448","n":"attack_staff","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_staff"}
+{"k":"447","n":"attack_staff","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"attack_staff"}
 ```
 
 ### 106. atziri_area
@@ -5898,13 +5898,13 @@ _No keyword matches in this index._
 ### 107. atziri_area
 
 - Match score: `35`
-- `k`: 824
+- `k`: 823
 - `n`: atziri_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"824","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
+{"k":"823","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
 ```
 
 ### 108. bandit_area
@@ -5922,13 +5922,13 @@ _No keyword matches in this index._
 ### 109. bandit_area
 
 - Match score: `35`
-- `k`: 379
+- `k`: 378
 - `n`: bandit_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"379","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
+{"k":"378","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
 ```
 
 ### 110. beast_culture_area
@@ -5946,13 +5946,13 @@ _No keyword matches in this index._
 ### 111. beast_culture_area
 
 - Match score: `35`
-- `k`: 1362
+- `k`: 1361
 - `n`: beast_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1362","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
+{"k":"1361","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
 ```
 
 ### 112. belly_area
@@ -5970,13 +5970,13 @@ _No keyword matches in this index._
 ### 113. belly_area
 
 - Match score: `35`
-- `k`: 361
+- `k`: 360
 - `n`: belly_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"361","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
+{"k":"360","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
 ```
 
 ### 114. bestiary_spirit_boss
@@ -5994,13 +5994,13 @@ _No keyword matches in this index._
 ### 115. bestiary_spirit_boss
 
 - Match score: `35`
-- `k`: 833
+- `k`: 832
 - `n`: bestiary_spirit_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
+{"k":"832","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
 ### 116. Blackfire Crossbow
@@ -6033,13 +6033,13 @@ _No keyword matches in this index._
 ### 118. blight_death_fire
 
 - Match score: `35`
-- `k`: 464
+- `k`: 463
 - `n`: blight_death_fire
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"464","n":"blight_death_fire","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_fire"}
+{"k":"463","n":"blight_death_fire","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_fire"}
 ```
 
 ### 119. breach_monster_fire
@@ -6057,13 +6057,13 @@ _No keyword matches in this index._
 ### 120. breach_monster_fire
 
 - Match score: `35`
-- `k`: 999
+- `k`: 998
 - `n`: breach_monster_fire
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"999","n":"breach_monster_fire","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_fire"}
+{"k":"998","n":"breach_monster_fire","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_fire"}
 ```
 
 ## Mods and affixes
@@ -8642,7 +8642,22 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"[Chaos] Damage from [Hit|Hits] with Supported Skills also [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
+### 49. [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+
+- Match score: `105`
+- `k`: [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+- `n`: [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Consume|Consumes] [Freeze] on [Hit] to cause an icy blast\n[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]","n":"[Consume|Consumes] [Freeze] on [Hit] to cause an icy blast\n[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 50. [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
 
 - Match score: `105`
 - `k`: [DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill
@@ -8654,7 +8669,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill","n":"[DNT-UNUSED] Modifiers to [Melee] damage also apply to [Projectile] [Attack] damage for the supported skill","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
+### 51. [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
 
 - Match score: `105`
 - `k`: [DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness
@@ -8666,7 +8681,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness","n":"[DNT-UNUSED] Modifiers to [Melee] damage apply to [Projectile] [Attack] damage for the supported skill at {0}% effectiveness","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
+### 52. [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
 
 - Match score: `105`
 - `k`: [DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral
@@ -8678,7 +8693,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral","n":"[DNT-UNUSED] Supported Skills fire [Projectile|Projectiles] in a spiral","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+### 53. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
 - Match score: `105`
 - `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
@@ -8690,7 +8705,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
+### 54. [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
 
 - Match score: `105`
 - `k`: [ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]
@@ -8702,7 +8717,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]","n":"[ElementalInfusion|Fire Infusion] grants a Cone that applies [Exposure]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. [Exposure] lowers Total [ElementalDamage|Elemental]
+### 55. [Exposure] lowers Total [ElementalDamage|Elemental]
 [Resistances] by an additional {0}%
 
 - Match score: `105`
@@ -8717,7 +8732,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","n":"[Exposure] lowers Total [ElementalDamage|Elemental]\n[Resistances] by an additional {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
+### 56. [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
 
 - Match score: `105`
 - `k`: [Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]
@@ -8729,7 +8744,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]","n":"[Exposure] you inflict does not expire on Enemies affected by an [ElementalAilments|Elemental Ailment]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
+### 57. [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
 
 - Match score: `105`
 - `k`: [Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%
@@ -8741,7 +8756,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%","n":"[Fire] [Exposure] you inflict lowers Total [Fire] [Resistances|Resistance] by an extra {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+### 58. [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
 - Match score: `105`
 - `k`: [Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
@@ -8753,7 +8768,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"[Fire] Damage from [Hit|Hits] [Contributes|Contributes] to [Shock] Chance instead of [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
+### 59. [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
 
 - Match score: `105`
 - `k`: [Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]
@@ -8765,7 +8780,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]","n":"[Fire] damage from [Hit|Hits] does not [Contributes|contribute] to [Flammability] or [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
+### 60. [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
 
 - Match score: `105`
 - `k`: [Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%
@@ -8777,7 +8792,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%","n":"[Fire|Fire] [Resistances|Resistance] [Penetration]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
+### 61. [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
 
 - Match score: `105`
 - `k`: [Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]
@@ -8789,7 +8804,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]","n":"[Fire|Fire] Resistance is unaffected by [Resistances|Area Penalties]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
+### 62. [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
 
 - Match score: `105`
 - `k`: [Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills
@@ -8801,7 +8816,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills","n":"[Gain] {0}% of Damage as [Fire] Damage for {1} seconds on [Ignite|Igniting] an enemy with Supported Skills","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+### 63. [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
 
 - Match score: `105`
 - `k`: [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
@@ -8813,7 +8828,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","n":"[GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
+### 64. [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
 
 - Match score: `105`
 - `k`: [Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]
@@ -8825,7 +8840,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]","n":"[Hit|Hits] from Supported Skills ignore enemy [Fire|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+### 65. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
 
 - Match score: `105`
 - `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
@@ -8837,7 +8852,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+### 66. [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
 
 - Match score: `105`
 - `k`: [Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
@@ -8849,7 +8864,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","n":"[Hit|Hits] with Supported Skills have {0}% chance to treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
+### 67. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
 
 - Match score: `105`
 - `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted
@@ -8861,7 +8876,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
+### 68. [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
 
 - Match score: `105`
 - `k`: [Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]
@@ -8873,7 +8888,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","n":"[Hit|Hits] with Supported Skills treat Enemy Monster [ElementalDamage|Elemental] [Resistances|Resistance] values as inverted if [Empowered]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
+### 69. [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
 
 - Match score: `105`
 - `k`: [Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage
@@ -8885,7 +8900,7 @@ tenth of their maximum Life as [Fire] Damage
 {"k":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","n":"[Ignite] on Targets [Shock|Shocked] by Supported Skills deals {0}% of [Fire] damage as additional [Lightning] damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+### 70. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
 enemies that stay within {0} metre for 0.5 seconds
 
 - Match score: `105`
@@ -8900,7 +8915,7 @@ enemies that stay within {0} metre for 0.5 seconds
 {"k":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metre for 0.5 seconds","n":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metre for 0.5 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
+### 71. [Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other
 enemies that stay within {0} metres for 0.5 seconds
 
 - Match score: `105`
@@ -8915,7 +8930,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metres for 0.5 seconds","n":"[Ignite|Ignites] inflicted by Supported Skills [AilmentSpread|Spread] to other\nenemies that stay within {0} metres for 0.5 seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. [Melee] [Attack|Attacks] fire an additional [Projectile]
+### 72. [Melee] [Attack|Attacks] fire an additional [Projectile]
 
 - Match score: `105`
 - `k`: [Melee] [Attack|Attacks] fire an additional [Projectile]
@@ -8927,7 +8942,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Melee] [Attack|Attacks] fire an additional [Projectile]","n":"[Melee] [Attack|Attacks] fire an additional [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
+### 73. [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
 
 - Match score: `105`
 - `k`: [Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]
@@ -8939,7 +8954,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]","n":"[Melee] [Attack|Attacks] fire {0} additional [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
+### 74. [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
 
 - Match score: `105`
 - `k`: [Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life
@@ -8951,7 +8966,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","n":"[Minion|Minions] from Supported Skills [Ignite] Enemies within a radius of {1} metres as though dealing Base [Fire] Damage equal to {0}% of [Minion|Minion's] Maximum Life","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+### 75. [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
 
 - Match score: `105`
 - `k`: [Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
@@ -8963,7 +8978,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
+### 76. [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
 
 - Match score: `105`
 - `k`: [Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]
@@ -8975,7 +8990,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","n":"[Minion|Minions] from Supported Skills have {0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
+### 77. [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
 
 - Match score: `105`
 - `k`: [Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]
@@ -8987,7 +9002,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","n":"[Minion|Minions] from Supported Skills have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. [Oil] applies [Exposure], lowering Total
+### 78. [Oil] applies [Exposure], lowering Total
 [ElementalDamage|Elemental] [Resistances] by {0}%
 
 - Match score: `105`
@@ -9002,7 +9017,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","n":"[Oil] applies [Exposure], lowering Total\n[ElementalDamage|Elemental] [Resistances] by {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+### 79. [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
 
 - Match score: `105`
 - `k`: [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
@@ -9014,7 +9029,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"[Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+### 80. [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
 
 - Match score: `105`
 - `k`: [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
@@ -9026,7 +9041,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","n":"[Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
+### 81. [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
 
 - Match score: `105`
 - `k`: [Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving
@@ -9038,7 +9053,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving","n":"[Projectile] [Attack|Attacks] fire two additional [Projectile|Projectiles] while moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
+### 82. [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
 
 - Match score: `105`
 - `k`: [Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving
@@ -9050,7 +9065,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving","n":"[Projectile] [Attack|Attacks] have a {0}% chance to fire two additional [Projectile|Projectiles] while moving","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
+### 83. [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random
@@ -9062,7 +9077,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random","n":"[Projectile|Projectiles] fired by Supported Skills [Fork], [Chain] an additional time, or [Pierce] an additional time at random","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
+### 84. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre
@@ -9074,7 +9089,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre","n":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metre","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
+### 85. [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres
@@ -9086,7 +9101,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres","n":"[Projectile|Projectiles] fired by Supported Skills cannot collide with targets until they have travelled at least {0} metres","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
+### 86. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
@@ -9098,7 +9113,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
+### 87. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
@@ -9110,7 +9125,7 @@ enemies that stay within {0} metres for 0.5 seconds
 {"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. [Projectile|Projectiles] from Supported Skills are
+### 88. [Projectile|Projectiles] from Supported Skills are
 fired in random directions
 
 - Match score: `105`
@@ -9125,7 +9140,7 @@ fired in random directions
 {"k":"[Projectile|Projectiles] from Supported Skills are\nfired in random directions","n":"[Projectile|Projectiles] from Supported Skills are\nfired in random directions","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
+### 89. [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
@@ -9137,7 +9152,7 @@ fired in random directions
 {"k":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
+### 90. [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
 
 - Match score: `105`
 - `k`: [Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]
@@ -9149,7 +9164,7 @@ fired in random directions
 {"k":"[Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]","n":"[Shade|Shades] from Supported Skills have +{0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
+### 91. [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
 
 - Match score: `105`
 - `k`: [Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]
@@ -9161,7 +9176,7 @@ fired in random directions
 {"k":"[Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]","n":"[Shade|Shades] from Supported Skills have -{0}% to all Elemental [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
+### 92. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
 
 - Match score: `105`
 - `k`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]
@@ -9173,7 +9188,7 @@ fired in random directions
 {"k":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]","n":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire an additional [Projectile|Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
+### 93. [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
 
 - Match score: `105`
 - `k`: [Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]
@@ -9185,7 +9200,7 @@ fired in random directions
 {"k":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]","n":"[Spear] [Projectile] [Attack|Attacks] Consume a [Charges|Frenzy Charge] to fire {0} additional [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 93. [Spell|Spells] fire {0} additional [Projectile|Projectiles]
+### 94. [Spell|Spells] fire {0} additional [Projectile|Projectiles]
 [Spell|Spells] fire [Projectile|Projectiles] in a circle
 
 - Match score: `105`
@@ -9200,7 +9215,7 @@ fired in random directions
 {"k":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","n":"[Spell|Spells] fire {0} additional [Projectile|Projectiles]\n[Spell|Spells] fire [Projectile|Projectiles] in a circle","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 94. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+### 95. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
 [Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way
 
 - Match score: `105`
@@ -9215,7 +9230,7 @@ fired in random directions
 {"k":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way","n":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% less damage when affecting areas around [Offering|Offerings] this way","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 95. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
+### 96. [Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]
 [Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way
 
 - Match score: `105`
@@ -9230,7 +9245,7 @@ fired in random directions
 {"k":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way","n":"[Spell|Spells] you cast which affect an area around you or a targeted location also affect an area around Supported [Offering|Offerings]\n[Spell|Spells] deal {1}% more damage when affecting areas around [Offering|Offerings] this way","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 96. [Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres
+### 97. [Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres
 [Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]
 
 - Match score: `105`
@@ -9245,7 +9260,7 @@ fired in random directions
 {"k":"[Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres\n[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]","n":"[Totem|Totems] created by Supported Skills create an Anger Font with a radius of {1} metres\n[Allies] in Anger Fonts [Gain] {0}% of Damage as extra [Fire|Fire] Damage with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 97. [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
+### 98. [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
 
 - Match score: `105`
 - `k`: [Totem|Totems] only use Skills when you fire an [Attack] [Projectile]
@@ -9257,7 +9272,7 @@ fired in random directions
 {"k":"[Totem|Totems] only use Skills when you fire an [Attack] [Projectile]","n":"[Totem|Totems] only use Skills when you fire an [Attack] [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 98. [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
+### 99. [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
 
 - Match score: `105`
 - `k`: [Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]
@@ -9269,7 +9284,7 @@ fired in random directions
 {"k":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","n":"[Totem|Totems] summoned by Supported Skills have +{0}% to all [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
+### 100. [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
 
 - Match score: `105`
 - `k`: [Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]
@@ -9281,7 +9296,7 @@ fired in random directions
 {"k":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","n":"[Totem|Totems] summoned by Supported Skills have {0}% to all [MaximumResistances|Maximum Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
+### 101. Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
 
 - Match score: `105`
 - `k`: Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies
@@ -9293,7 +9308,7 @@ fired in random directions
 {"k":"Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies","n":"Adds {0} to {1} Fire Damage to [Attack|Attacks] against Ignited Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 101. Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
+### 102. Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
 
 - Match score: `105`
 - `k`: Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]
@@ -9305,7 +9320,7 @@ fired in random directions
 {"k":"Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]","n":"Adds {0} to {1} Fire Damage to Spells and [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
+### 103. All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
 
 - Match score: `105`
 - `k`: All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]
@@ -9317,7 +9332,7 @@ fired in random directions
 {"k":"All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","n":"All [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. Area has patches of Burning Ground
+### 104. Area has patches of Burning Ground
 
 - Match score: `105`
 - `k`: Area has patches of Burning Ground
@@ -9329,7 +9344,7 @@ fired in random directions
 {"k":"Area has patches of Burning Ground","n":"Area has patches of Burning Ground","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
+### 105. Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
 
 - Match score: `105`
 - `k`: Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']
@@ -9341,7 +9356,7 @@ fired in random directions
 {"k":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","n":"Birthed Items have {0}% chance to be crafted with [GenesisTreeBeltSpellElementalAilmentMagnitudeCrafted|''of Imbuing'']","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
+### 106. Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
 
 - Match score: `105`
 - `k`: Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]
@@ -9353,7 +9368,7 @@ fired in random directions
 {"k":"Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]","n":"Bolts fired by Supported [Crossbow|Crossbow] [Attack|Attacks] have {0}% chance to not expend [Ammunition]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
+### 107. Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
@@ -9365,7 +9380,7 @@ fired in random directions
 {"k":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","n":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
+### 108. Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
 
 - Match score: `105`
 - `k`: Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]
@@ -9377,7 +9392,7 @@ fired in random directions
 {"k":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","n":"Damage [Penetration|Penetrates] {0}% [ElementalDamage|Elemental] [Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
+### 109. Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
 
 - Match score: `105`
 - `k`: Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]
@@ -9389,7 +9404,7 @@ fired in random directions
 {"k":"Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","n":"Damage [Penetration|Penetrates] {0}% [Resistances|Fire Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
+### 110. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
 
 - Match score: `105`
 - `k`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]
@@ -9401,7 +9416,7 @@ fired in random directions
 {"k":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","n":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances] while [Shapeshift|Shapeshifted]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
+### 111. Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
 
 - Match score: `105`
 - `k`: Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]
@@ -9413,7 +9428,7 @@ fired in random directions
 {"k":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]","n":"Damage [Penetration|Penetrates] {0}% of Enemy [ElementalDamage|Elemental] [Resistances|Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
+### 112. Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
 
 - Match score: `105`
 - `k`: Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage
@@ -9425,7 +9440,7 @@ fired in random directions
 {"k":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","n":"Damage over time with non-[Ailments|Ailment] [Debuff|Debuffs] inflicted on full-life enemies by Supported Skills deal {0}% more damage","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
+### 113. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
 
 - Match score: `105`
 - `k`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second
@@ -9437,7 +9452,7 @@ fired in random directions
 {"k":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second","n":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
+### 114. Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
 
 - Match score: `105`
 - `k`: Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds
@@ -9449,7 +9464,22 @@ fired in random directions
 {"k":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds","n":"Drops Burning Ground while moving, dealing {0} Fire Damage per second for {1} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
+### 115. Each [Fragment] fired by Supported Skills has random
+[Projectile] speed and angle variation
+
+- Match score: `105`
+- `k`: Each [Fragment] fired by Supported Skills has random
+[Projectile] speed and angle variation
+- `n`: Each [Fragment] fired by Supported Skills has random
+[Projectile] speed and angle variation
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"Each [Fragment] fired by Supported Skills has random\n[Projectile] speed and angle variation","n":"Each [Fragment] fired by Supported Skills has random\n[Projectile] speed and angle variation","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 116. Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
 
 - Match score: `105`
 - `k`: Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect
@@ -9461,7 +9491,7 @@ fired in random directions
 {"k":"Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect","n":"Echoes from Supported [Spell|Spells] have {0}% increased Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
+### 117. Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
 
 - Match score: `105`
 - `k`: Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect
@@ -9473,7 +9503,7 @@ fired in random directions
 {"k":"Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect","n":"Echoes from Supported [Spell|Spells] have {0}% reduced Area of Effect","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
+### 118. Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
 
 - Match score: `105`
 - `k`: Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]
@@ -9485,7 +9515,7 @@ fired in random directions
 {"k":"Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]","n":"Enemies [Ignite|Ignited] by this Skill have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
+### 119. Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
 
 - Match score: `105`
 - `k`: Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]
@@ -9497,7 +9527,7 @@ fired in random directions
 {"k":"Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]","n":"Enemies [Ignite|Ignited] by you have {0}% to Fire [Resistances|Resistance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
+### 120. Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
 
 - Match score: `105`
 - `k`: Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]
@@ -9507,30 +9537,6 @@ fired in random directions
 
 ```json
 {"k":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","n":"Enemies [Ignite|Ignited] or [Chill|Chilled] by you have {0}% to [Resistances|Elemental Resistances]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 119. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-
-- Match score: `105`
-- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% increased Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 120. Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-
-- Match score: `105`
-- `k`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-- `n`: Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","n":"Enemies affected by non-[DamagingAilments|Ailment] Damage over time from Supported Skills have {0}% reduced Life regeneration rate","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

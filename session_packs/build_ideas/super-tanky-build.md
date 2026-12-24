@@ -1,6 +1,6 @@
 # Build Idea Pack — Super Tanky Build
 
-- Generated UTC: `2026-12-23T17:14:43+00:00`
+- Generated UTC: `2026-12-24T17:16:06+00:00`
 - Idea slug: `super-tanky-build`
 - Purpose: Find the strongest practical defensive build with enough damage for bosses and maps.
 - Keywords: `tank, tanky, survivability, life, maximum life, energy shield, armour, evasion, block, shield, resistance, chaos resistance, recovery, regeneration, regen, leech, recoup, damage reduction, guard, stun, ailment, boss, bossing, mitigation, warrior, mercenary, monk, defense, endurance charge`
@@ -4467,13 +4467,13 @@ _No keyword matches in this index._
 ### 4. elder_guardian_boss
 
 - Match score: `70`
-- `k`: 861
+- `k`: 860
 - `n`: elder_guardian_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"861","n":"elder_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_guardian_boss"}
+{"k":"860","n":"elder_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elder_guardian_boss"}
 ```
 
 ### 5. Energy Shield
@@ -4503,13 +4503,13 @@ _No keyword matches in this index._
 ### 7. flat_life_regen
 
 - Match score: `70`
-- `k`: 327
+- `k`: 326
 - `n`: flat_life_regen
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"327","n":"flat_life_regen","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"flat_life_regen"}
+{"k":"326","n":"flat_life_regen","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"flat_life_regen"}
 ```
 
 ### 8. Life Leech I
@@ -4569,13 +4569,13 @@ _No keyword matches in this index._
 ### 12. shaper_guardian_boss
 
 - Match score: `70`
-- `k`: 858
+- `k`: 857
 - `n`: shaper_guardian_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"858","n":"shaper_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"shaper_guardian_boss"}
+{"k":"857","n":"shaper_guardian_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"shaper_guardian_boss"}
 ```
 
 ### 13. Bladeguard Buckler
@@ -6029,7 +6029,22 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4","n":"Runemastered Crucible Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","karui_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":65,"strength":91},"domain":"item"}
 ```
 
-### 110. Runemastered Effigial Tower Shield
+### 110. Runemastered Deified Crest Shield
+
+- Match score: `45`
+- `k`: Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1
+- `n`: Runemastered Deified Crest Shield
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["str_int_armour","str_int_shield","thebeast_basetype","runeforged","crest","shield","armour","default"]
+- `req`: {"dexterity":0,"intelligence":50,"level":65,"strength":50}
+- `domain`: item
+
+```json
+{"k":"Metadata/Items/Armours/Shields/FourShieldStrInt11VerisiumUnique1","n":"Runemastered Deified Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","thebeast_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
+```
+
+### 111. Runemastered Effigial Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1
@@ -6044,7 +6059,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1","n":"Runemastered Effigial Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
-### 111. Runemastered Emblem Crest Shield
+### 112. Runemastered Emblem Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1
@@ -6059,7 +6074,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1","n":"Runemastered Emblem Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
-### 112. Runemastered Embossed Boots
+### 113. Runemastered Embossed Boots
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1
@@ -6074,7 +6089,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1","n":"Runemastered Embossed Boots","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Boots","tags":["dex_armour","maraketh_basetype","runeforged","boots","armour","default"],"req":{"dexterity":51,"intelligence":0,"level":38,"strength":0},"domain":"item"}
 ```
 
-### 113. Runemastered Guarded Helm
+### 114. Runemastered Guarded Helm
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Helmets/FourHelmetStrDex2VerisiumUnique1
@@ -6089,7 +6104,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Helmets/FourHelmetStrDex2VerisiumUnique1","n":"Runemastered Guarded Helm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Helmet","tags":["str_dex_armour","ezomyte_basetype","runeforged","helmet","armour","default"],"req":{"dexterity":31,"intelligence":0,"level":38,"strength":31},"domain":"item"}
 ```
 
-### 114. Runemastered Heraldric Tower Shield
+### 115. Runemastered Heraldric Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1
@@ -6104,7 +6119,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1","n":"Runemastered Heraldric Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","vaal_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":50,"strength":71},"domain":"item"}
 ```
 
-### 115. Runemastered Intricate Crest Shield
+### 116. Runemastered Intricate Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1
@@ -6119,7 +6134,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1","n":"Runemastered Intricate Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":50,"level":65,"strength":50},"domain":"item"}
 ```
 
-### 116. Runemastered Jingling Crest Shield
+### 117. Runemastered Jingling Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1
@@ -6134,7 +6149,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1","n":"Runemastered Jingling Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","maraketh_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":31,"level":38,"strength":31},"domain":"item"}
 ```
 
-### 117. Runemastered Omen Crest Shield
+### 118. Runemastered Omen Crest Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1
@@ -6149,7 +6164,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1","n":"Runemastered Omen Crest Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"CrestShield","tags":["str_int_armour","str_int_shield","vaal_basetype","runeforged","crest","shield","armour","default"],"req":{"dexterity":0,"intelligence":38,"level":48,"strength":38},"domain":"item"}
 ```
 
-### 118. Runemastered Painted Tower Shield
+### 119. Runemastered Painted Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1
@@ -6164,7 +6179,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1","n":"Runemastered Painted Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","ezomyte_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":38,"strength":54},"domain":"item"}
 ```
 
-### 119. Runemastered Rampart Tower Shield
+### 120. Runemastered Rampart Tower Shield
 
 - Match score: `45`
 - `k`: Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1
@@ -6177,21 +6192,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1","n":"Runemastered Rampart Tower Shield","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"TowerShield","tags":["str_armour","str_shield","maraketh_basetype","runeforged","shield","armour","default"],"req":{"dexterity":0,"intelligence":0,"level":40,"strength":58},"domain":"item"}
-```
-
-### 120. Runemastered Shielded Helm
-
-- Match score: `45`
-- `k`: Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1
-- `n`: Runemastered Shielded Helm
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["str_dex_armour","vaal_basetype","runeforged","helmet","armour","default"]
-- `req`: {"dexterity":43,"intelligence":0,"level":55,"strength":43}
-- `domain`: item
-
-```json
-{"k":"Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1","n":"Runemastered Shielded Helm","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Helmet","tags":["str_dex_armour","vaal_basetype","runeforged","helmet","armour","default"],"req":{"dexterity":43,"intelligence":0,"level":55,"strength":43},"domain":"item"}
 ```
 
 ## Mods and affixes
@@ -6523,7 +6523,23 @@ _No keyword matches in this index._
 {"k":"AmuletImplicitLifeRegeneration1","n":"AmuletImplicitLifeRegeneration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_regeneration_rate_per_minute","max":240,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 20. AmuletImplicitPercentLifeRegenerationRate1
+### 20. AmuletImplicitLifeRegenerationPercent1
+
+- Match score: `105`
+- `k`: AmuletImplicitLifeRegenerationPercent1
+- `n`: AmuletImplicitLifeRegenerationPercent1
+- `cat`: repoe_mods
+- `src`: repoe_poe2/mods.json
+- `lvl`: 65
+- `gen`: unique
+- `domain`: item
+- `stats`: [{"id":"life_regeneration_rate_per_minute_%","max":180,"min":90}]
+
+```json
+{"k":"AmuletImplicitLifeRegenerationPercent1","n":"AmuletImplicitLifeRegenerationPercent1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":180,"min":90}],"domain":"item","gen":"unique","lvl":65}
+```
+
+### 21. AmuletImplicitPercentLifeRegenerationRate1
 
 - Match score: `105`
 - `k`: AmuletImplicitPercentLifeRegenerationRate1
@@ -6539,7 +6555,7 @@ _No keyword matches in this index._
 {"k":"AmuletImplicitPercentLifeRegenerationRate1","n":"AmuletImplicitPercentLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":30,"min":20}],"domain":"item","gen":"unique","lvl":75}
 ```
 
-### 21. AssassinCoinPrefixLifeRegenerationRate1
+### 22. AssassinCoinPrefixLifeRegenerationRate1
 
 - Match score: `105`
 - `k`: AssassinCoinPrefixLifeRegenerationRate1
@@ -6555,7 +6571,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRegenerationRate1","n":"AssassinCoinPrefixLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":15,"min":10}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 22. AssassinCoinPrefixLifeRegenerationRate2
+### 23. AssassinCoinPrefixLifeRegenerationRate2
 
 - Match score: `105`
 - `k`: AssassinCoinPrefixLifeRegenerationRate2
@@ -6571,7 +6587,7 @@ _No keyword matches in this index._
 {"k":"AssassinCoinPrefixLifeRegenerationRate2","n":"AssassinCoinPrefixLifeRegenerationRate2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":19,"min":13}],"domain":"assassin_coin","gen":"prefix","weights":[{"tag":"default","weight":1}],"lvl":1}
 ```
 
-### 23. AviansFlightLifeRegenerationUnique__1
+### 24. AviansFlightLifeRegenerationUnique__1
 
 - Match score: `105`
 - `k`: AviansFlightLifeRegenerationUnique__1
@@ -6587,7 +6603,7 @@ _No keyword matches in this index._
 {"k":"AviansFlightLifeRegenerationUnique__1","n":"AviansFlightLifeRegenerationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_per_minute_while_you_have_avians_flight","max":6000,"min":6000}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 24. BodyArmourImplicitLifeRecoupForJewel1
+### 25. BodyArmourImplicitLifeRecoupForJewel1
 
 - Match score: `105`
 - `k`: BodyArmourImplicitLifeRecoupForJewel1
@@ -6603,7 +6619,7 @@ _No keyword matches in this index._
 {"k":"BodyArmourImplicitLifeRecoupForJewel1","n":"BodyArmourImplicitLifeRecoupForJewel1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"damage_taken_goes_to_life_over_4_seconds_%","max":14,"min":8}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 25. BodyArmourImplicitManaRegeneration1
+### 26. BodyArmourImplicitManaRegeneration1
 
 - Match score: `105`
 - `k`: BodyArmourImplicitManaRegeneration1
@@ -6619,7 +6635,7 @@ _No keyword matches in this index._
 {"k":"BodyArmourImplicitManaRegeneration1","n":"BodyArmourImplicitManaRegeneration1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"mana_regeneration_rate_+%","max":50,"min":40}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 26. ChargeBonusLifeRegenerationPerEnduranceCharge
+### 27. ChargeBonusLifeRegenerationPerEnduranceCharge
 
 - Match score: `105`
 - `k`: ChargeBonusLifeRegenerationPerEnduranceCharge
@@ -6635,7 +6651,7 @@ _No keyword matches in this index._
 {"k":"ChargeBonusLifeRegenerationPerEnduranceCharge","n":"ChargeBonusLifeRegenerationPerEnduranceCharge","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_per_endurance_charge","max":18,"min":18}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 27. ChargeBonusLifeRegenerationPerFrenzyCharge
+### 28. ChargeBonusLifeRegenerationPerFrenzyCharge
 
 - Match score: `105`
 - `k`: ChargeBonusLifeRegenerationPerFrenzyCharge
@@ -6651,7 +6667,7 @@ _No keyword matches in this index._
 {"k":"ChargeBonusLifeRegenerationPerFrenzyCharge","n":"ChargeBonusLifeRegenerationPerFrenzyCharge","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_per_frenzy_charge","max":18,"min":18}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 28. ChargeBonusLifeRegenerationPerPowerCharge
+### 29. ChargeBonusLifeRegenerationPerPowerCharge
 
 - Match score: `105`
 - `k`: ChargeBonusLifeRegenerationPerPowerCharge
@@ -6667,7 +6683,7 @@ _No keyword matches in this index._
 {"k":"ChargeBonusLifeRegenerationPerPowerCharge","n":"ChargeBonusLifeRegenerationPerPowerCharge","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_per_power_charge","max":18,"min":18}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 29. CorruptionLifeRegenerationPercent1
+### 30. CorruptionLifeRegenerationPercent1
 
 - Match score: `105`
 - `k`: CorruptionLifeRegenerationPercent1
@@ -6683,7 +6699,7 @@ _No keyword matches in this index._
 {"k":"CorruptionLifeRegenerationPercent1","n":"CorruptionLifeRegenerationPercent1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":120,"min":60}],"domain":"item","gen":"corrupted","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 30. CorruptionLifeRegenerationRate1
+### 31. CorruptionLifeRegenerationRate1
 
 - Match score: `105`
 - `k`: CorruptionLifeRegenerationRate1
@@ -6699,7 +6715,7 @@ _No keyword matches in this index._
 {"k":"CorruptionLifeRegenerationRate1","n":"CorruptionLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":25,"min":15}],"domain":"item","gen":"corrupted","weights":[{"tag":"helmet","weight":1},{"tag":"ring","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 31. CorruptionUpgradeLifeRegenerationRate1
+### 32. CorruptionUpgradeLifeRegenerationRate1
 
 - Match score: `105`
 - `k`: CorruptionUpgradeLifeRegenerationRate1
@@ -6715,7 +6731,7 @@ _No keyword matches in this index._
 {"k":"CorruptionUpgradeLifeRegenerationRate1","n":"CorruptionUpgradeLifeRegenerationRate1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_+%","max":50,"min":35}],"domain":"item","gen":"unique","weights":[{"tag":"helmet","weight":1},{"tag":"ring","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 32. DemigodLifeRegenerationRatePercentage1
+### 33. DemigodLifeRegenerationRatePercentage1
 
 - Match score: `105`
 - `k`: DemigodLifeRegenerationRatePercentage1
@@ -6731,7 +6747,7 @@ _No keyword matches in this index._
 {"k":"DemigodLifeRegenerationRatePercentage1","n":"DemigodLifeRegenerationRatePercentage1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":180,"min":180}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 33. DisplayLifeRegenerationAuraUniqueAmulet21
+### 34. DisplayLifeRegenerationAuraUniqueAmulet21
 
 - Match score: `105`
 - `k`: DisplayLifeRegenerationAuraUniqueAmulet21
@@ -6747,7 +6763,7 @@ _No keyword matches in this index._
 {"k":"DisplayLifeRegenerationAuraUniqueAmulet21","n":"DisplayLifeRegenerationAuraUniqueAmulet21","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"shapers_seed_unique_aura_life_regeneration_rate_per_minute_%","max":240,"min":240}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 34. EnergyShieldRegenerationPerMinuteWhileAllCorruptedItemsUnique__1
+### 35. EnergyShieldRegenerationPerMinuteWhileAllCorruptedItemsUnique__1
 
 - Match score: `105`
 - `k`: EnergyShieldRegenerationPerMinuteWhileAllCorruptedItemsUnique__1
@@ -6763,7 +6779,7 @@ _No keyword matches in this index._
 {"k":"EnergyShieldRegenerationPerMinuteWhileAllCorruptedItemsUnique__1","n":"EnergyShieldRegenerationPerMinuteWhileAllCorruptedItemsUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"energy_shield_recharge_rate_per_minute_with_all_corrupted_equipped_items","max":24000,"min":24000}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 35. EnergyShieldRegenerationUnique__1
+### 36. EnergyShieldRegenerationUnique__1
 
 - Match score: `105`
 - `k`: EnergyShieldRegenerationUnique__1
@@ -6779,7 +6795,7 @@ _No keyword matches in this index._
 {"k":"EnergyShieldRegenerationUnique__1","n":"EnergyShieldRegenerationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_energy_shield_regeneration_rate_per_minute_%","max":60,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 36. EnergyShieldRegenerationUnique__2
+### 37. EnergyShieldRegenerationUnique__2
 
 - Match score: `105`
 - `k`: EnergyShieldRegenerationUnique__2
@@ -6795,7 +6811,7 @@ _No keyword matches in this index._
 {"k":"EnergyShieldRegenerationUnique__2","n":"EnergyShieldRegenerationUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_energy_shield_regeneration_rate_per_minute_%","max":60,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 37. EnergyShieldRegenerationUnique__3
+### 38. EnergyShieldRegenerationUnique__3
 
 - Match score: `105`
 - `k`: EnergyShieldRegenerationUnique__3
@@ -6811,7 +6827,7 @@ _No keyword matches in this index._
 {"k":"EnergyShieldRegenerationUnique__3","n":"EnergyShieldRegenerationUnique__3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_energy_shield_regeneration_rate_per_minute_%","max":120,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 38. ExileLifeRegenerationOnLowLife1
+### 39. ExileLifeRegenerationOnLowLife1
 
 - Match score: `105`
 - `k`: ExileLifeRegenerationOnLowLife1
@@ -6827,7 +6843,7 @@ _No keyword matches in this index._
 {"k":"ExileLifeRegenerationOnLowLife1","n":"ExileLifeRegenerationOnLowLife1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_when_on_low_life","max":60,"min":60}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 39. ExileRegenerateEnergyShieldInsteadOfLife
+### 40. ExileRegenerateEnergyShieldInsteadOfLife
 
 - Match score: `105`
 - `k`: ExileRegenerateEnergyShieldInsteadOfLife
@@ -6843,7 +6859,7 @@ _No keyword matches in this index._
 {"k":"ExileRegenerateEnergyShieldInsteadOfLife","n":"ExileRegenerateEnergyShieldInsteadOfLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"regenerate_energy_shield_instead_of_life","max":1,"min":1}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 40. FlatEnergyShieldRegenerationUnique__1
+### 41. FlatEnergyShieldRegenerationUnique__1
 
 - Match score: `105`
 - `k`: FlatEnergyShieldRegenerationUnique__1
@@ -6859,7 +6875,7 @@ _No keyword matches in this index._
 {"k":"FlatEnergyShieldRegenerationUnique__1","n":"FlatEnergyShieldRegenerationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_energy_shield_regeneration_rate_per_minute","max":6000,"min":4800}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 41. GemlingBossLifeLeechAgainstBleedingEnemies
+### 42. GemlingBossLifeLeechAgainstBleedingEnemies
 
 - Match score: `105`
 - `k`: GemlingBossLifeLeechAgainstBleedingEnemies
@@ -6875,7 +6891,7 @@ _No keyword matches in this index._
 {"k":"GemlingBossLifeLeechAgainstBleedingEnemies","n":"GemlingBossLifeLeechAgainstBleedingEnemies","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_leech_from_physical_attack_damage_permyriad_vs_bleeding_enemies","max":25000,"min":25000}],"domain":"monster","gen":"unique","weights":[{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 42. GolemLifeRegenerationUnique__1
+### 43. GolemLifeRegenerationUnique__1
 
 - Match score: `105`
 - `k`: GolemLifeRegenerationUnique__1
@@ -6891,7 +6907,7 @@ _No keyword matches in this index._
 {"k":"GolemLifeRegenerationUnique__1","n":"GolemLifeRegenerationUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"golem_life_regeneration_per_minute_%","max":120,"min":120}],"domain":"misc","gen":"unique","lvl":1}
 ```
 
-### 43. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife1
+### 44. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife1
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife1
@@ -6903,7 +6919,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife1","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 44. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife2
+### 45. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife2
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife2
@@ -6915,7 +6931,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife2","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 45. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife3
+### 46. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife3
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife3
@@ -6927,7 +6943,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife3","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 46. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife4
+### 47. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife4
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife4
@@ -6939,7 +6955,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife4","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 47. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife5
+### 48. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife5
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife5
@@ -6951,7 +6967,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife5","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 48. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife6
+### 49. HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife6
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife6
@@ -6963,7 +6979,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife6","n":"HandWrapsLocalIncreasedArmourAndEnergyShieldAndLife6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 49. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield1
+### 50. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield1
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield1
@@ -6975,7 +6991,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield1","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 50. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2
+### 51. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2
@@ -6987,7 +7003,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 51. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3
+### 52. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3
@@ -6999,7 +7015,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 52. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4
+### 53. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4
@@ -7011,7 +7027,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 53. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5
+### 54. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5
@@ -7023,7 +7039,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 54. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6
+### 55. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6
@@ -7035,7 +7051,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 55. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield7
+### 56. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield7
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield7
@@ -7047,7 +7063,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield7","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield7","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 56. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield8
+### 57. HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield8
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield8
@@ -7059,7 +7075,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield8","n":"HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield8","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 57. HandWrapsLocalIncreasedArmourAndEvasionAndLife1
+### 58. HandWrapsLocalIncreasedArmourAndEvasionAndLife1
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife1
@@ -7071,7 +7087,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife1","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 58. HandWrapsLocalIncreasedArmourAndEvasionAndLife2
+### 59. HandWrapsLocalIncreasedArmourAndEvasionAndLife2
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife2
@@ -7083,7 +7099,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife2","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 59. HandWrapsLocalIncreasedArmourAndEvasionAndLife3
+### 60. HandWrapsLocalIncreasedArmourAndEvasionAndLife3
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife3
@@ -7095,7 +7111,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife3","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 60. HandWrapsLocalIncreasedArmourAndEvasionAndLife4
+### 61. HandWrapsLocalIncreasedArmourAndEvasionAndLife4
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife4
@@ -7107,7 +7123,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife4","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 61. HandWrapsLocalIncreasedArmourAndEvasionAndLife5
+### 62. HandWrapsLocalIncreasedArmourAndEvasionAndLife5
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife5
@@ -7119,7 +7135,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife5","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 62. HandWrapsLocalIncreasedArmourAndEvasionAndLife6
+### 63. HandWrapsLocalIncreasedArmourAndEvasionAndLife6
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedArmourAndEvasionAndLife6
@@ -7131,7 +7147,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedArmourAndEvasionAndLife6","n":"HandWrapsLocalIncreasedArmourAndEvasionAndLife6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 63. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1
+### 64. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1
@@ -7143,7 +7159,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 64. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife2
+### 65. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife2
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife2
@@ -7155,7 +7171,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife2","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 65. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife3
+### 66. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife3
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife3
@@ -7167,7 +7183,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife3","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 66. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife4
+### 67. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife4
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife4
@@ -7179,7 +7195,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife4","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 67. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife5
+### 68. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife5
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife5
@@ -7191,7 +7207,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife5","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 68. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife6
+### 69. HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife6
 
 - Match score: `105`
 - `k`: HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife6
@@ -7203,7 +7219,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife6","n":"HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 69. HandWrapsUniqueLifeRegeneration12
+### 70. HandWrapsUniqueLifeRegeneration12
 
 - Match score: `105`
 - `k`: HandWrapsUniqueLifeRegeneration12
@@ -7219,7 +7235,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsUniqueLifeRegeneration12","n":"HandWrapsUniqueLifeRegeneration12","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":90,"min":30}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 70. HandWrapsUniqueLifeRegeneration23
+### 71. HandWrapsUniqueLifeRegeneration23
 
 - Match score: `105`
 - `k`: HandWrapsUniqueLifeRegeneration23
@@ -7235,7 +7251,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsUniqueLifeRegeneration23","n":"HandWrapsUniqueLifeRegeneration23","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":180,"min":90}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 71. HandWrapsUniqueLocalArmourAndEvasionAndEnergyShield3
+### 72. HandWrapsUniqueLocalArmourAndEvasionAndEnergyShield3
 
 - Match score: `105`
 - `k`: HandWrapsUniqueLocalArmourAndEvasionAndEnergyShield3
@@ -7251,7 +7267,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsUniqueLocalArmourAndEvasionAndEnergyShield3","n":"HandWrapsUniqueLocalArmourAndEvasionAndEnergyShield3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"hand_wraps_evasion_rating_and_energy_shield_+%_final","max":20,"min":15}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 72. HandWrapsUniqueRecoupLifeEnergyShieldOpenWeakness1
+### 73. HandWrapsUniqueRecoupLifeEnergyShieldOpenWeakness1
 
 - Match score: `105`
 - `k`: HandWrapsUniqueRecoupLifeEnergyShieldOpenWeakness1
@@ -7267,7 +7283,7 @@ _No keyword matches in this index._
 {"k":"HandWrapsUniqueRecoupLifeEnergyShieldOpenWeakness1","n":"HandWrapsUniqueRecoupLifeEnergyShieldOpenWeakness1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"recoup_%_of_damage_taken_from_enemies_with_open_weakness_as_life_and_energy_shield","max":65,"min":55}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 73. HistoricAbyssJewelSmallGrantLifeRegenerationRateIncrease
+### 74. HistoricAbyssJewelSmallGrantLifeRegenerationRateIncrease
 
 - Match score: `105`
 - `k`: HistoricAbyssJewelSmallGrantLifeRegenerationRateIncrease
@@ -7283,7 +7299,7 @@ _No keyword matches in this index._
 {"k":"HistoricAbyssJewelSmallGrantLifeRegenerationRateIncrease","n":"HistoricAbyssJewelSmallGrantLifeRegenerationRateIncrease","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_historic_abyss_jewel_conquered_small_passives_grant_life_regen_rate_+%","max":3,"min":2}],"domain":"desecrated","gen":"unique","weights":[{"tag":"historic_abyss_jewel_2","weight":1},{"tag":"default","weight":0}],"lvl":1}
 ```
 
-### 74. LeechEnergyShieldInsteadofLife
+### 75. LeechEnergyShieldInsteadofLife
 
 - Match score: `105`
 - `k`: LeechEnergyShieldInsteadofLife
@@ -7299,7 +7315,7 @@ _No keyword matches in this index._
 {"k":"LeechEnergyShieldInsteadofLife","n":"LeechEnergyShieldInsteadofLife","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"convert_all_life_leech_to_energy_shield_leech","max":1,"min":1}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 75. LifeAndEnergyShieldRecoveryRateUnique_1
+### 76. LifeAndEnergyShieldRecoveryRateUnique_1
 
 - Match score: `105`
 - `k`: LifeAndEnergyShieldRecoveryRateUnique_1
@@ -7315,7 +7331,7 @@ _No keyword matches in this index._
 {"k":"LifeAndEnergyShieldRecoveryRateUnique_1","n":"LifeAndEnergyShieldRecoveryRateUnique_1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"energy_shield_recovery_rate_+%","max":15,"min":10},{"id":"life_recovery_rate_+%","max":15,"min":10}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 76. LifeRegeneration1
+### 77. LifeRegeneration1
 
 - Match score: `105`
 - `k`: LifeRegeneration1
@@ -7327,7 +7343,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration1","n":"LifeRegeneration1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":1}
 ```
 
-### 77. LifeRegeneration10__
+### 78. LifeRegeneration10__
 
 - Match score: `105`
 - `k`: LifeRegeneration10__
@@ -7339,7 +7355,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration10__","n":"LifeRegeneration10__","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":75}
 ```
 
-### 78. LifeRegeneration11____
+### 79. LifeRegeneration11____
 
 - Match score: `105`
 - `k`: LifeRegeneration11____
@@ -7351,7 +7367,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration11____","n":"LifeRegeneration11____","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":81}
 ```
 
-### 79. LifeRegeneration2
+### 80. LifeRegeneration2
 
 - Match score: `105`
 - `k`: LifeRegeneration2
@@ -7363,7 +7379,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration2","n":"LifeRegeneration2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":5}
 ```
 
-### 80. LifeRegeneration3
+### 81. LifeRegeneration3
 
 - Match score: `105`
 - `k`: LifeRegeneration3
@@ -7375,7 +7391,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration3","n":"LifeRegeneration3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":11}
 ```
 
-### 81. LifeRegeneration4
+### 82. LifeRegeneration4
 
 - Match score: `105`
 - `k`: LifeRegeneration4
@@ -7387,7 +7403,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration4","n":"LifeRegeneration4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":17}
 ```
 
-### 82. LifeRegeneration5
+### 83. LifeRegeneration5
 
 - Match score: `105`
 - `k`: LifeRegeneration5
@@ -7399,7 +7415,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration5","n":"LifeRegeneration5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":26}
 ```
 
-### 83. LifeRegeneration6
+### 84. LifeRegeneration6
 
 - Match score: `105`
 - `k`: LifeRegeneration6
@@ -7411,7 +7427,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration6","n":"LifeRegeneration6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":35}
 ```
 
-### 84. LifeRegeneration7
+### 85. LifeRegeneration7
 
 - Match score: `105`
 - `k`: LifeRegeneration7
@@ -7423,7 +7439,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration7","n":"LifeRegeneration7","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":47}
 ```
 
-### 85. LifeRegeneration8_
+### 86. LifeRegeneration8_
 
 - Match score: `105`
 - `k`: LifeRegeneration8_
@@ -7435,7 +7451,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration8_","n":"LifeRegeneration8_","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":58}
 ```
 
-### 86. LifeRegeneration9
+### 87. LifeRegeneration9
 
 - Match score: `105`
 - `k`: LifeRegeneration9
@@ -7447,7 +7463,7 @@ _No keyword matches in this index._
 {"k":"LifeRegeneration9","n":"LifeRegeneration9","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":68}
 ```
 
-### 87. LifeRegenerationAuraUniqueAmulet21
+### 88. LifeRegenerationAuraUniqueAmulet21
 
 - Match score: `105`
 - `k`: LifeRegenerationAuraUniqueAmulet21
@@ -7463,7 +7479,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationAuraUniqueAmulet21","n":"LifeRegenerationAuraUniqueAmulet21","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"dummy_stat_display_nothing","max":120,"min":120},{"id":"dummy_stat_display_nothing","max":40,"min":40}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 88. LifeRegenerationOnLowLifeUniqueAmulet4
+### 89. LifeRegenerationOnLowLifeUniqueAmulet4
 
 - Match score: `105`
 - `k`: LifeRegenerationOnLowLifeUniqueAmulet4
@@ -7479,7 +7495,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationOnLowLifeUniqueAmulet4","n":"LifeRegenerationOnLowLifeUniqueAmulet4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_when_on_low_life","max":60,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 89. LifeRegenerationOnLowLifeUniqueBodyStrInt2
+### 90. LifeRegenerationOnLowLifeUniqueBodyStrInt2
 
 - Match score: `105`
 - `k`: LifeRegenerationOnLowLifeUniqueBodyStrInt2
@@ -7495,7 +7511,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationOnLowLifeUniqueBodyStrInt2","n":"LifeRegenerationOnLowLifeUniqueBodyStrInt2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_when_on_low_life","max":120,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 90. LifeRegenerationPercentPerEnduranceChargeUnique__1
+### 91. LifeRegenerationPercentPerEnduranceChargeUnique__1
 
 - Match score: `105`
 - `k`: LifeRegenerationPercentPerEnduranceChargeUnique__1
@@ -7511,7 +7527,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationPercentPerEnduranceChargeUnique__1","n":"LifeRegenerationPercentPerEnduranceChargeUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_per_endurance_charge","max":12,"min":12}],"domain":"item","gen":"unique","lvl":40}
 ```
 
-### 91. LifeRegenerationPerFrenzyChargeUniqueBootsDex4
+### 92. LifeRegenerationPerFrenzyChargeUniqueBootsDex4
 
 - Match score: `105`
 - `k`: LifeRegenerationPerFrenzyChargeUniqueBootsDex4
@@ -7527,7 +7543,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationPerFrenzyChargeUniqueBootsDex4","n":"LifeRegenerationPerFrenzyChargeUniqueBootsDex4","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%_per_frenzy_charge","max":48,"min":48}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 92. LifeRegenerationPerLevelUniqueTwoHandSword7
+### 93. LifeRegenerationPerLevelUniqueTwoHandSword7
 
 - Match score: `105`
 - `k`: LifeRegenerationPerLevelUniqueTwoHandSword7
@@ -7543,7 +7559,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationPerLevelUniqueTwoHandSword7","n":"LifeRegenerationPerLevelUniqueTwoHandSword7","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_per_level","max":12,"min":12}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 93. LifeRegenerationPerMinuteWhileNoCorruptedItemsUnique__1
+### 94. LifeRegenerationPerMinuteWhileNoCorruptedItemsUnique__1
 
 - Match score: `105`
 - `k`: LifeRegenerationPerMinuteWhileNoCorruptedItemsUnique__1
@@ -7559,7 +7575,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationPerMinuteWhileNoCorruptedItemsUnique__1","n":"LifeRegenerationPerMinuteWhileNoCorruptedItemsUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_per_minute_with_no_corrupted_equipped_items","max":24000,"min":24000}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 94. LifeRegenerationRatePercentageUniqueAmulet21
+### 95. LifeRegenerationRatePercentageUniqueAmulet21
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentageUniqueAmulet21
@@ -7575,7 +7591,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentageUniqueAmulet21","n":"LifeRegenerationRatePercentageUniqueAmulet21","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":240,"min":240}],"domain":"item","gen":"unique","lvl":20}
 ```
 
-### 95. LifeRegenerationRatePercentageUniqueJewel24
+### 96. LifeRegenerationRatePercentageUniqueJewel24
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentageUniqueJewel24
@@ -7591,7 +7607,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentageUniqueJewel24","n":"LifeRegenerationRatePercentageUniqueJewel24","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":120,"min":120}],"domain":"misc","gen":"unique","lvl":1}
 ```
 
-### 96. LifeRegenerationRatePercentImplicitUnique__5
+### 97. LifeRegenerationRatePercentImplicitUnique__5
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentImplicitUnique__5
@@ -7607,7 +7623,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentImplicitUnique__5","n":"LifeRegenerationRatePercentImplicitUnique__5","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":120,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 97. LifeRegenerationRatePercentUnique__1
+### 98. LifeRegenerationRatePercentUnique__1
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentUnique__1
@@ -7623,7 +7639,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentUnique__1","n":"LifeRegenerationRatePercentUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":120,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 98. LifeRegenerationRatePercentUnique__2
+### 99. LifeRegenerationRatePercentUnique__2
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentUnique__2
@@ -7639,7 +7655,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentUnique__2","n":"LifeRegenerationRatePercentUnique__2","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":600,"min":600}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 99. LifeRegenerationRatePercentUnique__3
+### 100. LifeRegenerationRatePercentUnique__3
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentUnique__3
@@ -7655,7 +7671,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentUnique__3","n":"LifeRegenerationRatePercentUnique__3","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":60,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 100. LifeRegenerationRatePercentUnique__4_
+### 101. LifeRegenerationRatePercentUnique__4_
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentUnique__4_
@@ -7671,7 +7687,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentUnique__4_","n":"LifeRegenerationRatePercentUnique__4_","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":60,"min":60}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 101. LifeRegenerationRatePercentUnique__5
+### 102. LifeRegenerationRatePercentUnique__5
 
 - Match score: `105`
 - `k`: LifeRegenerationRatePercentUnique__5
@@ -7687,7 +7703,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationRatePercentUnique__5","n":"LifeRegenerationRatePercentUnique__5","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":180,"min":180}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 102. LifeRegenerationStrIntRelic
+### 103. LifeRegenerationStrIntRelic
 
 - Match score: `105`
 - `k`: LifeRegenerationStrIntRelic
@@ -7703,7 +7719,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationStrIntRelic","n":"LifeRegenerationStrIntRelic","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_rate_per_minute_%","max":60,"min":60}],"domain":"monster","gen":"unique","lvl":1}
 ```
 
-### 103. LifeRegenerationUniqueWreath1
+### 104. LifeRegenerationUniqueWreath1
 
 - Match score: `105`
 - `k`: LifeRegenerationUniqueWreath1
@@ -7719,7 +7735,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationUniqueWreath1","n":"LifeRegenerationUniqueWreath1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"base_life_regeneration_rate_per_minute","max":120,"min":120}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 104. LifeRegenerationWhileFrozenUnique__1
+### 105. LifeRegenerationWhileFrozenUnique__1
 
 - Match score: `105`
 - `k`: LifeRegenerationWhileFrozenUnique__1
@@ -7735,7 +7751,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationWhileFrozenUnique__1","n":"LifeRegenerationWhileFrozenUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_per_minute_%_while_frozen","max":600,"min":600}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 105. LifeRegenerationWhileMovingUnique__1
+### 106. LifeRegenerationWhileMovingUnique__1
 
 - Match score: `105`
 - `k`: LifeRegenerationWhileMovingUnique__1
@@ -7751,7 +7767,7 @@ _No keyword matches in this index._
 {"k":"LifeRegenerationWhileMovingUnique__1","n":"LifeRegenerationWhileMovingUnique__1","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"life_regeneration_per_minute_while_moving","max":6000,"min":6000}],"domain":"item","gen":"unique","lvl":1}
 ```
 
-### 106. LocalArmourAndEnergyShieldAndStunThreshold1
+### 107. LocalArmourAndEnergyShieldAndStunThreshold1
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold1
@@ -7763,7 +7779,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold1","n":"LocalArmourAndEnergyShieldAndStunThreshold1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
 ```
 
-### 107. LocalArmourAndEnergyShieldAndStunThreshold2
+### 108. LocalArmourAndEnergyShieldAndStunThreshold2
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold2
@@ -7775,7 +7791,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold2","n":"LocalArmourAndEnergyShieldAndStunThreshold2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":19}
 ```
 
-### 108. LocalArmourAndEnergyShieldAndStunThreshold3
+### 109. LocalArmourAndEnergyShieldAndStunThreshold3
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold3
@@ -7787,7 +7803,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold3","n":"LocalArmourAndEnergyShieldAndStunThreshold3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":38}
 ```
 
-### 109. LocalArmourAndEnergyShieldAndStunThreshold4
+### 110. LocalArmourAndEnergyShieldAndStunThreshold4
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold4
@@ -7799,7 +7815,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold4","n":"LocalArmourAndEnergyShieldAndStunThreshold4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":48}
 ```
 
-### 110. LocalArmourAndEnergyShieldAndStunThreshold5
+### 111. LocalArmourAndEnergyShieldAndStunThreshold5
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold5
@@ -7811,7 +7827,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold5","n":"LocalArmourAndEnergyShieldAndStunThreshold5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":63}
 ```
 
-### 111. LocalArmourAndEnergyShieldAndStunThreshold6
+### 112. LocalArmourAndEnergyShieldAndStunThreshold6
 
 - Match score: `105`
 - `k`: LocalArmourAndEnergyShieldAndStunThreshold6
@@ -7823,7 +7839,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEnergyShieldAndStunThreshold6","n":"LocalArmourAndEnergyShieldAndStunThreshold6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 112. LocalArmourAndEvasionAndEnergyShieldUniqueBodyStrDexInt1i
+### 113. LocalArmourAndEvasionAndEnergyShieldUniqueBodyStrDexInt1i
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndEnergyShieldUniqueBodyStrDexInt1i
@@ -7839,7 +7855,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndEnergyShieldUniqueBodyStrDexInt1i","n":"LocalArmourAndEvasionAndEnergyShieldUniqueBodyStrDexInt1i","cat":"repoe_mods","src":"repoe_poe2/mods.json","stats":[{"id":"local_armour_and_evasion_and_energy_shield_+%","max":340,"min":270}],"domain":"item","gen":"unique","lvl":94}
 ```
 
-### 113. LocalArmourAndEvasionAndStunThreshold1
+### 114. LocalArmourAndEvasionAndStunThreshold1
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold1
@@ -7851,7 +7867,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold1","n":"LocalArmourAndEvasionAndStunThreshold1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
 ```
 
-### 114. LocalArmourAndEvasionAndStunThreshold2
+### 115. LocalArmourAndEvasionAndStunThreshold2
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold2
@@ -7863,7 +7879,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold2","n":"LocalArmourAndEvasionAndStunThreshold2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":19}
 ```
 
-### 115. LocalArmourAndEvasionAndStunThreshold3
+### 116. LocalArmourAndEvasionAndStunThreshold3
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold3
@@ -7875,7 +7891,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold3","n":"LocalArmourAndEvasionAndStunThreshold3","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":38}
 ```
 
-### 116. LocalArmourAndEvasionAndStunThreshold4
+### 117. LocalArmourAndEvasionAndStunThreshold4
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold4
@@ -7887,7 +7903,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold4","n":"LocalArmourAndEvasionAndStunThreshold4","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":48}
 ```
 
-### 117. LocalArmourAndEvasionAndStunThreshold5
+### 118. LocalArmourAndEvasionAndStunThreshold5
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold5
@@ -7899,7 +7915,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold5","n":"LocalArmourAndEvasionAndStunThreshold5","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":63}
 ```
 
-### 118. LocalArmourAndEvasionAndStunThreshold6
+### 119. LocalArmourAndEvasionAndStunThreshold6
 
 - Match score: `105`
 - `k`: LocalArmourAndEvasionAndStunThreshold6
@@ -7911,7 +7927,7 @@ _No keyword matches in this index._
 {"k":"LocalArmourAndEvasionAndStunThreshold6","n":"LocalArmourAndEvasionAndStunThreshold6","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":74}
 ```
 
-### 119. LocalEvasionAndEnergyShieldAndStunThreshold1
+### 120. LocalEvasionAndEnergyShieldAndStunThreshold1
 
 - Match score: `105`
 - `k`: LocalEvasionAndEnergyShieldAndStunThreshold1
@@ -7921,18 +7937,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"LocalEvasionAndEnergyShieldAndStunThreshold1","n":"LocalEvasionAndEnergyShieldAndStunThreshold1","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":10}
-```
-
-### 120. LocalEvasionAndEnergyShieldAndStunThreshold2
-
-- Match score: `105`
-- `k`: LocalEvasionAndEnergyShieldAndStunThreshold2
-- `n`: LocalEvasionAndEnergyShieldAndStunThreshold2
-- `cat`: pob_mod_item
-- `src`: pob_data_poe2/ModItem.json
-
-```json
-{"k":"LocalEvasionAndEnergyShieldAndStunThreshold2","n":"LocalEvasionAndEnergyShieldAndStunThreshold2","cat":"pob_mod_item","src":"pob_data_poe2/ModItem.json","level":19}
 ```
 
 ## Rune mods

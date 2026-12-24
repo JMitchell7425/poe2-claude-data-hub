@@ -1,6 +1,6 @@
 # Build Idea Pack — Ranged Projectile Build
 
-- Generated UTC: `2026-12-23T17:14:49+00:00`
+- Generated UTC: `2026-12-24T17:16:11+00:00`
 - Idea slug: `ranged-projectile-build`
 - Purpose: Engineer a ranged projectile build with high clear coverage and strong boss scaling.
 - Keywords: `projectile, bow, crossbow, wand, ranged, chain, fork, pierce, multiple projectiles, reload, grenade, bolt, arrow, attack, critical, crit, poison, shock, freeze, ignite, area, clear, boss, deadeye, mercenary, witchhunter`
@@ -4921,7 +4921,22 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium1","n":"Runeforged Makeshift Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":39,"intelligence":0,"level":38,"strength":39},"domain":"item"}
 ```
 
-### 32. Runeforged Sturdy Crossbow
+### 32. Runeforged Piercing Crossbow
+
+- Match score: `80`
+- `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium10
+- `n`: Runeforged Piercing Crossbow
+- `cat`: repoe_base_items
+- `src`: repoe_poe2/base_items.json
+- `tags`: ["karui_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"]
+- `req`: {"dexterity":74,"intelligence":0,"level":65,"strength":74}
+- `domain`: item
+
+```json
+{"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium10","n":"Runeforged Piercing Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["karui_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":74,"intelligence":0,"level":65,"strength":74},"domain":"item"}
+```
+
+### 33. Runeforged Sturdy Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3
@@ -4936,7 +4951,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3","n":"Runeforged Sturdy Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":39,"intelligence":0,"level":38,"strength":39},"domain":"item"}
 ```
 
-### 33. Runeforged Tense Crossbow
+### 34. Runeforged Tense Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a
@@ -4951,7 +4966,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a","n":"Runeforged Tense Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":39,"intelligence":0,"level":38,"strength":39},"domain":"item"}
 ```
 
-### 34. Runemastered Dyad Crossbow
+### 35. Runemastered Dyad Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b
@@ -4966,7 +4981,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b","n":"Runemastered Dyad Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["maraketh_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":63,"intelligence":0,"level":65,"strength":63},"domain":"item"}
 ```
 
-### 35. Runemastered Tense Crossbow
+### 36. Runemastered Tense Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b
@@ -4981,7 +4996,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b","n":"Runemastered Tense Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","runeforged","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":54,"intelligence":0,"level":55,"strength":54},"domain":"item"}
 ```
 
-### 36. Siege Crossbow
+### 37. Siege Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame
@@ -4996,7 +5011,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame","n":"Siege Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":89,"intelligence":0,"level":79,"strength":89},"domain":"item"}
 ```
 
-### 37. Stout Crossbow
+### 38. Stout Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame
@@ -5011,7 +5026,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame","n":"Stout Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":74,"intelligence":0,"level":67,"strength":74},"domain":"item"}
 ```
 
-### 38. Sturdy Crossbow
+### 39. Sturdy Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3
@@ -5026,7 +5041,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3","n":"Sturdy Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":13,"intelligence":0,"level":10,"strength":13},"domain":"item"}
 ```
 
-### 39. Taut Crossbow
+### 40. Taut Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel
@@ -5041,7 +5056,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel","n":"Taut Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":45,"intelligence":0,"level":45,"strength":45},"domain":"item"}
 ```
 
-### 40. Tense Crossbow
+### 41. Tense Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2
@@ -5056,7 +5071,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2","n":"Tense Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["ezomyte_basetype","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":9,"intelligence":0,"level":5,"strength":9},"domain":"item"}
 ```
 
-### 41. Twin Crossbow
+### 42. Twin Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel
@@ -5071,7 +5086,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel","n":"Twin Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":53,"intelligence":0,"level":54,"strength":53},"domain":"item"}
 ```
 
-### 42. Varnished Crossbow
+### 43. Varnished Crossbow
 
 - Match score: `80`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4
@@ -5086,7 +5101,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4","n":"Varnished Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Crossbow","tags":["maraketh_basetype","crossbow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":19,"intelligence":0,"level":16,"strength":19},"domain":"item"}
 ```
 
-### 43. act_boss_area
+### 44. act_boss_area
 
 - Match score: `70`
 - `k`: act_boss_area
@@ -5098,19 +5113,19 @@ _No keyword matches in this index._
 {"k":"act_boss_area","n":"act_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 44. act_boss_area
+### 45. act_boss_area
 
 - Match score: `70`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
-### 45. archer_boss_area
+### 46. archer_boss_area
 
 - Match score: `70`
 - `k`: archer_boss_area
@@ -5122,19 +5137,19 @@ _No keyword matches in this index._
 {"k":"archer_boss_area","n":"archer_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 46. archer_boss_area
+### 47. archer_boss_area
 
 - Match score: `70`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
-### 47. Avowed Inexorable Critical
+### 48. Avowed Inexorable Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SupportGemInevitableCriticalTwo
@@ -5148,7 +5163,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemInevitableCriticalTwo","n":"Avowed Inexorable Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 48. Blazing Critical
+### 49. Blazing Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SupportGemBlazingCritical
@@ -5162,7 +5177,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemBlazingCritical","n":"Blazing Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 49. Cast on Critical
+### 50. Cast on Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SkillGemCastOnCritical
@@ -5176,7 +5191,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SkillGemCastOnCritical","n":"Cast on Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Meta Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 50. caster_critical
+### 51. caster_critical
 
 - Match score: `70`
 - `k`: caster_critical
@@ -5188,19 +5203,19 @@ _No keyword matches in this index._
 {"k":"caster_critical","n":"caster_critical","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 51. caster_critical
+### 52. caster_critical
 
 - Match score: `70`
-- `k`: 1308
+- `k`: 1307
 - `n`: caster_critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1308","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
+{"k":"1307","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
 ```
 
-### 52. chaos_golem_boss_area
+### 53. chaos_golem_boss_area
 
 - Match score: `70`
 - `k`: chaos_golem_boss_area
@@ -5212,19 +5227,19 @@ _No keyword matches in this index._
 {"k":"chaos_golem_boss_area","n":"chaos_golem_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 53. chaos_golem_boss_area
+### 54. chaos_golem_boss_area
 
 - Match score: `70`
-- `k`: 807
+- `k`: 806
 - `n`: chaos_golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"807","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
+{"k":"806","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
 ```
 
-### 54. Critical
+### 55. Critical
 
 - Match score: `70`
 - `k`: critical
@@ -5236,19 +5251,19 @@ _No keyword matches in this index._
 {"k":"critical","n":"Critical","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 55. critical
+### 56. critical
 
 - Match score: `70`
-- `k`: 575
+- `k`: 574
 - `n`: critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"575","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
+{"k":"574","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
 ```
 
-### 56. critical_utility_flask
+### 57. critical_utility_flask
 
 - Match score: `70`
 - `k`: critical_utility_flask
@@ -5260,7 +5275,7 @@ _No keyword matches in this index._
 {"k":"critical_utility_flask","n":"critical_utility_flask","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 57. critical_utility_flask
+### 58. critical_utility_flask
 
 - Match score: `70`
 - `k`: 47
@@ -5272,7 +5287,7 @@ _No keyword matches in this index._
 {"k":"47","n":"critical_utility_flask","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical_utility_flask"}
 ```
 
-### 58. crossbow
+### 59. crossbow
 
 - Match score: `70`
 - `k`: crossbow
@@ -5284,19 +5299,19 @@ _No keyword matches in this index._
 {"k":"crossbow","n":"crossbow","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 59. crossbow
+### 60. crossbow
 
 - Match score: `70`
-- `k`: 1017
+- `k`: 1016
 - `n`: crossbow
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1017","n":"crossbow","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"crossbow"}
+{"k":"1016","n":"crossbow","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"crossbow"}
 ```
 
-### 60. Crossbow Attachment REMOVE
+### 61. Crossbow Attachment REMOVE
 
 - Match score: `70`
 - `k`: Crossbow Attachment REMOVE
@@ -5308,7 +5323,7 @@ _No keyword matches in this index._
 {"k":"Crossbow Attachment REMOVE","n":"Crossbow Attachment REMOVE","cat":"repoe_item_classes","src":"repoe_poe2/item_classes.json"}
 ```
 
-### 61. Crossbow Shot
+### 62. Crossbow Shot
 
 - Match score: `70`
 - `k`: Metadata/Items/Gem/SkillGemPlayerDefaultCrossbow
@@ -5322,7 +5337,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemPlayerDefaultCrossbow","n":"Crossbow Shot","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 62. crossbow_attachment
+### 63. crossbow_attachment
 
 - Match score: `70`
 - `k`: crossbow_attachment
@@ -5334,19 +5349,19 @@ _No keyword matches in this index._
 {"k":"crossbow_attachment","n":"crossbow_attachment","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 63. crossbow_attachment
+### 64. crossbow_attachment
 
 - Match score: `70`
-- `k`: 1049
+- `k`: 1048
 - `n`: crossbow_attachment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1049","n":"crossbow_attachment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"crossbow_attachment"}
+{"k":"1048","n":"crossbow_attachment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"crossbow_attachment"}
 ```
 
-### 64. Crossbows
+### 65. Crossbows
 
 - Match score: `70`
 - `k`: Crossbow
@@ -5358,7 +5373,7 @@ _No keyword matches in this index._
 {"k":"Crossbow","n":"Crossbows","cat":"repoe_item_classes","src":"repoe_poe2/item_classes.json"}
 ```
 
-### 65. goatman_boss_area
+### 66. goatman_boss_area
 
 - Match score: `70`
 - `k`: goatman_boss_area
@@ -5370,19 +5385,19 @@ _No keyword matches in this index._
 {"k":"goatman_boss_area","n":"goatman_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 66. goatman_boss_area
+### 67. goatman_boss_area
 
 - Match score: `70`
-- `k`: 844
+- `k`: 843
 - `n`: goatman_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"844","n":"goatman_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"goatman_boss_area"}
+{"k":"843","n":"goatman_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"goatman_boss_area"}
 ```
 
-### 67. god_boss_map_area
+### 68. god_boss_map_area
 
 - Match score: `70`
 - `k`: god_boss_map_area
@@ -5394,19 +5409,19 @@ _No keyword matches in this index._
 {"k":"god_boss_map_area","n":"god_boss_map_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 68. god_boss_map_area
+### 69. god_boss_map_area
 
 - Match score: `70`
-- `k`: 879
+- `k`: 878
 - `n`: god_boss_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"879","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
+{"k":"878","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
 ```
 
-### 69. golem_boss_area
+### 70. golem_boss_area
 
 - Match score: `70`
 - `k`: golem_boss_area
@@ -5418,19 +5433,19 @@ _No keyword matches in this index._
 {"k":"golem_boss_area","n":"golem_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 70. golem_boss_area
+### 71. golem_boss_area
 
 - Match score: `70`
-- `k`: 806
+- `k`: 805
 - `n`: golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"806","n":"golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"golem_boss_area"}
+{"k":"805","n":"golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"golem_boss_area"}
 ```
 
-### 71. has_crossbow
+### 72. has_crossbow
 
 - Match score: `70`
 - `k`: has_crossbow
@@ -5442,19 +5457,19 @@ _No keyword matches in this index._
 {"k":"has_crossbow","n":"has_crossbow","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 72. has_crossbow
+### 73. has_crossbow
 
 - Match score: `70`
-- `k`: 1044
+- `k`: 1043
 - `n`: has_crossbow
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1044","n":"has_crossbow","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"has_crossbow"}
+{"k":"1043","n":"has_crossbow","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"has_crossbow"}
 ```
 
-### 73. Inexorable Critical
+### 74. Inexorable Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SupportGemInevitableCritical
@@ -5468,7 +5483,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemInevitableCritical","n":"Inexorable Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 74. king_boss_area
+### 75. king_boss_area
 
 - Match score: `70`
 - `k`: king_boss_area
@@ -5480,19 +5495,19 @@ _No keyword matches in this index._
 {"k":"king_boss_area","n":"king_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 75. king_boss_area
+### 76. king_boss_area
 
 - Match score: `70`
-- `k`: 869
+- `k`: 868
 - `n`: king_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"869","n":"king_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_area"}
+{"k":"868","n":"king_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"king_boss_area"}
 ```
 
-### 76. Pinpoint Critical
+### 77. Pinpoint Critical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SupportGemPinpointCritical
@@ -5506,7 +5521,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemPinpointCritical","n":"Pinpoint Critical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 77. Poisonburst Arrow
+### 78. Poisonburst Arrow
 
 - Match score: `70`
 - `k`: Metadata/Items/Gem/SkillGemPoisonBurstArrow
@@ -5520,7 +5535,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gem/SkillGemPoisonBurstArrow","n":"Poisonburst Arrow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Active Skill Gem","tags":["gem","default"],"domain":"undefined"}
 ```
 
-### 78. Random Crossbow
+### 79. Random Crossbow
 
 - Match score: `70`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowGamble
@@ -5534,7 +5549,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowGamble","n":"Random Crossbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HiddenItem","tags":["crossbow","default"],"domain":"item"}
 ```
 
-### 79. rogue_exile_boss_area
+### 80. rogue_exile_boss_area
 
 - Match score: `70`
 - `k`: rogue_exile_boss_area
@@ -5546,19 +5561,19 @@ _No keyword matches in this index._
 {"k":"rogue_exile_boss_area","n":"rogue_exile_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 80. rogue_exile_boss_area
+### 81. rogue_exile_boss_area
 
 - Match score: `70`
-- `k`: 857
+- `k`: 856
 - `n`: rogue_exile_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"857","n":"rogue_exile_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rogue_exile_boss_area"}
+{"k":"856","n":"rogue_exile_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"rogue_exile_boss_area"}
 ```
 
-### 81. scavenger_boss_area
+### 82. scavenger_boss_area
 
 - Match score: `70`
 - `k`: scavenger_boss_area
@@ -5570,19 +5585,19 @@ _No keyword matches in this index._
 {"k":"scavenger_boss_area","n":"scavenger_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 82. scavenger_boss_area
+### 83. scavenger_boss_area
 
 - Match score: `70`
-- `k`: 843
+- `k`: 842
 - `n`: scavenger_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"843","n":"scavenger_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"scavenger_boss_area"}
+{"k":"842","n":"scavenger_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"scavenger_boss_area"}
 ```
 
-### 83. sea_witch_boss_area
+### 84. sea_witch_boss_area
 
 - Match score: `70`
 - `k`: sea_witch_boss_area
@@ -5594,19 +5609,19 @@ _No keyword matches in this index._
 {"k":"sea_witch_boss_area","n":"sea_witch_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 84. sea_witch_boss_area
+### 85. sea_witch_boss_area
 
 - Match score: `70`
-- `k`: 805
+- `k`: 804
 - `n`: sea_witch_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"805","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
+{"k":"804","n":"sea_witch_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"sea_witch_boss_area"}
 ```
 
-### 85. spider_boss_area
+### 86. spider_boss_area
 
 - Match score: `70`
 - `k`: spider_boss_area
@@ -5618,19 +5633,19 @@ _No keyword matches in this index._
 {"k":"spider_boss_area","n":"spider_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 86. spider_boss_area
+### 87. spider_boss_area
 
 - Match score: `70`
-- `k`: 840
+- `k`: 839
 - `n`: spider_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"840","n":"spider_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"spider_boss_area"}
+{"k":"839","n":"spider_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"spider_boss_area"}
 ```
 
-### 87. Supercritical
+### 88. Supercritical
 
 - Match score: `70`
 - `k`: Metadata/Items/Gems/SupportGemSupercritical
@@ -5644,7 +5659,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Gems/SupportGemSupercritical","n":"Supercritical","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Support Skill Gem","tags":["support_gem","gem","default"],"domain":"undefined"}
 ```
 
-### 88. templar_boss_area
+### 89. templar_boss_area
 
 - Match score: `70`
 - `k`: templar_boss_area
@@ -5656,19 +5671,19 @@ _No keyword matches in this index._
 {"k":"templar_boss_area","n":"templar_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 89. templar_boss_area
+### 90. templar_boss_area
 
 - Match score: `70`
-- `k`: 809
+- `k`: 808
 - `n`: templar_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"809","n":"templar_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"templar_boss_area"}
+{"k":"808","n":"templar_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"templar_boss_area"}
 ```
 
-### 90. totem_boss_area
+### 91. totem_boss_area
 
 - Match score: `70`
 - `k`: totem_boss_area
@@ -5680,19 +5695,19 @@ _No keyword matches in this index._
 {"k":"totem_boss_area","n":"totem_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 91. totem_boss_area
+### 92. totem_boss_area
 
 - Match score: `70`
-- `k`: 845
+- `k`: 844
 - `n`: totem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"845","n":"totem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"totem_boss_area"}
+{"k":"844","n":"totem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"totem_boss_area"}
 ```
 
-### 92. undying_boss_area
+### 93. undying_boss_area
 
 - Match score: `70`
 - `k`: undying_boss_area
@@ -5704,19 +5719,19 @@ _No keyword matches in this index._
 {"k":"undying_boss_area","n":"undying_boss_area","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 93. undying_boss_area
+### 94. undying_boss_area
 
 - Match score: `70`
-- `k`: 803
+- `k`: 802
 - `n`: undying_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"803","n":"undying_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"undying_boss_area"}
+{"k":"802","n":"undying_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"undying_boss_area"}
 ```
 
-### 94. vaalsidearea_boss
+### 95. vaalsidearea_boss
 
 - Match score: `70`
 - `k`: vaalsidearea_boss
@@ -5728,19 +5743,19 @@ _No keyword matches in this index._
 {"k":"vaalsidearea_boss","n":"vaalsidearea_boss","cat":"repoe_tag_details","src":"repoe_poe2/tag_details.json"}
 ```
 
-### 95. vaalsidearea_boss
+### 96. vaalsidearea_boss
 
 - Match score: `70`
-- `k`: 939
+- `k`: 938
 - `n`: vaalsidearea_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"939","n":"vaalsidearea_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"vaalsidearea_boss"}
+{"k":"938","n":"vaalsidearea_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"vaalsidearea_boss"}
 ```
 
-### 96. VisualBowArrow
+### 97. VisualBowArrow
 
 - Match score: `70`
 - `k`: VisualBowArrow
@@ -5752,7 +5767,7 @@ _No keyword matches in this index._
 {"k":"VisualBowArrow","n":"VisualBowArrow","cat":"repoe_item_classes","src":"repoe_poe2/item_classes.json"}
 ```
 
-### 97. Adherent Bow
+### 98. Adherent Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel
@@ -5767,7 +5782,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel","n":"Adherent Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":104,"intelligence":0,"level":59,"strength":0},"domain":"item"}
 ```
 
-### 98. Artillery Bow
+### 99. Artillery Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9
@@ -5782,7 +5797,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9","n":"Artillery Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["karui_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":80,"intelligence":0,"level":45,"strength":0},"domain":"item"}
 ```
 
-### 99. Cavalry Bow
+### 100. Cavalry Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame
@@ -5797,7 +5812,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame","n":"Cavalry Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":149,"intelligence":0,"level":72,"strength":0},"domain":"item"}
 ```
 
-### 100. Chieftain Bow
+### 101. Chieftain Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10Endgame
@@ -5812,7 +5827,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10Endgame","n":"Chieftain Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["karui_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":163,"intelligence":0,"level":76,"strength":0},"domain":"item"}
 ```
 
-### 101. Composite Bow
+### 102. Composite Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5
@@ -5827,7 +5842,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5","n":"Composite Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["maraketh_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":41,"intelligence":0,"level":22,"strength":0},"domain":"item"}
 ```
 
-### 102. Crude Bow
+### 103. Crude Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1
@@ -5842,7 +5857,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1","n":"Crude Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["ezomyte_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":0,"intelligence":0,"level":1,"strength":0},"domain":"item"}
 ```
 
-### 103. Cultist Bow
+### 104. Cultist Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7
@@ -5857,7 +5872,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7","n":"Cultist Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["vaal_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":60,"intelligence":0,"level":33,"strength":0},"domain":"item"}
 ```
 
-### 104. Double Limb Bow
+### 105. Double Limb Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11
@@ -5872,7 +5887,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11","n":"Double Limb Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["oriath_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":96,"intelligence":0,"level":54,"strength":0},"domain":"item"}
 ```
 
-### 105. Dualstring Bow
+### 106. Dualstring Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6
@@ -5887,7 +5902,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6","n":"Dualstring Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["maraketh_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":52,"intelligence":0,"level":28,"strength":0},"domain":"item"}
 ```
 
-### 106. Fanatic Bow
+### 107. Fanatic Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame
@@ -5902,7 +5917,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame","n":"Fanatic Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":163,"intelligence":0,"level":79,"strength":0},"domain":"item"}
 ```
 
-### 107. Flanged Arrowhead
+### 108. Flanged Arrowhead
 
 - Match score: `45`
 - `k`: Metadata/Items/Heist/HeistEquipmentRanged1
@@ -5916,7 +5931,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistEquipmentRanged1","n":"Flanged Arrowhead","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistEquipmentWeapon","tags":["heist_equipment_weapon","heist_equipment_ranged","heist_equipment","default"],"domain":"heist_npc"}
 ```
 
-### 108. Fragmenting Arrowhead
+### 109. Fragmenting Arrowhead
 
 - Match score: `45`
 - `k`: Metadata/Items/Heist/HeistEquipmentRanged2
@@ -5930,7 +5945,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistEquipmentRanged2","n":"Fragmenting Arrowhead","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistEquipmentWeapon","tags":["heist_equipment_weapon","heist_equipment_ranged","heist_equipment","default"],"domain":"heist_npc"}
 ```
 
-### 109. Gemini Bow
+### 110. Gemini Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame
@@ -5945,7 +5960,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame","n":"Gemini Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":163,"intelligence":0,"level":78,"strength":0},"domain":"item"}
 ```
 
-### 110. Greatbow
+### 111. Greatbow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12
@@ -5960,7 +5975,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12","n":"Greatbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["oriath_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":66,"intelligence":0,"level":58,"strength":66},"domain":"item"}
 ```
 
-### 111. Guardian Bow
+### 112. Guardian Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame
@@ -5975,7 +5990,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame","n":"Guardian Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":163,"intelligence":0,"level":77,"strength":0},"domain":"item"}
 ```
 
-### 112. Heartwood Shortbow
+### 113. Heartwood Shortbow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1
@@ -5990,7 +6005,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1","n":"Heartwood Shortbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":134,"intelligence":0,"level":67,"strength":0},"domain":"item"}
 ```
 
-### 113. Heavy Bow
+### 114. Heavy Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13
@@ -6005,7 +6020,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13","n":"Heavy Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":108,"intelligence":0,"level":61,"strength":0},"domain":"item"}
 ```
 
-### 114. Hollowpoint Arrowhead
+### 115. Hollowpoint Arrowhead
 
 - Match score: `45`
 - `k`: Metadata/Items/Heist/HeistEquipmentRanged3
@@ -6019,7 +6034,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistEquipmentRanged3","n":"Hollowpoint Arrowhead","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistEquipmentWeapon","tags":["heist_equipment_weapon","heist_equipment_ranged","heist_equipment","default"],"domain":"heist_npc"}
 ```
 
-### 115. Ironwood Shortbow
+### 116. Ironwood Shortbow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame
@@ -6034,7 +6049,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame","n":"Ironwood Shortbow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":134,"intelligence":0,"level":67,"strength":0},"domain":"item"}
 ```
 
-### 116. Militant Bow
+### 117. Militant Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel
@@ -6049,7 +6064,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel","n":"Militant Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":109,"intelligence":0,"level":62,"strength":0},"domain":"item"}
 ```
 
-### 117. Obliterator Bow
+### 118. Obliterator Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame
@@ -6064,7 +6079,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame","n":"Obliterator Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["karui_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":163,"intelligence":0,"level":78,"strength":0},"domain":"item"}
 ```
 
-### 118. Precise Arrowhead
+### 119. Precise Arrowhead
 
 - Match score: `45`
 - `k`: Metadata/Items/Heist/HeistEquipmentRanged4
@@ -6078,7 +6093,7 @@ _No keyword matches in this index._
 {"k":"Metadata/Items/Heist/HeistEquipmentRanged4","n":"Precise Arrowhead","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"HeistEquipmentWeapon","tags":["heist_equipment_weapon","heist_equipment_ranged","heist_equipment","default"],"domain":"heist_npc"}
 ```
 
-### 119. Protector Bow
+### 120. Protector Bow
 
 - Match score: `45`
 - `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel
@@ -6091,21 +6106,6 @@ _No keyword matches in this index._
 
 ```json
 {"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel","n":"Protector Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":86,"intelligence":0,"level":48,"strength":0},"domain":"item"}
-```
-
-### 120. Recurve Bow
-
-- Match score: `45`
-- `k`: Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4
-- `n`: Recurve Bow
-- `cat`: repoe_base_items
-- `src`: repoe_poe2/base_items.json
-- `tags`: ["maraketh_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"]
-- `req`: {"dexterity":31,"intelligence":0,"level":16,"strength":0}
-- `domain`: item
-
-```json
-{"k":"Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4","n":"Recurve Bow","cat":"repoe_base_items","src":"repoe_poe2/base_items.json","item_class":"Bow","tags":["maraketh_basetype","bow","ranged","two_hand_weapon","twohand","weapon","default"],"req":{"dexterity":31,"intelligence":0,"level":16,"strength":0},"domain":"item"}
 ```
 
 ## Mods and affixes
@@ -9135,7 +9135,22 @@ Never deal [Critical|Critical Hits]
 {"k":"[Attack|Attacks] have {0}% to [Critical|Critical Hit Chance] against [ParriedDebuff|Parried] enemies if you have at least 100 Tribute","n":"[Attack|Attacks] have {0}% to [Critical|Critical Hit Chance] against [ParriedDebuff|Parried] enemies if you have at least 100 Tribute","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 46. [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
+### 46. [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+
+- Match score: `105`
+- `k`: [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+- `n`: [Consume|Consumes] [Freeze] on [Hit] to cause an icy blast
+[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]
+- `cat`: repoe_stats_by_file
+- `src`: repoe_poe2/stats_by_file.json
+
+```json
+{"k":"[Consume|Consumes] [Freeze] on [Hit] to cause an icy blast\n[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]","n":"[Consume|Consumes] [Freeze] on [Hit] to cause an icy blast\n[Consume|Consumes] [Ignite] on [Hit] to fire [Projectile|Projectiles]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
+```
+
+### 47. [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
 
 - Match score: `105`
 - `k`: [Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge
@@ -9147,7 +9162,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge","n":"[Consume|Consumes] [Freeze], [Shock] and [Ignite] to trigger Elemental Discharge","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 47. [Critical|Critical Hit] chance for [Attack|Attacks] is {0}%
+### 48. [Critical|Critical Hit] chance for [Attack|Attacks] is {0}%
 
 - Match score: `105`
 - `k`: [Critical|Critical Hit] chance for [Attack|Attacks] is {0}%
@@ -9159,7 +9174,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Critical|Critical Hit] chance for [Attack|Attacks] is {0}%","n":"[Critical|Critical Hit] chance for [Attack|Attacks] is {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 48. [Critical|Critical Hits] [Poison] the enemy
+### 49. [Critical|Critical Hits] [Poison] the enemy
 
 - Match score: `105`
 - `k`: [Critical|Critical Hits] [Poison] the enemy
@@ -9171,7 +9186,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Critical|Critical Hits] [Poison] the enemy","n":"[Critical|Critical Hits] [Poison] the enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 49. [Critical|Critical Hits] do not inherently Ignite
+### 50. [Critical|Critical Hits] do not inherently Ignite
 
 - Match score: `105`
 - `k`: [Critical|Critical Hits] do not inherently Ignite
@@ -9183,7 +9198,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Critical|Critical Hits] do not inherently Ignite","n":"[Critical|Critical Hits] do not inherently Ignite","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 50. [Critical|Critical Hits] with [Dagger|Daggers] [Poison] the Enemy
+### 51. [Critical|Critical Hits] with [Dagger|Daggers] [Poison] the Enemy
 
 - Match score: `105`
 - `k`: [Critical|Critical Hits] with [Dagger|Daggers] [Poison] the Enemy
@@ -9195,7 +9210,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Critical|Critical Hits] with [Dagger|Daggers] [Poison] the Enemy","n":"[Critical|Critical Hits] with [Dagger|Daggers] [Poison] the Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 51. [Critical|Critical Hits] with [Dagger|Daggers] have a {0}% chance to [Poison] the Enemy
+### 52. [Critical|Critical Hits] with [Dagger|Daggers] have a {0}% chance to [Poison] the Enemy
 
 - Match score: `105`
 - `k`: [Critical|Critical Hits] with [Dagger|Daggers] have a {0}% chance to [Poison] the Enemy
@@ -9207,7 +9222,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Critical|Critical Hits] with [Dagger|Daggers] have a {0}% chance to [Poison] the Enemy","n":"[Critical|Critical Hits] with [Dagger|Daggers] have a {0}% chance to [Poison] the Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 52. [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+### 53. [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
 - Match score: `105`
 - `k`: [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
@@ -9219,7 +9234,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability] and [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 53. [DNT-UNUSED] [Projectile] [Attack|Attacks] always [Chain] to [Mark|Marked] Enemies with {0}% increased [Chain|Chaining Distance]
+### 54. [DNT-UNUSED] [Projectile] [Attack|Attacks] always [Chain] to [Mark|Marked] Enemies with {0}% increased [Chain|Chaining Distance]
 
 - Match score: `105`
 - `k`: [DNT-UNUSED] [Projectile] [Attack|Attacks] always [Chain] to [Mark|Marked] Enemies with {0}% increased [Chain|Chaining Distance]
@@ -9231,7 +9246,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[DNT-UNUSED] [Projectile] [Attack|Attacks] always [Chain] to [Mark|Marked] Enemies with {0}% increased [Chain|Chaining Distance]","n":"[DNT-UNUSED] [Projectile] [Attack|Attacks] always [Chain] to [Mark|Marked] Enemies with {0}% increased [Chain|Chaining Distance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 54. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
+### 55. [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
 - Match score: `105`
 - `k`: [ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
@@ -9243,7 +9258,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[ElementalDamage|Elemental Damage] from [Hit|Hits] [Contributes|Contributes] to [Flammability], [Ignite], and [Chill] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 55. [Empowered] [Attack|Attacks] have {0}% to [Critical|Critical Hit] Chance
+### 56. [Empowered] [Attack|Attacks] have {0}% to [Critical|Critical Hit] Chance
 
 - Match score: `105`
 - `k`: [Empowered] [Attack|Attacks] have {0}% to [Critical|Critical Hit] Chance
@@ -9255,7 +9270,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Empowered] [Attack|Attacks] have {0}% to [Critical|Critical Hit] Chance","n":"[Empowered] [Attack|Attacks] have {0}% to [Critical|Critical Hit] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 56. [ForksCrit|Bifurcates Critical Hits]
+### 57. [ForksCrit|Bifurcates Critical Hits]
 
 - Match score: `105`
 - `k`: [ForksCrit|Bifurcates Critical Hits]
@@ -9267,7 +9282,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[ForksCrit|Bifurcates Critical Hits]","n":"[ForksCrit|Bifurcates Critical Hits]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 57. [InevitableCriticalHits|Inevitable Attack Critical Hits]
+### 58. [InevitableCriticalHits|Inevitable Attack Critical Hits]
 
 - Match score: `105`
 - `k`: [InevitableCriticalHits|Inevitable Attack Critical Hits]
@@ -9279,7 +9294,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[InevitableCriticalHits|Inevitable Attack Critical Hits]","n":"[InevitableCriticalHits|Inevitable Attack Critical Hits]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 58. [Melee] [Critical|Critical Hit]s have {0}% chance to Poison the Enemy
+### 59. [Melee] [Critical|Critical Hit]s have {0}% chance to Poison the Enemy
 
 - Match score: `105`
 - `k`: [Melee] [Critical|Critical Hit]s have {0}% chance to Poison the Enemy
@@ -9291,7 +9306,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Melee] [Critical|Critical Hit]s have {0}% chance to Poison the Enemy","n":"[Melee] [Critical|Critical Hit]s have {0}% chance to Poison the Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 59. [Melee] [Critical|Critical Hit]s Poison the Enemy
+### 60. [Melee] [Critical|Critical Hit]s Poison the Enemy
 
 - Match score: `105`
 - `k`: [Melee] [Critical|Critical Hit]s Poison the Enemy
@@ -9303,7 +9318,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Melee] [Critical|Critical Hit]s Poison the Enemy","n":"[Melee] [Critical|Critical Hit]s Poison the Enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 60. [Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and
+### 61. [Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and
 [Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance
 
 - Match score: `105`
@@ -9318,7 +9333,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and\n[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","n":"[Physical] damage from [Hit|Hits] [Contributes|Contributes] to [Flammability] and\n[Ignite] [BuffMagnitude|Magnitudes], [Freeze] Buildup, and [Shock] Chance","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 61. [Projectile] [Chain|Chains] an additional time on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
+### 62. [Projectile] [Chain|Chains] an additional time on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
 
 - Match score: `105`
 - `k`: [Projectile] [Chain|Chains] an additional time on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
@@ -9330,7 +9345,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile] [Chain|Chains] an additional time on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]","n":"[Projectile] [Chain|Chains] an additional time on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 62. [Projectile] [Chain|Chains] {0} additional times on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
+### 63. [Projectile] [Chain|Chains] {0} additional times on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
 
 - Match score: `105`
 - `k`: [Projectile] [Chain|Chains] {0} additional times on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]
@@ -9342,7 +9357,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile] [Chain|Chains] {0} additional times on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]","n":"[Projectile] [Chain|Chains] {0} additional times on first hitting a [Shock|Shocked] or [Electrocute|Electrocuted] enemy, releasing a Shockwave on each [Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 63. [Projectile|Projectile] [Attack|Attacks] [Chain] an additional time
+### 64. [Projectile|Projectile] [Attack|Attacks] [Chain] an additional time
 
 - Match score: `105`
 - `k`: [Projectile|Projectile] [Attack|Attacks] [Chain] an additional time
@@ -9354,7 +9369,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectile] [Attack|Attacks] [Chain] an additional time","n":"[Projectile|Projectile] [Attack|Attacks] [Chain] an additional time","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 64. [Projectile|Projectile] [Attack|Attacks] have {0}% chance to [Chain]
+### 65. [Projectile|Projectile] [Attack|Attacks] have {0}% chance to [Chain]
 
 - Match score: `105`
 - `k`: [Projectile|Projectile] [Attack|Attacks] have {0}% chance to [Chain]
@@ -9366,7 +9381,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectile] [Attack|Attacks] have {0}% chance to [Chain]","n":"[Projectile|Projectile] [Attack|Attacks] have {0}% chance to [Chain]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 65. [Projectile|Projectiles] [Pierce] [Ignite|Ignited] Enemies
+### 66. [Projectile|Projectiles] [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] [Pierce] [Ignite|Ignited] Enemies
@@ -9378,7 +9393,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 66. [Projectile|Projectiles] [Pierce] all [Ignite|Ignited] enemies
+### 67. [Projectile|Projectiles] [Pierce] all [Ignite|Ignited] enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] [Pierce] all [Ignite|Ignited] enemies
@@ -9390,7 +9405,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] [Pierce] all [Ignite|Ignited] enemies","n":"[Projectile|Projectiles] [Pierce] all [Ignite|Ignited] enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 67. [Projectile|Projectiles] do one of the following at random:
+### 68. [Projectile|Projectiles] do one of the following at random:
 • [Fork] an additional time
 • [Chain] an additional time
 • [Chain] from Terrain an additional time
@@ -9414,7 +9429,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] do one of the following at random:\n• [Fork] an additional time\n• [Chain] an additional time\n• [Chain] from Terrain an additional time\n• Cannot collide with targets","n":"[Projectile|Projectiles] do one of the following at random:\n• [Fork] an additional time\n• [Chain] an additional time\n• [Chain] from Terrain an additional time\n• Cannot collide with targets","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 68. [Projectile|Projectiles] from Supported Skills [Fork] after hitting a [Freeze|Frozen] enemy
+### 69. [Projectile|Projectiles] from Supported Skills [Fork] after hitting a [Freeze|Frozen] enemy
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills [Fork] after hitting a [Freeze|Frozen] enemy
@@ -9426,7 +9441,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] from Supported Skills [Fork] after hitting a [Freeze|Frozen] enemy","n":"[Projectile|Projectiles] from Supported Skills [Fork] after hitting a [Freeze|Frozen] enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 69. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
+### 70. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies
@@ -9438,7 +9453,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 70. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
+### 71. [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time
@@ -9450,7 +9465,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","n":"[Projectile|Projectiles] from Supported Skills [Pierce] [Ignite|Ignited] enemies an additional time","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 71. [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
+### 72. [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy
@@ -9462,7 +9477,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","n":"[Projectile|Projectiles] from Supported Skills deal {0} to {1} added [Fire] Damage if they [Pierce] an [Ignite|Ignited] enemy","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 72. [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
+### 73. [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
@@ -9474,7 +9489,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] from Supported Skills have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 73. [Projectile|Projectiles] have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
+### 74. [Projectile|Projectiles] have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% chance to [Pierce] [Ignite|Ignited] Enemies
@@ -9486,7 +9501,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","n":"[Projectile|Projectiles] have {0}% chance to [Pierce] [Ignite|Ignited] Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 74. [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
+### 75. [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m
@@ -9498,7 +9513,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% increased [Critical] Hit Chance against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 75. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+### 76. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
@@ -9510,7 +9525,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 76. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+### 77. [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
@@ -9522,7 +9537,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","n":"[Projectile|Projectiles] have {0}% increased [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 77. [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
+### 78. [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m
@@ -9534,7 +9549,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% reduced [Critical] Hit Chance against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 78. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
+### 79. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m
@@ -9546,7 +9561,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","n":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies further than 6m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 79. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
+### 80. [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
 
 - Match score: `105`
 - `k`: [Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m
@@ -9558,7 +9573,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","n":"[Projectile|Projectiles] have {0}% reduced [CriticalDamageBonus|Critical Damage Bonus] against Enemies within 2m","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 80. [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
+### 81. [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: [Trigger] Lightning Bolt Skill on [Critical|Critical Hit]
@@ -9570,7 +9585,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Trigger] Lightning Bolt Skill on [Critical|Critical Hit]","n":"[Trigger] Lightning Bolt Skill on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 81. [Trigger|Triggers] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]
+### 82. [Trigger|Triggers] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: [Trigger|Triggers] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]
@@ -9582,7 +9597,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Trigger|Triggers] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]","n":"[Trigger|Triggers] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 82. [Trigger|Triggers] Fiery Explosion, Arcing Bolt, or Icy Wave on [Melee] [Critical|Critical Hit]
+### 83. [Trigger|Triggers] Fiery Explosion, Arcing Bolt, or Icy Wave on [Melee] [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: [Trigger|Triggers] Fiery Explosion, Arcing Bolt, or Icy Wave on [Melee] [Critical|Critical Hit]
@@ -9594,7 +9609,7 @@ Never deal [Critical|Critical Hits]
 {"k":"[Trigger|Triggers] Fiery Explosion, Arcing Bolt, or Icy Wave on [Melee] [Critical|Critical Hit]","n":"[Trigger|Triggers] Fiery Explosion, Arcing Bolt, or Icy Wave on [Melee] [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 83. Adds {0} to {1} Physical Damage to [Attack|Attacks] if you've
+### 84. Adds {0} to {1} Physical Damage to [Attack|Attacks] if you've
 dealt a [Critical|Critical Hit] [Recently]
 
 - Match score: `105`
@@ -9609,7 +9624,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Adds {0} to {1} Physical Damage to [Attack|Attacks] if you've\ndealt a [Critical|Critical Hit] [Recently]","n":"Adds {0} to {1} Physical Damage to [Attack|Attacks] if you've\ndealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 84. All [Attack|Attacks] are [Critical|Critical Hits]
+### 85. All [Attack|Attacks] are [Critical|Critical Hits]
 
 - Match score: `105`
 - `k`: All [Attack|Attacks] are [Critical|Critical Hits]
@@ -9621,7 +9636,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"All [Attack|Attacks] are [Critical|Critical Hits]","n":"All [Attack|Attacks] are [Critical|Critical Hits]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 85. Always [Critical|Critical Hit] Shocked Enemies
+### 86. Always [Critical|Critical Hit] Shocked Enemies
 
 - Match score: `105`
 - `k`: Always [Critical|Critical Hit] Shocked Enemies
@@ -9633,7 +9648,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Always [Critical|Critical Hit] Shocked Enemies","n":"Always [Critical|Critical Hit] Shocked Enemies","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 86. Arrows [Pierce] all targets after [Fork|Forking]
+### 87. Arrows [Pierce] all targets after [Fork|Forking]
 
 - Match score: `105`
 - `k`: Arrows [Pierce] all targets after [Fork|Forking]
@@ -9645,7 +9660,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Arrows [Pierce] all targets after [Fork|Forking]","n":"Arrows [Pierce] all targets after [Fork|Forking]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 87. Arrows gain [CriticalDamageBonus|Critical Damage Bonus] as they travel farther, up to
+### 88. Arrows gain [CriticalDamageBonus|Critical Damage Bonus] as they travel farther, up to
 {0}% increased [CriticalDamageBonus|Critical Damage Bonus] after 7 metres
 
 - Match score: `105`
@@ -9660,7 +9675,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Arrows gain [CriticalDamageBonus|Critical Damage Bonus] as they travel farther, up to\n{0}% increased [CriticalDamageBonus|Critical Damage Bonus] after 7 metres","n":"Arrows gain [CriticalDamageBonus|Critical Damage Bonus] as they travel farther, up to\n{0}% increased [CriticalDamageBonus|Critical Damage Bonus] after 7 metres","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 88. Arrows gain [Critical|Critical Hit] Chance as they travel farther, up to
+### 89. Arrows gain [Critical|Critical Hit] Chance as they travel farther, up to
 {0}% increased [Critical|Critical Hit] Chance after 7 metres
 
 - Match score: `105`
@@ -9675,7 +9690,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Arrows gain [Critical|Critical Hit] Chance as they travel farther, up to\n{0}% increased [Critical|Critical Hit] Chance after 7 metres","n":"Arrows gain [Critical|Critical Hit] Chance as they travel farther, up to\n{0}% increased [Critical|Critical Hit] Chance after 7 metres","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 89. Arrows Pierce all Targets after Chaining
+### 90. Arrows Pierce all Targets after Chaining
 
 - Match score: `105`
 - `k`: Arrows Pierce all Targets after Chaining
@@ -9687,7 +9702,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Arrows Pierce all Targets after Chaining","n":"Arrows Pierce all Targets after Chaining","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 90. Attacks gain increased [Accuracy|Accuracy Rating] equal to their [Critical|Critical Hit Chance]
+### 91. Attacks gain increased [Accuracy|Accuracy Rating] equal to their [Critical|Critical Hit Chance]
 
 - Match score: `105`
 - `k`: Attacks gain increased [Accuracy|Accuracy Rating] equal to their [Critical|Critical Hit Chance]
@@ -9699,7 +9714,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Attacks gain increased [Accuracy|Accuracy Rating] equal to their [Critical|Critical Hit Chance]","n":"Attacks gain increased [Accuracy|Accuracy Rating] equal to their [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 91. Attacks gain increased [Accuracy|Accuracy Rating] equal to {0}% of their [Critical|Critical Hit Chance]
+### 92. Attacks gain increased [Accuracy|Accuracy Rating] equal to {0}% of their [Critical|Critical Hit Chance]
 
 - Match score: `105`
 - `k`: Attacks gain increased [Accuracy|Accuracy Rating] equal to {0}% of their [Critical|Critical Hit Chance]
@@ -9711,7 +9726,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Attacks gain increased [Accuracy|Accuracy Rating] equal to {0}% of their [Critical|Critical Hit Chance]","n":"Attacks gain increased [Accuracy|Accuracy Rating] equal to {0}% of their [Critical|Critical Hit Chance]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 92. Base [Critical|Critical Hit] Chance for [Attack|Attacks] with [MartialWeapon|Weapons] is {0}%
+### 93. Base [Critical|Critical Hit] Chance for [Attack|Attacks] with [MartialWeapon|Weapons] is {0}%
 
 - Match score: `105`
 - `k`: Base [Critical|Critical Hit] Chance for [Attack|Attacks] with [MartialWeapon|Weapons] is {0}%
@@ -9723,7 +9738,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Base [Critical|Critical Hit] Chance for [Attack|Attacks] with [MartialWeapon|Weapons] is {0}%","n":"Base [Critical|Critical Hit] Chance for [Attack|Attacks] with [MartialWeapon|Weapons] is {0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 93. Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
+### 94. Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
 
 - Match score: `105`
 - `k`: Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second
@@ -9735,7 +9750,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","n":"Become [Ignite|Ignited] when you deal a [Critical|Critical Hit], taking {0}% of your maximum Life and [EnergyShield|Energy Shield] as [Fire] Damage per second","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 94. Bow [Attack|Attacks] [Sacrifice] a random [Reviving] [Minion] to fire {0} additional Arrows
+### 95. Bow [Attack|Attacks] [Sacrifice] a random [Reviving] [Minion] to fire {0} additional Arrows
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] [Sacrifice] a random [Reviving] [Minion] to fire {0} additional Arrows
@@ -9747,7 +9762,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] [Sacrifice] a random [Reviving] [Minion] to fire {0} additional Arrows","n":"Bow [Attack|Attacks] [Sacrifice] a random [Reviving] [Minion] to fire {0} additional Arrows","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 95. Bow [Attack|Attacks] fire an additional Arrow
+### 96. Bow [Attack|Attacks] fire an additional Arrow
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] fire an additional Arrow
@@ -9759,7 +9774,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] fire an additional Arrow","n":"Bow [Attack|Attacks] fire an additional Arrow","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 96. Bow [Attack|Attacks] fire an additional Arrow while Main Hand Accuracy Rating is at least 3000
+### 97. Bow [Attack|Attacks] fire an additional Arrow while Main Hand Accuracy Rating is at least 3000
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] fire an additional Arrow while Main Hand Accuracy Rating is at least 3000
@@ -9771,7 +9786,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] fire an additional Arrow while Main Hand Accuracy Rating is at least 3000","n":"Bow [Attack|Attacks] fire an additional Arrow while Main Hand Accuracy Rating is at least 3000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 97. Bow [Attack|Attacks] fire {0} additional Arrows
+### 98. Bow [Attack|Attacks] fire {0} additional Arrows
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] fire {0} additional Arrows
@@ -9783,7 +9798,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] fire {0} additional Arrows","n":"Bow [Attack|Attacks] fire {0} additional Arrows","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 98. Bow [Attack|Attacks] fire {0} additional Arrows while Main Hand Accuracy Rating is at least 3000
+### 99. Bow [Attack|Attacks] fire {0} additional Arrows while Main Hand Accuracy Rating is at least 3000
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] fire {0} additional Arrows while Main Hand Accuracy Rating is at least 3000
@@ -9795,7 +9810,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] fire {0} additional Arrows while Main Hand Accuracy Rating is at least 3000","n":"Bow [Attack|Attacks] fire {0} additional Arrows while Main Hand Accuracy Rating is at least 3000","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 99. Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
+### 100. Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
 
 - Match score: `105`
 - `k`: Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]
@@ -9807,7 +9822,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","n":"Bow [Attack|Attacks] have {0}% [Surpassing] chance to fire an additional [Projectile]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 100. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
+### 101. Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty
 [UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:
 • Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level
 • 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]
@@ -9831,7 +9846,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to [Critical|Critical Hit Chance] per 10 [ItemEnergyShield|Item Energy Shield] on [EquipArmour|Equipped Armour Items]","n":"Can [Attack] as though using a [Quarterstaff] while both of your hand slots are empty\n[UnarmedAttack|Unarmed Attacks] that would use an [Equipped] [Quarterstaff]'s damage have:\n• Base [UnarmedDamage|Unarmed] [Physical] damage replaced with damage based on their Skill Level\n• 1% more [Attack] Speed per 75 [ItemEvasion|Item Evasion] on [EquipArmour|Equipped Armour Items]\n• +0.1% to...[trimmed]
 ```
 
-### 101. Cannot deal [Critical|Critical Hits] with [Attack|Attacks]
+### 102. Cannot deal [Critical|Critical Hits] with [Attack|Attacks]
 
 - Match score: `105`
 - `k`: Cannot deal [Critical|Critical Hits] with [Attack|Attacks]
@@ -9843,7 +9858,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Cannot deal [Critical|Critical Hits] with [Attack|Attacks]","n":"Cannot deal [Critical|Critical Hits] with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 102. Cannot Ignite, Chill, Freeze or Shock
+### 103. Cannot Ignite, Chill, Freeze or Shock
 
 - Match score: `105`
 - `k`: Cannot Ignite, Chill, Freeze or Shock
@@ -9855,7 +9870,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Cannot Ignite, Chill, Freeze or Shock","n":"Cannot Ignite, Chill, Freeze or Shock","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 103. Cannot inflict [Freeze], [Shock] or [Ignite]
+### 104. Cannot inflict [Freeze], [Shock] or [Ignite]
 
 - Match score: `105`
 - `k`: Cannot inflict [Freeze], [Shock] or [Ignite]
@@ -9867,7 +9882,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Cannot inflict [Freeze], [Shock] or [Ignite]","n":"Cannot inflict [Freeze], [Shock] or [Ignite]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 104. Cause Poison on [Critical|Critical Hit]
+### 105. Cause Poison on [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: Cause Poison on [Critical|Critical Hit]
@@ -9879,7 +9894,7 @@ dealt a [Critical|Critical Hit] [Recently]
 {"k":"Cause Poison on [Critical|Critical Hit]","n":"Cause Poison on [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 105. Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]
+### 106. Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]
 Gain additional [Critical|Critical Hit] Chance equal to excess chance to [Hit] with [Attack|Attacks]
 
 - Match score: `105`
@@ -9894,7 +9909,7 @@ Gain additional [Critical|Critical Hit] Chance equal to excess chance to [Hit] w
 {"k":"Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to excess chance to [Hit] with [Attack|Attacks]","n":"Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to excess chance to [Hit] with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 106. Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]
+### 107. Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]
 Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to [Hit] with [Attack|Attacks]
 
 - Match score: `105`
@@ -9909,7 +9924,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to [Hit] with [Attack|Attacks]","n":"Chance to [Hit] with [Attack|Attacks] can [ExceedChance|exceed 100%]\nGain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to [Hit] with [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 107. Chance to [Trigger] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]@{0}%
+### 108. Chance to [Trigger] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]@{0}%
 
 - Match score: `105`
 - `k`: Chance to [Trigger] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]@{0}%
@@ -9921,7 +9936,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Chance to [Trigger] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]@{0}%","n":"Chance to [Trigger] Explosion, Bolt, or Wave on [Melee] [Critical|Critical Hit]@{0}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 108. Companions from Supported Skills have {0}% increased 
+### 109. Companions from Supported Skills have {0}% increased 
 [CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck 
 [Recently] with an Attack, up to {1}%
 
@@ -9939,7 +9954,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Companions from Supported Skills have {0}% increased \n[CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","n":"Companions from Supported Skills have {0}% increased \n[CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 109. Companions from Supported Skills have {0}% increased 
+### 110. Companions from Supported Skills have {0}% increased 
 [Critical|Critical Hit] Chance for each time you've Critically Struck [Recently] with an Attack, up to {1}%
 
 - Match score: `105`
@@ -9954,7 +9969,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Companions from Supported Skills have {0}% increased \n[Critical|Critical Hit] Chance for each time you've Critically Struck [Recently] with an Attack, up to {1}%","n":"Companions from Supported Skills have {0}% increased \n[Critical|Critical Hit] Chance for each time you've Critically Struck [Recently] with an Attack, up to {1}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 110. Companions from Supported Skills have {0}% reduced 
+### 111. Companions from Supported Skills have {0}% reduced 
 [CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck 
 [Recently] with an Attack, up to {1}%
 
@@ -9972,7 +9987,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Companions from Supported Skills have {0}% reduced \n[CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","n":"Companions from Supported Skills have {0}% reduced \n[CriticalDamageBonus|Critical Bonus] for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 111. Companions from Supported Skills have {0}% reduced 
+### 112. Companions from Supported Skills have {0}% reduced 
 [Critical|Critical Hit] Chance for each time you've Critically Struck 
 [Recently] with an Attack, up to {1}%
 
@@ -9990,7 +10005,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Companions from Supported Skills have {0}% reduced \n[Critical|Critical Hit] Chance for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","n":"Companions from Supported Skills have {0}% reduced \n[Critical|Critical Hit] Chance for each time you've Critically Struck \n[Recently] with an Attack, up to {1}%","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 112. Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
+### 113. Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]
@@ -10002,7 +10017,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","n":"Consume Enemy [Freeze|Freeze] to Guarantee a [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 113. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
+### 114. Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
 
 - Match score: `105`
 - `k`: Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]
@@ -10014,7 +10029,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]","n":"Damaging [Attack|Attacks] which do not already consume [Charges|Endurance Charges] consume an [Charges|Endurance Charges] if able to [Critical|Critically Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 114. Deal your [Thorns] damage to enemies you [Critical|Critically Hit] with [Melee] [Attack|Attacks]
+### 115. Deal your [Thorns] damage to enemies you [Critical|Critically Hit] with [Melee] [Attack|Attacks]
 
 - Match score: `105`
 - `k`: Deal your [Thorns] damage to enemies you [Critical|Critically Hit] with [Melee] [Attack|Attacks]
@@ -10026,7 +10041,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Deal your [Thorns] damage to enemies you [Critical|Critically Hit] with [Melee] [Attack|Attacks]","n":"Deal your [Thorns] damage to enemies you [Critical|Critically Hit] with [Melee] [Attack|Attacks]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 115. Exerted [Attack|Attacks] have {0}% to [CriticalDamageBonus|Critical Damage Bonus]
+### 116. Exerted [Attack|Attacks] have {0}% to [CriticalDamageBonus|Critical Damage Bonus]
 
 - Match score: `105`
 - `k`: Exerted [Attack|Attacks] have {0}% to [CriticalDamageBonus|Critical Damage Bonus]
@@ -10038,7 +10053,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Exerted [Attack|Attacks] have {0}% to [CriticalDamageBonus|Critical Damage Bonus]","n":"Exerted [Attack|Attacks] have {0}% to [CriticalDamageBonus|Critical Damage Bonus]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 116. Gain 1 Rage on Critical Hit with attacks, no more than once every {0} seconds
+### 117. Gain 1 Rage on Critical Hit with attacks, no more than once every {0} seconds
 
 - Match score: `105`
 - `k`: Gain 1 Rage on Critical Hit with attacks, no more than once every {0} seconds
@@ -10050,7 +10065,7 @@ Gain additional [Critical|Critical Hit] Chance equal to {0}% of excess chance to
 {"k":"Gain 1 Rage on Critical Hit with attacks, no more than once every {0} seconds","n":"Gain 1 Rage on Critical Hit with attacks, no more than once every {0} seconds","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 117. Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy
+### 118. Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy
 Maximum 100 Unbound Fury
 Cannot gain Unbound Fury while Unbound
 [DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound
@@ -10071,7 +10086,7 @@ Cannot gain Unbound Fury while Unbound
 {"k":"Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy\nMaximum 100 Unbound Fury\nCannot gain Unbound Fury while Unbound\n[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound","n":"Gain [UnboundFury|Unbound Fury] when you inflict an [ElementalAilments|Elemental Ailment] with a [Hit] on an Enemy\nMaximum 100 Unbound Fury\nCannot gain Unbound Fury while Unbound\n[DamageTypes|All Damage] from [Hit|Hits] [Contributes|Contributes] to [Shock], [Ignite], [Chill] and [Freeze] while Unbound","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 118. Gain an Endurance Charge on Bow [Critical|Critical Hit]
+### 119. Gain an Endurance Charge on Bow [Critical|Critical Hit]
 
 - Match score: `105`
 - `k`: Gain an Endurance Charge on Bow [Critical|Critical Hit]
@@ -10083,7 +10098,7 @@ Cannot gain Unbound Fury while Unbound
 {"k":"Gain an Endurance Charge on Bow [Critical|Critical Hit]","n":"Gain an Endurance Charge on Bow [Critical|Critical Hit]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
-### 119. Gain {0} Life per Enemy Hit with [Attack|Attacks] if you have dealt a [Critical|Critical Hit] [Recently]
+### 120. Gain {0} Life per Enemy Hit with [Attack|Attacks] if you have dealt a [Critical|Critical Hit] [Recently]
 
 - Match score: `105`
 - `k`: Gain {0} Life per Enemy Hit with [Attack|Attacks] if you have dealt a [Critical|Critical Hit] [Recently]
@@ -10093,18 +10108,6 @@ Cannot gain Unbound Fury while Unbound
 
 ```json
 {"k":"Gain {0} Life per Enemy Hit with [Attack|Attacks] if you have dealt a [Critical|Critical Hit] [Recently]","n":"Gain {0} Life per Enemy Hit with [Attack|Attacks] if you have dealt a [Critical|Critical Hit] [Recently]","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
-```
-
-### 120. Hits with this Weapon always Ignite, Freeze, and Shock
-
-- Match score: `105`
-- `k`: Hits with this Weapon always Ignite, Freeze, and Shock
-- `n`: Hits with this Weapon always Ignite, Freeze, and Shock
-- `cat`: repoe_stats_by_file
-- `src`: repoe_poe2/stats_by_file.json
-
-```json
-{"k":"Hits with this Weapon always Ignite, Freeze, and Shock","n":"Hits with this Weapon always Ignite, Freeze, and Shock","cat":"repoe_stats_by_file","src":"repoe_poe2/stats_by_file.json"}
 ```
 
 ## Index match summary

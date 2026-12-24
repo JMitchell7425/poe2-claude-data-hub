@@ -1,6 +1,6 @@
 # Build Idea Pack — Flicker Strike Map Clear (CI Monk)
 
-- Generated UTC: `2026-12-23T17:14:56+00:00`
+- Generated UTC: `2026-12-24T17:16:18+00:00`
 - Idea slug: `flicker-strike-map-clear`
 - Purpose: Engineer and optimize Flicker Strike as a primary map-clear skill for a CI Energy Shield Monk, focused on charge-fed teleport-strike clear speed, AoE coverage, and support gem selection aligned to clearing rather than bossing.
 - Keywords: `flicker strike, teleport, charge, power charge, charge profusion, perpetual charge, combo, culmination, ailith's chimes, shattering palm, killing palm, monk, martial artist, cold, conversion, energy shield, chaos inoculation, area, aoe, radius, close combat, concentrated area, blindside, blind, cooldown, clear, map, controller, ps5`
@@ -4395,13 +4395,13 @@ _No keyword matches in this index._
 ### 2. arachnid_tomb_map_area
 
 - Match score: `70`
-- `k`: 434
+- `k`: 433
 - `n`: arachnid_tomb_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"434","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
+{"k":"433","n":"arachnid_tomb_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arachnid_tomb_map_area"}
 ```
 
 ### 3. Blindside
@@ -4433,13 +4433,13 @@ _No keyword matches in this index._
 ### 5. cemetery_map_area
 
 - Match score: `70`
-- `k`: 435
+- `k`: 434
 - `n`: cemetery_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"435","n":"cemetery_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cemetery_map_area"}
+{"k":"434","n":"cemetery_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cemetery_map_area"}
 ```
 
 ### 6. Charge Profusion I
@@ -4499,13 +4499,13 @@ _No keyword matches in this index._
 ### 10. core_map_area
 
 - Match score: `70`
-- `k`: 438
+- `k`: 437
 - `n`: core_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"438","n":"core_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"core_map_area"}
+{"k":"437","n":"core_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"core_map_area"}
 ```
 
 ### 11. desert_map_area
@@ -4523,13 +4523,13 @@ _No keyword matches in this index._
 ### 12. desert_map_area
 
 - Match score: `70`
-- `k`: 424
+- `k`: 423
 - `n`: desert_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"424","n":"desert_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"desert_map_area"}
+{"k":"423","n":"desert_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"desert_map_area"}
 ```
 
 ### 13. doedre_map_area
@@ -4547,13 +4547,13 @@ _No keyword matches in this index._
 ### 14. doedre_map_area
 
 - Match score: `70`
-- `k`: 1007
+- `k`: 1006
 - `n`: doedre_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1007","n":"doedre_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"doedre_map_area"}
+{"k":"1006","n":"doedre_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"doedre_map_area"}
 ```
 
 ### 15. forest_map_area
@@ -4571,13 +4571,13 @@ _No keyword matches in this index._
 ### 16. forest_map_area
 
 - Match score: `70`
-- `k`: 375
+- `k`: 374
 - `n`: forest_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"375","n":"forest_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"forest_map_area"}
+{"k":"374","n":"forest_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"forest_map_area"}
 ```
 
 ### 17. god_boss_map_area
@@ -4595,13 +4595,13 @@ _No keyword matches in this index._
 ### 18. god_boss_map_area
 
 - Match score: `70`
-- `k`: 879
+- `k`: 878
 - `n`: god_boss_map_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"879","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
+{"k":"878","n":"god_boss_map_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"god_boss_map_area"}
 ```
 
 ### 19. map_area_with_open_water
@@ -4619,13 +4619,13 @@ _No keyword matches in this index._
 ### 20. map_area_with_open_water
 
 - Match score: `70`
-- `k`: 470
+- `k`: 469
 - `n`: map_area_with_open_water
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"470","n":"map_area_with_open_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"map_area_with_open_water"}
+{"k":"469","n":"map_area_with_open_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"map_area_with_open_water"}
 ```
 
 ### 21. Perpetual Charge
@@ -4769,13 +4769,13 @@ _No keyword matches in this index._
 ### 31. act6_karui_area
 
 - Match score: `35`
-- `k`: 356
+- `k`: 355
 - `n`: act6_karui_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"356","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
+{"k":"355","n":"act6_karui_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act6_karui_area"}
 ```
 
 ### 32. act_boss_area
@@ -4793,13 +4793,13 @@ _No keyword matches in this index._
 ### 33. act_boss_area
 
 - Match score: `35`
-- `k`: 159
+- `k`: 158
 - `n`: act_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"159","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
+{"k":"158","n":"act_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"act_boss_area"}
 ```
 
 ### 34. Ailith's Chimes
@@ -4831,13 +4831,13 @@ _No keyword matches in this index._
 ### 36. alira_area
 
 - Match score: `35`
-- `k`: 794
+- `k`: 793
 - `n`: alira_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"794","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
+{"k":"793","n":"alira_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"alira_area"}
 ```
 
 ### 37. allows_inc_aoe
@@ -4855,13 +4855,13 @@ _No keyword matches in this index._
 ### 38. allows_inc_aoe
 
 - Match score: `35`
-- `k`: 729
+- `k`: 728
 - `n`: allows_inc_aoe
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"729","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
+{"k":"728","n":"allows_inc_aoe","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"allows_inc_aoe"}
 ```
 
 ### 39. aqueduct_area
@@ -4879,13 +4879,13 @@ _No keyword matches in this index._
 ### 40. aqueduct_area
 
 - Match score: `35`
-- `k`: 377
+- `k`: 376
 - `n`: aqueduct_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"377","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
+{"k":"376","n":"aqueduct_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"aqueduct_area"}
 ```
 
 ### 41. arakaali_area
@@ -4903,13 +4903,13 @@ _No keyword matches in this index._
 ### 42. arakaali_area
 
 - Match score: `35`
-- `k`: 992
+- `k`: 991
 - `n`: arakaali_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"992","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
+{"k":"991","n":"arakaali_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arakaali_area"}
 ```
 
 ### 43. archer_boss_area
@@ -4927,13 +4927,13 @@ _No keyword matches in this index._
 ### 44. archer_boss_area
 
 - Match score: `35`
-- `k`: 835
+- `k`: 834
 - `n`: archer_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"835","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
+{"k":"834","n":"archer_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archer_boss_area"}
 ```
 
 ### 45. archives_area
@@ -4951,13 +4951,13 @@ _No keyword matches in this index._
 ### 46. archives_area
 
 - Match score: `35`
-- `k`: 431
+- `k`: 430
 - `n`: archives_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"431","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
+{"k":"430","n":"archives_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"archives_area"}
 ```
 
 ### 47. area_with_water
@@ -4975,13 +4975,13 @@ _No keyword matches in this index._
 ### 48. area_with_water
 
 - Match score: `35`
-- `k`: 170
+- `k`: 169
 - `n`: area_with_water
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"170","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
+{"k":"169","n":"area_with_water","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"area_with_water"}
 ```
 
 ### 49. arena_area
@@ -4999,13 +4999,13 @@ _No keyword matches in this index._
 ### 50. arena_area
 
 - Match score: `35`
-- `k`: 401
+- `k`: 400
 - `n`: arena_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"401","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
+{"k":"400","n":"arena_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"arena_area"}
 ```
 
 ### 51. atziri_area
@@ -5023,13 +5023,13 @@ _No keyword matches in this index._
 ### 52. atziri_area
 
 - Match score: `35`
-- `k`: 824
+- `k`: 823
 - `n`: atziri_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"824","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
+{"k":"823","n":"atziri_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"atziri_area"}
 ```
 
 ### 53. bandit_area
@@ -5047,13 +5047,13 @@ _No keyword matches in this index._
 ### 54. bandit_area
 
 - Match score: `35`
-- `k`: 379
+- `k`: 378
 - `n`: bandit_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"379","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
+{"k":"378","n":"bandit_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bandit_area"}
 ```
 
 ### 55. bear_boss_map
@@ -5071,13 +5071,13 @@ _No keyword matches in this index._
 ### 56. bear_boss_map
 
 - Match score: `35`
-- `k`: 962
+- `k`: 961
 - `n`: bear_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"962","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
+{"k":"961","n":"bear_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bear_boss_map"}
 ```
 
 ### 57. beast_culture_area
@@ -5095,13 +5095,13 @@ _No keyword matches in this index._
 ### 58. beast_culture_area
 
 - Match score: `35`
-- `k`: 1362
+- `k`: 1361
 - `n`: beast_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1362","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
+{"k":"1361","n":"beast_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"beast_culture_area"}
 ```
 
 ### 59. belly_area
@@ -5119,13 +5119,13 @@ _No keyword matches in this index._
 ### 60. belly_area
 
 - Match score: `35`
-- `k`: 361
+- `k`: 360
 - `n`: belly_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"361","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
+{"k":"360","n":"belly_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"belly_area"}
 ```
 
 ### 61. blight_death_cold
@@ -5143,13 +5143,13 @@ _No keyword matches in this index._
 ### 62. blight_death_cold
 
 - Match score: `35`
-- `k`: 465
+- `k`: 464
 - `n`: blight_death_cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"465","n":"blight_death_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_cold"}
+{"k":"464","n":"blight_death_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_cold"}
 ```
 
 ### 63. Blinding Potency
@@ -5181,13 +5181,13 @@ _No keyword matches in this index._
 ### 65. blood_mage_boss_map
 
 - Match score: `35`
-- `k`: 944
+- `k`: 943
 - `n`: blood_mage_boss_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"944","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
+{"k":"943","n":"blood_mage_boss_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blood_mage_boss_map"}
 ```
 
 ### 66. breach_map
@@ -5205,13 +5205,13 @@ _No keyword matches in this index._
 ### 67. breach_map
 
 - Match score: `35`
-- `k`: 199
+- `k`: 198
 - `n`: breach_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"199","n":"breach_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_map"}
+{"k":"198","n":"breach_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_map"}
 ```
 
 ### 68. breach_monster_cold
@@ -5229,13 +5229,13 @@ _No keyword matches in this index._
 ### 69. breach_monster_cold
 
 - Match score: `35`
-- `k`: 998
+- `k`: 997
 - `n`: breach_monster_cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"998","n":"breach_monster_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_cold"}
+{"k":"997","n":"breach_monster_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_cold"}
 ```
 
 ### 70. bridge_area
@@ -5253,13 +5253,13 @@ _No keyword matches in this index._
 ### 71. bridge_area
 
 - Match score: `35`
-- `k`: 877
+- `k`: 876
 - `n`: bridge_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"877","n":"bridge_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bridge_area"}
+{"k":"876","n":"bridge_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bridge_area"}
 ```
 
 ### 72. can_be_infected_map
@@ -5277,13 +5277,13 @@ _No keyword matches in this index._
 ### 73. can_be_infected_map
 
 - Match score: `35`
-- `k`: 462
+- `k`: 461
 - `n`: can_be_infected_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"462","n":"can_be_infected_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"can_be_infected_map"}
+{"k":"461","n":"can_be_infected_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"can_be_infected_map"}
 ```
 
 ### 74. cannot_be_map_archnemesis
@@ -5301,13 +5301,13 @@ _No keyword matches in this index._
 ### 75. cannot_be_map_archnemesis
 
 - Match score: `35`
-- `k`: 926
+- `k`: 925
 - `n`: cannot_be_map_archnemesis
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"926","n":"cannot_be_map_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_map_archnemesis"}
+{"k":"925","n":"cannot_be_map_archnemesis","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cannot_be_map_archnemesis"}
 ```
 
 ### 76. carver_culture_area
@@ -5325,13 +5325,13 @@ _No keyword matches in this index._
 ### 77. carver_culture_area
 
 - Match score: `35`
-- `k`: 1239
+- `k`: 1238
 - `n`: carver_culture_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1239","n":"carver_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"carver_culture_area"}
+{"k":"1238","n":"carver_culture_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"carver_culture_area"}
 ```
 
 ### 78. catacomb_area
@@ -5349,13 +5349,13 @@ _No keyword matches in this index._
 ### 79. catacomb_area
 
 - Match score: `35`
-- `k`: 371
+- `k`: 370
 - `n`: catacomb_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"371","n":"catacomb_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"catacomb_area"}
+{"k":"370","n":"catacomb_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"catacomb_area"}
 ```
 
 ### 80. cave_area
@@ -5373,13 +5373,13 @@ _No keyword matches in this index._
 ### 81. cave_area
 
 - Match score: `35`
-- `k`: 399
+- `k`: 398
 - `n`: cave_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"399","n":"cave_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cave_area"}
+{"k":"398","n":"cave_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cave_area"}
 ```
 
 ### 82. chamber_of_sins_area
@@ -5397,13 +5397,13 @@ _No keyword matches in this index._
 ### 83. chamber_of_sins_area
 
 - Match score: `35`
-- `k`: 365
+- `k`: 364
 - `n`: chamber_of_sins_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"365","n":"chamber_of_sins_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chamber_of_sins_area"}
+{"k":"364","n":"chamber_of_sins_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chamber_of_sins_area"}
 ```
 
 ### 84. chaos_golem_boss_area
@@ -5421,13 +5421,13 @@ _No keyword matches in this index._
 ### 85. chaos_golem_boss_area
 
 - Match score: `35`
-- `k`: 807
+- `k`: 806
 - `n`: chaos_golem_boss_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"807","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
+{"k":"806","n":"chaos_golem_boss_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_golem_boss_area"}
 ```
 
 ### 86. Charge Inhibitor
@@ -5600,13 +5600,13 @@ _No keyword matches in this index._
 ### 98. city_home_map
 
 - Match score: `35`
-- `k`: 945
+- `k`: 944
 - `n`: city_home_map
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"945","n":"city_home_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"city_home_map"}
+{"k":"944","n":"city_home_map","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"city_home_map"}
 ```
 
 ### 99. Close Combat I
@@ -5652,13 +5652,13 @@ _No keyword matches in this index._
 ### 102. coast_boat_area
 
 - Match score: `35`
-- `k`: 414
+- `k`: 413
 - `n`: coast_boat_area
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"414","n":"coast_boat_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"coast_boat_area"}
+{"k":"413","n":"coast_boat_area","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"coast_boat_area"}
 ```
 
 ### 103. Cold
@@ -5676,13 +5676,13 @@ _No keyword matches in this index._
 ### 104. cold
 
 - Match score: `35`
-- `k`: 312
+- `k`: 311
 - `n`: cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"312","n":"cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold"}
+{"k":"311","n":"cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold"}
 ```
 
 ### 105. Cold Attunement
@@ -5770,13 +5770,13 @@ _No keyword matches in this index._
 ### 111. cold_affinity
 
 - Match score: `35`
-- `k`: 721
+- `k`: 720
 - `n`: cold_affinity
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"721","n":"cold_affinity","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_affinity"}
+{"k":"720","n":"cold_affinity","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_affinity"}
 ```
 
 ### 112. cold_catalyst
@@ -5794,13 +5794,13 @@ _No keyword matches in this index._
 ### 113. cold_catalyst
 
 - Match score: `35`
-- `k`: 1318
+- `k`: 1317
 - `n`: cold_catalyst
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1318","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
+{"k":"1317","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
 ```
 
 ### 114. cold_crafting_option
@@ -5818,13 +5818,13 @@ _No keyword matches in this index._
 ### 115. cold_crafting_option
 
 - Match score: `35`
-- `k`: 1129
+- `k`: 1128
 - `n`: cold_crafting_option
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1129","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
+{"k":"1128","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
 ```
 
 ### 116. cold_implicit_skill
@@ -5842,13 +5842,13 @@ _No keyword matches in this index._
 ### 117. cold_implicit_skill
 
 - Match score: `35`
-- `k`: 1338
+- `k`: 1337
 - `n`: cold_implicit_skill
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1338","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
+{"k":"1337","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
 ```
 
 ### 118. cold_resistance
@@ -5866,13 +5866,13 @@ _No keyword matches in this index._
 ### 119. cold_resistance
 
 - Match score: `35`
-- `k`: 1274
+- `k`: 1273
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1273","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
 ### 120. Combo Finisher I

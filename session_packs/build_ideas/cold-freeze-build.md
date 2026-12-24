@@ -1,6 +1,6 @@
 # Build Idea Pack — Cold Freeze Build
 
-- Generated UTC: `2026-12-23T17:14:50+00:00`
+- Generated UTC: `2026-12-24T17:16:12+00:00`
 - Idea slug: `cold-freeze-build`
 - Purpose: Engineer a cold/freeze/shatter build for safe clear and controlled bossing.
 - Keywords: `cold, freeze, frozen, chill, chilled, shatter, ice, glacial, frost, exposure, penetration, ailment, elemental, critical, crit, herald, spirit, support, resistance, monk, sorceress`
@@ -191,18 +191,6 @@
 ### 15. Cold Penetration
 
 - Match score: `80`
-- `id`: 32427
-- `n`: Cold Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
-
-```json
-{"id":"32427","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["4456"]}
-```
-
-### 16. Cold Penetration
-
-- Match score: `80`
 - `id`: 44891
 - `n`: Cold Penetration
 - `t`: small
@@ -212,7 +200,7 @@
 {"id":"44891","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["52537","15775"]}
 ```
 
-### 17. Cold Penetration
+### 16. Cold Penetration
 
 - Match score: `80`
 - `id`: 4806
@@ -224,7 +212,7 @@
 {"id":"4806","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32183"]}
 ```
 
-### 18. Cold Penetration
+### 17. Cold Penetration
 
 - Match score: `80`
 - `id`: 52537
@@ -236,7 +224,7 @@
 {"id":"52537","n":"Cold Penetration","t":"small","sd":["10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]}
 ```
 
-### 19. Cold Penetration
+### 18. Cold Penetration
 
 - Match score: `80`
 - `id`: 54557
@@ -248,7 +236,7 @@
 {"id":"54557","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["9421"]}
 ```
 
-### 20. Cold Penetration
+### 19. Cold Penetration
 
 - Match score: `80`
 - `id`: 55250
@@ -260,7 +248,7 @@
 {"id":"55250","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["56649","41669"]}
 ```
 
-### 21. Cold Penetration
+### 20. Cold Penetration
 
 - Match score: `80`
 - `id`: 56649
@@ -272,7 +260,7 @@
 {"id":"56649","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["44455"]}
 ```
 
-### 22. Cold Penetration
+### 21. Cold Penetration
 
 - Match score: `80`
 - `id`: 57088
@@ -284,16 +272,28 @@
 {"id":"57088","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["54557"]}
 ```
 
-### 23. Cold Penetration
+### 22. Cold Penetration and Cold Damage
+
+- Match score: `80`
+- `id`: 32427
+- `n`: Cold Penetration and Cold Damage
+- `t`: small
+- `sd`: ["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
+
+```json
+{"id":"32427","n":"Cold Penetration and Cold Damage","t":"small","sd":["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["4456"]}
+```
+
+### 23. Cold Penetration and Cold Damage
 
 - Match score: `80`
 - `id`: 62844
-- `n`: Cold Penetration
+- `n`: Cold Penetration and Cold Damage
 - `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
+- `sd`: ["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
 
 ```json
-{"id":"62844","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32427"]}
+{"id":"62844","n":"Cold Penetration and Cold Damage","t":"small","sd":["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32427"]}
 ```
 
 ### 24. Elemental Ailment Chance
@@ -1636,18 +1636,6 @@
 ### 15. Cold Penetration
 
 - Match score: `80`
-- `id`: 32427
-- `n`: Cold Penetration
-- `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
-
-```json
-{"id":"32427","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["4456"]}
-```
-
-### 16. Cold Penetration
-
-- Match score: `80`
 - `id`: 44891
 - `n`: Cold Penetration
 - `t`: small
@@ -1657,7 +1645,7 @@
 {"id":"44891","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["52537","15775"]}
 ```
 
-### 17. Cold Penetration
+### 16. Cold Penetration
 
 - Match score: `80`
 - `id`: 4806
@@ -1669,7 +1657,7 @@
 {"id":"4806","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32183"]}
 ```
 
-### 18. Cold Penetration
+### 17. Cold Penetration
 
 - Match score: `80`
 - `id`: 52537
@@ -1681,7 +1669,7 @@
 {"id":"52537","n":"Cold Penetration","t":"small","sd":["10% increased [BuffMagnitude|Magnitude] of [Chill] you inflict"]}
 ```
 
-### 19. Cold Penetration
+### 18. Cold Penetration
 
 - Match score: `80`
 - `id`: 54557
@@ -1693,7 +1681,7 @@
 {"id":"54557","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["9421"]}
 ```
 
-### 20. Cold Penetration
+### 19. Cold Penetration
 
 - Match score: `80`
 - `id`: 55250
@@ -1705,7 +1693,7 @@
 {"id":"55250","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["56649","41669"]}
 ```
 
-### 21. Cold Penetration
+### 20. Cold Penetration
 
 - Match score: `80`
 - `id`: 56649
@@ -1717,7 +1705,7 @@
 {"id":"56649","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["44455"]}
 ```
 
-### 22. Cold Penetration
+### 21. Cold Penetration
 
 - Match score: `80`
 - `id`: 57088
@@ -1729,16 +1717,28 @@
 {"id":"57088","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["54557"]}
 ```
 
-### 23. Cold Penetration
+### 22. Cold Penetration and Cold Damage
+
+- Match score: `80`
+- `id`: 32427
+- `n`: Cold Penetration and Cold Damage
+- `t`: small
+- `sd`: ["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
+
+```json
+{"id":"32427","n":"Cold Penetration and Cold Damage","t":"small","sd":["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["4456"]}
+```
+
+### 23. Cold Penetration and Cold Damage
 
 - Match score: `80`
 - `id`: 62844
-- `n`: Cold Penetration
+- `n`: Cold Penetration and Cold Damage
 - `t`: small
-- `sd`: ["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
+- `sd`: ["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"]
 
 ```json
-{"id":"62844","n":"Cold Penetration","t":"small","sd":["Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32427"]}
+{"id":"62844","n":"Cold Penetration and Cold Damage","t":"small","sd":["8% increased [Cold] Damage","Damage [Penetration|Penetrates] 6% [Resistances|Cold Resistance]"],"out":["32427"]}
 ```
 
 ### 24. Elemental Ailment Chance
@@ -4685,13 +4685,13 @@ _No keyword matches in this index._
 ### 14. caster_critical
 
 - Match score: `70`
-- `k`: 1308
+- `k`: 1307
 - `n`: caster_critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1308","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
+{"k":"1307","n":"caster_critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"caster_critical"}
 ```
 
 ### 15. cold_resistance
@@ -4709,13 +4709,13 @@ _No keyword matches in this index._
 ### 16. cold_resistance
 
 - Match score: `70`
-- `k`: 1274
+- `k`: 1273
 - `n`: cold_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1274","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
+{"k":"1273","n":"cold_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_resistance"}
 ```
 
 ### 17. Critical
@@ -4733,13 +4733,13 @@ _No keyword matches in this index._
 ### 18. critical
 
 - Match score: `70`
-- `k`: 575
+- `k`: 574
 - `n`: critical
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"575","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
+{"k":"574","n":"critical","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"critical"}
 ```
 
 ### 19. Critical Wand
@@ -4796,13 +4796,13 @@ _No keyword matches in this index._
 ### 23. elemental_resistance
 
 - Match score: `70`
-- `k`: 1272
+- `k`: 1271
 - `n`: elemental_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1272","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
+{"k":"1271","n":"elemental_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental_resistance"}
 ```
 
 ### 24. grants_crit_chance_support
@@ -4820,13 +4820,13 @@ _No keyword matches in this index._
 ### 25. grants_crit_chance_support
 
 - Match score: `70`
-- `k`: 291
+- `k`: 290
 - `n`: grants_crit_chance_support
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"291","n":"grants_crit_chance_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_crit_chance_support"}
+{"k":"290","n":"grants_crit_chance_support","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"grants_crit_chance_support"}
 ```
 
 ### 26. Herald of Ice
@@ -5572,13 +5572,13 @@ _No keyword matches in this index._
 ### 79. ailment
 
 - Match score: `35`
-- `k`: 589
+- `k`: 588
 - `n`: ailment
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"589","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
+{"k":"588","n":"ailment","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"ailment"}
 ```
 
 ### 80. Alchemical Chalice
@@ -5694,13 +5694,13 @@ _No keyword matches in this index._
 ### 88. bestiary_spirit_boss
 
 - Match score: `35`
-- `k`: 833
+- `k`: 832
 - `n`: bestiary_spirit_boss
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"833","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
+{"k":"832","n":"bestiary_spirit_boss","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"bestiary_spirit_boss"}
 ```
 
 ### 89. blight_death_cold
@@ -5718,13 +5718,13 @@ _No keyword matches in this index._
 ### 90. blight_death_cold
 
 - Match score: `35`
-- `k`: 465
+- `k`: 464
 - `n`: blight_death_cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"465","n":"blight_death_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_cold"}
+{"k":"464","n":"blight_death_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"blight_death_cold"}
 ```
 
 ### 91. Blood Sacrifice
@@ -5784,13 +5784,13 @@ _No keyword matches in this index._
 ### 95. breach_monster_cold
 
 - Match score: `35`
-- `k`: 998
+- `k`: 997
 - `n`: breach_monster_cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"998","n":"breach_monster_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_cold"}
+{"k":"997","n":"breach_monster_cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"breach_monster_cold"}
 ```
 
 ### 96. Cast on Freeze
@@ -5822,13 +5822,13 @@ _No keyword matches in this index._
 ### 98. chaos_resistance
 
 - Match score: `35`
-- `k`: 1303
+- `k`: 1302
 - `n`: chaos_resistance
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1303","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
+{"k":"1302","n":"chaos_resistance","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"chaos_resistance"}
 ```
 
 ### 99. Cold
@@ -5846,13 +5846,13 @@ _No keyword matches in this index._
 ### 100. cold
 
 - Match score: `35`
-- `k`: 312
+- `k`: 311
 - `n`: cold
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"312","n":"cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold"}
+{"k":"311","n":"cold","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold"}
 ```
 
 ### 101. Cold Tattoo of Tasalio
@@ -5884,13 +5884,13 @@ _No keyword matches in this index._
 ### 103. cold_affinity
 
 - Match score: `35`
-- `k`: 721
+- `k`: 720
 - `n`: cold_affinity
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"721","n":"cold_affinity","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_affinity"}
+{"k":"720","n":"cold_affinity","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_affinity"}
 ```
 
 ### 104. cold_catalyst
@@ -5908,13 +5908,13 @@ _No keyword matches in this index._
 ### 105. cold_catalyst
 
 - Match score: `35`
-- `k`: 1318
+- `k`: 1317
 - `n`: cold_catalyst
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1318","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
+{"k":"1317","n":"cold_catalyst","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_catalyst"}
 ```
 
 ### 106. cold_crafting_option
@@ -5932,13 +5932,13 @@ _No keyword matches in this index._
 ### 107. cold_crafting_option
 
 - Match score: `35`
-- `k`: 1129
+- `k`: 1128
 - `n`: cold_crafting_option
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1129","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
+{"k":"1128","n":"cold_crafting_option","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_crafting_option"}
 ```
 
 ### 108. cold_implicit_skill
@@ -5956,13 +5956,13 @@ _No keyword matches in this index._
 ### 109. cold_implicit_skill
 
 - Match score: `35`
-- `k`: 1338
+- `k`: 1337
 - `n`: cold_implicit_skill
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"1338","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
+{"k":"1337","n":"cold_implicit_skill","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"cold_implicit_skill"}
 ```
 
 ### 110. Contract: Records Office
@@ -6060,13 +6060,13 @@ _No keyword matches in this index._
 ### 117. einharmonkey
 
 - Match score: `35`
-- `k`: 329
+- `k`: 328
 - `n`: einharmonkey
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"329","n":"einharmonkey","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"einharmonkey"}
+{"k":"328","n":"einharmonkey","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"einharmonkey"}
 ```
 
 ### 118. Elemental
@@ -6084,13 +6084,13 @@ _No keyword matches in this index._
 ### 119. elemental
 
 - Match score: `35`
-- `k`: 320
+- `k`: 319
 - `n`: elemental
 - `cat`: repoe_tags
 - `src`: repoe_poe2/tags.json
 
 ```json
-{"k":"320","n":"elemental","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental"}
+{"k":"319","n":"elemental","cat":"repoe_tags","src":"repoe_poe2/tags.json","v":"elemental"}
 ```
 
 ### 120. Elemental Conflux
