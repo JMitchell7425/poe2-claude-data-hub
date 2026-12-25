@@ -5820,7 +5820,7 @@
     "reqDex":50,
     "reqInt":50,
     "reqStr":0,
-    "tagString":"Trigger, Trap, AoE, Duration, Payoff, Hazard, Wind",
+    "tagString":"Trigger, Trap, Projectile, AoE, Duration, Payoff, Hazard, Wind",
     "tags":{
       "area":true,
       "attack":true,
@@ -5830,6 +5830,7 @@
       "hazard":true,
       "intelligence":true,
       "payoff":true,
+      "projectile":true,
       "trap":true,
       "trigger":true,
       "wind":true
@@ -6941,6 +6942,24 @@
     },
     "variantId":"DazeSupport"
   },
+  "Metadata/Items/Gems/SkillGemDazedBreakSupport":{
+    "Tier":3,
+    "gameId":"Metadata/Items/Gems/SupportGemBreakPosture",
+    "gemFamily":"Break Posture",
+    "gemType":"Support",
+    "grantedEffectId":"SupportDazedBreakPlayer",
+    "name":"Break Posture",
+    "naturalMaxLevel":1,
+    "reqDex":100,
+    "reqInt":0,
+    "reqStr":0,
+    "tagString":"Attack",
+    "tags":{
+      "attack":true,
+      "support":true
+    },
+    "variantId":"DazedBreakSupport"
+  },
   "Metadata/Items/Gems/SkillGemDeadRinger":{
     "Tier":0,
     "additionalGrantedEffectId1":"SupportDeadRingerPlayer",
@@ -7449,19 +7468,20 @@
     "Tier":9,
     "baseTypeName":"Detonate",
     "gameId":"Metadata/Items/Gems/SkillGemDetonate",
-    "gemType":"Trap",
+    "gemType":"Spell",
     "grantedEffectId":"DetonatePlayer",
     "name":"Detonate",
     "naturalMaxLevel":20,
     "reqDex":50,
     "reqInt":50,
     "reqStr":0,
-    "tagString":"Detonator",
+    "tagString":"Trap, Detonator",
     "tags":{
       "detonator":true,
       "dexterity":true,
       "grants_active_skill":true,
       "intelligence":true,
+      "spell":true,
       "trap":true
     },
     "variantId":"Detonate"
@@ -16598,7 +16618,8 @@
       "melee":true,
       "physical":true
     },
-    "variantId":"Parry"
+    "variantId":"Parry",
+    "weaponRequirements":"Buckler, Targe"
   },
   "Metadata/Items/Gems/SkillGemParryArmourBreakSupport":{
     "Tier":1,
@@ -20835,7 +20856,8 @@
       "projectile":true,
       "strength":true
     },
-    "variantId":"ShieldThrowParryDash"
+    "variantId":"ShieldThrowParryDash",
+    "weaponRequirements":"Buckler, Targe"
   },
   "Metadata/Items/Gems/SkillGemShieldWall":{
     "Tier":7,
