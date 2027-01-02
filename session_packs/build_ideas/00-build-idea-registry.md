@@ -1,6 +1,6 @@
 # Build Idea Pack Registry
 
-- Generated UTC: `2027-01-01T18:11:18+00:00`
+- Generated UTC: `2027-01-02T16:54:17+00:00`
 - Source idea file: `build_ideas.json`
 
 Use this registry to select the smallest relevant pack for the current Claude session.
